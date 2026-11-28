@@ -2,11 +2,11 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-11-28T22:44:02+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v002.md",
-      "sha256": "7fa165f7dd62db6f645ea6b94dcd084ccf8882b2f8a929894a901ab6a1b78fb9",
-      "notes": "Owner said: 'متن را تأیید کن و صدا را بساز'"
+      "approved_by": "Channel owner (text approved in chat as v002)",
+      "at": "2026-11-28T22:58:24+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v003.md",
+      "sha256": "11a8ca5f35596013ec61b85f47623cda6ad574c42b954d0d52e4fadd85036155",
+      "notes": "v003 = v002 plus image directives only; narration text unchanged (diff verified), existing narration reused."
     }
   },
   "log": [
@@ -17,6 +17,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v002.md",
       "sha256": "7fa165f7dd62db6f645ea6b94dcd084ccf8882b2f8a929894a901ab6a1b78fb9",
       "notes": "Owner said: 'متن را تأیید کن و صدا را بساز'",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (text approved in chat as v002)",
+      "at": "2026-11-28T22:58:24+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v003.md",
+      "sha256": "11a8ca5f35596013ec61b85f47623cda6ad574c42b954d0d52e4fadd85036155",
+      "notes": "v003 = v002 plus image directives only; narration text unchanged (diff verified), existing narration reused.",
       "event": "approved"
     }
   ]
