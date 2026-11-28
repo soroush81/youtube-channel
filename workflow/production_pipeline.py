@@ -95,9 +95,10 @@ class Project:
         self.checkpoint("SCRIPT_APPROVED", f"approved by {by}", script=str(path))
         return rec
 
-    def narrate(self, approve_cost: bool = False) -> Path:
+    def narrate(self, approve_cost: bool = False, tempo: float | None = None) -> Path:
         script = load_script(self.approved_script())
-        manifest = generate_narration(script, self.dir / "audio", approve=approve_cost)
+        tempo = tempo if tempo is not None else self.data.get("narration_tempo")
+        manifest = generate_narration(script, self.dir / "audio", approve=approve_cost, tempo=tempo)
         self._audio_qc(json.loads(Path(manifest).read_text()))
         return manifest
 

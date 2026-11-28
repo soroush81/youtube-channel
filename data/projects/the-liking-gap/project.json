@@ -27,7 +27,7 @@
       "people-who-never-ask-for-help"
     ]
   },
-  "stage": "ENGLISH_QC",
+  "stage": "AUDIO_QC",
   "created_at": "2026-11-28T17:57:35+00:00",
   "history": [
     {
@@ -78,6 +78,19 @@
       "stage": "ENGLISH_QC",
       "event": "READY_FOR_HUMAN_APPROVAL",
       "script": "/home/user/youtube-channel/data/projects/the-liking-gap/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-11-28T18:15:04+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/the-liking-gap/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-11-28T18:17:06+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 398.84
     }
-  ]
+  ],
+  "narration_tempo": 0.95
 }

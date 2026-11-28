@@ -74,13 +74,17 @@ def _duration(path: Path) -> float:
 
 
 def generate(script: Script, out_dir: Path, approve: bool = False, client: ElevenLabsClient | None = None,
-             tracker: CostTracker | None = None) -> Path:
-    """Generate (or reuse) all segments, assemble and master. Returns manifest path."""
+             tracker: CostTracker | None = None, tempo: float | None = None) -> Path:
+    """Generate (or reuse) all segments, assemble and master. Returns manifest path.
+
+    ``tempo`` overrides the narrator's post_tempo for this project (applied after generation, so
+    trying another tempo later costs nothing: the raw segments are reused).
+    """
     out_dir = Path(out_dir)
     seg_dir = out_dir / "segments"
     seg_dir.mkdir(parents=True, exist_ok=True)
     n = narrator()
-    tempo = float(n.get("post_tempo", 1.0))
+    tempo = float(tempo if tempo is not None else n.get("post_tempo", 1.0))
     segs = plan_segments(script, out_dir)
     todo = [s for s in segs if not s["cached"]]
     if todo:

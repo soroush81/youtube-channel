@@ -105,6 +105,75 @@ def join_with_crossfades(clips: list[Path], durations: list[float], out: Path, p
     return out
 
 
+# ---------------------------------------------------------------- key-line placement
+def _wrap_key(text: str, max_chars: int = 18) -> str:
+    """Wrap a key line into at most two lines, choosing the most even split."""
+    import math
+    import textwrap
+    if len(text) <= max_chars:
+        return text
+    best = None
+    for w in range(math.ceil(len(text) / 2), len(text) + 1):
+        lines = textwrap.wrap(text, width=w)
+        if len(lines) == 2:  # exactly two lines; a single wide line is what we are avoiding
+            diff = abs(len(lines[0]) - len(lines[-1]))
+            if best is None or diff < best[0]:
+                best = (diff, lines)
+            if diff <= 2:
+                break
+    return "\n".join(best[1]) if best else text
+
+
+def choose_text_position(image: Path, width: int, height: int, text: str, font_px: int,
+                         avoid_bottom: bool = False) -> tuple[int, int]:
+    """Pick the calmest area of the scene for a key line (fewest edges = no faces/details under the text).
+
+    Candidates: top, upper corners, middle and sides; a small bias prefers the top-center position.
+    """
+    import numpy as np
+    from PIL import Image
+
+    rgb_im = Image.open(image).convert("RGB")
+    r = max(width / rgb_im.width, height / rgb_im.height) * 1.04  # roughly what the camera shows mid-move
+    rgb_im = rgb_im.resize((int(rgb_im.width * r), int(rgb_im.height * r)))
+    x0, y0 = (rgb_im.width - width) // 2, (rgb_im.height - height) // 2
+    rgb = np.asarray(rgb_im, np.float32)[y0:y0 + height, x0:x0 + width]
+    a = rgb.mean(axis=2)
+    R, G, B = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    # warm, saturated pixels = faces, skin, characters' clothes, props: text should not sit on them
+    character = ((R > 110) & (R > G) & (G > B) & (R - B > 45)).astype(np.float32)
+    gy, gx = np.gradient(a)
+    edges = np.hypot(gx, gy)
+    # "occupied" = within ~30 px of any visible edge (bubbles, clocks, dividers, outlines): text must
+    # not just avoid lines, it must avoid whole objects
+    from PIL import ImageFilter
+    small = Image.fromarray(((edges > 6) * 255).astype(np.uint8)).resize((width // 4, height // 4))
+    occupied = np.asarray(small.filter(ImageFilter.MaxFilter(15)).resize((width, height)), np.float32) / 255.0
+    lines = text.split("\n")
+    bw = min(width - 80, int(max(len(l) for l in lines) * font_px * 0.56) + 60)
+    bh = int(len(lines) * font_px * 1.25) + 50
+    vertical = height > width
+    if vertical:
+        grid = [(0.5, y, b) for y, b in ((0.18, 0.0), (0.28, 0.05), (0.40, 0.15))]
+    else:
+        grid = [(x, y, b) for y, b in ((0.15, 0.0), (0.24, 0.03), (0.33, 0.08), (0.42, 0.15), (0.52, 0.30))
+                for x in (0.22, 0.3, 0.38, 0.5, 0.62, 0.7, 0.78)]
+    best, best_score = (width // 2, int(height * 0.17)), 1e18
+    for fx, fy, bias in grid:
+        cx, cy = int(width * fx), int(height * fy)
+        l, t = max(0, cx - bw // 2), max(0, cy - bh // 2)
+        if cx + bw // 2 > width - 40 or cx - bw // 2 < 40:
+            continue  # keep the box inside the frame with a margin
+        region = edges[t:t + bh, l:l + bw]
+        if region.size == 0:
+            continue
+        score = (10.0 * float(occupied[t:t + bh, l:l + bw].mean()) + 0.3 * float(region.mean())
+                 + 150.0 * float(character[t:t + bh, l:l + bw].mean())) * (1 + bias) + 0.05 * bias
+        if score < best_score:
+            best, best_score = (cx, cy), score
+    return best
+
+
 # ---------------------------------------------------------------- ASS overlay
 def _ass_time(t: float) -> str:
     t = max(0.0, t)
@@ -122,7 +191,7 @@ def build_ass(width: int, height: int, key_lines: list[tuple[float, float, str]]
     """Key lines: large, light, centered on a soft dark box (legible over any image, incl. white phone screens).
     Captions: readable box at the bottom (or lower third for 9:16)."""
     s = height / 1080 if not vertical else width / 1080
-    key_size = int((84 if not vertical else 92) * s)
+    key_size = int((78 if not vertical else 88) * s)
     cap_size = int((46 if not vertical else 62) * s)
     cap_margin = int((70 if not vertical else 520) * s)
     key_margin_v = int(height * (0.26 if not vertical else 0.22))
@@ -143,14 +212,22 @@ Style: Caption,Inter Medium,{cap_size},&H00FFFFFF,&H00FFFFFF,&H501A1614,&H501A16
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     ev = []
-    for start, end, text in key_lines:
-        ev.append(f"Dialogue: 1,{_ass_time(start)},{_ass_time(end)},Key,,0,0,0,,{{\\fad(700,900)}}{_ass_escape(text)}")
+    for item in key_lines:
+        start, end, text = item[:3]
+        pos = item[3] if len(item) > 3 else None
+        if pos:
+            x, y = pos
+            tag = f"{{\\an5\\move({x},{y + 14},{x},{y},0,700)\\fad(600,800)}}"
+        else:
+            tag = "{\\fad(700,900)}"
+        ev.append(f"Dialogue: 1,{_ass_time(start)},{_ass_time(end)},Key,,0,0,0,,{tag}{_ass_escape(text)}")
+
     def _n(t: str) -> str:
         return re.sub(r"[^a-z0-9]", "", t.lower())
 
     for c in captions or []:
         # a caption that repeats an on-screen key line is redundant: the key line carries it
-        if any(_n(c.text) and _n(c.text) in _n(k) and c.start < ke and c.end > ks for ks, ke, k in key_lines):
+        if any(_n(c.text) and _n(c.text) in _n(k[2]) and c.start < k[1] and c.end > k[0] for k in key_lines):
             continue
         ev.append(f"Dialogue: 0,{_ass_time(c.start)},{_ass_time(c.end)},Caption,,0,0,0,,{_ass_escape(c.text)}")
     return head + "\n".join(ev) + "\n"
@@ -207,7 +284,16 @@ def render_video(scenes: list, narration_wav: Path, out_path: Path, aspect: str 
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
         clips = list(pool.map(_clip, jobs))
-    keys = [(get(s, "key_start"), get(s, "key_end"), get(s, "key_text")) for s in scenes if get(s, "key_text")]
+    vertical = aspect == "9:16"
+    key_px = int((88 if vertical else 78) * (prof.width / 1080 if vertical else prof.height / 1080))
+    keys = []
+    for sc in scenes:
+        if not get(sc, "key_text"):
+            continue
+        txt = _wrap_key(get(sc, "key_text"), 16 if vertical else 18)
+        pos = choose_text_position(Path(get(sc, "asset")), prof.width, prof.height, txt, key_px,
+                                   avoid_bottom=bool(captions))
+        keys.append((get(sc, "key_start"), get(sc, "key_end"), txt, pos))
     ass = work / "overlay.ass"
     ass.write_text(build_ass(prof.width, prof.height, keys, captions, vertical=(aspect == "9:16")), encoding="utf-8")
     return _final_pass(clips, durations, Path(narration_wav), out_path, prof, ass, music)
