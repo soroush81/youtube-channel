@@ -334,5 +334,53 @@
     "aspect_ratio": "16:9",
     "motif": "illustration",
     "created_at": "2026-11-28T22:58:45+00:00"
+  },
+  {
+    "id": "bg_16x9_028_illus_sunday_call",
+    "file": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/visuals/bg_16x9_028_illus_sunday_call.png",
+    "source": "illustration sunday_call.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 28,
+    "duration": 15.625,
+    "resolution": "2208x1242",
+    "aspect_ratio": "16:9",
+    "motif": "illustration",
+    "created_at": "2026-11-28T22:58:46+00:00"
+  },
+  {
+    "id": "bg_16x9_029_illus_thank_you",
+    "file": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/visuals/bg_16x9_029_illus_thank_you.png",
+    "source": "illustration thank_you.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 29,
+    "duration": 8.818,
+    "resolution": "2208x1242",
+    "aspect_ratio": "16:9",
+    "motif": "illustration",
+    "created_at": "2026-11-28T22:58:46+00:00"
+  },
+  {
+    "id": "bg_16x9_030_illus_two_hours",
+    "file": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/visuals/bg_16x9_030_illus_two_hours.png",
+    "source": "illustration two_hours.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 30,
+    "duration": 8.773,
+    "resolution": "2208x1242",
+    "aspect_ratio": "16:9",
+    "motif": "illustration",
+    "created_at": "2026-11-28T22:58:46+00:00"
+  },
+  {
+    "id": "bg_16x9_031_illus_trust",
+    "file": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/visuals/bg_16x9_031_illus_trust.png",
+    "source": "illustration trust.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 31,
+    "duration": 15.643,
+    "resolution": "2208x1242",
+    "aspect_ratio": "16:9",
+    "motif": "illustration",
+    "created_at": "2026-11-28T22:58:46+00:00"
   }
 ]
