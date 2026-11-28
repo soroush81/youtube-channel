@@ -11,7 +11,10 @@ from stories.people_who_never_ask_for_help_thumbnails import _doc  # noqa: E402
 from stories.the_liking_gap import JESS, ROOMIE, couch_pair, lying, bed, blanket, SAM  # noqa: E402
 
 
-def thumbnail(with_text=True) -> str:
+FONTS = {"nunito": ("Nunito", 900, 128), "montserrat": ("Montserrat", 900, 112), "anton": ("Anton", 400, 150)}
+
+
+def thumbnail(with_text=True, font="nunito") -> str:
     defs = ('<defs><filter id="grey"><feColorMatrix type="saturate" values="0.08"/></filter>'
             '<clipPath id="left"><rect width="640" height="720"/></clipPath><clipPath id="right"><rect x="640" width="640" height="720"/></clipPath></defs>')
     bg = ('<rect width="640" height="720" fill="#262b35"/>'
@@ -24,7 +27,8 @@ def thumbnail(with_text=True) -> str:
     divider = '<rect x="634" width="12" height="720" fill="#f2e6d8"/>'
     text = ""
     if with_text:
-        text = ('<text x="640" y="150" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="128" '
+        fam, weight, size = FONTS[font]
+        text = (f'<text x="640" y="150" text-anchor="middle" font-family="{fam}" font-weight="{weight}" font-size="{size}" '
                 'stroke="#14161a" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke">'
                 '<tspan fill="#ffffff">THEY </tspan><tspan fill="#E0552B">LIKED</tspan><tspan fill="#ffffff"> YOU.</tspan></text>')
     return _doc(defs + bg, sam + jess + divider, text)

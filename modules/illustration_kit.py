@@ -211,8 +211,10 @@ def render_svg(svg: str, out_png: Path, width: int, height: int) -> Path:
     svg = svg.replace("<svg ", f'<svg style="display:block;width:{width}px;height:{height}px" ', 1)
     with tempfile.TemporaryDirectory() as td:
         page = Path(td) / "page.html"
-        fonts = "".join(f"@font-face{{font-family:'Nunito';font-weight:{w};src:url('{(FONTS / f'Nunito-{w}.ttf').as_uri()}')}}"
-                        for w in (700, 800, 900))
+        faces = [("Nunito", w, f"Nunito-{w}.ttf") for w in (700, 800, 900)]
+        faces += [("Montserrat", 900, "Montserrat-900.ttf"), ("Anton", 400, "Anton-400.ttf")]
+        fonts = "".join(f"@font-face{{font-family:'{fam}';font-weight:{w};src:url('{(FONTS / f).as_uri()}')}}"
+                        for fam, w, f in faces if (FONTS / f).exists())
         page.write_text(f"<html><head><style>{fonts}</style></head><body style='margin:0;overflow:hidden'>{svg}</body></html>",
                         encoding="utf-8")
         subprocess.run([_chrome(), "--headless", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
