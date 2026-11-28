@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/the-liking-gap/scripts/script_v004.md",
       "sha256": "be31e318944401211458908d73815732b03015630cad078adeed5608ab71a67b",
       "notes": "Owner: 'OK, it's good' after reading script v004; chose tempo 0.95 and approved narration"
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T19:16:19+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/the-liking-gap/exports/the-liking-gap_final_16x9.mp4",
+      "sha256": "56a0309adba1475194d202ab73481d9da06a453bf6be4c94d4df2e8892b99112",
+      "notes": "Owner: 'OK, it's good, the video was good too'. Thumbnail: before/after in Anton."
     }
   },
   "log": [
@@ -17,6 +25,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/the-liking-gap/scripts/script_v004.md",
       "sha256": "be31e318944401211458908d73815732b03015630cad078adeed5608ab71a67b",
       "notes": "Owner: 'OK, it's good' after reading script v004; chose tempo 0.95 and approved narration",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T19:16:19+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/the-liking-gap/exports/the-liking-gap_final_16x9.mp4",
+      "sha256": "56a0309adba1475194d202ab73481d9da06a453bf6be4c94d4df2e8892b99112",
+      "notes": "Owner: 'OK, it's good, the video was good too'. Thumbnail: before/after in Anton.",
       "event": "approved"
     }
   ]
