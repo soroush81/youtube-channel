@@ -67,6 +67,28 @@
       "stage": "VISUALS",
       "event": "6 scenes",
       "storyboard": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-11-28T20:08:14+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-never-ask-for-help_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-11-28T20:08:20+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/exports/short-never-ask-for-help_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-11-28T20:09:18+00:00",
+      "stage": "SUBTITLES",
+      "event": "16 cues, 0 issues"
+    },
+    {
+      "ts": "2026-11-28T20:09:20+00:00",
+      "stage": "VISUALS",
+      "event": "6 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/visuals/storyboard_9x16.png"
     }
   ]
 }

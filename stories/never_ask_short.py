@@ -18,7 +18,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from PIL import Image  # noqa: E402
 
 from modules.common import atomic_write_text, now_iso, read_json, write_json  # noqa: E402
-from modules.illustration_kit import EMBER, render_svg, svg_doc  # noqa: E402
+import re  # noqa: E402
+
+from modules.illustration_kit import EMBER, phone_closeup, render_svg, svg_doc  # noqa: E402
 from stories import people_who_never_ask_for_help as story  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -70,9 +72,9 @@ def chart_vertical() -> str:
         return (f'<text x="{x}" y="{y}" text-anchor="middle" font-family="Nunito" font-weight="{w}" '
                 f'font-size="{size}" fill="{col}">{s}</text>')
     b = ['<rect width="1080" height="1920" fill="#1d222c"/>',
-         t(540, 330, "How inconvenienced", 72, 900), t(540, 420, "will they feel?", 72, 900),
-         t(540, 490, "(0–10 scale)", 40, 700, "#a39686")]
-    base, scale = 1330, 600 / 4
+         t(540, 250, "How inconvenienced", 72, 900), t(540, 340, "will they feel?", 72, 900),
+         t(540, 410, "(0–10 scale)", 40, 700, "#a39686")]
+    base, scale = 1080, 520 / 4  # bars sit above the caption band
     for k, (label, v, txt) in enumerate([("What askers", 3.21, "about 3"), ("What helpers", 0.51, "less than 1")]):
         bx = 250 + k * 340
         h = v * scale
@@ -81,8 +83,21 @@ def chart_vertical() -> str:
         b.append(t(bx + 120, base + 70, label, 42, 700, "#d9cfc2"))
         b.append(t(bx + 120, base + 122, "guessed" if k == 0 else "said", 42, 700, "#d9cfc2"))
     b.append(f'<rect x="200" y="{base}" width="680" height="5" fill="#5a4f55"/>')
-    b.append(t(540, 1640, "Zhao &amp; Epley (2022)", 38, 700, "#a39686"))
+    b.append(t(540, 1500, "Zhao &amp; Epley (2022)", 38, 700, "#a39686"))
     return svg_doc("".join(b), 1080, 1920)
+
+
+def phone_vertical(*args, night: bool = False, **kw) -> str:
+    """The phone close-up recomposed for 9:16: phone higher and larger, so burned-in captions sit
+    below the messages and the input field instead of covering them."""
+    body = phone_closeup(*args, night=night, **kw)
+    body = re.sub(r'^<rect width="1920" height="1080"[^>]*/>', "", body)
+    body = re.sub(r'<circle [^>]*fill="url\(#glow\)" opacity="0.35"/>', "", body)
+    bg = (f'<rect width="1080" height="1920" fill="{"url(#wall_night)" if night else "url(#wall_day)"}"/>'
+          + "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="url(#glow)" opacity="0.35"/>'
+                    for x, y, r in [(120, 300, 200), (980, 200, 220), (900, 1500, 200), (160, 1700, 220)]))
+    k = 1.2
+    return svg_doc(bg + f'<g transform="translate({540 - 960 * k},{60}) scale({k})">{body}</g>', 1080, 1920)
 
 
 def vertical_from(fn, out: Path, center_x: float = 0.5) -> None:
@@ -98,7 +113,14 @@ def vertical_from(fn, out: Path, center_x: float = 0.5) -> None:
 def build_illustrations() -> None:
     d = DST / "visuals" / "illustrations"
     d.mkdir(parents=True, exist_ok=True)
-    for name, cx in [("typing", 0.5), ("reply", 0.5), ("together", 0.5), ("door", 0.62)]:
+    phones = {"typing": phone_vertical("Theo", [("in", "Let me know if you need anything!")], typing="Hey, could you",
+                                       deleted="No worries if not, but", night=True),
+              "reply": phone_vertical("Theo", [("in", "Let me know if you need anything!"),
+                                               ("out", "Any chance you could help me move one couch? Totally fine if not."),
+                                               ("in", "On my way. Bringing coffee.")])}
+    for name, svg in phones.items():
+        render_svg(svg, d / f"{name}.png", 1080, 1920)
+    for name, cx in [("together", 0.5), ("door", 0.62)]:
         vertical_from(story.SCENES[name], d / f"{name}.png", cx)
     svg = chart_vertical()
     (d / "chart_vertical.svg").write_text(svg, encoding="utf-8")

@@ -1,0 +1,67 @@
+{
+  "checked_at": "2026-11-28T20:08:20+00:00",
+  "video": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/exports/short-never-ask-for-help_final_9x16.mp4",
+  "aspect": "9:16",
+  "mode": "final",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "minor",
+      "area": "thumbnail",
+      "message": "Low contrast (2.02:1, want ≥ 4.5:1)."
+    }
+  ],
+  "video_facts": {
+    "duration": 54.133333,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "black_segments": []
+  },
+  "audio": {
+    "duration": 54.11,
+    "lufs": -16.06,
+    "peak": -1.497793,
+    "passed": true
+  },
+  "estimated_duration_min": 0.9,
+  "production_cost_usd": 0,
+  "assets": [
+    {
+      "id": "bg_9x16_000_illus_typing",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_001_illus_reply",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_002_illus_door",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_003_illus_chart_vertical",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_004_illus_together",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_005_illus_typing",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    }
+  ],
+  "human_checklist": [
+    "Watched the full video once without pausing — it is meaningful, not filler.",
+    "The story and insight are original; nothing imitates another creator.",
+    "Every research claim matches its source; nothing is overstated.",
+    "Narration pronunciation is correct throughout (names, terms, heteronyms).",
+    "Visuals support the emotion of each moment; nothing feels repetitive.",
+    "Title, thumbnail and description are honest about what the video delivers.",
+    "Decided on YouTube's 'altered or synthetic content' setting."
+  ],
+  "approval_status": "awaiting human approval"
+}
