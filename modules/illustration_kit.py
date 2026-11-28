@@ -79,6 +79,12 @@ def _face(p: Person, hx: float, hy: float, s: float) -> str:
         for ex in (-22, 22):
             out.append(f'<path d="M{hx + ex * s - 9 * s},{ey + 2 * s} Q{hx + ex * s},{ey - 9 * s} {hx + ex * s + 9 * s},{ey + 2 * s}" {line}/>')
         out.append(f'<path d="M{hx - 20 * s},{hy + 24 * s} Q{hx},{hy + 48 * s} {hx + 20 * s},{hy + 24 * s} Z" fill="{INK}"/>')
+    elif p.face == "strain":  # forced smile: squeezed eyes, wide gritted grin
+        for ex, d in ((-24, 1), (24, -1)):
+            out.append(f'<path d="M{hx + ex * s - 11 * s},{ey - 6 * s} L{hx + ex * s + d * 2 * s},{ey + 1 * s} L{hx + ex * s - 11 * s},{ey + 7 * s}" '
+                       f'transform="{"" if d == 1 else f"translate({2 * (hx + ex * s) - 9 * s} 0) scale(-1 1)"}" {line}/>')
+        out.append(f'<path d="M{hx - 30 * s},{hy + 22 * s} Q{hx},{hy + 46 * s} {hx + 30 * s},{hy + 22 * s} Z" fill="#ffffff" stroke="{INK}" stroke-width="{4 * s}" stroke-linejoin="round"/>'
+                   f'<line x1="{hx - 27 * s}" y1="{hy + 28 * s}" x2="{hx + 27 * s}" y2="{hy + 28 * s}" stroke="{INK}" stroke-width="{2.5 * s}"/>')
     elif p.face == "sad":
         for ex in (-22, 22):
             out.append(f'<path d="M{hx + ex * s - 8 * s},{ey + 4 * s} Q{hx + ex * s},{ey + 11 * s} {hx + ex * s + 8 * s},{ey + 4 * s}" {line}/>')
