@@ -1,8 +1,8 @@
-# English Quality Report — Why You Think People Don't Like You (The Liking Gap)
+# English Quality Report — They Probably Liked You More Than You Think
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-11-28T17:59:22+00:00
+- Checked: 2026-11-28T18:02:16+00:00
 - Words: 995 · Estimated narration: 7.4 min
 - Editor review: complete
 

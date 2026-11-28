@@ -1,5 +1,5 @@
 ---
-title: Why You Think People Don't Like You (The Liking Gap)
+title: They Probably Liked You More Than You Think
 format: long
 video_id: the-liking-gap
 idea_id: the-liking-gap

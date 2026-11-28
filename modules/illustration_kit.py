@@ -388,8 +388,9 @@ def phone_closeup(contact: str, messages: list[tuple[str, str]], typing: str | N
     if iy is not None:
         out.append(f'<rect x="{px + 32}" y="{iy}" width="{pw - 64}" height="100" rx="50" fill="#ffffff" stroke="#d9cfc2" stroke-width="3"/>')
     if typing is not None and iy is not None:
-        out.append(f'<text x="{px + 70}" y="{iy + 64}" font-family="Nunito" font-weight="700" font-size="{fs}" fill="#2a2420">{_esc(typing)}</text>'
-                   f'<rect x="{px + 74 + len(typing) * 21.5}" y="{iy + 24}" width="5" height="54" fill="{EMBER}"/>')
+        tfs = min(fs, int((pw - 150) / max(len(typing), 1) / 0.52))  # shrink long drafts to fit the field
+        out.append(f'<text x="{px + 70}" y="{iy + 64}" font-family="Nunito" font-weight="700" font-size="{tfs}" fill="#2a2420">{_esc(typing)}</text>'
+                   f'<rect x="{px + 74 + len(typing) * tfs * 0.515}" y="{iy + 24}" width="5" height="54" fill="{EMBER}"/>')
     for hx in (px - 10, px + pw + 10):  # hands at the lower corners, below the input field
         out.append(f'<ellipse cx="{hx}" cy="{py + ph + 40}" rx="110" ry="150" fill="{skin}"/>'
                    f'<rect x="{hx - 125}" y="{py + ph + 150}" width="250" height="120" fill="{sleeve}"/>')
