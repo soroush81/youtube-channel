@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/scripts/script_v001.md",
       "sha256": "422ce36028ed97fcc70b85da364c0a3afa842467889995e4f59ab5cfc0ab2769",
       "notes": "Owner asked: make a Short for video 1. Words and narration unchanged from the approved long video."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T20:28:31+00:00",
+      "artifact": "data/projects/short-never-ask-for-help/exports/short-never-ask-for-help_final_9x16.mp4",
+      "sha256": "dac5218a375c9dc6f1e7ce0dd20fea18a479e4b81193e22f00f0c5d155458e17",
+      "notes": "Owner said: 'تأیید، پکیج آپلود را آماده کن'"
     }
   },
   "log": [
@@ -17,6 +25,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/scripts/script_v001.md",
       "sha256": "422ce36028ed97fcc70b85da364c0a3afa842467889995e4f59ab5cfc0ab2769",
       "notes": "Owner asked: make a Short for video 1. Words and narration unchanged from the approved long video.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T20:28:31+00:00",
+      "artifact": "data/projects/short-never-ask-for-help/exports/short-never-ask-for-help_final_9x16.mp4",
+      "sha256": "dac5218a375c9dc6f1e7ce0dd20fea18a479e4b81193e22f00f0c5d155458e17",
+      "notes": "Owner said: 'تأیید، پکیج آپلود را آماده کن'",
       "event": "approved"
     }
   ]
