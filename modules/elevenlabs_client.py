@@ -198,7 +198,7 @@ def model_supports(model: dict) -> dict[str, bool]:
         "tts": bool(model.get("can_do_text_to_speech", True)),
         "style": bool(model.get("can_use_style", False)) and not is_v3,
         "speaker_boost": bool(model.get("can_use_speaker_boost", False)),
-        "speed": not is_v3,           # speed is documented for v2-family models; v3 is excluded to be safe
+        "speed": not is_v3,           # tested 2026-11: v3 accepts speed=0.90 but pace did not change; slow v3 in post (atempo)
         "discrete_stability": is_v3,  # v3 accepts 0.0 / 0.5 / 1.0 (Creative / Natural / Robust)
         "english": (not langs) or ("en" in langs),
     }

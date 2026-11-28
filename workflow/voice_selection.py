@@ -213,7 +213,10 @@ def run_variants(voice_id: str, voice_name: str, variants: list[dict], approve: 
     for v in variants:
         if v["model_id"] not in caps:
             raise RuntimeError(f"Model {v['model_id']} not available on this account")
-        vs, notes = filter_voice_settings(v["voice_settings"], caps[v["model_id"]])
+        if v.get("force_settings"):  # deliberate experiment: send settings unfiltered; the API validates
+            vs, notes = dict(v["voice_settings"]), ["settings sent unfiltered (experiment)"]
+        else:
+            vs, notes = filter_voice_settings(v["voice_settings"], caps[v["model_id"]])
         text = v.get("text") or base_text
         try:
             res = client.text_to_speech(voice_id, text, v["model_id"], vs, with_timestamps=True)
