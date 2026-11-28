@@ -136,7 +136,9 @@ def build_cues(words: list[Word], max_chars: int = 42, max_lines: int = 2, max_d
             clause_end = prev.text.endswith((",", "—", ";", ":"))
             pause = w.start - prev.end
             cur_len = len(" ".join(x.text for x in cur))
-            if (text_len > limit or dur > max_dur or pause > gap_break
+            candidate = " ".join(x.text for x in cur + [w])
+            unsplittable = text_len > max_chars and any(len(l) > max_chars for l in _balance(candidate, max_chars).split("\n"))
+            if (text_len > limit or unsplittable or dur > max_dur or pause > gap_break
                     or (sentence_end and cur_len >= 12)
                     or (clause_end and cur_len >= max_chars)
                     or (w.paragraph != prev.paragraph and w.paragraph is not None)):

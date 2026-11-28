@@ -138,7 +138,7 @@ class Project:
         video = render_video(scenes, Path(manifest["audio"]), self.dir / "exports" / f"{self.id}_{tag}.mp4", aspect,
                              preview=not final, captions=cues if burn else None,
                              work_dir=self.dir / "exports" / f"_work_{tag}")
-        shutil.rmtree(self.dir / "exports" / f"_work_{tag}", ignore_errors=True)
+        # scene clips are kept as a cache (exports/_work_*) so later fixes only re-render what changed
         self.checkpoint("ASSEMBLY", f"rendered {video.name}")
         # Metadata (needs the LLM/editor response; optional at preview time)
         meta_resp = self.dir / "responses" / "metadata.json"

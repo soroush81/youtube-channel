@@ -13,6 +13,7 @@ Shorts burn captions in by default.
 """
 from __future__ import annotations
 
+import hashlib
 import re
 import subprocess
 from dataclasses import dataclass
@@ -116,7 +117,8 @@ def _ass_escape(text: str) -> str:
 
 def build_ass(width: int, height: int, key_lines: list[tuple[float, float, str]], captions: list[Cue] | None,
               vertical: bool) -> str:
-    """Key lines: large, light, centered. Captions: readable box at the bottom (or lower third for 9:16)."""
+    """Key lines: large, light, centered on a soft dark box (legible over any image, incl. white phone screens).
+    Captions: readable box at the bottom (or lower third for 9:16)."""
     s = height / 1080 if not vertical else width / 1080
     key_size = int((84 if not vertical else 92) * s)
     cap_size = int((46 if not vertical else 62) * s)
@@ -132,7 +134,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Key,Nunito,{key_size},&H00D8E6F2,&H00D8E6F2,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,0,{max(1, int(3 * s))},8,{int(120 * s)},{int(120 * s)},{key_margin_v},1
+Style: Key,Nunito,{key_size},&H00D8E6F2,&H00D8E6F2,&H5A1A1614,&H5A1A1614,-1,0,0,0,100,100,0,0,3,{max(8, int(22 * s))},0,8,{int(120 * s)},{int(120 * s)},{key_margin_v},1
 Style: Caption,Inter Medium,{cap_size},&H00FFFFFF,&H00FFFFFF,&H501A1614,&H501A1614,0,0,0,0,100,100,0,0,3,{max(2, int(10 * s))},0,2,{int(160 * s)},{int(160 * s)},{cap_margin},1
 
 [Events]
@@ -192,9 +194,17 @@ def render_video(scenes: list, narration_wav: Path, out_path: Path, aspect: str 
         # every clip but the last overlaps the next by XFADE; transitions are centered on the
         # scene boundary, so the last clip needs XFADE/2 extra for the total to equal sum(durations)
         extra = XFADE if i < len(scenes) - 1 else XFADE / 2
-        jobs.append((Path(get(sc, "asset")), work / f"scene_{i:03d}.mp4", get(sc, "motion"), durations[i] + extra))
+        asset = Path(get(sc, "asset"))
+        # cache key: same image + motion + length + profile -> reuse the clip (fast re-renders after small fixes)
+        key = hashlib.md5(f"{asset.resolve()}|{asset.stat().st_mtime_ns}|{get(sc, 'motion')}|{durations[i] + extra:.3f}|"
+                          f"{prof.width}x{prof.height}|{prof.crf}".encode()).hexdigest()[:12]
+        jobs.append((asset, work / f"scene_{key}.mp4", get(sc, "motion"), durations[i] + extra))
+
+    def _clip(job):
+        return job[1] if job[1].exists() and job[1].stat().st_size > 0 else render_scene_clip(*job, prof)
+
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        clips = list(pool.map(lambda j: render_scene_clip(*j, prof), jobs))
+        clips = list(pool.map(_clip, jobs))
     keys = [(get(s, "key_start"), get(s, "key_end"), get(s, "key_text")) for s in scenes if get(s, "key_text")]
     ass = work / "overlay.ass"
     ass.write_text(build_ass(prof.width, prof.height, keys, captions, vertical=(aspect == "9:16")), encoding="utf-8")

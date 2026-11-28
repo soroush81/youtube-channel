@@ -94,7 +94,9 @@ def run_final_qc(project_dir: Path, video: Path, aspect: str = "16:9", final: bo
                 issues.append({"severity": "critical", "area": "content", "message": p["message"]})
     # Audio
     audio = Path(manifest.get("audio", project_dir / "audio" / "narration.wav"))
-    aq = qc_audio(audio, expected_words=len(manifest.get("words", [])) or None)
+    # scripted [PAUSE] silences + the paragraph gap are intentional, not defects
+    longest_pause = max([seg.get("pause_after", 0) for seg in manifest.get("segments", [])] or [0]) + 0.45
+    aq = qc_audio(audio, expected_words=len(manifest.get("words", [])) or None, expect_pause_s=longest_pause)
     for i in aq.issues:
         if i.check != "loudness" or i.severity != "minor":
             issues.append({"severity": i.severity, "area": "audio", "message": i.message})
