@@ -6,7 +6,7 @@
 
 ## Issues
 
-- **minor** [thumbnail] Low contrast (2.02:1, want ≥ 4.5:1).
+- **minor** [thumbnail] Low contrast (1.99:1, want ≥ 4.5:1).
 
 ## Human checklist (not automated)
 

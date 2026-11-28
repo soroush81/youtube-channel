@@ -3,11 +3,11 @@
   "small_preview": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/thumbnails/thumbnail_small.png",
   "text": "Just Ask",
   "words": 2,
-  "contrast_ratio": 2.02,
-  "bytes": 58217,
+  "contrast_ratio": 1.99,
+  "bytes": 54859,
   "text_height_px_at_168w": 17.1,
   "issues": [
-    "Low contrast (2.02:1, want ≥ 4.5:1)."
+    "Low contrast (1.99:1, want ≥ 4.5:1)."
   ],
   "passed": false
 }

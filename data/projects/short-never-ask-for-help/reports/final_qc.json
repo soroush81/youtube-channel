@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T20:08:20+00:00",
+  "checked_at": "2026-11-28T20:12:07+00:00",
   "video": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/exports/short-never-ask-for-help_final_9x16.mp4",
   "aspect": "9:16",
   "mode": "final",
@@ -8,7 +8,7 @@
     {
       "severity": "minor",
       "area": "thumbnail",
-      "message": "Low contrast (2.02:1, want ≥ 4.5:1)."
+      "message": "Low contrast (1.99:1, want ≥ 4.5:1)."
     }
   ],
   "video_facts": {
