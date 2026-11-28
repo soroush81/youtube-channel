@@ -40,6 +40,17 @@ SECTION_DEFAULT = {"HOOK": "bokeh", "SITUATION": "bokeh", "QUESTION": "threads",
                    "INSIGHT": "threads", "SHIFT": "dawn", "REFLECTION": "dawn", "CONCLUSION": "dawn"}
 AUTO_KEY_SECTIONS = {"HOOK", "SHIFT", "CONCLUSION"}
 LOCAL_LICENSE = "Original work generated locally by The Human Side pipeline; no third-party material."
+ILLUSTRATION_LICENSE = "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+
+
+def fit_cover(img: Image.Image, size: tuple[int, int], focus_y: float = 0.5) -> Image.Image:
+    """Resize to cover ``size`` and crop around ``focus_y`` (0 = top, 0.5 = center); no distortion."""
+    sw, sh = size
+    r = max(sw / img.width, sh / img.height)
+    im = img.resize((math.ceil(img.width * r), math.ceil(img.height * r)), Image.LANCZOS)
+    x = (im.width - sw) // 2
+    y = int(min(max(0, im.height * focus_y - sh / 2), im.height - sh))
+    return im.crop((x, y, x + sw, y + sh))
 
 ASPECTS = {"16:9": (1920, 1080), "9:16": (1080, 1920)}
 OVERSCAN = 1.15  # backgrounds are larger than the frame so they can slowly push in
@@ -134,6 +145,22 @@ def plan_scenes(script, manifest: dict, max_scene_s: float = 14.0) -> list[Scene
         k_start = k_end = None
         if key:
             k_start, k_end = _sentence_time(key, [w for w in words if w["paragraph"] == para.index])
+        if para.images:  # illustrations chosen by the writer take priority over generated motifs
+            pw = [w for w in words if w["paragraph"] == para.index]
+            bounds = []
+            for k, im in enumerate(para.images):
+                t0 = start if k == 0 or not im.get("from") else (_sentence_time(im["from"], pw)[0] or None)
+                if t0 is None:
+                    raise ValueError(f"¶{para.index + 1}: phrase not found for image: {im['from']!r}")
+                bounds.append((t0 - 0.2 if k else t0, im["file"]))
+            for k, (t0, file) in enumerate(bounds):
+                t1 = bounds[k + 1][0] if k + 1 < len(bounds) else end
+                sc = Scene(len(scenes), para.index, para.section, round(t0, 3), round(t1, 3), f"illustration: {file}",
+                           "illustration", 0, motions[len(scenes) % len(motions)], asset=file)
+                if key and k_start is not None and t0 <= k_start < t1:
+                    sc.key_text, sc.key_start, sc.key_end = key, k_start, min(t1, k_end + 1.6)
+                scenes.append(sc)
+            continue
         n = max(1, math.ceil((end - start) / max_scene_s))
         for j in range(n):
             s0 = start + (end - start) * j / n
@@ -280,14 +307,24 @@ def build_visuals(script, manifest: dict, out_dir: Path, aspect: str = "16:9") -
     reg = AssetRegistry(out_dir / "assets.json")
     scenes = plan_scenes(script, manifest)
     for sc in scenes:
-        fname = out_dir / f"bg_{aspect.replace(':', 'x')}_{sc.index:03d}_{sc.motif}_{sc.seed:08x}.png"
-        if not fname.exists():
-            render_background(sc.motif, sc.seed, size).save(fname, optimize=True)
+        if sc.motif == "illustration":
+            src = Path(sc.asset)
+            src = src if src.is_absolute() else out_dir / src
+            if not src.exists():
+                raise FileNotFoundError(f"Illustration not found: {src}")
+            fname = out_dir / f"bg_{aspect.replace(':', 'x')}_{sc.index:03d}_illus_{src.stem}.png"
+            fit_cover(Image.open(src).convert("RGB"), (int(size[0] * OVERSCAN), int(size[1] * OVERSCAN))).save(fname)
+            source, lic = f"illustration {src.name} (modules/illustration_kit.py)", ILLUSTRATION_LICENSE
+        else:
+            fname = out_dir / f"bg_{aspect.replace(':', 'x')}_{sc.index:03d}_{sc.motif}_{sc.seed:08x}.png"
+            if not fname.exists():
+                render_background(sc.motif, sc.seed, size).save(fname, optimize=True)
+            source, lic = "local generator (modules/visual_asset_manager.py)", LOCAL_LICENSE
         sc.asset = str(fname)
         w, h = Image.open(fname).size
-        reg.add(Asset(id=fname.stem, file=str(fname), source="local generator (modules/visual_asset_manager.py)",
-                      license=LOCAL_LICENSE, scene=sc.index, duration=sc.duration, resolution=f"{w}x{h}",
-                      aspect_ratio=aspect, motif=sc.motif, created_at=now_iso()))
+        reg.add(Asset(id=fname.stem, file=str(fname), source=source, license=lic, scene=sc.index,
+                      duration=sc.duration, resolution=f"{w}x{h}", aspect_ratio=aspect, motif=sc.motif,
+                      created_at=now_iso()))
     write_json(out_dir / f"scenes_{aspect.replace(':', 'x')}.json", [asdict(s) for s in scenes])
     return scenes, write_storyboard(scenes, out_dir, aspect)
 

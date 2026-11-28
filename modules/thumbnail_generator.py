@@ -36,8 +36,14 @@ def contrast_ratio(fg: tuple[int, int, int], bg_region: np.ndarray) -> float:
     return round((hi + 0.05) / (lo + 0.05), 2)
 
 
-def render_thumbnail(text: str, motif: str, seed: int, out: Path, accent_word: str | None = None) -> dict:
-    bg = render_background(motif, seed, SIZE)
+def render_thumbnail(text: str, motif: str, seed: int, out: Path, accent_word: str | None = None,
+                     background: Path | None = None) -> dict:
+    """``background``: an image (e.g. the story's illustration) used instead of a generated motif."""
+    if background:
+        from modules.visual_asset_manager import fit_cover
+        bg = fit_cover(Image.open(background).convert("RGB"), SIZE, focus_y=0.36)  # faces, not tablecloth
+    else:
+        bg = render_background(motif, seed, SIZE)
     bg = bg.crop(((bg.width - SIZE[0]) // 2, (bg.height - SIZE[1]) // 2,
                   (bg.width - SIZE[0]) // 2 + SIZE[0], (bg.height - SIZE[1]) // 2 + SIZE[1]))
     # darken the left side for text

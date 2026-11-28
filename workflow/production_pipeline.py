@@ -150,9 +150,11 @@ class Project:
                                      self.dir / "metadata")
             thumbnail_text = thumbnail_text or meta.get("thumbnail_text")
         if thumbnail_text:
-            motif = scenes[0].motif if scenes else "solitary"
-            rep = render_thumbnail(thumbnail_text, "solitary" if motif == "dawn" else motif, scenes[0].seed,
-                                   self.dir / "thumbnails" / "thumbnail.jpg", accent_word=thumbnail_text.split()[0])
+            hero = next((sc for sc in scenes if sc.key_text), scenes[0])  # the emotional key moment
+            illus = hero.motif == "illustration"
+            motif = "solitary" if illus or hero.motif == "dawn" else hero.motif
+            rep = render_thumbnail(thumbnail_text, motif, hero.seed, self.dir / "thumbnails" / "thumbnail.jpg",
+                                   accent_word=thumbnail_text.split()[0], background=Path(hero.asset) if illus else None)
             write_json(self.dir / "thumbnails" / "thumbnail_report.json", rep)
         # Final QC
         report = run_final_qc(self.dir, video, aspect, final=final)

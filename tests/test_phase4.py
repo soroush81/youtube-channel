@@ -157,3 +157,21 @@ def test_thumbnail_contrast_check(tmp_path):
     dark = render_thumbnail("Alone at the Table", "solitary", 1, tmp_path / "a.jpg")
     assert dark["passed"] and dark["contrast_ratio"] >= 4.5 and dark["bytes"] < 2_000_000
     assert Path(dark["small_preview"]).exists()
+
+
+def test_image_directives_drive_scenes(tmp_path):
+    from PIL import Image
+    from modules.visual_asset_manager import build_visuals
+    Image.new("RGB", (540, 960), (200, 120, 90)).save(tmp_path / "a.png")
+    Image.new("RGB", (540, 960), (40, 50, 70)).save(tmp_path / "b.png")
+    s = parse_script("---\ntitle: i\n---\n## HOOK\n<!-- image: a.png -->\n<!-- image: b.png | from: she feels alone -->\n"
+                     "They laugh together tonight. Then she feels alone.\n")
+    assert s.paragraphs[0].images == [{"file": "a.png", "from": None}, {"file": "b.png", "from": "she feels alone"}]
+    scenes, _ = build_visuals(s, manifest_for(s, 10.0), tmp_path, "9:16")
+    assert [sc.motif for sc in scenes] == ["illustration", "illustration"]
+    words = manifest_for(s, 10.0)["words"]
+    she = next(w for w in words if w["text"] == "she")
+    assert abs(scenes[1].start - (she["start"] - 0.2)) < 0.01
+    assert Image.open(scenes[0].asset).size == (1242, 2208)
+    reg = json.loads((tmp_path / "assets.json").read_text())
+    assert all("Original illustration" in a["license"] for a in reg)

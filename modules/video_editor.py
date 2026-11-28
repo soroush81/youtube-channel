@@ -131,7 +131,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Key,Inter Display Light,{key_size},&H00D8E6F2,&H00D8E6F2,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,0,{max(1, int(3 * s))},8,{int(120 * s)},{int(120 * s)},{key_margin_v},1
-Style: Caption,Inter Medium,{cap_size},&H00FFFFFF,&H00FFFFFF,&H961A1614,&H961A1614,0,0,0,0,100,100,0,0,3,{max(2, int(10 * s))},0,2,{int(160 * s)},{int(160 * s)},{cap_margin},1
+Style: Caption,Inter Medium,{cap_size},&H00FFFFFF,&H00FFFFFF,&H501A1614,&H501A1614,0,0,0,0,100,100,0,0,3,{max(2, int(10 * s))},0,2,{int(160 * s)},{int(160 * s)},{cap_margin},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

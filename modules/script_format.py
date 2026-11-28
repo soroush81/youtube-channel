@@ -22,6 +22,8 @@ Rules:
 * ``[PAUSE 1.5]`` on its own line inserts that many seconds of silence.
 * ``[S1]`` marks a claim backed by source S1 in the research report. Stripped from narration.
 * ``<!-- visual: ... -->`` is a visual direction for that paragraph. Stripped from narration.
+* ``<!-- image: file.png -->`` / ``<!-- image: file.png | from: phrase -->`` shows an illustration
+  for the paragraph, optionally starting when ``phrase`` is spoken (several per paragraph allowed).
 * ``<!-- text: ... -->`` is an on-screen key line for that paragraph (typography overlay).
 * ``[softly]``-style lowercase tags are ElevenLabs v3 delivery cues: sent to the TTS engine,
   stripped from subtitles, on-screen text, and English QC.
@@ -40,6 +42,7 @@ VISUAL_RE = re.compile(r"<!--\s*visual:\s*(.*?)\s*-->", re.IGNORECASE | re.DOTAL
 COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 SECTION_RE = re.compile(r"^##\s+(.+?)\s*$")
 CUE_RE = re.compile(r"\s*\[(?!S\d)([a-z][a-z ,'-]{1,30})\]")
+IMAGE_RE = re.compile(r"<!--\s*image:\s*(.*?)\s*-->", re.IGNORECASE | re.DOTALL)
 KEYTEXT_RE = re.compile(r"<!--\s*text:\s*(.*?)\s*-->", re.IGNORECASE | re.DOTALL)
 
 
@@ -52,6 +55,7 @@ class Paragraph:
     visual: str | None = None
     sources: list[str] = field(default_factory=list)
     key_text: str | None = None
+    images: list[dict] = field(default_factory=list)   # [{"file": ..., "from": phrase|None}]
 
     @property
     def text(self) -> str:
@@ -122,6 +126,7 @@ def parse_script(text: str, source_path: Path | None = None) -> Script:
     section = "BODY"
     pending_visual: str | None = None
     pending_key: str | None = None
+    pending_images: list[dict] = []
     for block in re.split(r"\n\s*\n", body):
         block = block.strip()
         if not block:
@@ -141,20 +146,33 @@ def parse_script(text: str, source_path: Path | None = None) -> Script:
             continue
         visuals = VISUAL_RE.findall(block)
         keys = KEYTEXT_RE.findall(block)
+        imgs = [_parse_image(v) for v in IMAGE_RE.findall(block)]
         cleaned = COMMENT_RE.sub("", block).strip()
         if not cleaned:  # comments on their own lines apply to the next paragraph
             pending_visual = visuals[-1] if visuals else pending_visual
             pending_key = keys[-1] if keys else pending_key
+            pending_images += imgs
             continue
         sources = re.findall(r"S\d+", " ".join(re.findall(r"\[S\d+(?:\s*,\s*S\d+)*\]", cleaned)))
         paragraphs.append(Paragraph(
             index=len(paragraphs), section=section, raw=cleaned,
             visual=(visuals[-1] if visuals else pending_visual), sources=sources,
             key_text=(keys[-1] if keys else pending_key),
+            images=pending_images + imgs,
         ))
         pending_visual = None
         pending_key = None
+        pending_images = []
     return Script(meta=meta, paragraphs=paragraphs, source_path=source_path)
+
+
+def _parse_image(v: str) -> dict:
+    parts = [x.strip() for x in v.split("|")]
+    out = {"file": parts[0], "from": None}
+    for extra in parts[1:]:
+        if extra.lower().startswith("from:"):
+            out["from"] = extra[5:].strip().strip('"')
+    return out
 
 
 def load_script(path: Path | str) -> Script:
@@ -174,6 +192,8 @@ def render_script(script: Script) -> str:
             out.append(f"<!-- visual: {p.visual} -->")
         if p.key_text:
             out.append(f"<!-- text: {p.key_text} -->")
+        for im in p.images:
+            out.append(f"<!-- image: {im['file']}" + (f" | from: {im['from']}" if im.get("from") else "") + " -->")
         out += [p.raw, ""]
         if p.pause_after:
             out += [f"[PAUSE {p.pause_after:g}]", ""]
