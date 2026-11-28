@@ -1,0 +1,312 @@
+{
+  "created": "2026-11-28T22:44:02+00:00",
+  "entries": [
+    {
+      "ts": "2026-11-28T22:44:02+00:00",
+      "kind": "approval",
+      "service": "elevenlabs",
+      "description": "Narration: 29 segments, 6,698 characters (eleven_v3)",
+      "usd": 0.7368,
+      "approved_by": "cli-flag"
+    },
+    {
+      "ts": "2026-11-28T22:44:08+00:00",
+      "kind": "approval",
+      "service": "elevenlabs",
+      "description": "Narration: 29 segments, 6,698 characters (eleven_v3)",
+      "usd": 0.7368,
+      "approved_by": "cli-flag"
+    },
+    {
+      "ts": "2026-11-28T22:44:13+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶1",
+      "usd": 0.0264,
+      "units": 120,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:15+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶2",
+      "usd": 0.007,
+      "units": 32,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:19+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶3",
+      "usd": 0.0209,
+      "units": 95,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:24+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶4",
+      "usd": 0.031,
+      "units": 141,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:29+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶5",
+      "usd": 0.0191,
+      "units": 87,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:31+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶6",
+      "usd": 0.0123,
+      "units": 56,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:35+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶7",
+      "usd": 0.0213,
+      "units": 97,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:38+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶8",
+      "usd": 0.015,
+      "units": 68,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:40+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶9",
+      "usd": 0.0106,
+      "units": 48,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:43+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶10",
+      "usd": 0.0106,
+      "units": 48,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:49+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶11",
+      "usd": 0.0387,
+      "units": 176,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:44:56+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶12",
+      "usd": 0.0411,
+      "units": 187,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:03+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶13",
+      "usd": 0.0356,
+      "units": 162,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:08+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶14",
+      "usd": 0.022,
+      "units": 100,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:13+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶15",
+      "usd": 0.0279,
+      "units": 127,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:17+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶16",
+      "usd": 0.031,
+      "units": 141,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:23+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶17",
+      "usd": 0.0378,
+      "units": 172,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:31+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶18",
+      "usd": 0.0451,
+      "units": 205,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:35+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶19",
+      "usd": 0.0194,
+      "units": 88,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:37+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶20",
+      "usd": 0.0139,
+      "units": 63,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:40+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶21",
+      "usd": 0.0119,
+      "units": 54,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:43+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶22",
+      "usd": 0.0114,
+      "units": 52,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:46+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶23",
+      "usd": 0.0202,
+      "units": 92,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:50+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶24",
+      "usd": 0.02,
+      "units": 91,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:55+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶25",
+      "usd": 0.0308,
+      "units": 140,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:45:58+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶26",
+      "usd": 0.0121,
+      "units": 55,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:46:03+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶27",
+      "usd": 0.0244,
+      "units": 111,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:46:06+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶28",
+      "usd": 0.0106,
+      "units": 48,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-11-28T22:46:10+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "narration ¶29",
+      "usd": 0.0202,
+      "units": 92,
+      "unit_name": "credits",
+      "estimated_price": true
+    }
+  ],
+  "budget_usd": 5.0
+}

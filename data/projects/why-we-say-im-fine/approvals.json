@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T22:44:02+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v002.md",
+      "sha256": "7fa165f7dd62db6f645ea6b94dcd084ccf8882b2f8a929894a901ab6a1b78fb9",
+      "notes": "Owner said: 'متن را تأیید کن و صدا را بساز'"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T22:44:02+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v002.md",
+      "sha256": "7fa165f7dd62db6f645ea6b94dcd084ccf8882b2f8a929894a901ab6a1b78fb9",
+      "notes": "Owner said: 'متن را تأیید کن و صدا را بساز'",
+      "event": "approved"
+    }
+  ]
+}
