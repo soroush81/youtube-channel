@@ -9,5 +9,5 @@ converted from WOFF to TTF with fontTools. Do not sell the font files on their o
 |---|---|---|
 | Fraunces-700/900.ttf | Fraunces | warm, soft serif |
 | DMSerifDisplay-400.ttf | DM Serif Display | elegant, cinematic |
-| Nunito-800/900.ttf | Nunito | rounded, friendly |
+| Nunito-700/800/900.ttf | Nunito | rounded, friendly — channel font: Black for thumbnails, Bold for in-video key lines |
 | Baloo2-800.ttf | Baloo 2 | playful, cartoon |
