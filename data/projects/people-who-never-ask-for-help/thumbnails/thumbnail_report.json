@@ -1,11 +1,13 @@
 {
-  "file": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/thumbnails/thumbnail.jpg",
-  "small_preview": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/thumbnails/thumbnail_small.png",
+  "file": "data/projects/people-who-never-ask-for-help/thumbnails/thumbnail.jpg",
+  "concept": "C — tower, warm (chosen by the channel owner)",
+  "source": "stories/people_who_never_ask_for_help_thumbnails.py",
   "text": "I've Got It.",
   "words": 3,
-  "contrast_ratio": 10.28,
-  "bytes": 44848,
-  "text_height_px_at_168w": 12.7,
+  "contrast_ratio": 11.08,
+  "bytes": 73634,
+  "resolution": "1280x720",
   "issues": [],
-  "passed": true
+  "passed": true,
+  "chosen_at": "2026-11-28T13:50:21+00:00"
 }

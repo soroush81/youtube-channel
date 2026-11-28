@@ -1,6 +1,6 @@
 # Final QC — PASS
 
-- Video: `/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/exports/people-who-never-ask-for-help_final_16x9.mp4` (16:9, final)
+- Video: `data/projects/people-who-never-ask-for-help/exports/people-who-never-ask-for-help_final_16x9.mp4` (16:9, final)
 - Duration: 8.81 min · Production cost: $0.66
 - Approval: awaiting human approval
 
