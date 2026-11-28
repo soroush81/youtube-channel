@@ -1,0 +1,165 @@
+{
+  "checked_at": "2026-11-28T23:21:32+00:00",
+  "video": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/exports/why-we-say-im-fine_final_16x9.mp4",
+  "aspect": "16:9",
+  "mode": "final",
+  "result": "PASS",
+  "issues": [],
+  "video_facts": {
+    "duration": 493.666667,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "black_segments": []
+  },
+  "audio": {
+    "duration": 493.653,
+    "lufs": -16.14,
+    "peak": -1.494644,
+    "passed": true
+  },
+  "estimated_duration_min": 8.23,
+  "production_cost_usd": 0.6483,
+  "assets": [
+    {
+      "id": "bg_16x9_000_illus_dinner",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_001_illus_car",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_002_illus_job_box",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_003_illus_mask",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_004_illus_midnight",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_005_illus_calculation",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_006_illus_many_fines",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_007_illus_question",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_008_illus_dani_call",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_009_illus_leah_admires",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_010_illus_leah_doubt",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_011_illus_two_verdicts",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_012_illus_research",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_013_illus_research",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_014_illus_scale",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_015_illus_beautiful_mess",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_016_illus_up_close",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_017_illus_from_afar",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_018_illus_kindness",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_019_illus_limits",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_020_illus_mask",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_021_illus_both_fine",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_022_illus_from_afar",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_023_illus_calculation",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_024_illus_friend_mirror",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_025_illus_small_door",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_026_illus_kindness",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_027_illus_professional",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_028_illus_sunday_call",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_029_illus_thank_you",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_030_illus_two_hours",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_16x9_031_illus_trust",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    }
+  ],
+  "human_checklist": [
+    "Watched the full video once without pausing — it is meaningful, not filler.",
+    "The story and insight are original; nothing imitates another creator.",
+    "Every research claim matches its source; nothing is overstated.",
+    "Narration pronunciation is correct throughout (names, terms, heteronyms).",
+    "Visuals support the emotion of each moment; nothing feels repetitive.",
+    "Title, thumbnail and description are honest about what the video delivers.",
+    "Decided on YouTube's 'altered or synthetic content' setting."
+  ],
+  "approval_status": "awaiting human approval"
+}

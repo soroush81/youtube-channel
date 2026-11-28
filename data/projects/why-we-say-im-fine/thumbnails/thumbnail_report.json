@@ -1,0 +1,11 @@
+{
+  "file": "data/projects/why-we-say-im-fine/thumbnails/thumbnail.jpg",
+  "small_preview": "data/projects/why-we-say-im-fine/thumbnails/thumbnail_small.png",
+  "text": "I'm Fine.",
+  "words": 2,
+  "contrast_ratio": 12.14,
+  "bytes": 42631,
+  "text_height_px_at_168w": 18.2,
+  "issues": [],
+  "passed": true
+}
