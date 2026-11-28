@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/scripts/script_v002.md",
       "sha256": "d77858b7d02783980bab258bc4364f5f7bbc58843fef59f5d529385a1d37b74f",
       "notes": "Owner said: 'the script and voice are perfect' (replaces the earlier pipeline-test approval)"
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T14:15:45+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/exports/test-alone-at-a-full-table_final_9x16.mp4",
+      "sha256": "58dba74cf71a6b5a11fb74facc117e6fa579baa423dcf7a69c598b0923836749",
+      "notes": "Owner said: 'approve the short'"
     }
   },
   "log": [
@@ -35,6 +43,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/scripts/script_v002.md",
       "sha256": "d77858b7d02783980bab258bc4364f5f7bbc58843fef59f5d529385a1d37b74f",
       "notes": "Owner said: 'the script and voice are perfect' (replaces the earlier pipeline-test approval)",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T14:15:45+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/exports/test-alone-at-a-full-table_final_9x16.mp4",
+      "sha256": "58dba74cf71a6b5a11fb74facc117e6fa579baa423dcf7a69c598b0923836749",
+      "notes": "Owner said: 'approve the short'",
       "event": "approved"
     }
   ]
