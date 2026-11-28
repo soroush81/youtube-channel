@@ -51,7 +51,14 @@ def sample_text() -> tuple[str, int, int]:
 def discover(client: ElevenLabsClient | None = None) -> dict:
     """Query the account: plan/usage, models, voices. Free API calls (no characters used)."""
     client = client or ElevenLabsClient()
-    sub = client.get_subscription()
+    try:
+        sub = client.get_subscription()
+    except Exception as exc:  # restricted keys may lack user_read; plan info is optional
+        from modules.elevenlabs_client import ElevenLabsError
+        if not isinstance(exc, ElevenLabsError) or exc.status not in (401, 403):
+            raise
+        log.warning("Subscription info unavailable (%s); continuing without credit balance.", exc.status)
+        sub = {"tier": "unknown (key lacks user_read permission)"}
     models = client.list_models()
     voices = client.list_voices()
     keep_sub = {k: sub.get(k) for k in ("tier", "status", "character_count", "character_limit",
