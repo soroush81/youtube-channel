@@ -18,8 +18,8 @@ IDEA → RESEARCH → SCRIPT → ENGLISH QC → [SCRIPT APPROVAL] → NARRATION 
 | 2 | American English QC (`english_quality_control.py`) + editor review (`script_review.py`) | ✅ Implemented and tested |
 | 2 | Style guide, pronunciation dictionary, lexicon | ✅ Done |
 | 2 | Idea generator, script writer interface, research validator | ✅ Implemented (unit-tested; no real ideas/scripts generated yet) |
-| 3 | ElevenLabs client, voice discovery/ranking, voice test workflow, audio QC, cost tracker | ✅ Implemented and tested against a mocked API · ⏳ **not yet run against the real API** (no credentials configured) |
-| 3 | Voice samples + narrator approval | ⏳ Waiting for API access |
+| 3 | ElevenLabs client, voice discovery/ranking, voice test workflow, audio QC, cost tracker | ✅ Implemented, tested, and used against the real API |
+| 3 | Voice samples + narrator approval | ✅ Annie K on eleven_v3, tempo 0.92 (`config/narrator.yaml`) |
 | 4 | Visual planning, subtitles, video assembly, metadata, thumbnails, final QC | ⬜ Not started |
 | 5 | Dashboard, full production tracking, publishing preparation | ⬜ Not started (approval gates exist) |
 | 6 | End-to-end test video | ⬜ Not started |

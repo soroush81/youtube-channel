@@ -33,7 +33,7 @@ english_qc:
 
 elevenlabs:
   base_url: https://api.elevenlabs.io
-  default_model_id: eleven_multilingual_v2
+  default_model_id: eleven_v3    # approved narrator setup: see config/narrator.yaml
   timeout_seconds: 120
   max_retries: 3
   # Intermediate format. pcm_* is raw 16-bit PCM that we wrap into WAV locally.
@@ -49,8 +49,11 @@ elevenlabs:
     speed: 0.97
   # Credits charged per character, by model family (verify against your account page).
   credit_multiplier:
-    eleven_multilingual_v2: 1.0
-    eleven_v3: 1.0
+    # Observed on this account (Nov 2026): ~0.44–0.45 credits/char for both models below.
+    # Kept at 0.5 so estimates stay slightly conservative.
+    eleven_multilingual_v2: 0.5
+    eleven_v3: 0.5
+    eleven_v4: 0.5
     eleven_turbo_v2_5: 0.5
     eleven_flash_v2_5: 0.5
     default: 1.0

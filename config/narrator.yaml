@@ -1,0 +1,26 @@
+# Approved narrator for The Human Side — chosen by the channel owner after listening tests.
+# A voice ID is not a secret. ELEVENLABS_VOICE_ID / ELEVENLABS_MODEL_ID in .env override these.
+approved_at: "2026-11-28"
+approved_by: channel owner (voice test, take B at 0.92 tempo)
+voice:
+  name: Annie K - Calm, Grounded Narrator
+  voice_id: XW70ikSsadUbinwLMZ5w
+  accent: American
+model_id: eleven_v3
+voice_settings:
+  stability: 0.5          # v3 "Natural" mode (v3 accepts 0.0 / 0.5 / 1.0)
+  similarity_boost: 0.75
+# v3 ignores the speed setting (tested), so pacing is applied after generation with
+# FFmpeg atempo, which slows speech without changing pitch.
+post_tempo: 0.92          # target pace ≈ 135 words/min
+# v3 audio tags shape delivery. They go ONLY into the text sent to ElevenLabs,
+# never into subtitles or on-screen text. Use sparingly: one per paragraph at most.
+emotion_cues:
+  opening: "[warmly]"
+  emotional_beat: "[softly]"
+  explanation: "[thoughtfully]"
+  closing: "[gently]"
+mastering:
+  target_lufs: -16.0
+  true_peak_db: -1.5
+reference_sample: data/voice_tests/2026-11-28T105650Z-annie-warmth/b-eleven-v3-natural-tags/sample.wav
