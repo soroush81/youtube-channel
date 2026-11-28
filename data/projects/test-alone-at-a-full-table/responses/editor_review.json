@@ -1,0 +1,18 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 93, "american": 100, "spoken": 94, "tone": 96},
+  "issues": [
+    {"paragraph": 3, "category": "spoken", "severity": "minor",
+     "excerpt": "Who could I let see a little more of me?",
+     "suggestion": "Who could I let in, just a little more?",
+     "message": "\"let see\" puts two verbs side by side; heard once at speaking pace, it can trip the listener. \"Let in\" keeps the meaning (allowing someone to know you) and lands more softly."},
+    {"paragraph": 3, "category": "naturalness", "severity": "minor",
+     "excerpt": "Why don't I have more people?",
+     "suggestion": "Why don't I have more people in my life?",
+     "message": "\"have more people\" is slightly clipped; adding \"in my life\" is how an American speaker would phrase this thought."}
+  ],
+  "revised_paragraphs": [
+    {"paragraph": 3, "text": "So maybe the question isn't, \"Why don't I have more people in my life?\" Maybe it's, \"Who could I let in, just a little more?\""}
+  ],
+  "meaning_changes": "none"
+}

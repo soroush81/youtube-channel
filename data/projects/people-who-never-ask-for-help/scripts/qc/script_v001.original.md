@@ -1,0 +1,103 @@
+---
+title: The Psychology of People Who Never Ask for Help
+format: long
+video_id: people-who-never-ask-for-help
+idea_id: people-who-never-ask-for-help
+---
+
+## HOOK
+<!-- image: illustrations/stairs.png -->
+[warmly] Nora is carrying the fourth box up three flights of stairs. Her arms are shaking. Her phone buzzes in her pocket. It's her friend Theo: "Let me know if you need anything!"
+
+<!-- image: illustrations/phone_offer.png -->
+<!-- text: She doesn't answer. -->
+She smiles at the message, puts the phone away, and keeps climbing. She doesn't answer.
+
+[PAUSE 1.2]
+
+## SITUATION
+<!-- image: illustrations/helper.png -->
+If you know Nora, you know she's the one people call. When a friend is moving, Nora shows up with packing tape. When a coworker is drowning, Nora stays late. When her mom calls, Nora picks up on the first ring.
+
+Being needed feels good to her. It feels like being useful, like being trusted. But being the one who needs something feels completely different. It feels like a weight she'd rather not put on anyone.
+
+<!-- image: illustrations/thoughts.png -->
+And she has good reasons. At least, they sound good. "Everyone's busy." "I don't want to be a burden." "It's faster if I just do it myself." Maybe you have a few of these reasons too. Maybe you're a little bit of a Nora.
+
+## QUESTION
+So why is it so hard to ask for help? Even from people who have told us, in writing, that they want to help?
+
+And what if the story we tell ourselves about asking is simply wrong?
+
+[PAUSE 1.5]
+
+## STORY
+<!-- image: illustrations/night_boxes.png -->
+That night, Nora sits on the floor of her new apartment. Boxes everywhere. Cold pizza. Every muscle aching. Tomorrow, there's one thing left: the couch. And the couch is not a one-person job.
+
+<!-- image: illustrations/typing.png -->
+She opens her messages and finds Theo's text. She types, "Hey, could you." Then she deletes it. She types, "No worries if not, but." She deletes that too.
+
+In her head, she can already see it. Theo reading the message. Theo sighing. Theo canceling his Saturday plans and saying yes only because he feels he has to.
+
+<!-- image: illustrations/couch_stuck.png -->
+So the next morning, she tries to move the couch alone. It gets halfway through the doorway and stops. Completely stuck. [softly] Nora sits down on the arm of the couch, wedged in her own front door, and laughs, because the other option is crying.
+
+<!-- image: illustrations/reply.png -->
+Finally, she sends it. "Any chance you could help me move one couch? Totally fine if not." The reply comes in less than a minute. "On my way. Bringing coffee."
+
+<!-- image: illustrations/carrying.png -->
+Theo arrives twenty minutes later. And here's the strange part. He isn't annoyed. He's happy. He tells stories the whole time. And when the couch finally slides through the door, he looks at her and says, "Why didn't you call me yesterday?"
+
+[PAUSE 1.5]
+
+## INSIGHT
+<!-- image: illustrations/garden.png -->
+[thoughtfully] It turns out Nora's mistake is one that researchers have actually measured. In 2022, psychologists Xuan Zhao and Nicholas Epley published a series of experiments about asking for help. In one of them, visitors to a public botanical garden in a U.S. city could get a free instant photo. There was just one catch. To get it, they had to ask a stranger to take the picture. [S1]
+
+Before asking, they predicted how the stranger would feel about it. Then the researchers compared those guesses with what the helpers actually reported. The people asking expected strangers to feel noticeably inconvenienced. On a scale from zero to ten, they guessed about three. The strangers said it was close to zero. [S1]
+
+<!-- text: They said yes, with a smile. -->
+The researchers' notes describe it almost like a scene from a movie. The people asking were slow to ask, and often sounded apologetic. The strangers usually said yes right away, with a visible smile. [S1]
+
+<!-- image: illustrations/chart.png -->
+Across six experiments with more than two thousand adults, the same pattern kept showing up. People who needed help underestimated how willing others were to help, underestimated how good helping would feel, and overestimated how inconvenienced the helpers would be. [S1]
+
+Part of the reason seems to be how we read other people's motives. In the photo experiment, about three out of four people asking believed helpers were at least partly pushed by pressure, by not wanting to say no. Only two percent of the helpers described themselves that way. Most of them said something much simpler. They wanted to help. [S1]
+
+This fits with research going back years. When we ask for something directly, we tend to expect "no" more often than we actually hear it. [S2, S3]
+
+<!-- image: illustrations/garden.png -->
+It's worth being honest about the limits. These were mostly small requests, like taking a photo or borrowing a phone, and the people studied were in the United States. Bigger requests cost more, and not everyone will say yes. But the gap between what we fear and what actually happens is real. And it points in a hopeful direction.
+
+[PAUSE 1.5]
+
+## SHIFT
+<!-- image: illustrations/carrying.png -->
+So maybe asking for help isn't really taking something from someone. For a lot of people, being asked is a small gift. It's a chance to be useful. A chance to matter to someone they care about.
+
+When Nora never asks, she thinks she's protecting Theo. But she's also keeping him at a distance. Every "I've got it" quietly says something she doesn't mean. You're welcome in my life, but only as someone I help.
+
+<!-- text: Being asked can be a gift. -->
+And Theo, it turns out, didn't want to be a guest in her life. He wanted to be a friend in it.
+
+[PAUSE 1.5]
+
+## REFLECTION
+<!-- image: illustrations/thoughts.png -->
+If you're a little bit of a Nora, you don't have to turn into someone who asks for everything. You can start much smaller.
+
+First, notice the story you tell yourself before you ask. "They're busy." "I'll be a burden." Treat it as a guess, not a fact. The research suggests that guess is often too gloomy.
+
+<!-- image: illustrations/small_ask.png -->
+Then ask for something small and specific. "Could you help me carry one couch on Saturday?" is much easier to say yes to than "I need help." It's fine to make "no" easy, too. Just give people the chance to say yes.
+
+And when someone does help you, try not to apologize. Say thank you instead. Let them have the good feeling they actually got.
+
+## CONCLUSION
+<!-- image: illustrations/together.png -->
+That evening, the boxes are still everywhere. But the couch is in. Theo is sitting on it, eating cold pizza, telling a story Nora has already heard twice. And she notices that she isn't counting what she owes him. She's just not alone with it anymore.
+
+[PAUSE 1.2]
+
+[gently] Maybe the strongest thing you can do this week isn't carrying everything yourself. Maybe it's sending the message you keep typing and deleting. Someone out there might be glad you did.

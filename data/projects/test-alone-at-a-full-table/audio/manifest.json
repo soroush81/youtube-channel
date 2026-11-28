@@ -1,0 +1,671 @@
+{
+  "created_at": "2026-11-28T11:17:24+00:00",
+  "script_title": "Alone at a Full Table",
+  "format": "short",
+  "narrator": {
+    "model_id": "eleven_v3",
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "tempo": 0.92,
+    "source": "data/voice_tests/2026-11-28T105650Z-annie-warmth/b-eleven-v3-natural-tags/sample.wav"
+  },
+  "duration": 46.503,
+  "audio": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.232,
+      "end": 18.522,
+      "pause_after": 1.2,
+      "display_text": "It's Friday night, and Maya is surrounded by people she's known for years. She laughs at the right moments. She asks the right questions. And somewhere between the second story and the third, she notices something strange. She feels completely alone.",
+      "tts_text": "[warmly] It's Friday night, and Maya is surrounded by people she's known for years. She laughs at the right moments. She asks the right questions. And somewhere between the second story and the third, she notices something strange. [softly] She feels completely alone.",
+      "key": null
+    },
+    {
+      "index": 1,
+      "section": "INSIGHT",
+      "start": 20.228,
+      "end": 35.751,
+      "pause_after": 0.0,
+      "display_text": "Loneliness isn't only about how many people are around us. Sometimes it's about whether anyone really sees us. You can sit in an empty room and feel at peace, or sit at a full table and feel invisible.",
+      "tts_text": "[thoughtfully] Loneliness isn't only about how many people are around us. Sometimes it's about whether anyone really sees us. You can sit in an empty room and feel at peace, or sit at a full table and feel invisible.",
+      "key": null
+    },
+    {
+      "index": 2,
+      "section": "CONCLUSION",
+      "start": 37.214,
+      "end": 46.533,
+      "pause_after": 0.0,
+      "display_text": "So maybe the question isn't, \"Why don't I have more people in my life?\" Maybe it's, \"Who could I let in, just a little more?\"",
+      "tts_text": "[gently] So maybe the question isn't, \"Why don't I have more people in my life?\" Maybe it's, \"Who could I let in, just a little more?\"",
+      "key": null
+    }
+  ],
+  "words": [
+    {
+      "text": "It's",
+      "start": 0.23152173913043478,
+      "end": 0.47826086956521735,
+      "paragraph": 0
+    },
+    {
+      "text": "Friday",
+      "start": 0.5097826086956521,
+      "end": 0.6956521739130435,
+      "paragraph": 0
+    },
+    {
+      "text": "night,",
+      "start": 0.7532608695652173,
+      "end": 1.2173913043478262,
+      "paragraph": 0
+    },
+    {
+      "text": "and",
+      "start": 1.2608695652173911,
+      "end": 1.391304347826087,
+      "paragraph": 0
+    },
+    {
+      "text": "Maya",
+      "start": 1.4608695652173913,
+      "end": 1.7391304347826086,
+      "paragraph": 0
+    },
+    {
+      "text": "is",
+      "start": 1.7967391304347826,
+      "end": 1.9130434782608694,
+      "paragraph": 0
+    },
+    {
+      "text": "surrounded",
+      "start": 1.952173913043478,
+      "end": 2.347826086956522,
+      "paragraph": 0
+    },
+    {
+      "text": "by",
+      "start": 2.4054347826086957,
+      "end": 2.5217391304347823,
+      "paragraph": 0
+    },
+    {
+      "text": "people",
+      "start": 2.5836956521739127,
+      "end": 2.956521739130435,
+      "paragraph": 0
+    },
+    {
+      "text": "she's",
+      "start": 2.9999999999999996,
+      "end": 3.2173913043478257,
+      "paragraph": 0
+    },
+    {
+      "text": "known",
+      "start": 3.260869565217391,
+      "end": 3.4782608695652173,
+      "paragraph": 0
+    },
+    {
+      "text": "for",
+      "start": 3.543478260869565,
+      "end": 3.7391304347826084,
+      "paragraph": 0
+    },
+    {
+      "text": "years.",
+      "start": 3.8402173913043476,
+      "end": 4.826086956521739,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 4.945652173913043,
+      "end": 5.304347826086956,
+      "paragraph": 0
+    },
+    {
+      "text": "laughs",
+      "start": 5.354347826086957,
+      "end": 5.6521739130434785,
+      "paragraph": 0
+    },
+    {
+      "text": "at",
+      "start": 5.681521739130435,
+      "end": 5.739130434782608,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 5.760869565217391,
+      "end": 5.826086956521739,
+      "paragraph": 0
+    },
+    {
+      "text": "right",
+      "start": 5.869565217391305,
+      "end": 6.08695652173913,
+      "paragraph": 0
+    },
+    {
+      "text": "moments.",
+      "start": 6.1521739130434785,
+      "end": 6.695652173913043,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 6.8478260869565215,
+      "end": 7.304347826086956,
+      "paragraph": 0
+    },
+    {
+      "text": "asks",
+      "start": 7.391304347826086,
+      "end": 7.739130434782608,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 7.760869565217391,
+      "end": 7.826086956521739,
+      "paragraph": 0
+    },
+    {
+      "text": "right",
+      "start": 7.855434782608696,
+      "end": 8.0,
+      "paragraph": 0
+    },
+    {
+      "text": "questions.",
+      "start": 8.069565217391304,
+      "end": 8.869565217391305,
+      "paragraph": 0
+    },
+    {
+      "text": "And",
+      "start": 9.108695652173914,
+      "end": 9.826086956521738,
+      "paragraph": 0
+    },
+    {
+      "text": "somewhere",
+      "start": 9.869565217391305,
+      "end": 10.26086956521739,
+      "paragraph": 0
+    },
+    {
+      "text": "between",
+      "start": 10.304347826086957,
+      "end": 10.608695652173912,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 10.652173913043478,
+      "end": 10.782608695652174,
+      "paragraph": 0
+    },
+    {
+      "text": "second",
+      "start": 10.832608695652173,
+      "end": 11.130434782608695,
+      "paragraph": 0
+    },
+    {
+      "text": "story",
+      "start": 11.217391304347826,
+      "end": 11.652173913043478,
+      "paragraph": 0
+    },
+    {
+      "text": "and",
+      "start": 11.695652173913043,
+      "end": 11.82608695652174,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 11.847826086956522,
+      "end": 11.91304347826087,
+      "paragraph": 0
+    },
+    {
+      "text": "third,",
+      "start": 11.98586956521739,
+      "end": 13.043478260869565,
+      "paragraph": 0
+    },
+    {
+      "text": "she",
+      "start": 13.086956521739129,
+      "end": 13.217391304347826,
+      "paragraph": 0
+    },
+    {
+      "text": "notices",
+      "start": 13.271739130434783,
+      "end": 13.652173913043478,
+      "paragraph": 0
+    },
+    {
+      "text": "something",
+      "start": 13.695652173913043,
+      "end": 14.08695652173913,
+      "paragraph": 0
+    },
+    {
+      "text": "strange.",
+      "start": 14.17391304347826,
+      "end": 14.869565217391303,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 16.402173913043477,
+      "end": 16.43478260869565,
+      "paragraph": 0
+    },
+    {
+      "text": "feels",
+      "start": 16.52173913043478,
+      "end": 16.956521739130434,
+      "paragraph": 0
+    },
+    {
+      "text": "completely",
+      "start": 17.027173913043477,
+      "end": 17.73913043478261,
+      "paragraph": 0
+    },
+    {
+      "text": "alone.",
+      "start": 17.855434782608693,
+      "end": 18.52173913043478,
+      "paragraph": 0
+    },
+    {
+      "text": "Loneliness",
+      "start": 20.228260869565215,
+      "end": 20.793478260869563,
+      "paragraph": 1
+    },
+    {
+      "text": "isn't",
+      "start": 20.858695652173914,
+      "end": 21.141304347826086,
+      "paragraph": 1
+    },
+    {
+      "text": "only",
+      "start": 21.193478260869565,
+      "end": 21.40217391304348,
+      "paragraph": 1
+    },
+    {
+      "text": "about",
+      "start": 21.45978260869565,
+      "end": 21.75,
+      "paragraph": 1
+    },
+    {
+      "text": "how",
+      "start": 21.793478260869566,
+      "end": 21.92391304347826,
+      "paragraph": 1
+    },
+    {
+      "text": "many",
+      "start": 21.976086956521737,
+      "end": 22.184782608695652,
+      "paragraph": 1
+    },
+    {
+      "text": "people",
+      "start": 22.23478260869565,
+      "end": 22.532608695652172,
+      "paragraph": 1
+    },
+    {
+      "text": "are",
+      "start": 22.57608695652174,
+      "end": 22.706521739130434,
+      "paragraph": 1
+    },
+    {
+      "text": "around",
+      "start": 22.768478260869564,
+      "end": 23.141304347826086,
+      "paragraph": 1
+    },
+    {
+      "text": "us.",
+      "start": 23.25760869565217,
+      "end": 23.57608695652174,
+      "paragraph": 1
+    },
+    {
+      "text": "Sometimes",
+      "start": 23.71521739130435,
+      "end": 24.967391304347824,
+      "paragraph": 1
+    },
+    {
+      "text": "it's",
+      "start": 25.025,
+      "end": 25.22826086956522,
+      "paragraph": 1
+    },
+    {
+      "text": "about",
+      "start": 25.27173913043478,
+      "end": 25.489130434782606,
+      "paragraph": 1
+    },
+    {
+      "text": "whether",
+      "start": 25.52173913043478,
+      "end": 25.75,
+      "paragraph": 1
+    },
+    {
+      "text": "anyone",
+      "start": 25.825,
+      "end": 26.27173913043478,
+      "paragraph": 1
+    },
+    {
+      "text": "really",
+      "start": 26.321739130434782,
+      "end": 26.6195652173913,
+      "paragraph": 1
+    },
+    {
+      "text": "sees",
+      "start": 26.72391304347826,
+      "end": 27.141304347826086,
+      "paragraph": 1
+    },
+    {
+      "text": "us.",
+      "start": 27.285869565217393,
+      "end": 27.663043478260867,
+      "paragraph": 1
+    },
+    {
+      "text": "You",
+      "start": 27.967391304347824,
+      "end": 28.880434782608695,
+      "paragraph": 1
+    },
+    {
+      "text": "can",
+      "start": 28.923913043478258,
+      "end": 29.054347826086957,
+      "paragraph": 1
+    },
+    {
+      "text": "sit",
+      "start": 29.141304347826082,
+      "end": 29.402173913043477,
+      "paragraph": 1
+    },
+    {
+      "text": "in",
+      "start": 29.45978260869565,
+      "end": 29.57608695652174,
+      "paragraph": 1
+    },
+    {
+      "text": "an",
+      "start": 29.605434782608693,
+      "end": 29.663043478260867,
+      "paragraph": 1
+    },
+    {
+      "text": "empty",
+      "start": 29.73586956521739,
+      "end": 30.097826086956523,
+      "paragraph": 1
+    },
+    {
+      "text": "room",
+      "start": 30.18478260869565,
+      "end": 30.532608695652172,
+      "paragraph": 1
+    },
+    {
+      "text": "and",
+      "start": 30.59782608695652,
+      "end": 30.793478260869563,
+      "paragraph": 1
+    },
+    {
+      "text": "feel",
+      "start": 30.863043478260867,
+      "end": 31.141304347826082,
+      "paragraph": 1
+    },
+    {
+      "text": "at",
+      "start": 31.19891304347826,
+      "end": 31.315217391304344,
+      "paragraph": 1
+    },
+    {
+      "text": "peace,",
+      "start": 31.388043478260865,
+      "end": 32.53260869565217,
+      "paragraph": 1
+    },
+    {
+      "text": "or",
+      "start": 32.64891304347826,
+      "end": 32.880434782608695,
+      "paragraph": 1
+    },
+    {
+      "text": "sit",
+      "start": 32.98913043478261,
+      "end": 33.315217391304344,
+      "paragraph": 1
+    },
+    {
+      "text": "at",
+      "start": 33.37282608695652,
+      "end": 33.4891304347826,
+      "paragraph": 1
+    },
+    {
+      "text": "a",
+      "start": 33.53260869565217,
+      "end": 33.576086956521735,
+      "paragraph": 1
+    },
+    {
+      "text": "full",
+      "start": 33.62826086956522,
+      "end": 33.836956521739125,
+      "paragraph": 1
+    },
+    {
+      "text": "table",
+      "start": 33.938043478260866,
+      "end": 34.44565217391305,
+      "paragraph": 1
+    },
+    {
+      "text": "and",
+      "start": 34.53260869565217,
+      "end": 34.79347826086956,
+      "paragraph": 1
+    },
+    {
+      "text": "feel",
+      "start": 34.84565217391304,
+      "end": 35.05434782608695,
+      "paragraph": 1
+    },
+    {
+      "text": "invisible.",
+      "start": 35.12391304347826,
+      "end": 35.75108695652173,
+      "paragraph": 1
+    },
+    {
+      "text": "So",
+      "start": 37.21413043478261,
+      "end": 37.22826086956522,
+      "paragraph": 2
+    },
+    {
+      "text": "maybe",
+      "start": 37.28586956521739,
+      "end": 37.576086956521735,
+      "paragraph": 2
+    },
+    {
+      "text": "the",
+      "start": 37.619565217391305,
+      "end": 37.74999999999999,
+      "paragraph": 2
+    },
+    {
+      "text": "question",
+      "start": 37.79782608695652,
+      "end": 38.184782608695656,
+      "paragraph": 2
+    },
+    {
+      "text": "isn't,",
+      "start": 38.27173913043478,
+      "end": 38.92391304347826,
+      "paragraph": 2
+    },
+    {
+      "text": "\"Why",
+      "start": 39.032608695652165,
+      "end": 39.315217391304344,
+      "paragraph": 2
+    },
+    {
+      "text": "don't",
+      "start": 39.358695652173914,
+      "end": 39.576086956521735,
+      "paragraph": 2
+    },
+    {
+      "text": "I",
+      "start": 39.66304347826087,
+      "end": 39.75,
+      "paragraph": 2
+    },
+    {
+      "text": "have",
+      "start": 39.802173913043475,
+      "end": 40.01086956521739,
+      "paragraph": 2
+    },
+    {
+      "text": "more",
+      "start": 40.04565217391304,
+      "end": 40.18478260869565,
+      "paragraph": 2
+    },
+    {
+      "text": "people",
+      "start": 40.234782608695646,
+      "end": 40.53260869565217,
+      "paragraph": 2
+    },
+    {
+      "text": "in",
+      "start": 40.59021739130435,
+      "end": 40.70652173913044,
+      "paragraph": 2
+    },
+    {
+      "text": "my",
+      "start": 40.76413043478261,
+      "end": 40.880434782608695,
+      "paragraph": 2
+    },
+    {
+      "text": "life?\"",
+      "start": 40.96739130434782,
+      "end": 41.40217391304348,
+      "paragraph": 2
+    },
+    {
+      "text": "Maybe",
+      "start": 41.576086956521735,
+      "end": 42.44565217391304,
+      "paragraph": 2
+    },
+    {
+      "text": "it's,",
+      "start": 42.50326086956522,
+      "end": 43.22826086956522,
+      "paragraph": 2
+    },
+    {
+      "text": "\"Who",
+      "start": 43.44565217391304,
+      "end": 43.75,
+      "paragraph": 2
+    },
+    {
+      "text": "could",
+      "start": 43.79347826086956,
+      "end": 44.01086956521739,
+      "paragraph": 2
+    },
+    {
+      "text": "I",
+      "start": 44.097826086956516,
+      "end": 44.18478260869565,
+      "paragraph": 2
+    },
+    {
+      "text": "let",
+      "start": 44.25,
+      "end": 44.44565217391304,
+      "paragraph": 2
+    },
+    {
+      "text": "in,",
+      "start": 44.53260869565217,
+      "end": 44.79347826086956,
+      "paragraph": 2
+    },
+    {
+      "text": "just",
+      "start": 44.89782608695651,
+      "end": 45.315217391304344,
+      "paragraph": 2
+    },
+    {
+      "text": "a",
+      "start": 45.40217391304348,
+      "end": 45.48913043478261,
+      "paragraph": 2
+    },
+    {
+      "text": "little",
+      "start": 45.551086956521736,
+      "end": 45.92391304347826,
+      "paragraph": 2
+    },
+    {
+      "text": "more?\"",
+      "start": 45.993478260869566,
+      "end": 46.53260869565217,
+      "paragraph": 2
+    }
+  ]
+}

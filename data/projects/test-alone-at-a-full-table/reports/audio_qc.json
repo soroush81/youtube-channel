@@ -1,0 +1,80 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/audio/narration.wav",
+  "checked_at": "2026-11-28T11:17:26+00:00",
+  "duration_s": 46.503,
+  "sample_rate": 44100,
+  "channels": 1,
+  "peak_dbfs": -1.499683,
+  "rms_dbfs": -16.878236,
+  "integrated_lufs": -16.2,
+  "true_peak_dbtp": -1.5,
+  "loudness_range_lu": 3.5,
+  "leading_silence_s": 0.0,
+  "trailing_silence_s": 0.0,
+  "internal_silences": [
+    {
+      "start": 4.40676,
+      "end": 5.12964,
+      "duration": 0.72288
+    },
+    {
+      "start": 6.74408,
+      "end": 7.22327,
+      "duration": 0.479184
+    },
+    {
+      "start": 8.82063,
+      "end": 9.73034,
+      "duration": 0.909705
+    },
+    {
+      "start": 12.6783,
+      "end": 13.1171,
+      "duration": 0.438844
+    },
+    {
+      "start": 14.8777,
+      "end": 16.2892,
+      "duration": 1.4115
+    },
+    {
+      "start": 18.5767,
+      "end": 20.2522,
+      "duration": 1.67551
+    },
+    {
+      "start": 23.5786,
+      "end": 24.2868,
+      "duration": 0.708254
+    },
+    {
+      "start": 27.6467,
+      "end": 28.8052,
+      "duration": 1.15846
+    },
+    {
+      "start": 31.8697,
+      "end": 32.6406,
+      "duration": 0.770907
+    },
+    {
+      "start": 35.8457,
+      "end": 37.1525,
+      "duration": 1.30683
+    },
+    {
+      "start": 41.3946,
+      "end": 42.1185,
+      "duration": 0.72381
+    },
+    {
+      "start": 42.8984,
+      "end": 43.6508,
+      "duration": 0.752381
+    }
+  ],
+  "words": 104,
+  "words_per_minute": 134.2,
+  "passed": true,
+  "issues": []
+}

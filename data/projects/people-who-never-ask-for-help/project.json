@@ -1,0 +1,174 @@
+{
+  "video_id": "people-who-never-ask-for-help",
+  "format": "long",
+  "idea": {
+    "id": "people-who-never-ask-for-help",
+    "working_title": "The Psychology of People Who Never Ask for Help",
+    "topic": "help-seeking; underestimating others' willingness and happiness to help",
+    "target_audience": "adults who are 'the strong one' and find it hard to ask for help",
+    "viewer_problem": "Why does asking for help feel so hard, even from people who offer?",
+    "emotional_hook": "carrying the fourth box up the stairs while ignoring 'let me know if you need anything'",
+    "main_takeaway": "We overestimate how much asking burdens people and underestimate how good helping makes them feel.",
+    "storytelling_angle": "one moving weekend in Nora's life",
+    "thumbnail_concept": "Nora alone on the stairs with a tall stack of boxes",
+    "format": "long",
+    "estimated_minutes": 10.0,
+    "research_requirements": [
+      "Zhao & Epley 2022",
+      "Flynn & Lake 2008",
+      "Bohns 2016"
+    ],
+    "originality_notes": "Built on the 2022 finding about helpers' feelings (not just compliance); includes study limits.",
+    "evergreen_score": 9,
+    "status": "in_production",
+    "created_at": "2026-11-28T12:02:05+00:00",
+    "similar_to": []
+  },
+  "stage": "VISUALS",
+  "created_at": "2026-11-28T12:02:05+00:00",
+  "history": [
+    {
+      "ts": "2026-11-28T12:02:05+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-11-28T12:02:33+00:00",
+      "stage": "SCRIPT",
+      "event": "script saved script_v001.md"
+    },
+    {
+      "ts": "2026-11-28T12:02:33+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 1 critical"
+    },
+    {
+      "ts": "2026-11-28T12:02:33+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-11-28T12:03:45+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 1 critical"
+    },
+    {
+      "ts": "2026-11-28T12:03:45+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-11-28T12:04:07+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-11-28T12:04:08+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-11-28T12:04:38+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-11-28T12:04:38+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/qc/script_v003.edited_v001.md"
+    },
+    {
+      "ts": "2026-11-28T12:09:50+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/qc/script_v003.edited_v001.md"
+    },
+    {
+      "ts": "2026-11-28T12:09:50+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-11-28T12:10:04+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-11-28T12:10:04+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-11-28T12:10:55+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/script_v005.md"
+    },
+    {
+      "ts": "2026-11-28T12:10:55+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-11-28T12:17:02+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/script_v005.md"
+    },
+    {
+      "ts": "2026-11-28T12:19:43+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 528.373
+    },
+    {
+      "ts": "2026-11-28T12:21:02+00:00",
+      "stage": "SUBTITLES",
+      "event": "147 cues, 4 issues"
+    },
+    {
+      "ts": "2026-11-28T12:21:10+00:00",
+      "stage": "VISUALS",
+      "event": "33 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-11-28T12:46:53+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered people-who-never-ask-for-help_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-11-28T12:47:56+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/exports/people-who-never-ask-for-help_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-11-28T12:50:30+00:00",
+      "stage": "SUBTITLES",
+      "event": "150 cues, 0 issues"
+    },
+    {
+      "ts": "2026-11-28T12:50:38+00:00",
+      "stage": "VISUALS",
+      "event": "33 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-11-28T12:50:40+00:00",
+      "stage": "SUBTITLES",
+      "event": "150 cues, 0 issues"
+    },
+    {
+      "ts": "2026-11-28T12:50:49+00:00",
+      "stage": "VISUALS",
+      "event": "33 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/visuals/storyboard_16x9.png"
+    }
+  ]
+}

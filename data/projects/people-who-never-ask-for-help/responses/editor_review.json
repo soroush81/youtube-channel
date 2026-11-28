@@ -1,0 +1,19 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 97, "naturalness": 94, "american": 100, "spoken": 95, "tone": 95},
+  "issues": [
+    {"paragraph": 3, "category": "naturalness", "severity": "minor", "excerpt": "When a coworker is drowning", "suggestion": "When a coworker is drowning in work", "message": "Heard once, 'drowning' alone can read literally for a second."},
+    {"paragraph": 13, "category": "grammar", "severity": "minor", "excerpt": "sits down on the arm of the couch, wedged in her own front door", "suggestion": "sits down on the arm of the couch, now wedged in her own front door", "message": "Dangling modifier: it sounds like Nora is wedged in the door."},
+    {"paragraph": 15, "category": "spoken", "severity": "minor", "excerpt": "With two people, it takes about five minutes.", "suggestion": "With two people, the whole job takes about five minutes.", "message": "'it' has no clear referent after 'He tells stories the whole time.'"},
+    {"paragraph": 17, "category": "tone", "severity": "minor", "excerpt": "The helpers said it was almost zero.", "suggestion": "The helpers said less than one.", "message": "Accuracy: the reported mean was 0.51 on a 0–10 scale (S1). 'Less than one' is exact without rounding."},
+    {"paragraph": 21, "category": "spoken", "severity": "minor", "excerpt": "This fits with research going back years.", "suggestion": "This fits with earlier research, going back to at least 2008.", "message": "Vague time reference; S2 is from 2008."}
+  ],
+  "revised_paragraphs": [
+    {"paragraph": 3, "text": "If you know Nora, you know she's the one people call. When a friend is moving, Nora shows up with packing tape. When a coworker is drowning in work, Nora stays late. When her mom calls, Nora picks up on the first ring."},
+    {"paragraph": 13, "text": "So the next morning, she tries to move the couch alone. It gets halfway through the doorway and stops. Completely stuck. [softly] Nora sits down on the arm of the couch, now wedged in her own front door, and laughs, because the other option is crying."},
+    {"paragraph": 15, "text": "Theo shows up before the coffee is even cold. And here's the surprising part. He isn't annoyed. He's happy. He tells stories the whole time. With two people, the whole job takes about five minutes. Nora had spent most of the morning on it alone. And when the couch finally slides through the door, Theo looks at her and says, \"Why didn't you call me yesterday?\""},
+    {"paragraph": 17, "text": "Before asking, they predicted how the stranger would feel about it. Then the researchers compared those guesses with what the helpers actually reported. The people asking expected the strangers to feel noticeably inconvenienced. On a scale from zero to ten, they guessed about three. The helpers said less than one. [S1]"},
+    {"paragraph": 21, "text": "This fits with earlier research, going back to at least 2008. When we ask for something directly, we tend to expect \"no\" more often than we actually hear it. [S2, S3]"}
+  ],
+  "meaning_changes": "none — ¶17 makes the number more precise (0.51 → 'less than one'); ¶21 adds the year of S2."
+}

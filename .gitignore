@@ -14,8 +14,30 @@ __pycache__/
 venv/
 
 # Generated media and run outputs (kept locally, never committed)
-data/projects/*
+# Per-video projects: keep the TEXT record (scripts, research, approvals, metadata, subtitles,
+# reports, costs, timings); never media (audio/video/images are regenerable and large).
+data/projects/**
+!data/projects/**/
 !data/projects/.gitkeep
+!data/projects/*/project.json
+!data/projects/*/approvals.json
+!data/projects/*/costs.json
+!data/projects/*/scripts/**/*.md
+!data/projects/*/research/*.json
+!data/projects/*/research/*.md
+!data/projects/*/responses/*.json
+!data/projects/*/responses/*.md
+!data/projects/*/prompts/*.md
+!data/projects/*/metadata/*.json
+!data/projects/*/metadata/*.md
+!data/projects/*/subtitles/*.srt
+!data/projects/*/subtitles/*.vtt
+!data/projects/*/reports/*.json
+!data/projects/*/reports/*.md
+!data/projects/*/visuals/assets.json
+!data/projects/*/visuals/scenes_*.json
+!data/projects/*/audio/manifest.json
+!data/projects/*/thumbnails/thumbnail_report.json
 data/voice_tests/*
 !data/voice_tests/.gitkeep
 output/*
@@ -27,3 +49,4 @@ logs/*
 *.mp4
 *.m4a
 !data/voice_tests/sample_script.md
+!data/voice_tests/approved_voice.json

@@ -1,0 +1,32 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "TEST — Claude (pipeline test only; not the owner's approval)",
+      "at": "2026-11-28T11:42:24+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/scripts/script_v002.md",
+      "sha256": "d77858b7d02783980bab258bc4364f5f7bbc58843fef59f5d529385a1d37b74f",
+      "notes": "v002: illustration directives only"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "TEST — Claude (pipeline test only; not the owner's approval)",
+      "at": "2026-11-28T11:17:23+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/scripts/script_v001.md",
+      "sha256": "979ec42338e65d40171b3419b5e7a26b903f542e33ba292b7e53debcf5b82c35",
+      "notes": "Sample script; not for publishing",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "TEST — Claude (pipeline test only; not the owner's approval)",
+      "at": "2026-11-28T11:42:24+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/scripts/script_v002.md",
+      "sha256": "d77858b7d02783980bab258bc4364f5f7bbc58843fef59f5d529385a1d37b74f",
+      "notes": "v002: illustration directives only",
+      "event": "approved"
+    }
+  ]
+}

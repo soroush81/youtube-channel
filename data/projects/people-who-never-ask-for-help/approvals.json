@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T12:17:02+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/script_v005.md",
+      "sha256": "e6e10a8454316bf249537634c046c62349df0db7d605c4a05e3bc4a4cce38d19",
+      "notes": "Approved script v005 and narration cost (~3,400 credits) in chat"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T12:17:02+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/script_v005.md",
+      "sha256": "e6e10a8454316bf249537634c046c62349df0db7d605c4a05e3bc4a4cce38d19",
+      "notes": "Approved script v005 and narration cost (~3,400 credits) in chat",
+      "event": "approved"
+    }
+  ]
+}
