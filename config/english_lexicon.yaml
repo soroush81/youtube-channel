@@ -1,0 +1,378 @@
+# Lexical rules for modules/english_quality_control.py.
+# Extend freely — the checker reloads this file on every run.
+# Severity: critical | major | minor | info
+# Category: grammar | naturalness | american | spoken | tone | pronunciation
+
+# --- British -> American spelling (auto-fixed) -------------------------------
+# Stems expand to every common inflection, e.g. "real" -> realise, realised,
+# realises, realising, realisation(s). Over-generation is harmless.
+ise_stems: [real, organ, recogn, apolog, critic, emphas, special, summar, priorit, memor,
+  minim, maxim, optim, visual, character, normal, final, stabil, symbol, sympath, util,
+  categor, harmon, author, civil, fantas, global, ideal, legal, mobil, modern, neutral,
+  personal, popular, standard, central, capital, familiar, formal, human, internal,
+  jeopard, legitim, mechan, moral, natural, polar, public, rational, revolution, romantic,
+  scandal, sensit, social, stigmat, trivial, traumat, victim, vocal, agon, antagon,
+  catastroph, demon, dramat, empath, energ, equal, external, hypnot, idol, immun, item,
+  local, marginal, ostrac, philosoph, revital, satir, scrutin, sensat, steril, synchron,
+  synthes, tantal, terror, theor, tyrann, vandal, verbal, desensit, sanit, euphem,
+  general, hospital, patron, subsid, monopol, comm, material, individual, internal,
+  compartmental, rational, glamor, sensual, spiritual, intellectual, conceptual]
+ise_suffixes: [ise, ised, ises, ising, isation, isations, iser, isers]
+
+our_stems: [col, behavi, fav, hon, neighb, lab, hum, flav, harb, vig, rig, od, sav, endeav,
+  arm, ferv, parl, rum, splend, tum, vap, clam, cand, ard, val, demean]
+our_suffixes: [our, ours, oured, ouring, ourful, ourless, ourable, ourably, oural, ourally,
+  ourite, ourites, ourhood, ourhoods, ourly, ourer, ourers, ouritism, ourism]
+
+british_spellings:
+  analyse: analyze
+  analysed: analyzed
+  analysing: analyzing
+  paralyse: paralyze
+  paralysed: paralyzed
+  paralysing: paralyzing
+  catalyse: catalyze
+  centre: center
+  centres: centers
+  centred: centered
+  centring: centering
+  theatre: theater
+  theatres: theaters
+  fibre: fiber
+  fibres: fibers
+  metre: meter
+  metres: meters
+  litre: liter
+  litres: liters
+  calibre: caliber
+  sombre: somber
+  lustre: luster
+  spectre: specter
+  meagre: meager
+  sabre: saber
+  manoeuvre: maneuver
+  manoeuvres: maneuvers
+  travelled: traveled
+  travelling: traveling
+  traveller: traveler
+  travellers: travelers
+  cancelled: canceled
+  cancelling: canceling
+  labelled: labeled
+  labelling: labeling
+  modelled: modeled
+  modelling: modeling
+  counselling: counseling
+  counsellor: counselor
+  counsellors: counselors
+  fuelled: fueled
+  fuelling: fueling
+  levelled: leveled
+  levelling: leveling
+  signalled: signaled
+  signalling: signaling
+  marvelled: marveled
+  marvellous: marvelous
+  jewellery: jewelry
+  quarrelled: quarreled
+  quarrelling: quarreling
+  channelled: channeled
+  channelling: channeling
+  dialled: dialed
+  dialling: dialing
+  unravelled: unraveled
+  unravelling: unraveling
+  grovelling: groveling
+  totalled: totaled
+  enrol: enroll
+  enrols: enrolls
+  enrolment: enrollment
+  fulfil: fulfill
+  fulfils: fulfills
+  fulfilment: fulfillment
+  skilful: skillful
+  skilfully: skillfully
+  wilful: willful
+  wilfully: willfully
+  instalment: installment
+  grey: gray
+  greys: grays
+  greyish: grayish
+  mum: mom
+  mums: moms
+  mummy: mommy
+  programme: program
+  programmes: programs
+  cheque: check
+  cheques: checks
+  tyre: tire
+  tyres: tires
+  aluminium: aluminum
+  sceptic: skeptic
+  sceptics: skeptics
+  sceptical: skeptical
+  scepticism: skepticism
+  pyjamas: pajamas
+  plough: plow
+  ageing: aging
+  judgement: judgment
+  judgements: judgments
+  learnt: learned
+  spelt: spelled
+  whilst: while
+  amongst: among
+  practise: practice
+  practised: practiced
+  practises: practices
+  practising: practicing
+  defence: defense
+  defences: defenses
+  defenceless: defenseless
+  offence: offense
+  offences: offenses
+  licence: license
+  licences: licenses
+  pretence: pretense
+  cosy: cozy
+  moustache: mustache
+  storey: story
+  storeys: stories
+  kerb: curb
+  draught: draft
+  mould: mold
+  mouldy: moldy
+  smoulder: smolder
+  smouldering: smoldering
+  analogue: analog
+  artefact: artifact
+  artefacts: artifacts
+  enquiry: inquiry
+  enquiries: inquiries
+  oestrogen: estrogen
+  paediatric: pediatric
+  foetus: fetus
+  anaesthesia: anesthesia
+  orientated: oriented
+  focussed: focused
+  focussing: focusing
+
+# Suggest-only (US prefers, UK form is not wrong in the US).
+american_preferences:
+  towards: toward
+  afterwards: afterward
+  catalogue: catalog
+  upwards: upward
+  backwards: backward
+  dreamt: dreamed
+
+# --- British vocabulary (suggest only) ---------------------------------------
+british_vocabulary:
+  "mobile phone": "cell phone / phone"
+  "at the weekend": "on the weekend"
+  "in hospital": "in the hospital"
+  "maths": "math"
+  "car park": "parking lot"
+  "petrol": "gas"
+  "pavement": "sidewalk"
+  "fortnight": "two weeks"
+  "different to": "different from"
+  "rubbish": "trash / garbage"
+  "queue": "line"
+  "queued": "waited in line"
+  "flatmate": "roommate"
+  "on holiday": "on vacation"
+  "lorry": "truck"
+  "postcode": "zip code"
+  "trainers": "sneakers"
+  "dustbin": "trash can"
+  "timetable": "schedule"
+  "full stop": "period"
+  "have a go": "give it a try"
+  "cooker": "stove"
+  "chemist's": "pharmacy / drugstore"
+  "secondary school": "high school"
+  "revising for": "studying for"
+
+# --- Non-native / literal-translation patterns -------------------------------
+# Regex, case-insensitive, matched on word boundaries as written.
+patterns:
+  - {re: '\b(discuss(?:es|ed|ing)?) about\b', fix: '\1', sev: major, cat: grammar, why: '"discuss" takes a direct object — no "about".'}
+  - {re: '\bexplain(?:s|ed|ing)? (?:me|him|her|us|them)\b', fix: 'explain [it] to me/him/her…', sev: major, cat: grammar, why: 'Use "explain something to someone".'}
+  - {re: '\bmarried with\b', fix: 'married to', sev: major, cat: grammar, why: 'Preposition.'}
+  - {re: '\bdepend(?:s|ed|ing)? of\b', fix: 'depend on', sev: major, cat: grammar, why: 'Preposition.'}
+  - {re: '\b(?:am|is|are|was|were) agree\b', fix: 'agree / agreed', sev: critical, cat: grammar, why: '"agree" is a verb, not an adjective.'}
+  - {re: '\b(?:do|does|did|doing|done) (?:a |many |some |the same )?mistakes?\b', fix: 'make a mistake', sev: major, cat: naturalness, why: 'Collocation: we "make" mistakes.'}
+  - {re: '\b(?:make|makes|made|making) (?:a )?photos?\b', fix: 'take a photo', sev: major, cat: naturalness, why: 'Collocation.'}
+  - {re: '\b(?:say|says|said) (?:me|him|us)\b', fix: 'tell me / told him', sev: major, cat: grammar, why: 'Use "tell someone".'}
+  - {re: '\bin the other hand\b', fix: 'on the other hand', sev: major, cat: grammar, why: 'Fixed expression.'}
+  - {re: '\bsince (?:many|several|a few|two|three|four|five|ten) (?:years|months|weeks|days)\b', fix: 'for many years', sev: major, cat: grammar, why: '"since" + point in time; "for" + duration.'}
+  - {re: '\baccording to me\b', fix: 'I think / to me', sev: minor, cat: naturalness, why: 'Sounds translated.'}
+  - {re: '\breturn(?:s|ed|ing)? back\b', fix: 'return / go back', sev: minor, cat: naturalness, why: 'Redundant.'}
+  - {re: '\brepeat(?:s|ed|ing)? again\b', fix: 'repeat', sev: minor, cat: naturalness, why: 'Redundant.'}
+  - {re: '\brevert(?:s|ed|ing)? back\b', fix: 'revert', sev: minor, cat: naturalness, why: 'Redundant.'}
+  - {re: '\benter(?:s|ed|ing)? into the (?:room|house|building|office|kitchen)\b', fix: 'entered the room', sev: minor, cat: naturalness, why: '"enter" takes a direct object.'}
+  - {re: '\bemphasi[sz](?:e|es|ed|ing) on\b', fix: 'emphasize (no "on")', sev: major, cat: grammar, why: 'The verb takes a direct object.'}
+  - {re: '\b(?:go|goes|going|went|come|came|comes) to home\b', fix: 'go home / came home', sev: major, cat: grammar, why: '"home" needs no preposition here.'}
+  - {re: '\bin nowadays\b', fix: 'nowadays / these days', sev: major, cat: grammar, why: 'No preposition.'}
+  - {re: '\b(?:open|opens|opened|opening) the (?:light|lights|lamp|tv)\b', fix: 'turn on the light', sev: major, cat: naturalness, why: 'Literal translation.'}
+  - {re: '\b(?:close|closes|closed|closing) the (?:light|lights|lamp|tv)\b', fix: 'turn off the light', sev: major, cat: naturalness, why: 'Literal translation.'}
+  - {re: '\b(?:make|makes|made|making) (?:me|him|her|us|them|you|someone|people) to\b', fix: 'make someone do (no "to")', sev: major, cat: grammar, why: 'Bare infinitive after "make".'}
+  - {re: '\b(?:let|lets) (?:me|him|her|us|them|you) to\b', fix: 'let someone do (no "to")', sev: major, cat: grammar, why: 'Bare infinitive after "let".'}
+  - {re: '\bsuggest(?:s|ed)? (?:me|him|her|us|them|you) to\b', fix: 'suggest that she…', sev: major, cat: grammar, why: 'Verb pattern.'}
+  - {re: '\bhow (?:it|this|that) is called\b', fix: 'what it is called', sev: major, cat: grammar, why: 'Use "what … is called".'}
+  - {re: '\bin the end of\b', fix: 'at the end of', sev: major, cat: grammar, why: 'Preposition.'}
+  - {re: '\bmore (?:better|worse|easier|harder|happier|bigger|smaller|stronger|weaker)\b', fix: 'drop "more"', sev: major, cat: grammar, why: 'Double comparative.'}
+  - {re: '\bmost (?:best|worst)\b', fix: 'best / worst', sev: major, cat: grammar, why: 'Double superlative.'}
+  - {re: '\b(?:very|most|so) unique\b', fix: 'unique / unusual', sev: minor, cat: naturalness, why: '"unique" is absolute.'}
+  - {re: '\b(?:can|could) able to\b', fix: 'can / be able to', sev: critical, cat: grammar, why: 'Double modal.'}
+  - {re: '\b(?:is|are|was|were) consist(?:s|ed)? of\b', fix: 'consists of', sev: critical, cat: grammar, why: '"consist" is an active verb.'}
+  - {re: '\bdespite of\b', fix: 'despite / in spite of', sev: major, cat: grammar, why: 'No "of" after "despite".'}
+  - {re: '\binspite\b', fix: 'in spite', sev: major, cat: grammar, why: 'Two words.'}
+  - {re: '\b(?:informations|advices|evidences|knowledges|feedbacks|furnitures|homeworks)\b', fix: 'uncountable — no -s', sev: major, cat: grammar, why: 'Uncountable noun.'}
+  - {re: '\bthe life is\b', fix: 'life is', sev: minor, cat: naturalness, why: 'Generic nouns take no article.'}
+  - {re: '\bthe (?:humans|human beings) (?:are|have|need|feel|want)\b', fix: 'humans are…', sev: minor, cat: naturalness, why: 'Generic plural takes no article.'}
+  - {re: '\b(?:take|takes|took|taking) a decision\b', fix: 'make a decision', sev: minor, cat: american, why: 'American usage.'}
+  - {re: '\b(?:eat|eats|ate|eating) (?:medicine|pills|tablets)\b', fix: 'take medicine', sev: major, cat: naturalness, why: 'Collocation.'}
+  - {re: '\bevery body\b', fix: 'everybody', sev: major, cat: grammar, why: 'One word.'}
+  - {re: '\b(?:although|even though)\b[^.?!]*,\s*but\b', fix: 'drop "but"', sev: major, cat: grammar, why: 'Double conjunction.'}
+  - {re: '\b(?:for example like|such as for example)\b', fix: 'for example / such as', sev: minor, cat: naturalness, why: 'Redundant.'}
+  - {re: '\bthe both\b', fix: 'both', sev: minor, cat: grammar, why: 'No article.'}
+  - {re: '\b(?:could|should|would|must) of\b', fix: 'could have', sev: critical, cat: grammar, why: 'Common error.'}
+  - {re: '\birregardless\b', fix: 'regardless', sev: major, cat: grammar, why: 'Nonstandard.'}
+  - {re: "\\bit's own\\b", fix: 'its own', sev: major, cat: grammar, why: 'Possessive "its".'}
+  - {re: '\byour welcome\b', fix: "you're welcome", sev: major, cat: grammar, why: 'Contraction.'}
+  - {re: '\b(?:more|less|better|worse|bigger|smaller|rather|harder|easier) then\b', fix: 'than', sev: major, cat: grammar, why: 'Comparison uses "than".'}
+  - {re: '\bloose (?:weight|yourself|myself|himself|herself|hope|track|sight|control|touch)\b', fix: 'lose', sev: major, cat: grammar, why: '"loose" is an adjective.'}
+  - {re: '\bless (?:people|friends|things|mistakes|choices|options|words|years|days|hours|times)\b', fix: 'fewer', sev: minor, cat: grammar, why: 'Countable nouns take "fewer".'}
+  - {re: '\bbetween you and I\b', fix: 'between you and me', sev: major, cat: grammar, why: 'Object pronoun.'}
+  - {re: '\b(?:people|children|men|women) (?:is|was|has)\b', fix: 'are / were / have', sev: major, cat: grammar, why: 'Plural subject.'}
+  - {re: '\b(?:everyone|everybody|nobody|no one|someone|somebody|each person) (?:are|were|have)\b', fix: 'is / was / has', sev: major, cat: grammar, why: 'Singular subject.'}
+  - {re: "\\b(?:he|she|it) don't\\b", fix: "doesn't", sev: major, cat: grammar, why: 'Third-person singular.'}
+  - {re: '\bthere (?:is|was) (?:many|several|few|two|three|four|five)\b', fix: 'there are / there were', sev: major, cat: grammar, why: 'Plural subject.'}
+  - {re: '\b(?:his|her) heart (?:became|got) broken\b', fix: 'it broke his heart', sev: minor, cat: naturalness, why: 'Sounds translated.'}
+  - {re: '\buntil now (?:i|he|she|we|they) (?:didn''t|did not)\b', fix: 'still haven''t', sev: major, cat: grammar, why: 'Use present perfect.'}
+  - {re: '\bsad from\b', fix: 'sad about / upset by', sev: major, cat: naturalness, why: 'Preposition.'}
+  - {re: '\bafraid from\b', fix: 'afraid of', sev: major, cat: grammar, why: 'Preposition.'}
+  - {re: '\binterested (?:about|for)\b', fix: 'interested in', sev: major, cat: grammar, why: 'Preposition.'}
+  - {re: '\bangry (?:on|from)\b', fix: 'angry with / angry at', sev: major, cat: grammar, why: 'Preposition.'}
+
+# --- Overly formal for speech (suggest plain word) ---------------------------
+formal_words:
+  utilize: use
+  utilizes: uses
+  utilized: used
+  utilise: use
+  commence: start
+  commenced: started
+  endeavor: try
+  subsequently: later / then
+  furthermore: and / also
+  moreover: and / also
+  thus: so
+  hence: so
+  numerous: many
+  individuals: people
+  "prior to": before
+  regarding: about
+  approximately: about
+  facilitate: help
+  demonstrate: show
+  demonstrates: shows
+  ascertain: find out
+  nevertheless: still / even so
+  whereby: where
+  aforementioned: that / this
+  "in order to": to
+  "it is important to note": (cut it)
+  "it should be noted": (cut it)
+  "one must": you have to
+  consequently: so
+  notwithstanding: despite
+  henceforth: from now on
+  "in conclusion": (end with a story beat instead)
+  "in summary": (end with a story beat instead)
+  firstly: first
+  secondly: second
+  lastly: finally
+  "a plethora of": a lot of
+  myriad: many
+  paramount: most important
+  leverage: use
+  optimal: best
+  enhance: improve
+
+# --- Tone: clichés and empty motivation --------------------------------------
+cliches_major:
+  - unlock your potential
+  - unlock your full potential
+  - level up
+  - game-changer
+  - game changer
+  - in today's fast-paced world
+  - in today's world
+  - now more than ever
+  - believe in yourself
+  - never give up
+  - live your best life
+  - everything happens for a reason
+  - the secret to
+  - will change your life
+  - change your life forever
+  - mind-blowing
+  - shocking truth
+  - without further ado
+  - buckle up
+  - smash that like
+  - hit that subscribe
+  - hey guys
+  - welcome back to my channel
+  - welcome back to the channel
+  - in this video we will
+  - in this video, we will
+  - in this video i will
+  - you won't believe
+  - rise and grind
+  - follow your dreams
+  - you are stronger than you think
+cliches_minor:
+  - let's dive in
+  - let's dive into
+  - dive deep
+  - delve into
+  - delve
+  - tapestry
+  - a testament to
+  - navigate the complexities
+  - in a world where
+  - embark on a journey
+  - the power of
+  - hustle
+  - manifest
+  - it's no secret that
+  - at the end of the day
+  - when it comes to
+  - plays a crucial role
+  - crucial role
+
+preachy_markers:
+  - you should
+  - you must
+  - you need to
+  - you have to
+  - you ought to
+  - stop being
+  - just be
+
+absolutes: [always, never, everyone, everybody, nobody, "no one"]
+
+# --- Pronunciation -----------------------------------------------------------
+heteronyms: [read, live, lead, tear, tears, wind, close, minute, wound, bow, desert, content,
+  present, record, object, refuse, resume, does, row, sow, invalid, entrance, intimate,
+  separate, project, permit, conduct, contract, rebel, suspect, excuse, abuse, console,
+  digest, dove, bass, sewer, moderate, deliberate, estimate, graduate, appropriate,
+  alternate, advocate]
+
+# Words that are fine capitalized mid-sentence (not proper-noun pronunciation risks).
+capitalized_ok: [I, I'm, I've, I'd, I'll, Monday, Tuesday, Wednesday, Thursday, Friday,
+  Saturday, Sunday, January, February, March, April, May, June, July, August, September,
+  October, November, December, God, English, American, America, Christmas, OK, TV]

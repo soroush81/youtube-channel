@@ -1,0 +1,49 @@
+name: The Human Side
+language: en-US
+accent: American English
+audience: Global English-speaking adults (18–45) who are curious about why people feel and act the way they do.
+
+niche:
+  - Human psychology
+  - Emotional storytelling
+  - Self-improvement without hype
+  - Human behavior
+  - Relationships and personal growth
+  - Motivation through meaningful stories
+  - Emotional intelligence
+  - Habits, confidence, loneliness, fear, resilience, and purpose
+
+mission: >
+  Explore the psychological and emotional side of being human through honest,
+  cinematic stories that help viewers understand themselves and the people they love.
+
+brand_personality: [warm, thoughtful, emotionally intelligent, cinematic, human, honest,
+                    inspiring without preaching, scientifically responsible]
+
+editorial_principle:
+  every_video_must_provide_at_least_one_of:
+    - A meaningful emotional experience
+    - A new perspective on human behavior
+    - A practical psychological insight
+    - A relatable story that helps viewers understand themselves or others
+  never: Produce content merely to increase upload volume.
+
+avoid:
+  - Generic motivational content and quote compilations
+  - Shallow advice and "5 hacks" listicles
+  - Clickbait and promises the video cannot keep
+  - Diagnosing viewers or presenting pop psychology as settled science
+  - Imitating another creator's distinctive writing style
+
+narrator:
+  character: [warm, natural, calm, emotionally expressive, trustworthy, mature, clear, cinematic]
+  avoid: [robotic, overly dramatic, salesy, breathless]
+
+visual_identity:
+  palette: {ink: "#14161A", warm_light: "#F2E6D8", ember: "#D98E5F", dusk_blue: "#3B4A63"}
+  typography: {headline: "Inter Display", body: "Inter"}
+  look: Natural light, shallow depth of field, quiet everyday moments, soft film grain, slow camera movement.
+
+schedule:
+  long_form_per_week: 1
+  shorts_per_week: 3

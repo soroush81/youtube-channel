@@ -1,0 +1,57 @@
+# Editorial and safety rules applied by QC modules.
+long_form_structure:
+  - HOOK
+  - SITUATION
+  - QUESTION
+  - STORY
+  - INSIGHT
+  - SHIFT
+  - REFLECTION
+  - CONCLUSION
+short_structure:
+  - HOOK
+  - INSIGHT
+  - CONCLUSION
+
+# Phrases that signal an unsourced research claim. Any match needs a citation in the
+# research report or must be rewritten/qualified.
+claim_markers:
+  - studies show
+  - research shows
+  - research proves
+  - science says
+  - scientists say
+  - scientifically proven
+  - experts agree
+  - psychologists say
+  - according to research
+  - a study found
+  - statistics show
+  - percent of people
+
+
+# Clinical terms that must not be used loosely or to diagnose viewers.
+sensitive_clinical_terms:
+  - narcissist
+  - narcissistic
+  - psychopath
+  - sociopath
+  - bipolar
+  - OCD
+  - PTSD
+  - ADHD
+  - depressed
+  - depression
+  - anxiety disorder
+  - borderline
+  - trauma
+  - gaslighting
+  - toxic
+
+# Topics that require a care note / resources line in the description.
+care_topics:
+  - suicide
+  - self-harm
+  - abuse
+  - eating disorder
+  - addiction

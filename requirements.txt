@@ -1,0 +1,14 @@
+# Core (all pre-installed in the dev container; versions are minimums)
+PyYAML>=6.0
+requests>=2.31
+python-dotenv>=1.0
+pydantic>=2.5
+numpy>=1.26
+Pillow>=10.0
+
+# Testing
+pytest>=8.0
+
+# Optional — install only if you use these features:
+# anthropic>=1.0          # pay-per-use Claude API provider (NOT included in Claude Pro)
+# language-tool-python    # deeper grammar checks (needs Java + a one-time LanguageTool download)

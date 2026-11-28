@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+client_secret*.json
+*token*.json
+credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated media and run outputs (kept locally, never committed)
+data/projects/*
+!data/projects/.gitkeep
+data/voice_tests/*
+!data/voice_tests/.gitkeep
+output/*
+!output/.gitkeep
+logs/*
+!logs/.gitkeep
+*.wav
+*.mp3
+*.mp4
+*.m4a
+!data/voice_tests/sample_script.md
