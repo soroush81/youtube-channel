@@ -75,9 +75,11 @@ def render_scene_clip(image: Path, out: Path, motion: str, dur: float, prof: Ren
     """Intermediate clip: fast preset at high quality (the final encode sets delivery quality)."""
     vf = (f"{_motion_filter(motion, prof.width, prof.height, dur)},"
           f"noise=alls=6:allf=t+u,vignette=angle=PI/5,format=yuv420p")
+    tmp = out.with_name(out.stem + ".partial.mp4")  # only a complete clip ever gets the cached name
     _run(["-loop", "1", "-framerate", str(FPS), "-i", str(image), "-t", f"{dur:.3f}", "-vf", vf,
           "-c:v", "libx264", "-preset", "veryfast", "-crf", str(max(12, prof.crf - 6)), "-pix_fmt", "yuv420p",
-          "-threads", "2", "-an", str(out)])
+          "-threads", "2", "-an", str(tmp)])
+    tmp.replace(out)
     return out
 
 
