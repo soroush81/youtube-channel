@@ -189,3 +189,52 @@ def approve_voice(voice_id: str, notes: str = "") -> Path:
     out = write_json(_dir() / "approved_voice.json", rec)
     write_json(_dir() / "state.json", {**state, "status": "voice_approved", "voice_id": voice_id, "updated": now_iso()})
     return out
+
+
+def run_variants(voice_id: str, voice_name: str, variants: list[dict], approve: bool = False,
+                 client: ElevenLabsClient | None = None, label: str = "tuning") -> Path:
+    """Generate the sample script with ONE voice under several model/setting variants.
+
+    Each variant: {"name", "model_id", "voice_settings", optional "text" (TTS-only text, e.g. with
+    v3 audio tags)}. Settings are filtered against the model's discovered capabilities.
+    """
+    disc = read_json(_dir() / "discovery.json")
+    if not disc:
+        raise RuntimeError("Run discovery first: python main.py voice discover")
+    caps = {m["model_id"]: m["caps"] for m in disc["models"]}
+    base_text, n_words, pause = sample_text()
+    from modules.cost_tracker import estimate_elevenlabs as est_fn
+    total = sum(est_fn(len(v.get("text") or base_text), v["model_id"]).usd for v in variants)
+    tracker = CostTracker(_dir() / "costs.json", approve=approve)
+    tracker.require_approval("elevenlabs", f"Voice tuning: {len(variants)} variants of {voice_name}", total)
+    client = client or ElevenLabsClient()
+    run_dir = _dir() / (now_iso().replace(":", "").replace("+0000", "Z") + f"-{label}")
+    results = []
+    for v in variants:
+        if v["model_id"] not in caps:
+            raise RuntimeError(f"Model {v['model_id']} not available on this account")
+        vs, notes = filter_voice_settings(v["voice_settings"], caps[v["model_id"]])
+        text = v.get("text") or base_text
+        try:
+            res = client.text_to_speech(voice_id, text, v["model_id"], vs, with_timestamps=True)
+        except Exception as exc:  # some models may not support timestamps; retry plain once
+            from modules.elevenlabs_client import ElevenLabsError
+            if not isinstance(exc, ElevenLabsError) or exc.status not in (400, 404, 422):
+                raise
+            log.warning("Timestamps unavailable for %s (%s); retrying without", v["model_id"], exc.status)
+            res = client.text_to_speech(voice_id, text, v["model_id"], vs, with_timestamps=False)
+        billed = res.character_cost or len(text)
+        cost = est_fn(billed, "default").usd  # header reports credits actually charged
+        tracker.record("elevenlabs", f"tuning {voice_name} {v['name']}", cost, units=billed, unit_name="credits")
+        vdir = run_dir / slugify(v["name"])
+        wav = atomic_write_bytes(vdir / "sample.wav", to_wav_bytes(res))
+        mp3 = wav_to_mp3(wav, vdir / "sample.mp3")
+        if res.alignment:
+            write_json(vdir / "alignment.json", res.alignment)
+        qc = qc_audio(wav, expected_words=n_words, expect_pause_s=pause)
+        save_audio_report(qc, vdir / "audio_qc")
+        results.append({"name": v["name"], "voice_id": voice_id, "model_id": v["model_id"], "voice_settings": vs,
+                        "settings_notes": notes, "tts_text": text, "wav": str(wav), "mp3": str(mp3),
+                        "credits_billed": res.character_cost, "estimated_usd": cost, "qc": qc.to_dict()})
+    write_json(run_dir / "results.json", {"voice": voice_name, "results": results, "generated_at": now_iso()})
+    return run_dir

@@ -38,7 +38,7 @@ elevenlabs:
   max_retries: 3
   # Intermediate format. pcm_* is raw 16-bit PCM that we wrap into WAV locally.
   # If the plan does not allow it, the client falls back to mp3 and converts to WAV.
-  preferred_output_format: pcm_44100
+  preferred_output_format: mp3_44100_192   # Creator plan: PCM not allowed (403); 192 kbps MP3 is the best available
   fallback_output_format: mp3_44100_128
   # Experimental starting points from the brief (UI 0–100 values mapped to the API's 0–1).
   voice_settings:
