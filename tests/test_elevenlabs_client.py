@@ -127,6 +127,8 @@ def test_voice_ranking_prefers_american_narrators_and_mixes_gender():
                                                     "gender": "male", "description": "energetic"}},
     ]
     assert score_voice(voices[0])[0] > score_voice(voices[1])[0]
+    latin = {"voice_id": "e", "name": "L", "labels": {"accent": "latin american", "use_case": "narration"}}
+    assert score_voice(latin)[0] < score_voice(voices[0])[0] - 4
     picks = pick_candidates(voices, 2)
     assert {p["voice_id"] for p in picks} == {"a", "c"}
 

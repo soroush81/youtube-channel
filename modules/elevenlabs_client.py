@@ -264,7 +264,7 @@ def score_voice(v: dict) -> tuple[float, list[str]]:
     text = " ".join([v.get("name", ""), v.get("description") or "", " ".join(labels.values())]).lower()
     score, why = 0.0, []
     accent = labels.get("accent", "")
-    if "american" in accent or accent in ("us", "en-us"):
+    if accent in ("american", "us", "en-us", "general american") or accent.startswith(("american", "us ")):
         score += 4; why.append("American accent")
     elif accent:
         score -= 3; why.append(f"accent: {accent}")
