@@ -22,6 +22,9 @@ Rules:
 * ``[PAUSE 1.5]`` on its own line inserts that many seconds of silence.
 * ``[S1]`` marks a claim backed by source S1 in the research report. Stripped from narration.
 * ``<!-- visual: ... -->`` is a visual direction for that paragraph. Stripped from narration.
+* ``<!-- text: ... -->`` is an on-screen key line for that paragraph (typography overlay).
+* ``[softly]``-style lowercase tags are ElevenLabs v3 delivery cues: sent to the TTS engine,
+  stripped from subtitles, on-screen text, and English QC.
 """
 from __future__ import annotations
 
@@ -36,6 +39,8 @@ SOURCE_TAG_RE = re.compile(r"\s*\[S\d+(?:\s*,\s*S\d+)*\]")
 VISUAL_RE = re.compile(r"<!--\s*visual:\s*(.*?)\s*-->", re.IGNORECASE | re.DOTALL)
 COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 SECTION_RE = re.compile(r"^##\s+(.+?)\s*$")
+CUE_RE = re.compile(r"\s*\[(?!S\d)([a-z][a-z ,'-]{1,30})\]")
+KEYTEXT_RE = re.compile(r"<!--\s*text:\s*(.*?)\s*-->", re.IGNORECASE | re.DOTALL)
 
 
 @dataclass
@@ -46,12 +51,23 @@ class Paragraph:
     pause_after: float = 0.0   # seconds of silence after this paragraph
     visual: str | None = None
     sources: list[str] = field(default_factory=list)
+    key_text: str | None = None
 
     @property
     def text(self) -> str:
-        """Narration text: no source tags, no comments, normalized whitespace."""
+        """Display/subtitle text: no source tags, no delivery cues, normalized whitespace."""
+        t = CUE_RE.sub("", SOURCE_TAG_RE.sub("", self.raw))
+        return re.sub(r"\s+", " ", t).strip()
+
+    @property
+    def tts_text(self) -> str:
+        """Text for the TTS engine: keeps delivery cues, drops source tags."""
         t = SOURCE_TAG_RE.sub("", self.raw)
         return re.sub(r"\s+", " ", t).strip()
+
+    @property
+    def cues(self) -> list[str]:
+        return CUE_RE.findall(self.raw)
 
     @property
     def word_count(self) -> int:
@@ -105,6 +121,7 @@ def parse_script(text: str, source_path: Path | None = None) -> Script:
     paragraphs: list[Paragraph] = []
     section = "BODY"
     pending_visual: str | None = None
+    pending_key: str | None = None
     for block in re.split(r"\n\s*\n", body):
         block = block.strip()
         if not block:
@@ -123,16 +140,20 @@ def parse_script(text: str, source_path: Path | None = None) -> Script:
                 paragraphs[-1].pause_after += float(m.group(1))
             continue
         visuals = VISUAL_RE.findall(block)
+        keys = KEYTEXT_RE.findall(block)
         cleaned = COMMENT_RE.sub("", block).strip()
-        if not cleaned:  # a visual comment on its own line applies to the next paragraph
+        if not cleaned:  # comments on their own lines apply to the next paragraph
             pending_visual = visuals[-1] if visuals else pending_visual
+            pending_key = keys[-1] if keys else pending_key
             continue
         sources = re.findall(r"S\d+", " ".join(re.findall(r"\[S\d+(?:\s*,\s*S\d+)*\]", cleaned)))
         paragraphs.append(Paragraph(
             index=len(paragraphs), section=section, raw=cleaned,
             visual=(visuals[-1] if visuals else pending_visual), sources=sources,
+            key_text=(keys[-1] if keys else pending_key),
         ))
         pending_visual = None
+        pending_key = None
     return Script(meta=meta, paragraphs=paragraphs, source_path=source_path)
 
 
@@ -151,6 +172,8 @@ def render_script(script: Script) -> str:
             current = p.section
         if p.visual:
             out.append(f"<!-- visual: {p.visual} -->")
+        if p.key_text:
+            out.append(f"<!-- text: {p.key_text} -->")
         out += [p.raw, ""]
         if p.pause_after:
             out += [f"[PAUSE {p.pause_after:g}]", ""]

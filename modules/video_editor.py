@@ -1,0 +1,229 @@
+"""FFmpeg video assembly (provider-independent: it only needs scene images/clips + timings).
+
+Pipeline:
+1. Each scene -> a clip with slow camera motion (push in/out, drift), soft film grain and a
+   vignette. Clips are rendered slightly longer so neighbors can crossfade.
+2. Clips are joined with crossfades (xfade); fade from/to black at the very start/end.
+3. One ASS overlay draws key lines (typography) and, optionally, burned-in captions.
+4. Narration (+ optional licensed music, ducked under the voice) is muxed; loudness mastered.
+
+Modes: preview (half resolution, fast) and final (1080p, high quality). Aspects 16:9 and 9:16.
+Long-form uploads keep captions as a separate SRT (better for viewers and search);
+Shorts burn captions in by default.
+"""
+from __future__ import annotations
+
+import re
+import subprocess
+from dataclasses import dataclass
+from pathlib import Path
+
+from modules.common import get_logger
+from modules.subtitle_generator import Cue
+
+log = get_logger("video")
+
+FONT_DIR = "/usr/share/fonts/opentype/inter"
+XFADE = 0.8
+FPS = 30
+
+
+@dataclass
+class RenderProfile:
+    name: str
+    width: int
+    height: int
+    crf: int
+    preset: str
+    audio_bitrate: str = "192k"
+
+
+def profile(aspect: str, preview: bool) -> RenderProfile:
+    w, h = (1920, 1080) if aspect == "16:9" else (1080, 1920)
+    if preview:
+        return RenderProfile("preview", w // 2, h // 2, 30, "veryfast", "128k")
+    return RenderProfile("final", w, h, 19, "medium", "192k")
+
+
+def _run(args: list[str]) -> None:
+    proc = subprocess.run(["ffmpeg", "-v", "error", "-y", *args], capture_output=True, text=True)
+    if proc.returncode != 0:
+        raise RuntimeError(f"ffmpeg failed: {proc.stderr[-800:]}")
+
+
+def _motion_filter(motion: str, w: int, h: int, dur: float) -> str:
+    """Slow, subtle camera motion via zoompan on a 3x-upscaled still (sub-pixel smooth).
+
+    Constant output size (zoompan ``s=``) keeps the filter graph stable.
+    """
+    n = max(1, int(round(dur * FPS)))
+    up = f"scale={w * 3}:-2:flags=bicubic"
+    if motion in ("push_in", "push_out"):
+        z = f"1.0+0.07*on/{n}" if motion == "push_in" else f"1.07-0.07*on/{n}"
+        x, y = "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
+    else:  # drift: fixed slight zoom, pan across the spare width
+        z = "1.06"
+        frac = f"on/{n}" if motion == "drift_right" else f"(1-on/{n})"
+        x, y = f"(iw-iw/zoom)*{frac}", "ih/2-(ih/zoom/2)"
+    return f"{up},zoompan=z='{z}':x='{x}':y='{y}':d=1:s={w}x{h}:fps={FPS}"
+
+
+def render_scene_clip(image: Path, out: Path, motion: str, dur: float, prof: RenderProfile) -> Path:
+    """Intermediate clip: fast preset at high quality (the final encode sets delivery quality)."""
+    vf = (f"{_motion_filter(motion, prof.width, prof.height, dur)},"
+          f"noise=alls=6:allf=t+u,vignette=angle=PI/5,format=yuv420p")
+    _run(["-loop", "1", "-framerate", str(FPS), "-i", str(image), "-t", f"{dur:.3f}", "-vf", vf,
+          "-c:v", "libx264", "-preset", "veryfast", "-crf", str(max(12, prof.crf - 6)), "-pix_fmt", "yuv420p",
+          "-threads", "2", "-an", str(out)])
+    return out
+
+
+def join_with_crossfades(clips: list[Path], durations: list[float], out: Path, prof: RenderProfile) -> Path:
+    """clips[i] lasts durations[i] + XFADE (the last: + XFADE/2). Output length = sum(durations)."""
+    total = sum(durations)
+    if len(clips) == 1:
+        vf = f"fade=in:st=0:d=0.6,fade=out:st={total - 1.0:.3f}:d=1.0,format=yuv420p"
+        _run(["-i", str(clips[0]), "-vf", vf, "-c:v", "libx264", "-preset", prof.preset, "-crf", str(prof.crf), str(out)])
+        return out
+    inputs: list[str] = []
+    for c in clips:
+        inputs += ["-i", str(c)]
+    parts, prev, offset = [], "[0:v]", 0.0
+    for i in range(1, len(clips)):
+        offset += durations[i - 1]
+        label = f"[x{i}]"
+        parts.append(f"{prev}[{i}:v]xfade=transition=fade:duration={XFADE}:offset={offset - XFADE / 2:.3f}{label}")
+        prev = label
+    parts.append(f"{prev}fade=in:st=0:d=0.6,fade=out:st={total - 1.0:.3f}:d=1.0,format=yuv420p[v]")
+    _run([*inputs, "-filter_complex", ";".join(parts), "-map", "[v]", "-t", f"{total:.3f}", "-c:v", "libx264",
+          "-preset", prof.preset, "-crf", str(prof.crf), "-r", str(FPS), str(out)])
+    return out
+
+
+# ---------------------------------------------------------------- ASS overlay
+def _ass_time(t: float) -> str:
+    t = max(0.0, t)
+    h, rem = divmod(t, 3600)
+    m, s = divmod(rem, 60)
+    return f"{int(h)}:{int(m):02d}:{s:05.2f}"
+
+
+def _ass_escape(text: str) -> str:
+    return text.replace("\\", "\\\\").replace("{", "(").replace("}", ")").replace("\n", "\\N")
+
+
+def build_ass(width: int, height: int, key_lines: list[tuple[float, float, str]], captions: list[Cue] | None,
+              vertical: bool) -> str:
+    """Key lines: large, light, centered. Captions: readable box at the bottom (or lower third for 9:16)."""
+    s = height / 1080 if not vertical else width / 1080
+    key_size = int((84 if not vertical else 92) * s)
+    cap_size = int((46 if not vertical else 62) * s)
+    cap_margin = int((70 if not vertical else 520) * s)
+    key_margin_v = int(height * (0.26 if not vertical else 0.22))
+    # ASS colors are &HAABBGGRR. warm_light F2E6D8 -> D8E6F2 ; ink 14161A -> 1A1614
+    head = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {width}
+PlayResY: {height}
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Key,Inter Display Light,{key_size},&H00D8E6F2,&H00D8E6F2,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,0,{max(1, int(3 * s))},8,{int(120 * s)},{int(120 * s)},{key_margin_v},1
+Style: Caption,Inter Medium,{cap_size},&H00FFFFFF,&H00FFFFFF,&H961A1614,&H961A1614,0,0,0,0,100,100,0,0,3,{max(2, int(10 * s))},0,2,{int(160 * s)},{int(160 * s)},{cap_margin},1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    ev = []
+    for start, end, text in key_lines:
+        ev.append(f"Dialogue: 1,{_ass_time(start)},{_ass_time(end)},Key,,0,0,0,,{{\\fad(700,900)}}{_ass_escape(text)}")
+    def _n(t: str) -> str:
+        return re.sub(r"[^a-z0-9]", "", t.lower())
+
+    for c in captions or []:
+        # a caption that repeats an on-screen key line is redundant: the key line carries it
+        if any(_n(c.text) and _n(c.text) in _n(k) and c.start < ke and c.end > ks for ks, ke, k in key_lines):
+            continue
+        ev.append(f"Dialogue: 0,{_ass_time(c.start)},{_ass_time(c.end)},Caption,,0,0,0,,{_ass_escape(c.text)}")
+    return head + "\n".join(ev) + "\n"
+
+
+def finalize(video: Path, narration: Path, out: Path, prof: RenderProfile, ass_file: Path | None,
+             music: dict | None = None) -> Path:
+    """Overlay typography/captions, mix narration (+ ducked music), master, write MP4."""
+    vf = f"ass={ass_file}:fontsdir={FONT_DIR}" if ass_file else "null"
+    args = ["-i", str(video), "-i", str(narration)]
+    if music:
+        if not music.get("license") or not music.get("source"):
+            raise RuntimeError("Music needs a recorded source and license before it can be used.")
+        args += ["-stream_loop", "-1", "-i", str(music["file"])]
+        gain = music.get("gain", 0.18)
+        af = (f"[2:a]volume={gain}[m];[m][1:a]sidechaincompress=threshold=0.02:ratio=6:attack=30:release=600[md];"
+              f"[1:a][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[a]")
+    else:
+        af = "[1:a]loudnorm=I=-16:TP=-1.5:LRA=11[a]"
+    _run([*args, "-filter_complex", f"[0:v]{vf}[v];{af}", "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
+          "-preset", prof.preset, "-crf", str(prof.crf), "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac",
+          "-b:a", prof.audio_bitrate, "-ar", "48000", "-shortest", "-movflags", "+faststart", str(out)])
+    return out
+
+
+def render_video(scenes: list, narration_wav: Path, out_path: Path, aspect: str = "16:9", preview: bool = True,
+                 captions: list[Cue] | None = None, music: dict | None = None, work_dir: Path | None = None,
+                 workers: int = 3) -> Path:
+    """Full assembly. ``scenes`` are visual_asset_manager.Scene objects (or dicts) with assets.
+
+    Scene clips render in parallel (zoompan is single-threaded); crossfades, typography,
+    captions and audio are then done in ONE final encode.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+
+    prof = profile(aspect, preview)
+    work = Path(work_dir or out_path.parent / f"_work_{prof.name}_{aspect.replace(':', 'x')}")
+    work.mkdir(parents=True, exist_ok=True)
+    get = (lambda s, k: s[k]) if scenes and isinstance(scenes[0], dict) else (lambda s, k: getattr(s, k))
+    durations = [get(s, "end") - get(s, "start") for s in scenes]
+    jobs = []
+    for i, sc in enumerate(scenes):
+        # every clip but the last overlaps the next by XFADE; transitions are centered on the
+        # scene boundary, so the last clip needs XFADE/2 extra for the total to equal sum(durations)
+        extra = XFADE if i < len(scenes) - 1 else XFADE / 2
+        jobs.append((Path(get(sc, "asset")), work / f"scene_{i:03d}.mp4", get(sc, "motion"), durations[i] + extra))
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        clips = list(pool.map(lambda j: render_scene_clip(*j, prof), jobs))
+    keys = [(get(s, "key_start"), get(s, "key_end"), get(s, "key_text")) for s in scenes if get(s, "key_text")]
+    ass = work / "overlay.ass"
+    ass.write_text(build_ass(prof.width, prof.height, keys, captions, vertical=(aspect == "9:16")), encoding="utf-8")
+    return _final_pass(clips, durations, Path(narration_wav), out_path, prof, ass, music)
+
+
+def _final_pass(clips: list[Path], durations: list[float], narration: Path, out: Path, prof: RenderProfile,
+                ass_file: Path, music: dict | None) -> Path:
+    total = sum(durations)
+    args: list[str] = []
+    for c in clips:
+        args += ["-i", str(c)]
+    n = len(clips)
+    args += ["-i", str(narration)]
+    parts, prev, offset = [], "[0:v]", 0.0
+    for i in range(1, n):
+        offset += durations[i - 1]
+        parts.append(f"{prev}[{i}:v]xfade=transition=fade:duration={XFADE}:offset={offset - XFADE / 2:.3f}[x{i}]")
+        prev = f"[x{i}]"
+    parts.append(f"{prev}trim=duration={total:.3f},fade=in:st=0:d=0.6,fade=out:st={total - 1.0:.3f}:d=1.0,"
+                 f"ass={ass_file}:fontsdir={FONT_DIR},format=yuv420p[v]")
+    if music:
+        if not music.get("license") or not music.get("source"):
+            raise RuntimeError("Music needs a recorded source and license before it can be used.")
+        args += ["-stream_loop", "-1", "-i", str(music["file"])]
+        parts.append(f"[{n + 1}:a]volume={music.get('gain', 0.18)}[m];[m][{n}:a]sidechaincompress=threshold=0.02:"
+                     f"ratio=6:attack=30:release=600[md];[{n}:a][md]amix=inputs=2:duration=first:normalize=0,"
+                     f"loudnorm=I=-16:TP=-1.5:LRA=11[a]")
+    else:
+        parts.append(f"[{n}:a]loudnorm=I=-16:TP=-1.5:LRA=11[a]")
+    _run([*args, "-filter_complex", ";".join(parts), "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
+          "-preset", prof.preset, "-crf", str(prof.crf), "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac",
+          "-b:a", prof.audio_bitrate, "-ar", "48000", "-t", f"{total:.3f}", "-movflags", "+faststart", str(out)])
+    return out

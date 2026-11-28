@@ -20,8 +20,8 @@ IDEA → RESEARCH → SCRIPT → ENGLISH QC → [SCRIPT APPROVAL] → NARRATION 
 | 2 | Idea generator, script writer interface, research validator | ✅ Implemented (unit-tested; no real ideas/scripts generated yet) |
 | 3 | ElevenLabs client, voice discovery/ranking, voice test workflow, audio QC, cost tracker | ✅ Implemented, tested, and used against the real API |
 | 3 | Voice samples + narrator approval | ✅ Annie K on eleven_v3, tempo 0.92 (`config/narrator.yaml`) |
-| 4 | Visual planning, subtitles, video assembly, metadata, thumbnails, final QC | ⬜ Not started |
-| 5 | Dashboard, full production tracking, publishing preparation | ⬜ Not started (approval gates exist) |
+| 4 | Narration builder, subtitles, visual planning + local renderer, FFmpeg assembly (16:9 / 9:16), metadata, thumbnails, final QC, production pipeline | ✅ Implemented, tested, and run end to end on a 46-second test Short |
+| 5 | Dashboard | ⬜ Not started · production tracking, approval gates and publishing preparation ✅ done |
 | 6 | End-to-end test video | ⬜ Not started |
 
 ## Setup
@@ -78,6 +78,17 @@ python main.py voice plan                # free: picks 2 candidates, shows the c
 python main.py voice test --approve-cost # paid: generates both samples after you approve the estimate
 python main.py voice approve --voice-id <ID>
 
+# Full production for one video (each stage is checkpointed and can be re-run)
+python main.py pipeline research <video_id>            # validate [S#] sources
+python main.py pipeline script <video_id>              # script prompt -> Claude Code
+python main.py pipeline qc <video_id> --editor-review <json> --editor-revisions-applied
+python main.py pipeline approve-script <video_id> --by "Your Name"
+python main.py pipeline narrate <video_id> --approve-cost   # paid; cached per paragraph
+python main.py pipeline produce <video_id> --aspect 16:9          # fast preview
+python main.py pipeline produce <video_id> --aspect 9:16 --final  # 1080p Short, captions burned in
+python main.py pipeline approve-final <video_id> --by "Your Name" --video <path>
+python main.py pipeline package <video_id>             # upload package for MANUAL upload
+
 # Ideas and projects
 python main.py ideas generate --count 10
 python main.py ideas import data/ideas/responses/ideas_YYYY-MM-DD.json
@@ -123,6 +134,25 @@ Flash/Turbo models cost half the credits but may sound less expressive — compa
 
 Every paid call goes through `modules/cost_tracker.py`: estimate → budget check (hard stop,
 default $5/video, `THS_MAX_BUDGET_USD`) → explicit approval (`--approve-cost` or interactive yes) → ledger.
+
+## How a video is made (Phase 4)
+
+| Step | Module | Notes |
+|---|---|---|
+| Narration | `modules/narration.py` | One ElevenLabs request per paragraph, cached by content hash (re-runs only pay for changed paragraphs). Approved narrator from `config/narrator.yaml`: Annie K, eleven_v3, delivery cues, 0.92 tempo applied with FFmpeg, mastered to −16 LUFS. |
+| Subtitles | `modules/subtitle_generator.py` | Word timings from ElevenLabs alignment, mapped back to the script's spelling (no aliases or cues leak). SRT + VTT, ≤42 chars/line, ≤2 lines. |
+| Visuals | `modules/visual_asset_manager.py` | One scene per paragraph (split if long). Original abstract backgrounds rendered locally in the channel palette: *bokeh, solitary, rain, dawn, threads*. Never the same look three times in a row. Every asset logged with source + license in `visuals/assets.json`; contact-sheet storyboard for review. |
+| Assembly | `modules/video_editor.py` | Slow camera moves (zoompan), film grain, vignette, crossfades, key-line typography (`<!-- text: ... -->` or automatic), optional burned captions, optional licensed music ducked under the voice. Preview (half-res, fast) and final (1080p). |
+| Metadata | `modules/youtube_metadata.py` | 3 titles, description, tags, pinned comment, thumbnail text via Claude Code; chapters computed from real timestamps; clickbait/length checks; AI-narration disclosure footer. |
+| Thumbnail | `modules/thumbnail_generator.py` | 1280×720, 2–4 words, contrast ≥ 4.5:1 measured against the background, mobile-size preview. |
+| Final QC | `modules/final_quality_control.py` | Resolution/aspect, black frames, A/V sync, subtitle validity, audio, rights, metadata, approvals, cost → PASS/FAIL + a human checklist. |
+
+Render speed on this 4-core machine: a 46-second Short takes ~2.5 minutes at 1080p
+(≈ 20 minutes estimated for a 10-minute video); previews are about 4× faster.
+
+Script directives: `[warmly]`, `[softly]`… (lowercase, in brackets) are ElevenLabs v3 delivery
+cues — sent to the voice only. `<!-- visual: ... -->` steers the scene look. `<!-- text: ... -->`
+puts a key line on screen.
 
 ## Project layout
 

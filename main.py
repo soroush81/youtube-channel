@@ -180,6 +180,46 @@ def cmd_project(a: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_pipeline(a: argparse.Namespace) -> int:
+    from workflow.production_pipeline import GateError, Project
+    from workflow.publishing_workflow import PublishingDisabled
+    from modules.cost_tracker import ApprovalRequired, BudgetExceeded
+
+    p = Project(a.video_id)
+    try:
+        if a.action == "status":
+            print(json.dumps(p.status(), indent=2))
+        elif a.action == "script":
+            from modules.script_writer import request_script
+            out = request_script(a.video_id, a.provider)
+            print(f"Script saved: {out}" if out else "")
+        elif a.action == "research":
+            probs = p.research_check()
+            print(f"{len(probs)} research problem(s)")
+            for x in probs:
+                print(f"  - {x['severity']}: {x['message']}")
+        elif a.action == "qc":
+            r, path = p.english_qc(Path(a.editor_review) if a.editor_review else None, a.editor_revisions_applied)
+            print(f"{r.status} {r.scores}\nReport: {p.dir / 'scripts' / 'qc' / 'english_qc_report.md'}")
+        elif a.action == "approve-script":
+            print(p.approve_script(a.by, a.notes or ""))
+        elif a.action == "narrate":
+            print(f"Narration manifest: {p.narrate(approve_cost=a.approve_cost)}")
+        elif a.action == "produce":
+            r = p.produce(aspect=a.aspect, final=a.final)
+            print(f"Video: {r['video']}\nStoryboard: {r['storyboard']}\nFinal QC: {r['final_qc']['result']} "
+                  f"({p.dir / 'reports' / 'final_qc.md'})")
+        elif a.action == "approve-final":
+            print(p.approve_final(a.by, Path(a.video), a.notes or ""))
+        elif a.action == "package":
+            from workflow.publishing_workflow import prepare_package
+            print(f"Upload package (manual upload): {prepare_package(p.dir)}")
+    except (GateError, ApprovalRequired, BudgetExceeded, PublishingDisabled, ValueError) as exc:
+        print(f"Stopped: {exc}")
+        return 3
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="main.py", description="The Human Side production pipeline")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -221,6 +261,20 @@ def build_parser() -> argparse.ArgumentParser:
     pr.add_argument("action", choices=["new"])
     pr.add_argument("idea_id")
     pr.set_defaults(fn=cmd_project)
+    pl = sub.add_parser("pipeline", help="run a video project through the production stages")
+    pl.add_argument("action", choices=["status", "script", "research", "qc", "approve-script", "narrate", "produce",
+                                       "approve-final", "package"])
+    pl.add_argument("video_id")
+    pl.add_argument("--by", help="your name, for approvals")
+    pl.add_argument("--notes")
+    pl.add_argument("--video", help="final video path (approve-final)")
+    pl.add_argument("--aspect", default="16:9", choices=["16:9", "9:16"])
+    pl.add_argument("--final", action="store_true", help="full-quality render (default: fast preview)")
+    pl.add_argument("--approve-cost", action="store_true")
+    pl.add_argument("--editor-review")
+    pl.add_argument("--editor-revisions-applied", action="store_true")
+    pl.add_argument("--provider")
+    pl.set_defaults(fn=cmd_pipeline)
     return p
 
 
