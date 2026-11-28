@@ -1,0 +1,68 @@
+{
+  "video_id": "why-we-say-im-fine",
+  "format": "long",
+  "idea": {
+    "id": "why-we-say-im-fine",
+    "working_title": "Why We Say 'I'm Fine' When We're Not",
+    "topic": "emotional concealment, emotional suppression and disclosure",
+    "target_audience": "people who hide how they feel",
+    "viewer_problem": "Why can't I tell people when I'm struggling?",
+    "emotional_hook": "'How are you?' 'Fine!' while crying in the car afterwards",
+    "main_takeaway": "We judge our own vulnerability as weakness but see the same thing in others as courage; a small honest answer is usually received better than we fear.",
+    "storytelling_angle": "one day of 'I'm fine' moments",
+    "thumbnail_concept": "Before/after: smiling mask vs real face with a friend",
+    "format": "long",
+    "estimated_minutes": 9.0,
+    "research_requirements": [
+      "Bruk, Scholl & Bless (2018), Beautiful mess effect, JPSP 115(2), 192-205: abstract verified (Mannheim repository)",
+      "Bruk, Scholl & Bless (2022), You and I Both, PSPB 48(7), 1054-1067: full text verified (PMC, open access)"
+    ],
+    "originality_notes": "Continues the 'Always fine' moment from the help video.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-11-28T17:52:07+00:00",
+    "similar_to": []
+  },
+  "stage": "RESEARCH",
+  "created_at": "2026-11-28T22:05:08+00:00",
+  "history": [
+    {
+      "ts": "2026-11-28T22:05:08+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-11-28T22:06:27+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-11-28T22:06:28+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-11-28T22:06:49+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-11-28T22:06:50+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-11-28T22:06:58+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-11-28T22:06:59+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    }
+  ]
+}

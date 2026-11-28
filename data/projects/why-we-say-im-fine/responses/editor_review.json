@@ -1,0 +1,15 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 94, "american": 100, "spoken": 94, "tone": 96},
+  "issues": [
+    {"paragraph": 8, "category": "naturalness", "severity": "minor", "excerpt": "She thinks Dani is brave.",
+     "suggestion": "keep", "message": "Deliberate repetition: three 'She thinks' beats build Leah's view of Dani before the turn. Keep."},
+    {"paragraph": 15, "category": "naturalness", "severity": "minor", "excerpt": "The awkward pause. The shaky voice. The face of the person listening.",
+     "suggestion": "keep", "message": "Deliberate list of fragments; reads naturally aloud."},
+    {"paragraph": 19, "category": "naturalness", "severity": "minor", "excerpt": "Nobody looked at her with pity... nobody could help, and nobody could get closer.",
+     "suggestion": "keep", "message": "Deliberate anaphora for the emotional turn."}
+  ],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "Research claims are attributed to S1/S2 and limited to what was read (abstract of S1, full text of S2). No numbers quoted. Self-compassion result phrased as association ('went along with'). Limits paragraph states imagined scenarios, German students, and real risk. Listen for: Bruk (Brook), Mannheim (MAN-hime), 'close' (adjective, klohs), 'live' (verb, liv)."
+}

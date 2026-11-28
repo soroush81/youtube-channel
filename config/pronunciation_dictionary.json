@@ -1,371 +1,387 @@
 {
-  "_meta": {
-    "description": "Recurring terms for The Human Side narration. 'alias' is a respelling sent ONLY to the TTS engine; subtitles keep 'term'. 'ipa' is reference for human reviewers and for ElevenLabs phoneme rules on models that support them. Set 'apply_alias' to false when the TTS already says the word correctly (verify by listening).",
-    "accent": "en-US",
-    "version": 1
+ "_meta": {
+  "description": "Recurring terms for The Human Side narration. 'alias' is a respelling sent ONLY to the TTS engine; subtitles keep 'term'. 'ipa' is reference for human reviewers and for ElevenLabs phoneme rules on models that support them. Set 'apply_alias' to false when the TTS already says the word correctly (verify by listening).",
+  "accent": "en-US",
+  "version": 1
+ },
+ "entries": [
+  {
+   "term": "Kierkegaard",
+   "alias": "Keer-kuh-gard",
+   "ipa": "ˈkɪrkəɡɑrd",
+   "type": "name",
+   "apply_alias": true,
+   "notes": "Danish philosopher; American pronunciation."
   },
-  "entries": [
-    {
-      "term": "Kierkegaard",
-      "alias": "Keer-kuh-gard",
-      "ipa": "ˈkɪrkəɡɑrd",
-      "type": "name",
-      "apply_alias": true,
-      "notes": "Danish philosopher; American pronunciation."
-    },
-    {
-      "term": "Nietzsche",
-      "alias": "Nee-chuh",
-      "ipa": "ˈnitʃə",
-      "type": "name",
-      "apply_alias": true
-    },
-    {
-      "term": "Csikszentmihalyi",
-      "alias": "Chick-sent-me-high",
-      "ipa": "ˈtʃiksɛntmihaɪ",
-      "type": "name",
-      "apply_alias": true,
-      "notes": "Psychologist known for 'flow'. Consider saying 'psychologist Mihaly Csikszentmihalyi' once, then 'he'."
-    },
-    {
-      "term": "Mihaly",
-      "alias": "Mee-high",
-      "ipa": "ˈmihaɪ",
-      "type": "name",
-      "apply_alias": true
-    },
-    {
-      "term": "Zeigarnik",
-      "alias": "Zye-gar-nik",
-      "ipa": "zaɪˈɡɑrnɪk",
-      "type": "name",
-      "apply_alias": true,
-      "notes": "As in 'the Zeigarnik effect'."
-    },
-    {
-      "term": "Kahneman",
-      "alias": "Kahn-uh-man",
-      "ipa": "ˈkɑnəmən",
-      "type": "name",
-      "apply_alias": true
-    },
-    {
-      "term": "Frankl",
-      "alias": "Frank-uhl",
-      "ipa": "ˈfræŋkəl",
-      "type": "name",
-      "apply_alias": false
-    },
-    {
-      "term": "Epictetus",
-      "alias": "Ep-ick-tee-tus",
-      "ipa": "ˌɛpɪkˈtitəs",
-      "type": "name",
-      "apply_alias": true
-    },
-    {
-      "term": "Seneca",
-      "alias": "Sen-ih-kuh",
-      "ipa": "ˈsɛnɪkə",
-      "type": "name",
-      "apply_alias": false
-    },
-    {
-      "term": "Aurelius",
-      "alias": "Aw-ree-lee-us",
-      "ipa": "ɔˈriliəs",
-      "type": "name",
-      "apply_alias": false
-    },
-    {
-      "term": "Sisyphus",
-      "alias": "Siss-ih-fus",
-      "ipa": "ˈsɪsɪfəs",
-      "type": "name",
-      "apply_alias": false
-    },
-    {
-      "term": "Maslow",
-      "alias": "Maz-low",
-      "ipa": "ˈmæzloʊ",
-      "type": "name",
-      "apply_alias": false
-    },
-    {
-      "term": "Bowlby",
-      "alias": "Bole-bee",
-      "ipa": "ˈboʊlbi",
-      "type": "name",
-      "apply_alias": true,
-      "notes": "Attachment theory."
-    },
-    {
-      "term": "Ainsworth",
-      "alias": "Aynz-worth",
-      "ipa": "ˈeɪnzwərθ",
-      "type": "name",
-      "apply_alias": false
-    },
-    {
-      "term": "Winnicott",
-      "alias": "Win-ih-kot",
-      "ipa": "ˈwɪnɪkɑt",
-      "type": "name",
-      "apply_alias": false
-    },
-    {
-      "term": "Cacioppo",
-      "alias": "Kuh-chee-oh-po",
-      "ipa": "kəˈtʃioʊpoʊ",
-      "type": "name",
-      "apply_alias": true,
-      "notes": "Loneliness researcher John Cacioppo."
-    },
-    {
-      "term": "Holt-Lunstad",
-      "alias": "Holt Lun-stad",
-      "ipa": "hoʊlt ˈlʌnstæd",
-      "type": "name",
-      "apply_alias": true
-    },
-    {
-      "term": "Baumeister",
-      "alias": "Bow-my-ster",
-      "ipa": "ˈbaʊmaɪstər",
-      "type": "name",
-      "apply_alias": true
-    },
-    {
-      "term": "Dunning-Kruger",
-      "alias": "Dunning Kroo-ger",
-      "ipa": "ˈdʌnɪŋ ˈkrugər",
-      "type": "term",
-      "apply_alias": true
-    },
-    {
-      "term": "Rumi",
-      "alias": "Roo-mee",
-      "ipa": "ˈrumi",
-      "type": "name",
-      "apply_alias": false
-    },
-    {
-      "term": "Hafez",
-      "alias": "Hah-fez",
-      "ipa": "hɑˈfɛz",
-      "type": "name",
-      "apply_alias": true
-    },
-    {
-      "term": "amygdala",
-      "alias": "uh-MIG-duh-luh",
-      "ipa": "əˈmɪɡdələ",
-      "type": "term",
-      "apply_alias": false
-    },
-    {
-      "term": "prefrontal",
-      "alias": "pree-FRUN-tul",
-      "ipa": "priˈfrʌntəl",
-      "type": "term",
-      "apply_alias": false
-    },
-    {
-      "term": "oxytocin",
-      "alias": "ok-see-TOH-sin",
-      "ipa": "ˌɑksɪˈtoʊsɪn",
-      "type": "term",
-      "apply_alias": false
-    },
-    {
-      "term": "cortisol",
-      "alias": "KOR-tih-sol",
-      "ipa": "ˈkɔrtɪsɔl",
-      "type": "term",
-      "apply_alias": false
-    },
-    {
-      "term": "dopamine",
-      "alias": "DOH-puh-meen",
-      "ipa": "ˈdoʊpəmin",
-      "type": "term",
-      "apply_alias": false
-    },
-    {
-      "term": "serotonin",
-      "alias": "sair-uh-TOH-nin",
-      "ipa": "ˌsɛrəˈtoʊnɪn",
-      "type": "term",
-      "apply_alias": false
-    },
-    {
-      "term": "rumination",
-      "alias": "roo-mih-NAY-shun",
-      "ipa": "ˌruməˈneɪʃən",
-      "type": "term",
-      "apply_alias": false
-    },
-    {
-      "term": "psyche",
-      "alias": "SY-kee",
-      "ipa": "ˈsaɪki",
-      "type": "term",
-      "apply_alias": true,
-      "notes": "Noun. Not 'psych'."
-    },
-    {
-      "term": "schema",
-      "alias": "SKEE-muh",
-      "ipa": "ˈskimə",
-      "type": "term",
-      "apply_alias": false
-    },
-    {
-      "term": "melancholy",
-      "alias": "MEL-un-kol-ee",
-      "ipa": "ˈmɛlənˌkɑli",
-      "type": "term",
-      "apply_alias": false
-    },
-    {
-      "term": "ennui",
-      "alias": "on-WEE",
-      "ipa": "ɑnˈwi",
-      "type": "foreign",
-      "apply_alias": true
-    },
-    {
-      "term": "schadenfreude",
-      "alias": "SHAH-den-froy-duh",
-      "ipa": "ˈʃɑdənˌfrɔɪdə",
-      "type": "foreign",
-      "apply_alias": true
-    },
-    {
-      "term": "déjà vu",
-      "alias": "day-zhah VOO",
-      "ipa": "ˌdeɪʒɑ ˈvu",
-      "type": "foreign",
-      "apply_alias": false
-    },
-    {
-      "term": "ikigai",
-      "alias": "ee-kee-guy",
-      "ipa": "ˈikiɡaɪ",
-      "type": "foreign",
-      "apply_alias": true
-    },
-    {
-      "term": "kintsugi",
-      "alias": "kin-TSOO-gee",
-      "ipa": "kɪnˈtsuɡi",
-      "type": "foreign",
-      "apply_alias": true
-    },
-    {
-      "term": "wabi-sabi",
-      "alias": "WAH-bee SAH-bee",
-      "ipa": "ˈwɑbi ˈsɑbi",
-      "type": "foreign",
-      "apply_alias": true
-    },
-    {
-      "term": "hygge",
-      "alias": "HOO-guh",
-      "ipa": "ˈhuɡə",
-      "type": "foreign",
-      "apply_alias": true
-    },
-    {
-      "term": "saudade",
-      "alias": "sow-DAH-jee",
-      "ipa": "saʊˈdɑdʒi",
-      "type": "foreign",
-      "apply_alias": true,
-      "notes": "Brazilian Portuguese pronunciation."
-    },
-    {
-      "term": "CBT",
-      "alias": "C. B. T.",
-      "ipa": "",
-      "type": "abbreviation",
-      "apply_alias": true,
-      "notes": "Spell out on first use: cognitive behavioral therapy."
-    },
-    {
-      "term": "ADHD",
-      "alias": "A. D. H. D.",
-      "ipa": "",
-      "type": "abbreviation",
-      "apply_alias": true
-    },
-    {
-      "term": "PTSD",
-      "alias": "P. T. S. D.",
-      "ipa": "",
-      "type": "abbreviation",
-      "apply_alias": true
-    },
-    {
-      "term": "OCD",
-      "alias": "O. C. D.",
-      "ipa": "",
-      "type": "abbreviation",
-      "apply_alias": true
-    },
-    {
-      "term": "MRI",
-      "alias": "M. R. I.",
-      "ipa": "",
-      "type": "abbreviation",
-      "apply_alias": true
-    },
-    {
-      "term": "fMRI",
-      "alias": "F. M. R. I.",
-      "ipa": "",
-      "type": "abbreviation",
-      "apply_alias": true
-    },
-    {
-      "term": "UCLA",
-      "alias": "U. C. L. A.",
-      "ipa": "",
-      "type": "abbreviation",
-      "apply_alias": true
-    },
-    {
-      "term": "Xuan",
-      "alias": "Shwen",
-      "ipa": "ɕɥɛn",
-      "type": "name",
-      "apply_alias": true,
-      "notes": "Xuan Zhao, Stanford psychologist (Mandarin given name, approx. 'shwen')."
-    },
-    {
-      "term": "Zhao",
-      "alias": "Jow",
-      "ipa": "ʈʂɑʊ",
-      "type": "name",
-      "apply_alias": true,
-      "notes": "Rhymes with 'now' (Mandarin 'zh' ≈ English 'j')."
-    },
-    {
-      "term": "Epley",
-      "alias": "EP-lee",
-      "ipa": "ˈɛpli",
-      "type": "name",
-      "apply_alias": false,
-      "notes": "Nicholas Epley, University of Chicago."
-    },
-    {
-      "term": "AI",
-      "alias": "A. I.",
-      "ipa": "",
-      "type": "abbreviation",
-      "apply_alias": true,
-      "notes": "Say the letters."
-    }
-  ]
+  {
+   "term": "Nietzsche",
+   "alias": "Nee-chuh",
+   "ipa": "ˈnitʃə",
+   "type": "name",
+   "apply_alias": true
+  },
+  {
+   "term": "Csikszentmihalyi",
+   "alias": "Chick-sent-me-high",
+   "ipa": "ˈtʃiksɛntmihaɪ",
+   "type": "name",
+   "apply_alias": true,
+   "notes": "Psychologist known for 'flow'. Consider saying 'psychologist Mihaly Csikszentmihalyi' once, then 'he'."
+  },
+  {
+   "term": "Mihaly",
+   "alias": "Mee-high",
+   "ipa": "ˈmihaɪ",
+   "type": "name",
+   "apply_alias": true
+  },
+  {
+   "term": "Zeigarnik",
+   "alias": "Zye-gar-nik",
+   "ipa": "zaɪˈɡɑrnɪk",
+   "type": "name",
+   "apply_alias": true,
+   "notes": "As in 'the Zeigarnik effect'."
+  },
+  {
+   "term": "Kahneman",
+   "alias": "Kahn-uh-man",
+   "ipa": "ˈkɑnəmən",
+   "type": "name",
+   "apply_alias": true
+  },
+  {
+   "term": "Frankl",
+   "alias": "Frank-uhl",
+   "ipa": "ˈfræŋkəl",
+   "type": "name",
+   "apply_alias": false
+  },
+  {
+   "term": "Epictetus",
+   "alias": "Ep-ick-tee-tus",
+   "ipa": "ˌɛpɪkˈtitəs",
+   "type": "name",
+   "apply_alias": true
+  },
+  {
+   "term": "Seneca",
+   "alias": "Sen-ih-kuh",
+   "ipa": "ˈsɛnɪkə",
+   "type": "name",
+   "apply_alias": false
+  },
+  {
+   "term": "Aurelius",
+   "alias": "Aw-ree-lee-us",
+   "ipa": "ɔˈriliəs",
+   "type": "name",
+   "apply_alias": false
+  },
+  {
+   "term": "Sisyphus",
+   "alias": "Siss-ih-fus",
+   "ipa": "ˈsɪsɪfəs",
+   "type": "name",
+   "apply_alias": false
+  },
+  {
+   "term": "Maslow",
+   "alias": "Maz-low",
+   "ipa": "ˈmæzloʊ",
+   "type": "name",
+   "apply_alias": false
+  },
+  {
+   "term": "Bowlby",
+   "alias": "Bole-bee",
+   "ipa": "ˈboʊlbi",
+   "type": "name",
+   "apply_alias": true,
+   "notes": "Attachment theory."
+  },
+  {
+   "term": "Ainsworth",
+   "alias": "Aynz-worth",
+   "ipa": "ˈeɪnzwərθ",
+   "type": "name",
+   "apply_alias": false
+  },
+  {
+   "term": "Winnicott",
+   "alias": "Win-ih-kot",
+   "ipa": "ˈwɪnɪkɑt",
+   "type": "name",
+   "apply_alias": false
+  },
+  {
+   "term": "Cacioppo",
+   "alias": "Kuh-chee-oh-po",
+   "ipa": "kəˈtʃioʊpoʊ",
+   "type": "name",
+   "apply_alias": true,
+   "notes": "Loneliness researcher John Cacioppo."
+  },
+  {
+   "term": "Holt-Lunstad",
+   "alias": "Holt Lun-stad",
+   "ipa": "hoʊlt ˈlʌnstæd",
+   "type": "name",
+   "apply_alias": true
+  },
+  {
+   "term": "Baumeister",
+   "alias": "Bow-my-ster",
+   "ipa": "ˈbaʊmaɪstər",
+   "type": "name",
+   "apply_alias": true
+  },
+  {
+   "term": "Dunning-Kruger",
+   "alias": "Dunning Kroo-ger",
+   "ipa": "ˈdʌnɪŋ ˈkrugər",
+   "type": "term",
+   "apply_alias": true
+  },
+  {
+   "term": "Rumi",
+   "alias": "Roo-mee",
+   "ipa": "ˈrumi",
+   "type": "name",
+   "apply_alias": false
+  },
+  {
+   "term": "Hafez",
+   "alias": "Hah-fez",
+   "ipa": "hɑˈfɛz",
+   "type": "name",
+   "apply_alias": true
+  },
+  {
+   "term": "amygdala",
+   "alias": "uh-MIG-duh-luh",
+   "ipa": "əˈmɪɡdələ",
+   "type": "term",
+   "apply_alias": false
+  },
+  {
+   "term": "prefrontal",
+   "alias": "pree-FRUN-tul",
+   "ipa": "priˈfrʌntəl",
+   "type": "term",
+   "apply_alias": false
+  },
+  {
+   "term": "oxytocin",
+   "alias": "ok-see-TOH-sin",
+   "ipa": "ˌɑksɪˈtoʊsɪn",
+   "type": "term",
+   "apply_alias": false
+  },
+  {
+   "term": "cortisol",
+   "alias": "KOR-tih-sol",
+   "ipa": "ˈkɔrtɪsɔl",
+   "type": "term",
+   "apply_alias": false
+  },
+  {
+   "term": "dopamine",
+   "alias": "DOH-puh-meen",
+   "ipa": "ˈdoʊpəmin",
+   "type": "term",
+   "apply_alias": false
+  },
+  {
+   "term": "serotonin",
+   "alias": "sair-uh-TOH-nin",
+   "ipa": "ˌsɛrəˈtoʊnɪn",
+   "type": "term",
+   "apply_alias": false
+  },
+  {
+   "term": "rumination",
+   "alias": "roo-mih-NAY-shun",
+   "ipa": "ˌruməˈneɪʃən",
+   "type": "term",
+   "apply_alias": false
+  },
+  {
+   "term": "psyche",
+   "alias": "SY-kee",
+   "ipa": "ˈsaɪki",
+   "type": "term",
+   "apply_alias": true,
+   "notes": "Noun. Not 'psych'."
+  },
+  {
+   "term": "schema",
+   "alias": "SKEE-muh",
+   "ipa": "ˈskimə",
+   "type": "term",
+   "apply_alias": false
+  },
+  {
+   "term": "melancholy",
+   "alias": "MEL-un-kol-ee",
+   "ipa": "ˈmɛlənˌkɑli",
+   "type": "term",
+   "apply_alias": false
+  },
+  {
+   "term": "ennui",
+   "alias": "on-WEE",
+   "ipa": "ɑnˈwi",
+   "type": "foreign",
+   "apply_alias": true
+  },
+  {
+   "term": "schadenfreude",
+   "alias": "SHAH-den-froy-duh",
+   "ipa": "ˈʃɑdənˌfrɔɪdə",
+   "type": "foreign",
+   "apply_alias": true
+  },
+  {
+   "term": "déjà vu",
+   "alias": "day-zhah VOO",
+   "ipa": "ˌdeɪʒɑ ˈvu",
+   "type": "foreign",
+   "apply_alias": false
+  },
+  {
+   "term": "ikigai",
+   "alias": "ee-kee-guy",
+   "ipa": "ˈikiɡaɪ",
+   "type": "foreign",
+   "apply_alias": true
+  },
+  {
+   "term": "kintsugi",
+   "alias": "kin-TSOO-gee",
+   "ipa": "kɪnˈtsuɡi",
+   "type": "foreign",
+   "apply_alias": true
+  },
+  {
+   "term": "wabi-sabi",
+   "alias": "WAH-bee SAH-bee",
+   "ipa": "ˈwɑbi ˈsɑbi",
+   "type": "foreign",
+   "apply_alias": true
+  },
+  {
+   "term": "hygge",
+   "alias": "HOO-guh",
+   "ipa": "ˈhuɡə",
+   "type": "foreign",
+   "apply_alias": true
+  },
+  {
+   "term": "saudade",
+   "alias": "sow-DAH-jee",
+   "ipa": "saʊˈdɑdʒi",
+   "type": "foreign",
+   "apply_alias": true,
+   "notes": "Brazilian Portuguese pronunciation."
+  },
+  {
+   "term": "CBT",
+   "alias": "C. B. T.",
+   "ipa": "",
+   "type": "abbreviation",
+   "apply_alias": true,
+   "notes": "Spell out on first use: cognitive behavioral therapy."
+  },
+  {
+   "term": "ADHD",
+   "alias": "A. D. H. D.",
+   "ipa": "",
+   "type": "abbreviation",
+   "apply_alias": true
+  },
+  {
+   "term": "PTSD",
+   "alias": "P. T. S. D.",
+   "ipa": "",
+   "type": "abbreviation",
+   "apply_alias": true
+  },
+  {
+   "term": "OCD",
+   "alias": "O. C. D.",
+   "ipa": "",
+   "type": "abbreviation",
+   "apply_alias": true
+  },
+  {
+   "term": "MRI",
+   "alias": "M. R. I.",
+   "ipa": "",
+   "type": "abbreviation",
+   "apply_alias": true
+  },
+  {
+   "term": "fMRI",
+   "alias": "F. M. R. I.",
+   "ipa": "",
+   "type": "abbreviation",
+   "apply_alias": true
+  },
+  {
+   "term": "UCLA",
+   "alias": "U. C. L. A.",
+   "ipa": "",
+   "type": "abbreviation",
+   "apply_alias": true
+  },
+  {
+   "term": "Xuan",
+   "alias": "Shwen",
+   "ipa": "ɕɥɛn",
+   "type": "name",
+   "apply_alias": true,
+   "notes": "Xuan Zhao, Stanford psychologist (Mandarin given name, approx. 'shwen')."
+  },
+  {
+   "term": "Zhao",
+   "alias": "Jow",
+   "ipa": "ʈʂɑʊ",
+   "type": "name",
+   "apply_alias": true,
+   "notes": "Rhymes with 'now' (Mandarin 'zh' ≈ English 'j')."
+  },
+  {
+   "term": "Epley",
+   "alias": "EP-lee",
+   "ipa": "ˈɛpli",
+   "type": "name",
+   "apply_alias": false,
+   "notes": "Nicholas Epley, University of Chicago."
+  },
+  {
+   "term": "AI",
+   "alias": "A. I.",
+   "ipa": "",
+   "type": "abbreviation",
+   "apply_alias": true,
+   "notes": "Say the letters."
+  },
+  {
+   "term": "Bruk",
+   "alias": "Brook",
+   "ipa": "brʊk",
+   "type": "name",
+   "apply_alias": true,
+   "notes": "Anna Bruk, University of Mannheim (beautiful mess effect)."
+  },
+  {
+   "term": "Mannheim",
+   "alias": "MAN-hime",
+   "ipa": "ˈmænhaɪm",
+   "type": "name",
+   "apply_alias": false,
+   "notes": "German city; usual American pronunciation. Verify by listening."
+  }
+ ]
 }
