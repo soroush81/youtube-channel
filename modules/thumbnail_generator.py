@@ -20,8 +20,8 @@ log = get_logger("thumbnail")
 SIZE = (1280, 720)
 from modules.common import ROOT
 
-FONT = "/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf"
 FONTS_DIR = ROOT / "assets" / "fonts"
+FONT = FONTS_DIR / "Nunito-900.ttf"   # channel thumbnail font (Nunito Black, OFL), chosen by the owner
 WARM = (242, 230, 216)
 EMBER = (217, 142, 95)
 
@@ -59,7 +59,8 @@ def render_thumbnail(text: str, motif: str, seed: int, out: Path, accent_word: s
     size = 150 if max(len(l) for l in lines) <= 12 else 118
     font = ImageFont.truetype(str(font_path or FONT), size)
     d = ImageDraw.Draw(img)
-    x, y = 80, (SIZE[1] - len(lines) * int(size * 1.08)) // 2
+    # text sits in the upper part of the frame, leaving the lower half for faces and the subject
+    x, y = 80, int(SIZE[1] * 0.12)
     shadow = Image.new("RGBA", SIZE, (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow)
     boxes = []
