@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/script_v005.md",
       "sha256": "e6e10a8454316bf249537634c046c62349df0db7d605c4a05e3bc4a4cce38d19",
       "notes": "Approved script v005 and narration cost (~3,400 credits) in chat"
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T13:52:30+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/exports/people-who-never-ask-for-help_final_16x9.mp4",
+      "sha256": "bed7f626cb82f7dfd1bf53d99fc07e3c13971db59bd175b067b758c62047bca7",
+      "notes": "Owner reviewed the video and said: 'Video is good'. Thumbnail C chosen; A kept as alternate."
     }
   },
   "log": [
@@ -17,6 +25,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/scripts/script_v005.md",
       "sha256": "e6e10a8454316bf249537634c046c62349df0db7d605c4a05e3bc4a4cce38d19",
       "notes": "Approved script v005 and narration cost (~3,400 credits) in chat",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T13:52:30+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/people-who-never-ask-for-help/exports/people-who-never-ask-for-help_final_16x9.mp4",
+      "sha256": "bed7f626cb82f7dfd1bf53d99fc07e3c13971db59bd175b067b758c62047bca7",
+      "notes": "Owner reviewed the video and said: 'Video is good'. Thumbnail C chosen; A kept as alternate.",
       "event": "approved"
     }
   ]
