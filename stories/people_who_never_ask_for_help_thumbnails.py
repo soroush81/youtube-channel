@@ -97,7 +97,32 @@ def concept_c(with_text=True) -> str:
     return _doc(bg + '<rect width="1280" height="720" fill="url(#vig)" opacity="0.6"/>', art, text)
 
 
-CONCEPTS = {"A_tower": concept_a, "B_ignored_message": concept_b, "C_tower_warm": concept_c}
+def concept_d(with_text=True) -> str:
+    """Before / after: left = alone and grey under the tower; right = carrying it together, in color."""
+    from stories.people_who_never_ask_for_help import THEO
+    defs = ('<defs><filter id="grey"><feColorMatrix type="saturate" values="0.08"/></filter>'
+            '<clipPath id="left"><rect width="640" height="720"/></clipPath><clipPath id="right"><rect x="640" width="640" height="720"/></clipPath></defs>')
+    left_bg = '<rect width="640" height="720" fill="#3a3f4a"/><rect y="600" width="640" height="120" fill="#2e323b"/>'
+    right_bg = '<rect x="640" width="640" height="720" fill="url(#warm)"/><rect x="640" y="600" width="640" height="120" fill="#d98e5f" opacity="0.5"/>'
+    alone = f'<g clip-path="url(#left)"><g filter="url(#grey)" transform="translate(-235 120) scale(0.78)">{_tower_art(False)}</g></g>'
+    s2, y = 1.05, 560
+    together = ('<g clip-path="url(#right)">'
+                '<circle cx="960" cy="400" r="260" fill="url(#g)" opacity="0.5"/>'
+                + _person(Person(840, y, s2, NORA["shirt"], NORA["skin"], NORA["hair"], NORA["hair_style"], "laugh"))
+                + _person(Person(1090, y, s2, THEO["shirt"], THEO["skin"], THEO["hair"], THEO["hair_style"], "laugh"))
+                + _box(855, y + 70, 220, 170, 0)
+                + f'<circle cx="862" cy="{y + 150}" r="28" fill="{NORA["skin"]}"/><circle cx="1068" cy="{y + 150}" r="28" fill="{THEO["skin"]}"/>'
+                + '</g>')
+    divider = '<rect x="634" width="12" height="720" fill="#f2e6d8"/>'
+    text = ""
+    if with_text:
+        text = ('<text x="640" y="150" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="150" '
+                'stroke="#14161a" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke">'
+                f'<tspan fill="#ffffff">JUST </tspan><tspan fill="#E0552B">ASK.</tspan></text>')
+    return _doc(defs + left_bg + right_bg, alone + together + divider, text)
+
+
+CONCEPTS = {"D_before_after": concept_d, "A_tower": concept_a, "B_ignored_message": concept_b, "C_tower_warm": concept_c}
 
 if __name__ == "__main__":
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "output/thumbnail_concepts")
