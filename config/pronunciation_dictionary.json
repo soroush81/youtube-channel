@@ -358,6 +358,14 @@
       "type": "name",
       "apply_alias": false,
       "notes": "Nicholas Epley, University of Chicago."
+    },
+    {
+      "term": "AI",
+      "alias": "A. I.",
+      "ipa": "",
+      "type": "abbreviation",
+      "apply_alias": true,
+      "notes": "Say the letters."
     }
   ]
 }
