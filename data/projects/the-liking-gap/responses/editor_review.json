@@ -1,0 +1,15 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 95, "american": 100, "spoken": 94, "tone": 96},
+  "issues": [
+    {"paragraph": 3, "category": "naturalness", "severity": "minor", "excerpt": "Somehow they started talking about a terrible movie they'd both seen, and twenty minutes went by.", "suggestion": "add: She kept asking him questions.", "message": "Paragraph 20 says Jess laughed, asked questions and suggested meeting again; the story should show the questions."},
+    {"paragraph": 15, "category": "spoken", "severity": "minor", "excerpt": "In another study, first-year college students who shared a dorm...", "suggestion": "Split the workshop finding and the dorm study into two paragraphs.", "message": "About 115 words: too long for one narration segment and one image."},
+    {"paragraph": 23, "category": "tone", "severity": "minor", "excerpt": "is more likely to be relieved than annoyed", "suggestion": "is probably happier to hear from you than you expect", "message": "Accuracy: S1 shows people are liked more than they think; 'relieved vs annoyed' goes slightly beyond the finding."}
+  ],
+  "revised_paragraphs": [
+    {"paragraph": 3, "text": "applied in script_v003"},
+    {"paragraph": 15, "text": "applied in script_v003"},
+    {"paragraph": 23, "text": "applied in script_v003"}
+  ],
+  "meaning_changes": "none — adds a story detail that paragraph 20 already relied on; softens one sentence to match the evidence."
+}
