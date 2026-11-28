@@ -39,10 +39,24 @@ def contrast_ratio(fg: tuple[int, int, int], bg_region: np.ndarray) -> float:
     return round((hi + 0.05) / (lo + 0.05), 2)
 
 
+def _subject_right(img: Image.Image, subject: tuple[float, float], zoom: float) -> Image.Image:
+    """Zoom into ``img`` so the subject (relative x, y of its head) sits on the right third, near the top."""
+    cw = img.width / zoom
+    ch = cw * SIZE[1] / SIZE[0]
+    sx, sy = subject[0] * img.width, subject[1] * img.height
+    left = min(max(0, sx - 0.70 * cw), img.width - cw)
+    top = min(max(0, sy - 0.22 * ch), img.height - ch)
+    return img.crop((int(left), int(top), int(left + cw), int(top + ch))).resize(SIZE, Image.LANCZOS)
+
+
 def render_thumbnail(text: str, motif: str, seed: int, out: Path, accent_word: str | None = None,
-                     background: Path | None = None, font_path: str | Path | None = None) -> dict:
-    """``background``: an image (e.g. the story's illustration) used instead of a generated motif."""
-    if background:
+                     background: Path | None = None, font_path: str | Path | None = None,
+                     subject: tuple[float, float] | None = None, zoom: float = 1.45) -> dict:
+    """``background``: an image (e.g. the story's illustration) used instead of a generated motif.
+    ``subject``: relative (x, y) of the main character's head in that image; it is framed on the right third."""
+    if background and subject:
+        bg = _subject_right(Image.open(background).convert("RGB"), subject, zoom)
+    elif background:
         from modules.visual_asset_manager import fit_cover
         bg = fit_cover(Image.open(background).convert("RGB"), SIZE, focus_y=0.36)  # faces, not tablecloth
     else:
@@ -55,12 +69,12 @@ def render_thumbnail(text: str, motif: str, seed: int, out: Path, accent_word: s
     img = Image.fromarray(arr.clip(0, 255).astype(np.uint8))
     background = np.asarray(img).copy()  # measured for contrast BEFORE any text is drawn
     words = text.split()
-    lines = [" ".join(words[:2]), " ".join(words[2:])] if len(words) > 2 else [text]
-    size = 150 if max(len(l) for l in lines) <= 12 else 118
+    lines = [" ".join(words[:2]), " ".join(words[2:])] if len(words) > 2 and len(text) > 14 else [text]
+    size = 150 if max(len(l) for l in lines) <= 10 else (132 if max(len(l) for l in lines) <= 13 else 118)
     font = ImageFont.truetype(str(font_path or FONT), size)
     d = ImageDraw.Draw(img)
     # text sits in the upper part of the frame, leaving the lower half for faces and the subject
-    x, y = 80, int(SIZE[1] * 0.12)
+    x, y = 80, int(SIZE[1] * (0.12 if len(lines) > 1 else 0.36))
     shadow = Image.new("RGBA", SIZE, (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow)
     boxes = []

@@ -118,7 +118,8 @@ class Project:
             raise RuntimeError(f"Audio QC failed: {[i.message for i in q.issues]}")
 
     def produce(self, aspect: str = "16:9", final: bool = False, burn_captions: bool | None = None,
-                thumbnail_text: str | None = None) -> dict:
+                thumbnail_text: str | None = None, thumbnail_image: str | None = None,
+                thumbnail_subject: tuple[float, float] | None = None) -> dict:
         script = load_script(self.approved_script())
         manifest = read_json(self.dir / "audio" / "manifest.json")
         if not manifest:
@@ -151,8 +152,10 @@ class Project:
             hero = next((sc for sc in scenes if sc.key_text), scenes[0])  # the emotional key moment
             illus = hero.motif == "illustration"
             motif = "solitary" if illus or hero.motif == "dawn" else hero.motif
+            bg = (self.dir / "visuals" / thumbnail_image) if thumbnail_image else (Path(hero.asset) if illus else None)
             rep = render_thumbnail(thumbnail_text, motif, hero.seed, self.dir / "thumbnails" / "thumbnail.jpg",
-                                   accent_word=thumbnail_text.split()[0], background=Path(hero.asset) if illus else None)
+                                   accent_word=thumbnail_text.split()[0], background=bg,
+                                   subject=thumbnail_subject if thumbnail_image else None)
             write_json(self.dir / "thumbnails" / "thumbnail_report.json", rep)
         # Final QC
         report = run_final_qc(self.dir, video, aspect, final=final)
