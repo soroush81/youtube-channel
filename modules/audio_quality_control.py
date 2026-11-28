@@ -133,7 +133,9 @@ def qc_audio(path: Path | str, expected_words: int | None = None, expect_pause_s
         issues.append(AudioIssue("minor", "trailing_silence", f"{trail:.2f}s of silence at the end."))
     wpm = None
     if expected_words:
-        speech_s = max(0.1, dur - lead - trail - sum(s["duration"] for s in internal))
+        # Narration pace convention: words over spoken duration including natural pauses
+        # (only leading/trailing silence is excluded).
+        speech_s = max(0.1, dur - lead - trail)
         wpm = round(expected_words / speech_s * 60, 1)
         lo, hi = cfg.get("wpm_range", [120, 175])
         if wpm < lo or wpm > hi:
