@@ -27,7 +27,7 @@ Chapters
 7:06 Three small steps
 8:14 Not alone with it
 
-Narration voice generated with ElevenLabs from an original script written for The Human Side. Visuals are original abstract artwork.
+Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
 
 ## Tags
 
@@ -35,7 +35,7 @@ asking for help, psychology, help seeking, being a burden, friendship, self refl
 
 ## Thumbnail
 
-Concept: Nora on the stairs, carrying a box alone; space on the left for text.
+Concept: Concept C: Nora, strained grin, under a leaning tower of boxes on a warm gold background.
 Text: I've Got It.
 
 ## Pinned comment

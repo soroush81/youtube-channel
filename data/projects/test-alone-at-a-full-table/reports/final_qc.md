@@ -1,6 +1,6 @@
 # Final QC — PASS
 
-- Video: `/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/exports/test-alone-at-a-full-table_preview_9x16.mp4` (9:16, preview)
+- Video: `/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/exports/test-alone-at-a-full-table_final_9x16.mp4` (9:16, final)
 - Duration: 0.78 min · Production cost: $0.00
 - Approval: awaiting human approval
 

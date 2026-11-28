@@ -2,11 +2,11 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "TEST — Claude (pipeline test only; not the owner's approval)",
-      "at": "2026-11-28T11:42:24+00:00",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T14:10:39+00:00",
       "artifact": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/scripts/script_v002.md",
       "sha256": "d77858b7d02783980bab258bc4364f5f7bbc58843fef59f5d529385a1d37b74f",
-      "notes": "v002: illustration directives only"
+      "notes": "Owner said: 'the script and voice are perfect' (replaces the earlier pipeline-test approval)"
     }
   },
   "log": [
@@ -26,6 +26,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/scripts/script_v002.md",
       "sha256": "d77858b7d02783980bab258bc4364f5f7bbc58843fef59f5d529385a1d37b74f",
       "notes": "v002: illustration directives only",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-28T14:10:39+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/test-alone-at-a-full-table/scripts/script_v002.md",
+      "sha256": "d77858b7d02783980bab258bc4364f5f7bbc58843fef59f5d529385a1d37b74f",
+      "notes": "Owner said: 'the script and voice are perfect' (replaces the earlier pipeline-test approval)",
       "event": "approved"
     }
   ]

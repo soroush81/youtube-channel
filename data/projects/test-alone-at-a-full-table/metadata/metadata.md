@@ -12,7 +12,7 @@ Maya is surrounded by people she has known for years, and somewhere between the 
 
 This short reflection looks at a quiet kind of loneliness: not being without people, but not feeling seen by them. And it asks a gentler question than "Why don't I have more people in my life?"
 
-Narration voice generated with ElevenLabs from an original script written for The Human Side. Visuals are original abstract artwork.
+Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
 
 ## Tags
 

@@ -25,7 +25,7 @@ TAGS_MAX_CHARS = 500
 CLICKBAIT = re.compile(r"(you won't believe|shocking|insane|gone wrong|exposed|\bsecret\b|will change your life|"
                        r"this one trick|!!|\bMUST\b)", re.IGNORECASE)
 DISCLOSURE = ("Narration voice generated with ElevenLabs from an original script written for The Human Side. "
-              "Visuals are original abstract artwork.")
+              "Illustrations are original artwork.")
 CARE_LINE = ("If this topic touches something painful for you, please reach out to someone you trust or a local "
              "support line. You don't have to carry it alone.")
 
