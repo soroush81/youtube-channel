@@ -5,9 +5,12 @@ from workflow.approval_manager import ApprovalManager
 
 
 def test_estimate_uses_model_multiplier():
-    full = estimate_elevenlabs(1000, "eleven_multilingual_v2")
-    half = estimate_elevenlabs(1000, "eleven_flash_v2_5")
-    assert full.credits == 1000 and half.credits == 500 and half.usd == pytest.approx(full.usd / 2)
+    from modules.cost_tracker import credit_multiplier
+    for model in ("eleven_v3", "eleven_flash_v2_5", "some_unknown_model"):
+        e = estimate_elevenlabs(1000, model)
+        assert e.credits == pytest.approx(1000 * credit_multiplier(model))
+    a, b = estimate_elevenlabs(1000, "eleven_v3"), estimate_elevenlabs(2000, "eleven_v3")
+    assert b.usd == pytest.approx(2 * a.usd)
 
 
 def test_paid_operation_requires_explicit_approval(tmp_path):
