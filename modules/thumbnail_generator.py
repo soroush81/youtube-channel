@@ -18,7 +18,10 @@ from modules.visual_asset_manager import render_background
 log = get_logger("thumbnail")
 
 SIZE = (1280, 720)
+from modules.common import ROOT
+
 FONT = "/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf"
+FONTS_DIR = ROOT / "assets" / "fonts"
 WARM = (242, 230, 216)
 EMBER = (217, 142, 95)
 
@@ -37,7 +40,7 @@ def contrast_ratio(fg: tuple[int, int, int], bg_region: np.ndarray) -> float:
 
 
 def render_thumbnail(text: str, motif: str, seed: int, out: Path, accent_word: str | None = None,
-                     background: Path | None = None) -> dict:
+                     background: Path | None = None, font_path: str | Path | None = None) -> dict:
     """``background``: an image (e.g. the story's illustration) used instead of a generated motif."""
     if background:
         from modules.visual_asset_manager import fit_cover
@@ -54,7 +57,7 @@ def render_thumbnail(text: str, motif: str, seed: int, out: Path, accent_word: s
     words = text.split()
     lines = [" ".join(words[:2]), " ".join(words[2:])] if len(words) > 2 else [text]
     size = 150 if max(len(l) for l in lines) <= 12 else 118
-    font = ImageFont.truetype(FONT, size)
+    font = ImageFont.truetype(str(font_path or FONT), size)
     d = ImageDraw.Draw(img)
     x, y = 80, (SIZE[1] - len(lines) * int(size * 1.08)) // 2
     shadow = Image.new("RGBA", SIZE, (0, 0, 0, 0))
