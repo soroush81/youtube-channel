@@ -1,4 +1,8 @@
 name: The Human Side
+youtube:
+  display_name: "The Human Side · Psychology Stories"   # descriptor added: several unrelated channels share "The Human Side"
+  handle: "@TheHumanSidePsych"
+  url: https://www.youtube.com/@TheHumanSidePsych
 language: en-US
 accent: American English
 audience: Global English-speaking adults (18–45) who are curious about why people feel and act the way they do.
