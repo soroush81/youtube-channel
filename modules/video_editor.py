@@ -323,7 +323,39 @@ def _final_pass(clips: list[Path], durations: list[float], narration: Path, out:
                      f"loudnorm=I=-16:TP=-1.5:LRA=11[a]")
     else:
         parts.append(f"[{n}:a]loudnorm=I=-16:TP=-1.5:LRA=11[a]")
-    _run([*args, "-filter_complex", ";".join(parts), "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
-          "-preset", prof.preset, "-crf", str(prof.crf), "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac",
-          "-b:a", prof.audio_bitrate, "-ar", "48000", "-t", f"{total:.3f}", "-movflags", "+faststart", str(out)])
+    _run_watched([*args, "-filter_complex", ";".join(parts), "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
+                  "-preset", prof.preset, "-crf", str(prof.crf), "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac",
+                  "-b:a", prof.audio_bitrate, "-ar", "48000", "-t", f"{total:.3f}", "-movflags", "+faststart", str(out)],
+                 out)
     return out
+
+
+def _run_watched(args: list[str], out: Path, stall_s: float = 180.0, retries: int = 1) -> None:
+    """Run ffmpeg with a progress watchdog: if the output time stops advancing for ``stall_s``
+    seconds, kill it and retry; after ``retries`` stalls, raise a clear error instead of hanging."""
+    import tempfile
+    import time
+
+    for attempt in range(retries + 1):
+        prog = Path(tempfile.mkstemp(suffix=".progress")[1])
+        proc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-progress", str(prog), *args],
+                                stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+        last, last_change = None, time.time()
+        while proc.poll() is None:
+            time.sleep(5)
+            lines = [l for l in prog.read_text(errors="ignore").splitlines() if l.startswith("out_time_us=")]
+            cur = lines[-1] if lines else None
+            if cur != last:
+                last, last_change = cur, time.time()
+            elif time.time() - last_change > stall_s:
+                proc.kill()
+                proc.wait()
+                log.warning("ffmpeg stalled at %s (attempt %d); %s", cur, attempt + 1,
+                            "retrying" if attempt < retries else "giving up")
+                break
+        prog.unlink(missing_ok=True)
+        if proc.returncode == 0:
+            return
+        if proc.returncode is not None and proc.returncode > 0:
+            raise RuntimeError(f"ffmpeg failed: {proc.stderr.read()[-800:]}")
+    raise RuntimeError(f"ffmpeg stalled repeatedly while writing {out.name}; see logs/pipeline.log")

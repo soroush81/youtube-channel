@@ -69,8 +69,13 @@ def compute_chapters(manifest: dict, chapter_titles: dict[str, str] | None = Non
     if len(merged) < 3:
         return []
     titles = chapter_titles or {}
-    return [{"time": fmt_ts(c["start"]), "seconds": round(c["start"], 2),
-             "title": titles.get(c["section"], c["section"].title())} for c in merged]
+    out, seen = [], {}
+    for c in merged:
+        n = seen[c["section"]] = seen.get(c["section"], 0) + 1
+        # a repeated section can have its own title: "INSIGHT#2"
+        title = titles.get(f'{c["section"]}#{n}') or titles.get(c["section"], c["section"].title())
+        out.append({"time": fmt_ts(c["start"]), "seconds": round(c["start"], 2), "title": title})
+    return out
 
 
 def build_prompt(script_text: str, title: str, fmt: str) -> tuple[str, str]:
