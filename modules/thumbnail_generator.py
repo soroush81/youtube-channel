@@ -21,7 +21,7 @@ SIZE = (1280, 720)
 from modules.common import ROOT
 
 FONTS_DIR = ROOT / "assets" / "fonts"
-FONT = FONTS_DIR / "Nunito-900.ttf"   # channel thumbnail font (Nunito Black, OFL), chosen by the owner
+FONT = FONTS_DIR / "Anton-400.ttf"   # channel thumbnail font (Anton, OFL), chosen by the owner (Nov 2026)
 WARM = (242, 230, 216)
 EMBER = (217, 142, 95)
 

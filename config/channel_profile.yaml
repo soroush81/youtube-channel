@@ -45,7 +45,7 @@ narrator:
 
 visual_identity:
   palette: {ink: "#14161A", warm_light: "#F2E6D8", ember: "#D98E5F", dusk_blue: "#3B4A63"}
-  typography: {headline: "Inter Display", body: "Inter", thumbnail: "Nunito Black (assets/fonts/Nunito-900.ttf)"}
+  typography: {headline: "Inter Display", body: "Inter", thumbnail: "Anton (assets/fonts/Anton-400.ttf)", in_video_text: "Nunito Bold"}
   illustration_style: Flat, warm cartoon illustrations drawn for each story (modules/illustration_kit.py)
   look: Natural light, shallow depth of field, quiet everyday moments, soft film grain, slow camera movement.
 

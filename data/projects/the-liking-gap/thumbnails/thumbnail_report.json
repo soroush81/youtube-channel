@@ -1,10 +1,10 @@
 {
   "file": "data/projects/the-liking-gap/thumbnails/thumbnail.jpg",
-  "concept": "before/after (stories/the_liking_gap_thumbnail.py)",
+  "concept": "before/after, Anton (channel thumbnail font)",
   "text": "THEY LIKED YOU.",
   "words": 3,
-  "bytes": 76466,
+  "bytes": 69328,
   "issues": [],
   "passed": true,
-  "at": "2026-11-28T18:52:51+00:00"
+  "at": "2026-11-28T19:15:43+00:00"
 }
