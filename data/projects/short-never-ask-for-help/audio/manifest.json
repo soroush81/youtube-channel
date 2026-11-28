@@ -1,0 +1,729 @@
+{
+  "created_at": "2026-11-28T20:04:59+00:00",
+  "script_title": "The Message She Kept Deleting",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 0.92,
+    "source": "excerpt of people-who-never-ask-for-help/audio/narration.wav"
+  },
+  "duration": 54.11,
+  "audio": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.12,
+      "end": 14.294,
+      "pause_after": 0.0,
+      "display_text": "She opens her messages and finds Theo's text. She types, \"Hey, could you.\" Then she deletes it. She types, \"No worries if not, but.\" She deletes that too.",
+      "tts_text": "She opens her messages and finds Theo's text. She types, \"Hey, could you.\" Then she deletes it. She types, \"No worries if not, but.\" She deletes that too.",
+      "key": "excerpt:9:0"
+    },
+    {
+      "index": 1,
+      "section": "STORY",
+      "start": 15.164,
+      "end": 27.947,
+      "pause_after": 0.0,
+      "display_text": "Finally, she sends it. \"Any chance you could help me move one couch? Totally fine if not.\" The reply comes in less than a minute. \"On my way. Bringing coffee.\"",
+      "tts_text": "Finally, she sends it. \"Any chance you could help me move one couch? Totally fine if not.\" The reply comes in less than a minute. \"On my way. Bringing coffee.\"",
+      "key": "excerpt:13:0"
+    },
+    {
+      "index": 2,
+      "section": "INSIGHT",
+      "start": 28.817,
+      "end": 40.262,
+      "pause_after": 0.0,
+      "display_text": "People who needed help underestimated how willing others were, and how good helping would feel. And they overestimated how inconvenienced others would be.",
+      "tts_text": "People who needed help underestimated how willing others were, and how good helping would feel. And they overestimated how inconvenienced others would be.",
+      "key": "excerpt:18:15"
+    },
+    {
+      "index": 3,
+      "section": "CONCLUSION",
+      "start": 41.132,
+      "end": 54.118,
+      "pause_after": 0.0,
+      "display_text": "Maybe the strongest thing you can do this week isn't carrying everything yourself. Maybe it's sending the message you keep typing and deleting. Someone out there might be glad you did.",
+      "tts_text": "Maybe the strongest thing you can do this week isn't carrying everything yourself. Maybe it's sending the message you keep typing and deleting. Someone out there might be glad you did.",
+      "key": "excerpt:32:0"
+    }
+  ],
+  "words": [
+    {
+      "text": "She",
+      "start": 0.12,
+      "end": 0.294,
+      "paragraph": 0
+    },
+    {
+      "text": "opens",
+      "start": 0.352,
+      "end": 0.642,
+      "paragraph": 0
+    },
+    {
+      "text": "her",
+      "start": 0.663,
+      "end": 0.729,
+      "paragraph": 0
+    },
+    {
+      "text": "messages",
+      "start": 0.806,
+      "end": 1.424,
+      "paragraph": 0
+    },
+    {
+      "text": "and",
+      "start": 1.468,
+      "end": 1.598,
+      "paragraph": 0
+    },
+    {
+      "text": "finds",
+      "start": 1.671,
+      "end": 2.033,
+      "paragraph": 0
+    },
+    {
+      "text": "Theo's",
+      "start": 2.085,
+      "end": 2.468,
+      "paragraph": 0
+    },
+    {
+      "text": "text.",
+      "start": 2.572,
+      "end": 3.077,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 3.229,
+      "end": 3.685,
+      "paragraph": 0
+    },
+    {
+      "text": "types,",
+      "start": 3.758,
+      "end": 4.207,
+      "paragraph": 0
+    },
+    {
+      "text": "\"Hey,",
+      "start": 4.642,
+      "end": 5.424,
+      "paragraph": 0
+    },
+    {
+      "text": "could",
+      "start": 5.454,
+      "end": 5.598,
+      "paragraph": 0
+    },
+    {
+      "text": "you.\"",
+      "start": 5.685,
+      "end": 6.12,
+      "paragraph": 0
+    },
+    {
+      "text": "Then",
+      "start": 6.346,
+      "end": 7.25,
+      "paragraph": 0
+    },
+    {
+      "text": "she",
+      "start": 7.294,
+      "end": 7.424,
+      "paragraph": 0
+    },
+    {
+      "text": "deletes",
+      "start": 7.479,
+      "end": 7.859,
+      "paragraph": 0
+    },
+    {
+      "text": "it.",
+      "start": 7.917,
+      "end": 8.12,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 8.316,
+      "end": 8.903,
+      "paragraph": 0
+    },
+    {
+      "text": "types,",
+      "start": 8.99,
+      "end": 9.598,
+      "paragraph": 0
+    },
+    {
+      "text": "\"No",
+      "start": 9.99,
+      "end": 10.468,
+      "paragraph": 0
+    },
+    {
+      "text": "worries",
+      "start": 10.522,
+      "end": 10.903,
+      "paragraph": 0
+    },
+    {
+      "text": "if",
+      "start": 10.96,
+      "end": 11.077,
+      "paragraph": 0
+    },
+    {
+      "text": "not,",
+      "start": 11.163,
+      "end": 11.598,
+      "paragraph": 0
+    },
+    {
+      "text": "but.\"",
+      "start": 11.663,
+      "end": 12.033,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 12.294,
+      "end": 13.077,
+      "paragraph": 0
+    },
+    {
+      "text": "deletes",
+      "start": 13.131,
+      "end": 13.511,
+      "paragraph": 0
+    },
+    {
+      "text": "that",
+      "start": 13.563,
+      "end": 13.772,
+      "paragraph": 0
+    },
+    {
+      "text": "too.",
+      "start": 13.881,
+      "end": 14.294,
+      "paragraph": 0
+    },
+    {
+      "text": "Finally,",
+      "start": 15.164,
+      "end": 15.86,
+      "paragraph": 1
+    },
+    {
+      "text": "she",
+      "start": 15.903,
+      "end": 16.033,
+      "paragraph": 1
+    },
+    {
+      "text": "sends",
+      "start": 16.091,
+      "end": 16.381,
+      "paragraph": 1
+    },
+    {
+      "text": "it.",
+      "start": 16.468,
+      "end": 16.729,
+      "paragraph": 1
+    },
+    {
+      "text": "\"Any",
+      "start": 17.381,
+      "end": 18.207,
+      "paragraph": 1
+    },
+    {
+      "text": "chance",
+      "start": 18.269,
+      "end": 18.642,
+      "paragraph": 1
+    },
+    {
+      "text": "you",
+      "start": 18.664,
+      "end": 18.729,
+      "paragraph": 1
+    },
+    {
+      "text": "could",
+      "start": 18.758,
+      "end": 18.903,
+      "paragraph": 1
+    },
+    {
+      "text": "help",
+      "start": 18.938,
+      "end": 19.077,
+      "paragraph": 1
+    },
+    {
+      "text": "me",
+      "start": 19.135,
+      "end": 19.251,
+      "paragraph": 1
+    },
+    {
+      "text": "move",
+      "start": 19.32,
+      "end": 19.599,
+      "paragraph": 1
+    },
+    {
+      "text": "one",
+      "start": 19.686,
+      "end": 19.947,
+      "paragraph": 1
+    },
+    {
+      "text": "couch?",
+      "start": 20.048,
+      "end": 20.642,
+      "paragraph": 1
+    },
+    {
+      "text": "Totally",
+      "start": 20.729,
+      "end": 21.338,
+      "paragraph": 1
+    },
+    {
+      "text": "fine",
+      "start": 21.407,
+      "end": 21.686,
+      "paragraph": 1
+    },
+    {
+      "text": "if",
+      "start": 21.715,
+      "end": 21.773,
+      "paragraph": 1
+    },
+    {
+      "text": "not.\"",
+      "start": 21.881,
+      "end": 22.294,
+      "paragraph": 1
+    },
+    {
+      "text": "The",
+      "start": 22.577,
+      "end": 23.425,
+      "paragraph": 1
+    },
+    {
+      "text": "reply",
+      "start": 23.498,
+      "end": 23.86,
+      "paragraph": 1
+    },
+    {
+      "text": "comes",
+      "start": 23.917,
+      "end": 24.207,
+      "paragraph": 1
+    },
+    {
+      "text": "in",
+      "start": 24.265,
+      "end": 24.381,
+      "paragraph": 1
+    },
+    {
+      "text": "less",
+      "start": 24.433,
+      "end": 24.642,
+      "paragraph": 1
+    },
+    {
+      "text": "than",
+      "start": 24.677,
+      "end": 24.816,
+      "paragraph": 1
+    },
+    {
+      "text": "a",
+      "start": 24.86,
+      "end": 24.903,
+      "paragraph": 1
+    },
+    {
+      "text": "minute.",
+      "start": 24.965,
+      "end": 25.512,
+      "paragraph": 1
+    },
+    {
+      "text": "\"On",
+      "start": 25.816,
+      "end": 26.207,
+      "paragraph": 1
+    },
+    {
+      "text": "my",
+      "start": 26.294,
+      "end": 26.468,
+      "paragraph": 1
+    },
+    {
+      "text": "way.",
+      "start": 26.533,
+      "end": 26.816,
+      "paragraph": 1
+    },
+    {
+      "text": "Bringing",
+      "start": 26.864,
+      "end": 27.251,
+      "paragraph": 1
+    },
+    {
+      "text": "coffee.\"",
+      "start": 27.326,
+      "end": 27.947,
+      "paragraph": 1
+    },
+    {
+      "text": "People",
+      "start": 28.783,
+      "end": 29.827,
+      "paragraph": 2
+    },
+    {
+      "text": "who",
+      "start": 29.87,
+      "end": 30.001,
+      "paragraph": 2
+    },
+    {
+      "text": "needed",
+      "start": 30.051,
+      "end": 30.349,
+      "paragraph": 2
+    },
+    {
+      "text": "help",
+      "start": 30.453,
+      "end": 30.87,
+      "paragraph": 2
+    },
+    {
+      "text": "underestimated",
+      "start": 30.94,
+      "end": 31.914,
+      "paragraph": 2
+    },
+    {
+      "text": "how",
+      "start": 31.979,
+      "end": 32.175,
+      "paragraph": 2
+    },
+    {
+      "text": "willing",
+      "start": 32.229,
+      "end": 32.61,
+      "paragraph": 2
+    },
+    {
+      "text": "others",
+      "start": 32.66,
+      "end": 32.957,
+      "paragraph": 2
+    },
+    {
+      "text": "were,",
+      "start": 33.044,
+      "end": 33.827,
+      "paragraph": 2
+    },
+    {
+      "text": "and",
+      "start": 33.87,
+      "end": 34.001,
+      "paragraph": 2
+    },
+    {
+      "text": "how",
+      "start": 34.044,
+      "end": 34.175,
+      "paragraph": 2
+    },
+    {
+      "text": "good",
+      "start": 34.262,
+      "end": 34.61,
+      "paragraph": 2
+    },
+    {
+      "text": "helping",
+      "start": 34.653,
+      "end": 34.957,
+      "paragraph": 2
+    },
+    {
+      "text": "would",
+      "start": 34.987,
+      "end": 35.131,
+      "paragraph": 2
+    },
+    {
+      "text": "feel.",
+      "start": 35.201,
+      "end": 35.653,
+      "paragraph": 2
+    },
+    {
+      "text": "And",
+      "start": 35.87,
+      "end": 36.523,
+      "paragraph": 2
+    },
+    {
+      "text": "they",
+      "start": 36.575,
+      "end": 36.783,
+      "paragraph": 2
+    },
+    {
+      "text": "overestimated",
+      "start": 36.87,
+      "end": 37.827,
+      "paragraph": 2
+    },
+    {
+      "text": "how",
+      "start": 37.936,
+      "end": 38.262,
+      "paragraph": 2
+    },
+    {
+      "text": "inconvenienced",
+      "start": 38.335,
+      "end": 39.305,
+      "paragraph": 2
+    },
+    {
+      "text": "others",
+      "start": 39.367,
+      "end": 39.74,
+      "paragraph": 2
+    },
+    {
+      "text": "would",
+      "start": 39.769,
+      "end": 39.914,
+      "paragraph": 2
+    },
+    {
+      "text": "be.",
+      "start": 40.001,
+      "end": 40.262,
+      "paragraph": 2
+    },
+    {
+      "text": "Maybe",
+      "start": 41.132,
+      "end": 41.422,
+      "paragraph": 3
+    },
+    {
+      "text": "the",
+      "start": 41.465,
+      "end": 41.596,
+      "paragraph": 3
+    },
+    {
+      "text": "strongest",
+      "start": 41.657,
+      "end": 42.205,
+      "paragraph": 3
+    },
+    {
+      "text": "thing",
+      "start": 42.262,
+      "end": 42.552,
+      "paragraph": 3
+    },
+    {
+      "text": "you",
+      "start": 42.596,
+      "end": 42.726,
+      "paragraph": 3
+    },
+    {
+      "text": "can",
+      "start": 42.77,
+      "end": 42.9,
+      "paragraph": 3
+    },
+    {
+      "text": "do",
+      "start": 42.987,
+      "end": 43.161,
+      "paragraph": 3
+    },
+    {
+      "text": "this",
+      "start": 43.196,
+      "end": 43.335,
+      "paragraph": 3
+    },
+    {
+      "text": "week",
+      "start": 43.422,
+      "end": 43.77,
+      "paragraph": 3
+    },
+    {
+      "text": "isn't",
+      "start": 43.944,
+      "end": 44.552,
+      "paragraph": 3
+    },
+    {
+      "text": "carrying",
+      "start": 44.61,
+      "end": 45.074,
+      "paragraph": 3
+    },
+    {
+      "text": "everything",
+      "start": 45.122,
+      "end": 45.596,
+      "paragraph": 3
+    },
+    {
+      "text": "yourself.",
+      "start": 45.673,
+      "end": 46.465,
+      "paragraph": 3
+    },
+    {
+      "text": "Maybe",
+      "start": 46.61,
+      "end": 47.335,
+      "paragraph": 3
+    },
+    {
+      "text": "it's",
+      "start": 47.364,
+      "end": 47.509,
+      "paragraph": 3
+    },
+    {
+      "text": "sending",
+      "start": 47.563,
+      "end": 47.944,
+      "paragraph": 3
+    },
+    {
+      "text": "the",
+      "start": 47.965,
+      "end": 48.031,
+      "paragraph": 3
+    },
+    {
+      "text": "message",
+      "start": 48.096,
+      "end": 48.552,
+      "paragraph": 3
+    },
+    {
+      "text": "you",
+      "start": 48.639,
+      "end": 48.9,
+      "paragraph": 3
+    },
+    {
+      "text": "keep",
+      "start": 48.97,
+      "end": 49.248,
+      "paragraph": 3
+    },
+    {
+      "text": "typing",
+      "start": 49.335,
+      "end": 49.857,
+      "paragraph": 3
+    },
+    {
+      "text": "and",
+      "start": 49.878,
+      "end": 49.944,
+      "paragraph": 3
+    },
+    {
+      "text": "deleting.",
+      "start": 50.011,
+      "end": 50.9,
+      "paragraph": 3
+    },
+    {
+      "text": "Someone",
+      "start": 50.998,
+      "end": 51.683,
+      "paragraph": 3
+    },
+    {
+      "text": "out",
+      "start": 51.748,
+      "end": 51.944,
+      "paragraph": 3
+    },
+    {
+      "text": "there",
+      "start": 52.001,
+      "end": 52.292,
+      "paragraph": 3
+    },
+    {
+      "text": "might",
+      "start": 52.378,
+      "end": 52.813,
+      "paragraph": 3
+    },
+    {
+      "text": "be",
+      "start": 52.871,
+      "end": 52.987,
+      "paragraph": 3
+    },
+    {
+      "text": "glad",
+      "start": 53.057,
+      "end": 53.335,
+      "paragraph": 3
+    },
+    {
+      "text": "you",
+      "start": 53.378,
+      "end": 53.509,
+      "paragraph": 3
+    },
+    {
+      "text": "did.",
+      "start": 53.596,
+      "end": 54.118,
+      "paragraph": 3
+    }
+  ]
+}

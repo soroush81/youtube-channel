@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-11-28T20:05:32+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/scripts/script_v001.md",
+      "sha256": "422ce36028ed97fcc70b85da364c0a3afa842467889995e4f59ab5cfc0ab2769",
+      "notes": "Owner asked: make a Short for video 1. Words and narration unchanged from the approved long video."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-11-28T20:05:32+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/scripts/script_v001.md",
+      "sha256": "422ce36028ed97fcc70b85da364c0a3afa842467889995e4f59ab5cfc0ab2769",
+      "notes": "Owner asked: make a Short for video 1. Words and narration unchanged from the approved long video.",
+      "event": "approved"
+    }
+  ]
+}

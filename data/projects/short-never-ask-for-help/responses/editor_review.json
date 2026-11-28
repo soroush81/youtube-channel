@@ -1,0 +1,8 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 95, "american": 100, "spoken": 96, "tone": 96},
+  "issues": [],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "Verbatim excerpt of the approved long-video script, cut at sentence boundaries; the narration is reused, so no wording changes are possible without new audio. The INSIGHT paragraph is shown over a chart labeled 'Zhao & Epley (2022)' and the description cites the study, so the claim keeps its source. 'minute' was already heard and approved in the long video (MIN-it)."
+}

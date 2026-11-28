@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bg_9x16_000_illus_typing",
+    "file": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/visuals/bg_9x16_000_illus_typing.png",
+    "source": "illustration typing.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 0,
+    "duration": 14.914,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-28T20:05:33+00:00"
+  },
+  {
+    "id": "bg_9x16_001_illus_reply",
+    "file": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/visuals/bg_9x16_001_illus_reply.png",
+    "source": "illustration reply.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 1,
+    "duration": 10.702,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-28T20:05:33+00:00"
+  },
+  {
+    "id": "bg_9x16_002_illus_door",
+    "file": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/visuals/bg_9x16_002_illus_door.png",
+    "source": "illustration door.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 2,
+    "duration": 2.951,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-28T20:05:33+00:00"
+  },
+  {
+    "id": "bg_9x16_003_illus_chart_vertical",
+    "file": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/visuals/bg_9x16_003_illus_chart_vertical.png",
+    "source": "illustration chart_vertical.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 3,
+    "duration": 12.315,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-28T20:05:34+00:00"
+  },
+  {
+    "id": "bg_9x16_004_illus_together",
+    "file": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/visuals/bg_9x16_004_illus_together.png",
+    "source": "illustration together.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 4,
+    "duration": 5.528,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-28T20:05:34+00:00"
+  },
+  {
+    "id": "bg_9x16_005_illus_typing",
+    "file": "/home/user/youtube-channel/data/projects/short-never-ask-for-help/visuals/bg_9x16_005_illus_typing.png",
+    "source": "illustration typing.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 5,
+    "duration": 7.7,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-28T20:05:34+00:00"
+  }
+]
