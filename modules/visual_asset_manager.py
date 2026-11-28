@@ -128,6 +128,20 @@ def auto_key_text(text: str, max_words: int = 6) -> str | None:
     return min(cands, key=lambda s: len(s.split())) if cands else None
 
 
+def estimated_manifest(script, wpm: float = 135.0, gap: float = 0.45) -> dict:
+    """Word/segment timings estimated from pace (for storyboards before narration exists)."""
+    t, segs, words = 0.0, [], []
+    for p in script.paragraphs:
+        ws = p.text.split()
+        dur = len(ws) / wpm * 60
+        for i, w in enumerate(ws):
+            words.append({"text": w, "start": t + dur * i / len(ws), "end": t + dur * (i + 1) / len(ws), "paragraph": p.index})
+        segs.append({"index": p.index, "section": p.section, "start": round(t, 3), "end": round(t + dur, 3),
+                     "pause_after": p.pause_after})
+        t += dur + gap + p.pause_after
+    return {"duration": round(t, 3), "segments": segs, "words": words, "estimated": True}
+
+
 def plan_scenes(script, manifest: dict, max_scene_s: float = 14.0) -> list[Scene]:
     segs = manifest["segments"]
     words = manifest.get("words", [])
@@ -141,14 +155,28 @@ def plan_scenes(script, manifest: dict, max_scene_s: float = 14.0) -> list[Scene
         end = total if i == len(segs) - 1 else segs[i + 1]["start"] - min(0.25, (segs[i + 1]["start"] - seg["end"]) / 2)
         direction = para.visual or ""
         motif = choose_motif(direction, para.text, para.section)
-        key = para.key_text or (auto_key_text(para.text) if para.section in AUTO_KEY_SECTIONS else None)
+        writer_keys = any(p.key_text for p in script.paragraphs)  # writer chose key lines: no automatic ones
+        key = para.key_text or (auto_key_text(para.text) if para.section in AUTO_KEY_SECTIONS and not writer_keys else None)
+        anchor = None
+        if key and "| at:" in key:
+            key, anchor = [x.strip() for x in key.split("| at:", 1)]
         k_start = k_end = None
         if key:
-            k_start, k_end = _sentence_time(key, [w for w in words if w["paragraph"] == para.index])
-        if para.images:  # illustrations chosen by the writer take priority over generated motifs
+            pw_all = [w for w in words if w["paragraph"] == para.index]
+            k_start, k_end = _sentence_time(anchor or key, pw_all)
+            if k_start is None and para.key_text and pw_all:  # explicit key line not spoken verbatim
+                log.warning("¶%d key line not found in narration; showing it at paragraph start", para.index + 1)
+                k_start, k_end = pw_all[0]["start"] + 0.4, min(pw_all[-1]["end"], pw_all[0]["start"] + 4.5)
+        uses_images = any(p.images for p in script.paragraphs)
+        if uses_images and not para.images and scenes and scenes[-1].motif == "illustration":
+            # keep the story's illustrated look: continue the previous image with a fresh camera move
+            para_images = [{"file": scenes[-1].asset, "from": None}]
+        else:
+            para_images = para.images
+        if para_images:  # illustrations chosen by the writer take priority over generated motifs
             pw = [w for w in words if w["paragraph"] == para.index]
             bounds = []
-            for k, im in enumerate(para.images):
+            for k, im in enumerate(para_images):
                 t0 = start if k == 0 or not im.get("from") else (_sentence_time(im["from"], pw)[0] or None)
                 if t0 is None:
                     raise ValueError(f"¶{para.index + 1}: phrase not found for image: {im['from']!r}")
@@ -299,9 +327,14 @@ class AssetRegistry:
         return [a["id"] for a in self.assets if not a.get("license") or not a.get("source")]
 
 
-def build_visuals(script, manifest: dict, out_dir: Path, aspect: str = "16:9") -> tuple[list[Scene], Path]:
-    """Plan scenes, render local backgrounds, register assets. Returns (scenes, storyboard path)."""
+def build_visuals(script, manifest: dict, out_dir: Path, aspect: str = "16:9",
+                  assets_root: Path | None = None) -> tuple[list[Scene], Path]:
+    """Plan scenes, render local backgrounds, register assets. Returns (scenes, storyboard path).
+
+    Relative illustration paths in the script resolve against ``assets_root`` (default: out_dir).
+    """
     out_dir = Path(out_dir)
+    assets_root = Path(assets_root or out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     size = ASPECTS[aspect]
     reg = AssetRegistry(out_dir / "assets.json")
@@ -309,7 +342,7 @@ def build_visuals(script, manifest: dict, out_dir: Path, aspect: str = "16:9") -
     for sc in scenes:
         if sc.motif == "illustration":
             src = Path(sc.asset)
-            src = src if src.is_absolute() else out_dir / src
+            src = src if src.is_absolute() else assets_root / src
             if not src.exists():
                 raise FileNotFoundError(f"Illustration not found: {src}")
             fname = out_dir / f"bg_{aspect.replace(':', 'x')}_{sc.index:03d}_illus_{src.stem}.png"

@@ -54,13 +54,11 @@ class Project:
     # ------------------------------------------------------------ scripts
     def latest_script(self) -> Path:
         qc_dir = self.dir / "scripts" / "qc"
-        cands = sorted(qc_dir.glob("script_v*.edited_v*.md")) + sorted(qc_dir.glob("script_v*.corrected_v*.md"))
-        if cands:
-            return max(cands, key=lambda p: p.stat().st_mtime)
-        originals = sorted((self.dir / "scripts").glob("script_v*.md"))
-        if not originals:
+        cands = (list(qc_dir.glob("script_v*.edited_v*.md")) + list(qc_dir.glob("script_v*.corrected_v*.md"))
+                 + list((self.dir / "scripts").glob("script_v*.md")))
+        if not cands:
             raise FileNotFoundError("No script yet. Run: python main.py pipeline script <id>")
-        return originals[-1]
+        return max(cands, key=lambda p: p.stat().st_mtime_ns)  # newest version wins, wherever it was written
 
     def approved_script(self) -> Path:
         if not self.approvals.is_approved("SCRIPT"):

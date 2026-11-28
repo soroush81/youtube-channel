@@ -57,7 +57,9 @@ def identify_claims(script: Script) -> list[dict]:
             reasons = []
             if any(m in low for m in markers):
                 reasons.append("research marker")
-            if re.search(r"\d+\s*(%|percent)|\b\d{2,}\b(?!\s*(?:years? old|am|pm))", s):
+            no_years = re.sub(r"\b(1[5-9]|20)\d\d\b", "", s)  # a year is a date, not a statistic
+            if re.search(r"\d+\s*(%|percent)|\b\d{2,}\b(?!\s*(?:years? old|am|pm))", no_years) or \
+                    re.search(r"\b(percent|out of (ten|four|five|three)|half of|majority of)\b", s, re.IGNORECASE):
                 reasons.append("number/statistic")
             if re.search(r"\b(study|studies|experiment|researchers?|psychologists?|scientists?|survey|meta-analysis)\b", low):
                 reasons.append("references research")

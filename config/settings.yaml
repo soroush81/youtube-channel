@@ -20,7 +20,7 @@ llm:
   anthropic_pricing_per_mtok: {input: 4.00, output: 20.00}
 
 script:
-  words_per_minute: 150          # typical calm narration pace
+  words_per_minute: 135          # approved narrator (Annie K, v3) after 0.92 tempo
   long_form: {min_minutes: 8, max_minutes: 12}
   short: {min_seconds: 30, max_seconds: 60}
 

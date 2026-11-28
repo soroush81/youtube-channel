@@ -165,7 +165,7 @@ def needs_an(next_word: str) -> bool | None:
     if not w:
         return None
     raw = next_word.strip("\"'“”‘’(")
-    if raw.isupper() and 1 < len(raw) <= 5 and raw.isalpha():  # acronym: letter names
+    if raw.isupper() and len(raw) <= 5 and raw.isalpha() and (len(raw) > 1 or raw != "A"):  # letter names: "a U.S. city"
         return raw[0].lower() in LETTER_VOWEL_SOUND
     if w.startswith(AN_BEFORE_PREFIX):
         return True
@@ -478,11 +478,11 @@ class EnglishQC:
                 if key not in notes:
                     notes[key] = {"term": tl, "alias": None, "ipa": None, "alias_applied_for_tts": False,
                                   "notes": "Heteronym — listen to confirm the intended pronunciation"}
-                    pts += 2
+                    pts += 1  # common words; context usually resolves them (info-level)
                     out.append(Issue("pronunciation", "info", "Heteronym: two pronunciations exist.", t,
                                      "Listen for this word in the narration.", pi, "heteronym"))
-        for m in re.finditer(r"\d|[%&/]", text):
-            pts += 1.5
+        for m in re.finditer(r"\d[\d,.]*|[%&/]", text):  # per number/symbol, not per digit
+            pts += 0.5 if re.fullmatch(r"(1[5-9]|20)\d\d", m.group(0)) else 1.5  # years read naturally
         return out, pts
 
     # -- script-level checks ------------------------------------------------------
