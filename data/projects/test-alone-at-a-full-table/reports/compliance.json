@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-29T08:59:00+00:00",
+  "result": "PASS",
+  "issues": [],
+  "checked_places": [
+    "description",
+    "narration",
+    "pinned comment",
+    "tags",
+    "thumbnail text",
+    "title"
+  ],
+  "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
+}

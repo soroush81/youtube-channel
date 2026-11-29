@@ -26,7 +26,11 @@ HUMAN_CHECKLIST = [
     "Narration pronunciation is correct throughout (names, terms, heteronyms).",
     "Visuals support the emotion of each moment; nothing feels repetitive.",
     "Title, thumbnail and description are honest about what the video delivers.",
-    "Decided on YouTube's 'altered or synthetic content' setting.",
+    "Decided on YouTube's 'altered or synthetic content' (AI use) setting.",
+    "Legal: every 'major' item in reports/compliance.md was reviewed and is fine in context (or fixed).",
+    "Legal: no real private person is identifiable; real people named are cited researchers, described accurately.",
+    "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
+    "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line.",
 ]
 
 
@@ -130,6 +134,11 @@ def run_final_qc(project_dir: Path, video: Path, aspect: str = "16:9", final: bo
     elif not thumb.get("passed"):
         for t in thumb.get("issues", []):
             issues.append({"severity": "minor", "area": "thumbnail", "message": t})
+    # Legal / platform compliance (copyright, Community Guidelines, ads, trademarks, people, disclosure)
+    from modules.compliance_check import check_project
+    comp = check_project(project_dir)
+    for c in comp["issues"]:
+        issues.append({"severity": c["severity"], "area": f"compliance:{c['area']}", "message": c["message"]})
     # Approvals & cost
     approvals = (read_json(project_dir / "approvals.json", {}) or {}).get("approvals", {})
     if "SCRIPT" not in approvals:

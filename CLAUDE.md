@@ -22,6 +22,25 @@ language they use. Keep replies short and practical; the owner reads on a phone.
 - Never overwrite approved assets; new versions get new files (`script_v00N.md`).
 - Record approvals honestly (who approved, quoting the owner's words).
 
+## Legal and platform safety (every video and Short)
+Write it safe from the start, then check it. Nothing goes to the owner for approval with an open problem.
+- **Copyright:** only original art (illustration kit), OFL fonts in `assets/fonts`, no third-party images,
+  footage, music, lyrics or brand characters. Quotes from papers: short (≤ 25 words), attributed; otherwise paraphrase.
+- **Community Guidelines:** no graphic violence, no self-harm/suicide methods or detail, no sexual content,
+  no hate or harassment, no dangerous acts. Sensitive topics get the care line (automatic via `care_topics`).
+- **Advertiser-friendly:** no profanity; violence, drugs or abuse only mentioned briefly and without detail.
+- **Medical/mental health:** we explain research, we never diagnose viewers, promise cures, or advise
+  against therapy/medication. Suggest professional help where relevant.
+- **People:** characters are fictional; real people named are only the cited researchers, described accurately.
+  No real private person, no defamation.
+- **Trademarks:** no brand/franchise names in titles, thumbnails, tags or artwork.
+- **Metadata:** honest titles (no clickbait), no spam tags or other creators' names, AI-voice disclosure in
+  every description, "AI use" = No only because visuals are clearly non-realistic illustrations.
+- **Check:** `python main.py pipeline compliance <id>` after the script and again after metadata/thumbnail
+  (rules: `config/compliance_rules.yaml`, report: `reports/compliance.md`). Final QC runs it too and FAILS on
+  any critical item. Review every "major" item yourself, fix or explain it to the owner. It's a safety net,
+  not legal advice: when in doubt, leave it out and tell the owner.
+
 ## Approved production choices
 - Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 0.95 (set `narration_tempo` in
   project.json). Mastered −16 LUFS. ~3,000 credits per 8-min video.
@@ -37,7 +56,7 @@ language they use. Keep replies short and practical; the owner reads on a phone.
    `python main.py pipeline research <id>`.
 3. Script `scripts/script_v001.md` (format: see an existing project), `python main.py pipeline qc <id>`, then
    editor review JSON in `responses/editor_review.json` and `pipeline qc <id> --editor-review ...`.
-   Send the script to the owner; wait for approval.
+   Run `pipeline compliance <id>` and fix issues. Send the script to the owner; wait for approval.
 4. `pipeline approve-script <id> --by "Channel owner (approved in chat)"`; narrate with
    `ELEVENLABS_API_KEY=proxy-injected python main.py pipeline narrate <id> --approve-cost` (only after the owner
    approved the cost). Send `audio/narration.mp3`; flag names/heteronyms with timestamps.
@@ -45,7 +64,8 @@ language they use. Keep replies short and practical; the owner reads on a phone.
    version (text unchanged), re-QC, re-approve with a note.
 6. `responses/metadata.json`, then render: `Project(<id>).produce(aspect="16:9", final=True, thumbnail_image=..., thumbnail_subject=...)`
    in the background (20–40 min). Send a 720p preview (big files don't download on the iPhone app).
-7. After owner approval: `pipeline approve-final`, `pipeline package`, write `UPLOAD_GUIDE.md`.
+7. Before sending the preview: final QC must PASS (it includes the compliance check); mention any reviewed
+   "major" compliance items to the owner. After owner approval: `pipeline approve-final`, `pipeline package`, write `UPLOAD_GUIDE.md`.
 8. Commit and push to the working branch after each step.
 
 ## Status
