@@ -25,7 +25,7 @@
       "people-who-never-ask-for-help"
     ]
   },
-  "stage": "VISUALS",
+  "stage": "ASSEMBLY",
   "created_at": "2026-11-29T08:54:59+00:00",
   "history": [
     {
@@ -96,6 +96,11 @@
       "stage": "VISUALS",
       "event": "36 scenes",
       "storyboard": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-11-29T09:54:11+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered why-we-dont-reach-out_final_16x9.mp4"
     }
   ],
   "narration_tempo": 0.95
