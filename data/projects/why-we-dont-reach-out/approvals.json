@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-29T09:16:58+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v001.md",
+      "sha256": "eb1fb20c86b319dfb7333b02e19e67087f15bd98a31bc7c319bd85fd20c13280",
+      "notes": "Owner replied 'اوکیه' (OK) to the message asking to approve script v001 and the ~3,000-credit narration cost."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-29T09:16:58+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v001.md",
+      "sha256": "eb1fb20c86b319dfb7333b02e19e67087f15bd98a31bc7c319bd85fd20c13280",
+      "notes": "Owner replied 'اوکیه' (OK) to the message asking to approve script v001 and the ~3,000-credit narration cost.",
+      "event": "approved"
+    }
+  ]
+}
