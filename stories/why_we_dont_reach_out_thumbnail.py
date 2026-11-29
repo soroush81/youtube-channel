@@ -47,3 +47,42 @@ if __name__ == "__main__":
     render_svg(thumbnail(True), out / "thumbnail_B.png", 1280, 720)
     render_svg(thumbnail(False), out / "thumbnail_B_bg.png", 1280, 720)
     print(out / "thumbnail_B.png")
+
+
+# ------------------------------------------------------------------ thumbnail A: before/after split
+def _phone(x, y, s, lines, col="#14161a", bubble="#e3dbd0", strike=False) -> str:
+    w, h = 150 * s, 250 * s
+    out = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{22 * s}" fill="{col}" stroke="{INK}" stroke-width="5"/>'
+           f'<rect x="{x + 9 * s}" y="{y + 9 * s}" width="{w - 18 * s}" height="{h - 18 * s}" rx="{16 * s}" fill="#f6f1ea"/>')
+    by = y + 70 * s
+    out += f'<rect x="{x + 18 * s}" y="{by}" width="{w - 36 * s}" height="{30 * s + 26 * s * len(lines)}" rx="{14 * s}" fill="{bubble}"/>'
+    for i, l in enumerate(lines):
+        deco = ' text-decoration="line-through"' if strike else ""
+        out += (f'<text x="{x + 30 * s}" y="{by + 36 * s + i * 26 * s}" font-family="Nunito" font-weight="800" '
+                f'font-size="{20 * s}" fill="{INK}"{deco}>{_esc(l)}</text>')
+    return out
+
+
+def thumbnail_split(with_text: bool = True) -> str:
+    from stories.why_we_dont_reach_out import MAYA
+    defs = ('<defs><filter id="grey"><feColorMatrix type="saturate" values="0.08"/></filter>'
+            '<clipPath id="left"><rect width="640" height="720"/></clipPath><clipPath id="right"><rect x="640" width="640" height="720"/></clipPath></defs>')
+    bg = '<rect width="640" height="720" fill="#262b35"/><rect x="640" width="640" height="720" fill="url(#warm)"/>'
+    claire = ('<g clip-path="url(#left)"><g filter="url(#grey)">' + up(CLAIRE, 300, 640, 1.25, "sad")
+              + _phone(400, 330, 1.25, ["Hey!", "Thought", "of you..."], strike=True) + '</g></g>')
+    maya = ('<g clip-path="url(#right)"><circle cx="960" cy="470" r="320" fill="url(#g)" opacity="0.6"/>'
+            + up(MAYA, 1000, 640, 1.25, "laugh")
+            + _phone(700, 330, 1.25, ["Hey!", "Thought", "of you :)"]) + '</g>')
+    divider = '<rect x="634" width="12" height="720" fill="#f2e6d8"/>'
+    text = ""
+    if with_text:
+        text = ('<text x="640" y="160" text-anchor="middle" font-family="Anton" font-weight="400" font-size="150" '
+                'stroke="#14161a" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke">'
+                '<tspan fill="#ffffff">THEY\'D </tspan><tspan fill="#E0552B">LOVE</tspan><tspan fill="#ffffff"> IT.</tspan></text>')
+    return _doc(defs + bg, claire + maya + divider, text)
+
+
+def render_split():
+    out = Path(__file__).resolve().parent.parent / "data" / "projects" / "why-we-dont-reach-out" / "thumbnails"
+    render_svg(thumbnail_split(True), out / "thumbnail_A.png", 1280, 720)
+    render_svg(thumbnail_split(False), out / "thumbnail_A_bg.png", 1280, 720)
