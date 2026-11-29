@@ -26,3 +26,8 @@
 - Cloud environment "youtube-channel" (ElevenLabs key as a network secret; research hosts allowed).
 - Working branch: `claude/human-side-youtube-system-amul11`. Media files are git-ignored (not in the repo);
   only text records are committed. A new container won't have old renders/audio.
+
+## Backups in git
+- The paid narrations (`audio/narration.mp3` of the three long videos) are committed as a backup, so a new
+  session can rebuild audio/video without paying again (convert mp3 → wav, re-render). Illustrations are free
+  to re-render from `stories/*.py`. Final MP4s are NOT in git (too big): the owner keeps the upload packages.
