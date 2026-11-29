@@ -1,0 +1,63 @@
+# Legal and platform compliance rules (copyright, YouTube Community Guidelines, advertiser-friendly
+# content, defamation/privacy, trademarks, medical claims). Used by modules/compliance_check.py.
+# Matching is case-insensitive on whole words/phrases. Severity:
+#   critical = must be fixed before final approval (final QC FAILS)
+#   major    = a human must look at it and confirm it is OK in context (listed in the report)
+#   minor    = note
+# This is a safety net, not legal advice. When in doubt, leave it out.
+
+categories:
+  self_harm_methods:          # never describe methods; YouTube removes this and it can harm viewers
+    severity: critical
+    terms: [overdose on, slit, hang myself, hang herself, hang himself, jump off a bridge, kill myself,
+            kill herself, kill himself, ways to die, how to die, end my life, end her life, end his life]
+  graphic_violence:           # graphic detail is against Community Guidelines and not advertiser-friendly
+    severity: critical
+    terms: [gore, gory, mutilated, decapitated, dismembered, torture, tortured, bloodbath, massacre, beheaded]
+  violence_mentions:          # allowed in context (news, history, research), but a human must confirm tone
+    severity: major
+    terms: [blood, bleeding, stabbed, shot, shooting, murder, murdered, kill, killed, killing, assault,
+            assaulted, beat him, beat her, punched, weapon, gun, knife, abuse, abused, suicide, self-harm]
+  sexual_content:
+    severity: critical
+    terms: [porn, pornography, nude, naked, sex scene, explicit sex, sexual act]
+  hate_harassment:            # identity-based insults, dehumanizing language
+    severity: critical
+    terms: [subhuman, vermin, inferior race, go back to your country]
+  profanity:                  # strong profanity limits ads ("advertiser-friendly guidelines")
+    severity: major
+    terms: [fuck, fucking, shit, bitch, bastard, asshole, damn, goddamn, hell no, crap, piss]
+  drugs_alcohol:
+    severity: major
+    terms: [cocaine, heroin, meth, get high, getting high, drunk, wasted, weed, overdose]
+  medical_claims:             # health misinformation / diagnosing viewers; we are not clinicians
+    severity: major
+    terms: [cure, cures, cured, treat your, treatment for, diagnose, diagnosis, you have depression,
+            you have anxiety, you have adhd, you have ptsd, clinically proven, stop taking your medication,
+            instead of therapy, no need for therapy, replace therapy]
+  absolute_promises:          # misleading claims in titles/descriptions
+    severity: major
+    terms: [guaranteed, 100% proven, will fix your, will cure, never fails, always works]
+
+# Brands, franchises and characters: using them in titles/thumbnails/tags or drawing them can
+# infringe trademarks/copyright or imply endorsement. Mentions in narration need a human check.
+trademarks:
+  severity: major
+  terms: [disney, pixar, marvel, dc comics, netflix, hbo, star wars, harry potter, pokemon, nintendo,
+          mickey mouse, spider-man, batman, superman, barbie, lego, coca-cola, apple, iphone, google,
+          instagram, tiktok, facebook, chatgpt, friends (tv), the office, taylor swift, beyonce]
+
+# Copyright: long verbatim quotes, lyrics, book passages.
+quotes:
+  max_quoted_words: 25        # longer quotations need a source and a fair-use reason (or paraphrase)
+  lyrics_markers: [lyrics, chorus, verse, sings, sang, song goes]
+
+# Allowed sources for assets that appear in the video.
+assets:
+  allowed_licenses: [original, OFL, CC0, "CC BY 4.0"]
+  fonts_dir: assets/fonts      # every font file needs its OFL/license text next to it
+  forbid_external_images: true # illustration SVGs must not load images from the internet
+
+# Tags/description must not use other creators' names or unrelated trending terms (spam/misleading).
+metadata:
+  forbidden_in_tags: [mrbeast, pewdiepie, viral, trending, fyp, foryou, subscribe]
