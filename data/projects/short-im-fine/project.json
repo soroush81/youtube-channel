@@ -23,7 +23,7 @@
     "created_at": "2026-11-28T17:52:07+00:00",
     "similar_to": []
   },
-  "stage": "FINAL_QC",
+  "stage": "FINAL_APPROVED",
   "created_at": "2026-11-29T08:15:49+00:00",
   "source_video": "why-we-say-im-fine",
   "history": [
@@ -65,6 +65,11 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-im-fine/exports/short-im-fine_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-11-29T08:23:22+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat)"
     }
   ]
 }

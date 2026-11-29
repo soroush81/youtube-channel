@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-im-fine/scripts/script_v001.md",
       "sha256": "91f578f51134fa780103f77bf76ce3ddd866f138ac79cc7db6fedb05f0d50309",
       "notes": "Owner asked: 'آره شورتشم بسازیم'. Words and narration unchanged from the approved long video."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-29T08:23:21+00:00",
+      "artifact": "data/projects/short-im-fine/exports/short-im-fine_final_9x16.mp4",
+      "sha256": "3825dea691e8cc53ca90dd56750cca5db6f24dff6a28c761e12ae9865ee9b492",
+      "notes": "Owner said: 'تأیید، پکیج آپلود Short را آماده کن'"
     }
   },
   "log": [
@@ -17,6 +25,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-im-fine/scripts/script_v001.md",
       "sha256": "91f578f51134fa780103f77bf76ce3ddd866f138ac79cc7db6fedb05f0d50309",
       "notes": "Owner asked: 'آره شورتشم بسازیم'. Words and narration unchanged from the approved long video.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-29T08:23:21+00:00",
+      "artifact": "data/projects/short-im-fine/exports/short-im-fine_final_9x16.mp4",
+      "sha256": "3825dea691e8cc53ca90dd56750cca5db6f24dff6a28c761e12ae9865ee9b492",
+      "notes": "Owner said: 'تأیید، پکیج آپلود Short را آماده کن'",
       "event": "approved"
     }
   ]
