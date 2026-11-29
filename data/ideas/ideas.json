@@ -1,94 +1,118 @@
 [
- {
-  "id": "people-who-never-ask-for-help",
-  "working_title": "The Psychology of People Who Never Ask for Help",
-  "topic": "help-seeking; underestimating others' willingness and happiness to help",
-  "target_audience": "adults who are 'the strong one' and find it hard to ask for help",
-  "viewer_problem": "Why does asking for help feel so hard, even from people who offer?",
-  "emotional_hook": "carrying the fourth box up the stairs while ignoring 'let me know if you need anything'",
-  "main_takeaway": "We overestimate how much asking burdens people and underestimate how good helping makes them feel.",
-  "storytelling_angle": "one moving weekend in Nora's life",
-  "thumbnail_concept": "Nora alone on the stairs with a tall stack of boxes",
-  "format": "long",
-  "estimated_minutes": 10.0,
-  "research_requirements": [
-   "Zhao & Epley 2022",
-   "Flynn & Lake 2008",
-   "Bohns 2016"
-  ],
-  "originality_notes": "Built on the 2022 finding about helpers' feelings (not just compliance); includes study limits.",
-  "evergreen_score": 9,
-  "status": "in_production",
-  "created_at": "2026-11-28T12:02:05+00:00",
-  "similar_to": []
- },
- {
-  "id": "the-liking-gap",
-  "working_title": "Why You Think People Don't Like You (The Liking Gap)",
-  "topic": "the liking gap: underestimating how much conversation partners like us; post-conversation rumination",
-  "target_audience": "adults who replay conversations and worry they came across badly",
-  "viewer_problem": "After talking to someone, I replay everything and assume they didn't like me.",
-  "emotional_hook": "1 a.m., replaying a conversation; across town, the other person says 'I met someone really nice today.'",
-  "main_takeaway": "People usually like us more than we think; the replay in our head is a biased witness.",
-  "storytelling_angle": "two perspectives on the same first conversation (Sam and Jess)",
-  "thumbnail_concept": "Before/after split: left, Sam in bed with worry bubbles (grey); right, Jess smiling, telling a friend about him (warm). Text: THEY LIKED YOU.",
-  "format": "long",
-  "estimated_minutes": 9.0,
-  "research_requirements": [
-   "Boothby, Cooney, Sandstrom & Clark (2018), The Liking Gap in Conversations, Psychological Science: verify study designs and numbers",
-   "Whether the gap persisted over months (roommate study): verify",
-   "Optional: liking gap in groups/teams (Mastroianni et al.): verify before use",
-   "Explanations offered by the authors (self-focused criticism, partners' signals): verify wording"
-  ],
-  "originality_notes": "Told from both sides of one conversation; connects to the channel theme of misjudging others; includes practical steps and limits.",
-  "evergreen_score": 9,
-  "status": "in_production",
-  "created_at": "2026-11-28T17:52:07+00:00",
-  "similar_to": [
-   "people-who-never-ask-for-help"
-  ]
- },
- {
-  "id": "why-starting-over-feels-so-hard",
-  "working_title": "Why Starting Over Feels So Hard (and How to Begin Anyway)",
-  "topic": "identity loss, change and fresh starts",
-  "target_audience": "people after a breakup, a move, or a career change",
-  "viewer_problem": "Why does starting over feel like losing myself?",
-  "emotional_hook": "an empty apartment and a box labeled 'old life'",
-  "main_takeaway": "Starting over is hard partly because we lose a version of ourselves; small identity-based steps help.",
-  "storytelling_angle": "one person's first week in a new city",
-  "thumbnail_concept": "Before/after: closed door vs open door with morning light",
-  "format": "long",
-  "estimated_minutes": 9.0,
-  "research_requirements": [
-   "identity and change research: to find and verify"
-  ],
-  "originality_notes": "Focus on identity rather than motivation clichés.",
-  "evergreen_score": 8,
-  "status": "new",
-  "created_at": "2026-11-28T17:52:07+00:00",
-  "similar_to": []
- },
- {
-  "id": "why-we-say-im-fine",
-  "working_title": "Why We Say 'I'm Fine' When We're Not",
-  "topic": "emotional concealment, emotional suppression and disclosure",
-  "target_audience": "people who hide how they feel",
-  "viewer_problem": "Why can't I tell people when I'm struggling?",
-  "emotional_hook": "'How are you?' 'Fine!' while crying in the car afterwards",
-  "main_takeaway": "We judge our own vulnerability as weakness but see the same thing in others as courage; a small honest answer is usually received better than we fear.",
-  "storytelling_angle": "one day of 'I'm fine' moments",
-  "thumbnail_concept": "Before/after: smiling mask vs real face with a friend",
-  "format": "long",
-  "estimated_minutes": 9.0,
-  "research_requirements": [
-   "Bruk, Scholl & Bless (2018), Beautiful mess effect, JPSP 115(2), 192-205: abstract verified (Mannheim repository)",
-   "Bruk, Scholl & Bless (2022), You and I Both, PSPB 48(7), 1054-1067: full text verified (PMC, open access)"
-  ],
-  "originality_notes": "Continues the 'Always fine' moment from the help video.",
-  "evergreen_score": 8,
-  "status": "new",
-  "created_at": "2026-11-28T17:52:07+00:00",
-  "similar_to": []
- }
+  {
+    "id": "people-who-never-ask-for-help",
+    "working_title": "The Psychology of People Who Never Ask for Help",
+    "topic": "help-seeking; underestimating others' willingness and happiness to help",
+    "target_audience": "adults who are 'the strong one' and find it hard to ask for help",
+    "viewer_problem": "Why does asking for help feel so hard, even from people who offer?",
+    "emotional_hook": "carrying the fourth box up the stairs while ignoring 'let me know if you need anything'",
+    "main_takeaway": "We overestimate how much asking burdens people and underestimate how good helping makes them feel.",
+    "storytelling_angle": "one moving weekend in Nora's life",
+    "thumbnail_concept": "Nora alone on the stairs with a tall stack of boxes",
+    "format": "long",
+    "estimated_minutes": 10.0,
+    "research_requirements": [
+      "Zhao & Epley 2022",
+      "Flynn & Lake 2008",
+      "Bohns 2016"
+    ],
+    "originality_notes": "Built on the 2022 finding about helpers' feelings (not just compliance); includes study limits.",
+    "evergreen_score": 9,
+    "status": "in_production",
+    "created_at": "2026-11-28T12:02:05+00:00",
+    "similar_to": []
+  },
+  {
+    "id": "the-liking-gap",
+    "working_title": "Why You Think People Don't Like You (The Liking Gap)",
+    "topic": "the liking gap: underestimating how much conversation partners like us; post-conversation rumination",
+    "target_audience": "adults who replay conversations and worry they came across badly",
+    "viewer_problem": "After talking to someone, I replay everything and assume they didn't like me.",
+    "emotional_hook": "1 a.m., replaying a conversation; across town, the other person says 'I met someone really nice today.'",
+    "main_takeaway": "People usually like us more than we think; the replay in our head is a biased witness.",
+    "storytelling_angle": "two perspectives on the same first conversation (Sam and Jess)",
+    "thumbnail_concept": "Before/after split: left, Sam in bed with worry bubbles (grey); right, Jess smiling, telling a friend about him (warm). Text: THEY LIKED YOU.",
+    "format": "long",
+    "estimated_minutes": 9.0,
+    "research_requirements": [
+      "Boothby, Cooney, Sandstrom & Clark (2018), The Liking Gap in Conversations, Psychological Science: verify study designs and numbers",
+      "Whether the gap persisted over months (roommate study): verify",
+      "Optional: liking gap in groups/teams (Mastroianni et al.): verify before use",
+      "Explanations offered by the authors (self-focused criticism, partners' signals): verify wording"
+    ],
+    "originality_notes": "Told from both sides of one conversation; connects to the channel theme of misjudging others; includes practical steps and limits.",
+    "evergreen_score": 9,
+    "status": "in_production",
+    "created_at": "2026-11-28T17:52:07+00:00",
+    "similar_to": [
+      "people-who-never-ask-for-help"
+    ]
+  },
+  {
+    "id": "why-starting-over-feels-so-hard",
+    "working_title": "Why Starting Over Feels So Hard (and How to Begin Anyway)",
+    "topic": "identity loss, change and fresh starts",
+    "target_audience": "people after a breakup, a move, or a career change",
+    "viewer_problem": "Why does starting over feel like losing myself?",
+    "emotional_hook": "an empty apartment and a box labeled 'old life'",
+    "main_takeaway": "Starting over is hard partly because we lose a version of ourselves; small identity-based steps help.",
+    "storytelling_angle": "one person's first week in a new city",
+    "thumbnail_concept": "Before/after: closed door vs open door with morning light",
+    "format": "long",
+    "estimated_minutes": 9.0,
+    "research_requirements": [
+      "identity and change research: to find and verify"
+    ],
+    "originality_notes": "Focus on identity rather than motivation clichés.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-11-28T17:52:07+00:00",
+    "similar_to": []
+  },
+  {
+    "id": "why-we-say-im-fine",
+    "working_title": "Why We Say 'I'm Fine' When We're Not",
+    "topic": "emotional concealment, emotional suppression and disclosure",
+    "target_audience": "people who hide how they feel",
+    "viewer_problem": "Why can't I tell people when I'm struggling?",
+    "emotional_hook": "'How are you?' 'Fine!' while crying in the car afterwards",
+    "main_takeaway": "We judge our own vulnerability as weakness but see the same thing in others as courage; a small honest answer is usually received better than we fear.",
+    "storytelling_angle": "one day of 'I'm fine' moments",
+    "thumbnail_concept": "Before/after: smiling mask vs real face with a friend",
+    "format": "long",
+    "estimated_minutes": 9.0,
+    "research_requirements": [
+      "Bruk, Scholl & Bless (2018), Beautiful mess effect, JPSP 115(2), 192-205: abstract verified (Mannheim repository)",
+      "Bruk, Scholl & Bless (2022), You and I Both, PSPB 48(7), 1054-1067: full text verified (PMC, open access)"
+    ],
+    "originality_notes": "Continues the 'Always fine' moment from the help video.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-11-28T17:52:07+00:00",
+    "similar_to": []
+  },
+  {
+    "id": "why-we-dont-reach-out",
+    "working_title": "Why We Don't Reach Out to Old Friends",
+    "topic": "reaching out to lost/weak ties; underestimating how much others appreciate being contacted",
+    "target_audience": "adults who keep meaning to text an old friend but never do",
+    "viewer_problem": "I miss someone, but messaging them after so long feels weird and unwanted.",
+    "emotional_hook": "a message to an old friend typed, deleted, and left unsent for three years",
+    "main_takeaway": "People appreciate being reached out to more than we expect, especially when it is a surprise.",
+    "storytelling_angle": "one unsent message and the friend on the other side",
+    "thumbnail_concept": "character holding a phone with an unsent 'hey, been a while' message",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "Liu, Rim, Min & Min (2023), The surprise of reaching out, JPSP 124(4), 754-771: read full text, verify study designs and numbers"
+    ],
+    "originality_notes": "Continues the channel theme of misjudging others; owner chose it as video 4 (Nov 29 2026). Video 5 planned: spotlight effect.",
+    "evergreen_score": 9,
+    "status": "new",
+    "created_at": "2026-11-29T08:54:59+00:00",
+    "similar_to": [
+      "the-liking-gap",
+      "people-who-never-ask-for-help"
+    ]
+  }
 ]
