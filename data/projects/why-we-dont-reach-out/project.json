@@ -25,7 +25,7 @@
       "people-who-never-ask-for-help"
     ]
   },
-  "stage": "SCRIPT_APPROVED",
+  "stage": "VISUALS",
   "created_at": "2026-11-29T08:54:59+00:00",
   "history": [
     {
@@ -85,6 +85,17 @@
       "stage": "SCRIPT_APPROVED",
       "event": "approved by Channel owner (approved in chat)",
       "script": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-11-29T09:31:26+00:00",
+      "stage": "SUBTITLES",
+      "event": "148 cues, 2 issues"
+    },
+    {
+      "ts": "2026-11-29T09:31:33+00:00",
+      "stage": "VISUALS",
+      "event": "36 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/visuals/storyboard_16x9.png"
     }
   ],
   "narration_tempo": 0.95
