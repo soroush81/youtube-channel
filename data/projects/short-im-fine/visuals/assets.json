@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bg_9x16_000_illus_dinner",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine/visuals/bg_9x16_000_illus_dinner.png",
+    "source": "illustration dinner.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 0,
+    "duration": 12.434,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-29T08:16:43+00:00"
+  },
+  {
+    "id": "bg_9x16_001_illus_car",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine/visuals/bg_9x16_001_illus_car.png",
+    "source": "illustration car.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 1,
+    "duration": 7.523,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-29T08:16:43+00:00"
+  },
+  {
+    "id": "bg_9x16_002_illus_job_box",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine/visuals/bg_9x16_002_illus_job_box.png",
+    "source": "illustration job_box.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 2,
+    "duration": 5.097,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-29T08:16:43+00:00"
+  },
+  {
+    "id": "bg_9x16_003_illus_verdicts_vertical",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine/visuals/bg_9x16_003_illus_verdicts_vertical.png",
+    "source": "illustration verdicts_vertical.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 3,
+    "duration": 17.318,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-29T08:16:43+00:00"
+  },
+  {
+    "id": "bg_9x16_004_illus_from_afar",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine/visuals/bg_9x16_004_illus_from_afar.png",
+    "source": "illustration from_afar.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 4,
+    "duration": 9.208,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-29T08:16:44+00:00"
+  },
+  {
+    "id": "bg_9x16_005_illus_trust",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine/visuals/bg_9x16_005_illus_trust.png",
+    "source": "illustration trust.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 5,
+    "duration": 7.36,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-11-29T08:16:44+00:00"
+  }
+]

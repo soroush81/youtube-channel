@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-11-29T08:16:40+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-im-fine/scripts/script_v001.md",
+      "sha256": "91f578f51134fa780103f77bf76ce3ddd866f138ac79cc7db6fedb05f0d50309",
+      "notes": "Owner asked: 'آره شورتشم بسازیم'. Words and narration unchanged from the approved long video."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-11-29T08:16:40+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-im-fine/scripts/script_v001.md",
+      "sha256": "91f578f51134fa780103f77bf76ce3ddd866f138ac79cc7db6fedb05f0d50309",
+      "notes": "Owner asked: 'آره شورتشم بسازیم'. Words and narration unchanged from the approved long video.",
+      "event": "approved"
+    }
+  ]
+}

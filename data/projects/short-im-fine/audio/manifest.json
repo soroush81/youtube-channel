@@ -1,0 +1,913 @@
+{
+  "created_at": "2026-11-29T08:16:20+00:00",
+  "script_title": "She Said \"I'm Fine\" Three Times",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 0.95,
+    "source": "excerpt of why-we-say-im-fine/audio/narration.wav"
+  },
+  "duration": 58.94,
+  "audio": "/home/user/youtube-channel/data/projects/short-im-fine/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.032,
+      "end": 19.337,
+      "pause_after": 0.0,
+      "display_text": "\"How are you?\" \"Good! Busy, but good.\" Leah says it three times at her friend Dani's birthday dinner. She says it to the waiter, to Dani's cousin, and to Dani herself. Then she walks to her car, closes the door, and cries for ten minutes before she can drive home.",
+      "tts_text": "\"How are you?\" \"Good! Busy, but good.\" Leah says it three times at her friend Dani's birthday dinner. She says it to the waiter, to Dani's cousin, and to Dani herself. Then she walks to her car, closes the door, and cries for ten minutes before she can drive home.",
+      "key": "excerpt:0:0:None"
+    },
+    {
+      "index": 1,
+      "section": "HOOK",
+      "start": 20.207,
+      "end": 24.434,
+      "pause_after": 0.0,
+      "display_text": "Nobody at that table knows that Leah lost her job two weeks ago.",
+      "tts_text": "Nobody at that table knows that Leah lost her job two weeks ago.",
+      "key": "excerpt:1:0:None"
+    },
+    {
+      "index": 2,
+      "section": "INSIGHT",
+      "start": 25.304,
+      "end": 41.894,
+      "pause_after": 0.0,
+      "display_text": "Across seven studies, the pattern was clear. People judged their own vulnerability more harshly than the same vulnerability in someone else. When someone else did it, it looked more like courage. When we did it ourselves, it looked more like weakness.",
+      "tts_text": "Across seven studies, the pattern was clear. People judged their own vulnerability more harshly than the same vulnerability in someone else. When someone else did it, it looked more like courage. When we did it ourselves, it looked more like weakness.",
+      "key": "excerpt:12:0:41"
+    },
+    {
+      "index": 3,
+      "section": "CONCLUSION",
+      "start": 42.622,
+      "end": 51.043,
+      "pause_after": 0.0,
+      "display_text": "When you finally tell someone the truth, you'll probably see a mess. They'll probably see something much closer to courage.",
+      "tts_text": "When you finally tell someone the truth, you'll probably see a mess. They'll probably see something much closer to courage.",
+      "key": "excerpt:20:0:None"
+    },
+    {
+      "index": 4,
+      "section": "CONCLUSION",
+      "start": 51.83,
+      "end": 58.959,
+      "pause_after": 0.0,
+      "display_text": "To you, it might feel like falling apart. To them, it might look a lot like trust.",
+      "tts_text": "To you, it might feel like falling apart. To them, it might look a lot like trust.",
+      "key": "excerpt:28:24:None"
+    }
+  ],
+  "words": [
+    {
+      "text": "\"How",
+      "start": 0.032,
+      "end": 0.053,
+      "paragraph": 0
+    },
+    {
+      "text": "are",
+      "start": 0.095,
+      "end": 0.221,
+      "paragraph": 0
+    },
+    {
+      "text": "you?\"",
+      "start": 0.305,
+      "end": 0.642,
+      "paragraph": 0
+    },
+    {
+      "text": "\"Good!",
+      "start": 1.105,
+      "end": 2.074,
+      "paragraph": 0
+    },
+    {
+      "text": "Busy,",
+      "start": 2.192,
+      "end": 2.747,
+      "paragraph": 0
+    },
+    {
+      "text": "but",
+      "start": 2.832,
+      "end": 3.084,
+      "paragraph": 0
+    },
+    {
+      "text": "good.\"",
+      "start": 3.168,
+      "end": 3.589,
+      "paragraph": 0
+    },
+    {
+      "text": "Leah",
+      "start": 3.808,
+      "end": 4.684,
+      "paragraph": 0
+    },
+    {
+      "text": "says",
+      "start": 4.735,
+      "end": 4.937,
+      "paragraph": 0
+    },
+    {
+      "text": "it",
+      "start": 4.993,
+      "end": 5.105,
+      "paragraph": 0
+    },
+    {
+      "text": "three",
+      "start": 5.147,
+      "end": 5.358,
+      "paragraph": 0
+    },
+    {
+      "text": "times",
+      "start": 5.442,
+      "end": 5.863,
+      "paragraph": 0
+    },
+    {
+      "text": "at",
+      "start": 5.892,
+      "end": 5.947,
+      "paragraph": 0
+    },
+    {
+      "text": "her",
+      "start": 5.989,
+      "end": 6.116,
+      "paragraph": 0
+    },
+    {
+      "text": "friend",
+      "start": 6.164,
+      "end": 6.453,
+      "paragraph": 0
+    },
+    {
+      "text": "Dani's",
+      "start": 6.52,
+      "end": 6.958,
+      "paragraph": 0
+    },
+    {
+      "text": "birthday",
+      "start": 6.996,
+      "end": 7.295,
+      "paragraph": 0
+    },
+    {
+      "text": "dinner.",
+      "start": 7.355,
+      "end": 7.884,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 8.011,
+      "end": 8.389,
+      "paragraph": 0
+    },
+    {
+      "text": "says",
+      "start": 8.44,
+      "end": 8.642,
+      "paragraph": 0
+    },
+    {
+      "text": "it",
+      "start": 8.671,
+      "end": 8.726,
+      "paragraph": 0
+    },
+    {
+      "text": "to",
+      "start": 8.782,
+      "end": 8.895,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 8.916,
+      "end": 8.979,
+      "paragraph": 0
+    },
+    {
+      "text": "waiter,",
+      "start": 9.052,
+      "end": 9.653,
+      "paragraph": 0
+    },
+    {
+      "text": "to",
+      "start": 9.708,
+      "end": 9.821,
+      "paragraph": 0
+    },
+    {
+      "text": "Dani's",
+      "start": 9.888,
+      "end": 10.242,
+      "paragraph": 0
+    },
+    {
+      "text": "cousin,",
+      "start": 10.315,
+      "end": 10.916,
+      "paragraph": 0
+    },
+    {
+      "text": "and",
+      "start": 11.0,
+      "end": 11.253,
+      "paragraph": 0
+    },
+    {
+      "text": "to",
+      "start": 11.281,
+      "end": 11.337,
+      "paragraph": 0
+    },
+    {
+      "text": "Dani",
+      "start": 11.421,
+      "end": 11.758,
+      "paragraph": 0
+    },
+    {
+      "text": "herself.",
+      "start": 11.832,
+      "end": 12.432,
+      "paragraph": 0
+    },
+    {
+      "text": "Then",
+      "start": 12.634,
+      "end": 13.442,
+      "paragraph": 0
+    },
+    {
+      "text": "she",
+      "start": 13.484,
+      "end": 13.611,
+      "paragraph": 0
+    },
+    {
+      "text": "walks",
+      "start": 13.666,
+      "end": 13.947,
+      "paragraph": 0
+    },
+    {
+      "text": "to",
+      "start": 14.003,
+      "end": 14.116,
+      "paragraph": 0
+    },
+    {
+      "text": "her",
+      "start": 14.137,
+      "end": 14.2,
+      "paragraph": 0
+    },
+    {
+      "text": "car,",
+      "start": 14.305,
+      "end": 14.874,
+      "paragraph": 0
+    },
+    {
+      "text": "closes",
+      "start": 14.934,
+      "end": 15.295,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 15.337,
+      "end": 15.463,
+      "paragraph": 0
+    },
+    {
+      "text": "door,",
+      "start": 15.531,
+      "end": 16.053,
+      "paragraph": 0
+    },
+    {
+      "text": "and",
+      "start": 16.074,
+      "end": 16.137,
+      "paragraph": 0
+    },
+    {
+      "text": "cries",
+      "start": 16.263,
+      "end": 16.895,
+      "paragraph": 0
+    },
+    {
+      "text": "for",
+      "start": 16.937,
+      "end": 17.063,
+      "paragraph": 0
+    },
+    {
+      "text": "ten",
+      "start": 17.147,
+      "end": 17.4,
+      "paragraph": 0
+    },
+    {
+      "text": "minutes",
+      "start": 17.453,
+      "end": 17.821,
+      "paragraph": 0
+    },
+    {
+      "text": "before",
+      "start": 17.869,
+      "end": 18.158,
+      "paragraph": 0
+    },
+    {
+      "text": "she",
+      "start": 18.221,
+      "end": 18.411,
+      "paragraph": 0
+    },
+    {
+      "text": "can",
+      "start": 18.453,
+      "end": 18.579,
+      "paragraph": 0
+    },
+    {
+      "text": "drive",
+      "start": 18.621,
+      "end": 18.832,
+      "paragraph": 0
+    },
+    {
+      "text": "home.",
+      "start": 18.916,
+      "end": 19.337,
+      "paragraph": 0
+    },
+    {
+      "text": "Nobody",
+      "start": 20.207,
+      "end": 20.308,
+      "paragraph": 1
+    },
+    {
+      "text": "at",
+      "start": 20.421,
+      "end": 20.645,
+      "paragraph": 1
+    },
+    {
+      "text": "that",
+      "start": 20.678,
+      "end": 20.813,
+      "paragraph": 1
+    },
+    {
+      "text": "table",
+      "start": 20.897,
+      "end": 21.318,
+      "paragraph": 1
+    },
+    {
+      "text": "knows",
+      "start": 21.403,
+      "end": 21.824,
+      "paragraph": 1
+    },
+    {
+      "text": "that",
+      "start": 21.857,
+      "end": 21.992,
+      "paragraph": 1
+    },
+    {
+      "text": "Leah",
+      "start": 22.076,
+      "end": 22.413,
+      "paragraph": 1
+    },
+    {
+      "text": "lost",
+      "start": 22.481,
+      "end": 22.75,
+      "paragraph": 1
+    },
+    {
+      "text": "her",
+      "start": 22.792,
+      "end": 22.918,
+      "paragraph": 1
+    },
+    {
+      "text": "job",
+      "start": 23.024,
+      "end": 23.339,
+      "paragraph": 1
+    },
+    {
+      "text": "two",
+      "start": 23.403,
+      "end": 23.592,
+      "paragraph": 1
+    },
+    {
+      "text": "weeks",
+      "start": 23.648,
+      "end": 23.929,
+      "paragraph": 1
+    },
+    {
+      "text": "ago.",
+      "start": 24.034,
+      "end": 24.434,
+      "paragraph": 1
+    },
+    {
+      "text": "Across",
+      "start": 25.304,
+      "end": 25.641,
+      "paragraph": 2
+    },
+    {
+      "text": "seven",
+      "start": 25.697,
+      "end": 25.978,
+      "paragraph": 2
+    },
+    {
+      "text": "studies,",
+      "start": 26.052,
+      "end": 26.652,
+      "paragraph": 2
+    },
+    {
+      "text": "the",
+      "start": 26.694,
+      "end": 26.82,
+      "paragraph": 2
+    },
+    {
+      "text": "pattern",
+      "start": 26.862,
+      "end": 27.157,
+      "paragraph": 2
+    },
+    {
+      "text": "was",
+      "start": 27.199,
+      "end": 27.325,
+      "paragraph": 2
+    },
+    {
+      "text": "clear.",
+      "start": 27.396,
+      "end": 27.831,
+      "paragraph": 2
+    },
+    {
+      "text": "People",
+      "start": 27.987,
+      "end": 28.925,
+      "paragraph": 2
+    },
+    {
+      "text": "judged",
+      "start": 28.985,
+      "end": 29.346,
+      "paragraph": 2
+    },
+    {
+      "text": "their",
+      "start": 29.375,
+      "end": 29.515,
+      "paragraph": 2
+    },
+    {
+      "text": "own",
+      "start": 29.578,
+      "end": 29.767,
+      "paragraph": 2
+    },
+    {
+      "text": "vulnerability",
+      "start": 29.84,
+      "end": 30.778,
+      "paragraph": 2
+    },
+    {
+      "text": "more",
+      "start": 30.828,
+      "end": 31.031,
+      "paragraph": 2
+    },
+    {
+      "text": "harshly",
+      "start": 31.086,
+      "end": 31.788,
+      "paragraph": 2
+    },
+    {
+      "text": "than",
+      "start": 31.822,
+      "end": 31.957,
+      "paragraph": 2
+    },
+    {
+      "text": "the",
+      "start": 31.999,
+      "end": 32.125,
+      "paragraph": 2
+    },
+    {
+      "text": "same",
+      "start": 32.176,
+      "end": 32.378,
+      "paragraph": 2
+    },
+    {
+      "text": "vulnerability",
+      "start": 32.444,
+      "end": 33.304,
+      "paragraph": 2
+    },
+    {
+      "text": "in",
+      "start": 33.36,
+      "end": 33.473,
+      "paragraph": 2
+    },
+    {
+      "text": "someone",
+      "start": 33.504,
+      "end": 33.725,
+      "paragraph": 2
+    },
+    {
+      "text": "else.",
+      "start": 33.826,
+      "end": 34.399,
+      "paragraph": 2
+    },
+    {
+      "text": "When",
+      "start": 34.584,
+      "end": 35.325,
+      "paragraph": 2
+    },
+    {
+      "text": "someone",
+      "start": 35.357,
+      "end": 35.578,
+      "paragraph": 2
+    },
+    {
+      "text": "else",
+      "start": 35.645,
+      "end": 35.915,
+      "paragraph": 2
+    },
+    {
+      "text": "did",
+      "start": 35.957,
+      "end": 36.083,
+      "paragraph": 2
+    },
+    {
+      "text": "it,",
+      "start": 36.167,
+      "end": 36.673,
+      "paragraph": 2
+    },
+    {
+      "text": "it",
+      "start": 36.701,
+      "end": 36.757,
+      "paragraph": 2
+    },
+    {
+      "text": "looked",
+      "start": 36.793,
+      "end": 37.009,
+      "paragraph": 2
+    },
+    {
+      "text": "more",
+      "start": 37.06,
+      "end": 37.262,
+      "paragraph": 2
+    },
+    {
+      "text": "like",
+      "start": 37.296,
+      "end": 37.431,
+      "paragraph": 2
+    },
+    {
+      "text": "courage.",
+      "start": 37.504,
+      "end": 38.104,
+      "paragraph": 2
+    },
+    {
+      "text": "When",
+      "start": 38.256,
+      "end": 38.862,
+      "paragraph": 2
+    },
+    {
+      "text": "we",
+      "start": 38.918,
+      "end": 39.031,
+      "paragraph": 2
+    },
+    {
+      "text": "did",
+      "start": 39.073,
+      "end": 39.199,
+      "paragraph": 2
+    },
+    {
+      "text": "it",
+      "start": 39.227,
+      "end": 39.283,
+      "paragraph": 2
+    },
+    {
+      "text": "ourselves,",
+      "start": 39.359,
+      "end": 40.378,
+      "paragraph": 2
+    },
+    {
+      "text": "it",
+      "start": 40.434,
+      "end": 40.546,
+      "paragraph": 2
+    },
+    {
+      "text": "looked",
+      "start": 40.571,
+      "end": 40.715,
+      "paragraph": 2
+    },
+    {
+      "text": "more",
+      "start": 40.748,
+      "end": 40.883,
+      "paragraph": 2
+    },
+    {
+      "text": "like",
+      "start": 40.934,
+      "end": 41.136,
+      "paragraph": 2
+    },
+    {
+      "text": "weakness.",
+      "start": 41.201,
+      "end": 41.894,
+      "paragraph": 2
+    },
+    {
+      "text": "When",
+      "start": 42.622,
+      "end": 42.79,
+      "paragraph": 3
+    },
+    {
+      "text": "you",
+      "start": 42.832,
+      "end": 42.958,
+      "paragraph": 3
+    },
+    {
+      "text": "finally",
+      "start": 43.032,
+      "end": 43.548,
+      "paragraph": 3
+    },
+    {
+      "text": "tell",
+      "start": 43.598,
+      "end": 43.801,
+      "paragraph": 3
+    },
+    {
+      "text": "someone",
+      "start": 43.843,
+      "end": 44.137,
+      "paragraph": 3
+    },
+    {
+      "text": "the",
+      "start": 44.179,
+      "end": 44.306,
+      "paragraph": 3
+    },
+    {
+      "text": "truth,",
+      "start": 44.362,
+      "end": 45.148,
+      "paragraph": 3
+    },
+    {
+      "text": "you'll",
+      "start": 45.169,
+      "end": 45.316,
+      "paragraph": 3
+    },
+    {
+      "text": "probably",
+      "start": 45.372,
+      "end": 45.822,
+      "paragraph": 3
+    },
+    {
+      "text": "see",
+      "start": 45.885,
+      "end": 46.074,
+      "paragraph": 3
+    },
+    {
+      "text": "a",
+      "start": 46.116,
+      "end": 46.158,
+      "paragraph": 3
+    },
+    {
+      "text": "mess.",
+      "start": 46.243,
+      "end": 46.916,
+      "paragraph": 3
+    },
+    {
+      "text": "They'll",
+      "start": 47.034,
+      "end": 47.59,
+      "paragraph": 3
+    },
+    {
+      "text": "probably",
+      "start": 47.646,
+      "end": 48.095,
+      "paragraph": 3
+    },
+    {
+      "text": "see",
+      "start": 48.158,
+      "end": 48.348,
+      "paragraph": 3
+    },
+    {
+      "text": "something",
+      "start": 48.398,
+      "end": 48.853,
+      "paragraph": 3
+    },
+    {
+      "text": "much",
+      "start": 48.937,
+      "end": 49.274,
+      "paragraph": 3
+    },
+    {
+      "text": "closer",
+      "start": 49.358,
+      "end": 49.864,
+      "paragraph": 3
+    },
+    {
+      "text": "to",
+      "start": 49.948,
+      "end": 50.116,
+      "paragraph": 3
+    },
+    {
+      "text": "courage.",
+      "start": 50.19,
+      "end": 51.043,
+      "paragraph": 3
+    },
+    {
+      "text": "To",
+      "start": 51.83,
+      "end": 52.559,
+      "paragraph": 4
+    },
+    {
+      "text": "you,",
+      "start": 52.643,
+      "end": 53.064,
+      "paragraph": 4
+    },
+    {
+      "text": "it",
+      "start": 53.12,
+      "end": 53.233,
+      "paragraph": 4
+    },
+    {
+      "text": "might",
+      "start": 53.261,
+      "end": 53.401,
+      "paragraph": 4
+    },
+    {
+      "text": "feel",
+      "start": 53.452,
+      "end": 53.654,
+      "paragraph": 4
+    },
+    {
+      "text": "like",
+      "start": 53.688,
+      "end": 53.822,
+      "paragraph": 4
+    },
+    {
+      "text": "falling",
+      "start": 53.875,
+      "end": 54.243,
+      "paragraph": 4
+    },
+    {
+      "text": "apart.",
+      "start": 54.328,
+      "end": 55.254,
+      "paragraph": 4
+    },
+    {
+      "text": "To",
+      "start": 55.422,
+      "end": 55.759,
+      "paragraph": 4
+    },
+    {
+      "text": "them,",
+      "start": 55.826,
+      "end": 56.685,
+      "paragraph": 4
+    },
+    {
+      "text": "it",
+      "start": 56.741,
+      "end": 56.854,
+      "paragraph": 4
+    },
+    {
+      "text": "might",
+      "start": 56.896,
+      "end": 57.106,
+      "paragraph": 4
+    },
+    {
+      "text": "look",
+      "start": 57.157,
+      "end": 57.359,
+      "paragraph": 4
+    },
+    {
+      "text": "a",
+      "start": 57.401,
+      "end": 57.443,
+      "paragraph": 4
+    },
+    {
+      "text": "lot",
+      "start": 57.549,
+      "end": 57.864,
+      "paragraph": 4
+    },
+    {
+      "text": "like",
+      "start": 57.932,
+      "end": 58.201,
+      "paragraph": 4
+    },
+    {
+      "text": "trust.",
+      "start": 58.299,
+      "end": 58.959,
+      "paragraph": 4
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 95, "american": 100, "spoken": 96, "tone": 96},
+  "issues": [], "revised_paragraphs": [], "meaning_changes": "none",
+  "notes": "Verbatim excerpt of the approved long-video script (v003), cut at sentence boundaries; narration reused. The research claim keeps its attribution on screen ('Bruk, Scholl & Bless (2018)') and in the description."
+}

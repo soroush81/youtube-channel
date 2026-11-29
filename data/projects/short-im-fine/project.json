@@ -1,0 +1,70 @@
+{
+  "video_id": "short-im-fine",
+  "format": "short",
+  "idea": {
+    "id": "short-im-fine",
+    "working_title": "She Said \"I'm Fine\" Three Times (Short)",
+    "topic": "emotional concealment, emotional suppression and disclosure",
+    "target_audience": "people who hide how they feel",
+    "viewer_problem": "Why can't I tell people when I'm struggling?",
+    "emotional_hook": "'How are you?' 'Fine!' while crying in the car afterwards",
+    "main_takeaway": "We judge our own vulnerability as weakness but see the same thing in others as courage; a small honest answer is usually received better than we fear.",
+    "storytelling_angle": "one day of 'I'm fine' moments",
+    "thumbnail_concept": "Before/after: smiling mask vs real face with a friend",
+    "format": "short",
+    "estimated_minutes": 1.0,
+    "research_requirements": [
+      "Bruk, Scholl & Bless (2018), Beautiful mess effect, JPSP 115(2), 192-205: abstract verified (Mannheim repository)",
+      "Bruk, Scholl & Bless (2022), You and I Both, PSPB 48(7), 1054-1067: full text verified (PMC, open access)"
+    ],
+    "originality_notes": "Cut-down of the long video; reuses its narration.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-11-28T17:52:07+00:00",
+    "similar_to": []
+  },
+  "stage": "FINAL_QC",
+  "created_at": "2026-11-29T08:15:49+00:00",
+  "source_video": "why-we-say-im-fine",
+  "history": [
+    {
+      "ts": "2026-11-29T08:16:39+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-11-29T08:16:40+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-im-fine/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-11-29T08:16:40+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "script": "/home/user/youtube-channel/data/projects/short-im-fine/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-11-29T08:16:42+00:00",
+      "stage": "SUBTITLES",
+      "event": "17 cues, 0 issues"
+    },
+    {
+      "ts": "2026-11-29T08:16:44+00:00",
+      "stage": "VISUALS",
+      "event": "6 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-im-fine/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-11-29T08:19:43+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-im-fine_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-11-29T08:19:50+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-im-fine/exports/short-im-fine_final_9x16.mp4"
+    }
+  ]
+}
