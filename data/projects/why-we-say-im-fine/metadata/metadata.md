@@ -25,6 +25,8 @@ Chapters
 6:15 Three small things to try
 7:25 "Actually, I haven't been fine"
 
+If this topic touches something painful for you, please reach out to someone you trust or a local support line. You don't have to carry it alone.
+
 Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
 
 ## Tags

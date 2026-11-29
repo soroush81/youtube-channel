@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v003.md",
       "sha256": "11a8ca5f35596013ec61b85f47623cda6ad574c42b954d0d52e4fadd85036155",
       "notes": "v003 = v002 plus image directives only; narration text unchanged (diff verified), existing narration reused."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-29T08:08:44+00:00",
+      "artifact": "data/projects/why-we-say-im-fine/exports/why-we-say-im-fine_final_16x9.mp4",
+      "sha256": "fd30f253753e4ab267ee33f3ce9657e0d7a2cfb08c4576fcc5c9b074ea89b3ae",
+      "notes": "Owner said: 'تأیید، پکیج آپلود ویدیوی سوم را آماده کن'"
     }
   },
   "log": [
@@ -26,6 +34,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/why-we-say-im-fine/scripts/script_v003.md",
       "sha256": "11a8ca5f35596013ec61b85f47623cda6ad574c42b954d0d52e4fadd85036155",
       "notes": "v003 = v002 plus image directives only; narration text unchanged (diff verified), existing narration reused.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-29T08:08:44+00:00",
+      "artifact": "data/projects/why-we-say-im-fine/exports/why-we-say-im-fine_final_16x9.mp4",
+      "sha256": "fd30f253753e4ab267ee33f3ce9657e0d7a2cfb08c4576fcc5c9b074ea89b3ae",
+      "notes": "Owner said: 'تأیید، پکیج آپلود ویدیوی سوم را آماده کن'",
       "event": "approved"
     }
   ]
