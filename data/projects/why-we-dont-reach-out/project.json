@@ -25,7 +25,7 @@
       "people-who-never-ask-for-help"
     ]
   },
-  "stage": "ASSEMBLY",
+  "stage": "FINAL_QC",
   "created_at": "2026-11-29T08:54:59+00:00",
   "history": [
     {
@@ -101,6 +101,12 @@
       "ts": "2026-11-29T09:54:11+00:00",
       "stage": "ASSEMBLY",
       "event": "rendered why-we-dont-reach-out_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-11-29T09:55:07+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/exports/why-we-dont-reach-out_final_16x9.mp4"
     }
   ],
   "narration_tempo": 0.95
