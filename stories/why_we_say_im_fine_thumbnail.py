@@ -39,8 +39,39 @@ def thumbnail(with_text: bool = True) -> str:
     return _doc(bg, "".join(art), text)
 
 
+def before_after(with_text: bool = True) -> str:
+    """Thumbnail C, like video 2: grey 'before' (smiling mask, sad face) | warm 'after' (honest talk on the couch)."""
+    from stories.the_liking_gap import couch_pair
+    from stories.why_we_say_im_fine import DANI
+    defs = ('<defs><filter id="grey"><feColorMatrix type="saturate" values="0.08"/></filter>'
+            '<clipPath id="left"><rect width="640" height="720"/></clipPath>'
+            '<clipPath id="right"><rect x="640" width="640" height="720"/></clipPath></defs>')
+    bg = '<rect width="640" height="720" fill="#262b35"/><rect x="640" width="640" height="720" fill="url(#warm)"/>'
+    s, x, y = 1.25, 300, 600
+    mx, my, r = 470, 300, 100
+    leah = (up(LEAH, x, y, s, "sad")
+            + f'<rect x="{mx - 7}" y="{my + r - 8}" width="14" height="150" rx="6" fill="#8a6d58"/>'
+            + f'<circle cx="{mx}" cy="{my}" r="{r}" fill="#ffe2b8" stroke="{INK}" stroke-width="9"/>'
+              f'<circle cx="{mx - 32}" cy="{my - 20}" r="11" fill="{INK}"/><circle cx="{mx + 32}" cy="{my - 20}" r="11" fill="{INK}"/>'
+              f'<path d="M{mx - 50},{my + 20} Q{mx},{my + 70} {mx + 50},{my + 20}" stroke="{INK}" stroke-width="9" stroke-linecap="round" fill="none"/>'
+            + f'<path d="M{x + 110 * s},{y + 80 * s} Q{mx + 40},{my + 290} {mx + 4},{my + 215}" stroke="{LEAH["shirt"]}" '
+              f'stroke-width="{46 * s}" stroke-linecap="round" fill="none"/><circle cx="{mx}" cy="{my + 205}" r="{27 * s}" fill="{LEAH["skin"]}"/>')
+    left = f'<g clip-path="url(#left)"><g filter="url(#grey)">{leah}</g></g>'
+    right = ('<g clip-path="url(#right)"><circle cx="960" cy="470" r="300" fill="url(#g)" opacity="0.5"/>'
+             '<g transform="translate(70 -107) scale(0.84)">' + couch_pair(LEAH, DANI, "laugh", "smile", x0=700) + '</g>'
+             f'<path d="M960,250 c-20,-30 -60,-10 -40,20 l40,40 l40,-40 c20,-30 -20,-50 -40,-20 z" fill="#E0552B"/></g>')
+    divider = '<rect x="634" width="12" height="720" fill="#f2e6d8"/>'
+    text = ""
+    if with_text:
+        text = ('<text x="640" y="168" text-anchor="middle" font-family="Anton" font-weight="400" font-size="150" '
+                'stroke="#14161a" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke">'
+                '<tspan fill="#ffffff">I\'M </tspan><tspan fill="#E0552B">NOT</tspan><tspan fill="#ffffff"> FINE.</tspan></text>')
+    return _doc(defs + bg, left + right + divider, text)
+
+
 if __name__ == "__main__":
     out = Path(__file__).resolve().parent.parent / "data" / "projects" / "why-we-say-im-fine" / "thumbnails"
     out.mkdir(parents=True, exist_ok=True)
     render_svg(thumbnail(True), out / "thumbnail_B.png", 1280, 720)
-    print(out / "thumbnail_B.png")
+    render_svg(before_after(True), out / "thumbnail_C.png", 1280, 720)
+    print(out)
