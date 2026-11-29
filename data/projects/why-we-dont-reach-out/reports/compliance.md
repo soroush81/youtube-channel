@@ -1,6 +1,6 @@
 # Compliance check: PASS
 
-Checked: narration, on-screen text
+Checked: illustration text, narration, on-screen text
 
 - **major** [people] (narration) “Social Psychology” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character
 

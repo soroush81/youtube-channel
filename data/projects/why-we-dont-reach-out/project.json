@@ -25,7 +25,7 @@
       "people-who-never-ask-for-help"
     ]
   },
-  "stage": "AUDIO_QC",
+  "stage": "SCRIPT_APPROVED",
   "created_at": "2026-11-29T08:54:59+00:00",
   "history": [
     {
@@ -67,6 +67,24 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 467.681
+    },
+    {
+      "ts": "2026-11-29T09:27:41+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-11-29T09:27:42+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-11-29T09:27:42+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v002.md"
     }
   ],
   "narration_tempo": 0.95

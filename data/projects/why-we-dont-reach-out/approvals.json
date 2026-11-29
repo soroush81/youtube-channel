@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-11-29T09:16:58+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v001.md",
-      "sha256": "eb1fb20c86b319dfb7333b02e19e67087f15bd98a31bc7c319bd85fd20c13280",
-      "notes": "Owner replied 'اوکیه' (OK) to the message asking to approve script v001 and the ~3,000-credit narration cost."
+      "at": "2026-11-29T09:27:42+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v002.md",
+      "sha256": "d3324c9d9987142a459adf6bbc00fd295147e553fd3c6e566704675f7e8f6f82",
+      "notes": "script_v002 = v001 text unchanged (verified by diff) + image directives. v001 approved by owner ('اوکیه'); owner said 'صدا خوبه، تصاویر رو شروع کن' (narration good, start illustrations)."
     }
   },
   "log": [
@@ -17,6 +17,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v001.md",
       "sha256": "eb1fb20c86b319dfb7333b02e19e67087f15bd98a31bc7c319bd85fd20c13280",
       "notes": "Owner replied 'اوکیه' (OK) to the message asking to approve script v001 and the ~3,000-credit narration cost.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-29T09:27:42+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v002.md",
+      "sha256": "d3324c9d9987142a459adf6bbc00fd295147e553fd3c6e566704675f7e8f6f82",
+      "notes": "script_v002 = v001 text unchanged (verified by diff) + image directives. v001 approved by owner ('اوکیه'); owner said 'صدا خوبه، تصاویر رو شروع کن' (narration good, start illustrations).",
       "event": "approved"
     }
   ]
