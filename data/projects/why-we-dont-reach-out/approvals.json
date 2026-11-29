@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v002.md",
       "sha256": "d3324c9d9987142a459adf6bbc00fd295147e553fd3c6e566704675f7e8f6f82",
       "notes": "script_v002 = v001 text unchanged (verified by diff) + image directives. v001 approved by owner ('اوکیه'); owner said 'صدا خوبه، تصاویر رو شروع کن' (narration good, start illustrations)."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-29T10:01:53+00:00",
+      "artifact": "data/projects/why-we-dont-reach-out/exports/why-we-dont-reach-out_final_16x9.mp4",
+      "sha256": "b71f7cd4370236bbe25eb4527c2b382ba7610c6bff5a5ca776e615494f68a37c",
+      "notes": "Owner wrote 'تایید میکنم' (I approve) after watching the 720p preview."
     }
   },
   "log": [
@@ -26,6 +34,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v002.md",
       "sha256": "d3324c9d9987142a459adf6bbc00fd295147e553fd3c6e566704675f7e8f6f82",
       "notes": "script_v002 = v001 text unchanged (verified by diff) + image directives. v001 approved by owner ('اوکیه'); owner said 'صدا خوبه، تصاویر رو شروع کن' (narration good, start illustrations).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-29T10:01:53+00:00",
+      "artifact": "data/projects/why-we-dont-reach-out/exports/why-we-dont-reach-out_final_16x9.mp4",
+      "sha256": "b71f7cd4370236bbe25eb4527c2b382ba7610c6bff5a5ca776e615494f68a37c",
+      "notes": "Owner wrote 'تایید میکنم' (I approve) after watching the 720p preview.",
       "event": "approved"
     }
   ]

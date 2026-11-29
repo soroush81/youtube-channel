@@ -9,18 +9,19 @@
 | 2 | the-liking-gap | They Probably Liked You More Than You Think | Approved; planned Tue 2026-12-01 19:00 NL |
 | 3 | why-we-say-im-fine | Why We Say "I'm Fine" When We're Not | Approved; planned Sat 2026-12-05 19:00 NL; thumbnail B (warm) recommended, A/B test optional |
 | S3 | short-im-fine | She Said "I'm Fine" Three Times (Short) | Approved; planned Mon 2026-12-07 19:30 NL (after video 3) |
+| 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
 - Analyze video 1's Audience retention graph when the owner sends it (was still processing on 2026-11-28).
-- Video 4: pick an idea. Candidates already proposed: "Why We Don't Reach Out to Old Friends" (Liu et al. 2023,
-  JPSP) and "Why We Hold Back Compliments" (Kumar & Epley 2018; Zhao & Epley 2021). Backlog: "Why Starting Over
-  Feels So Hard". Verify every source before writing.
+- Video 5: Spotlight effect (Gilovich, Medvec & Savitsky 2000, JPSP 78(2), 211-222): owner agreed in principle; verify the full text before writing.
+- Short from video 4 (e.g. the unsent message / reply scene), zero TTS cost.
+- Video 4 source note: the APA site blocks automated access; the owner supplied the PDF.
 - Optional later: Persian sister channel (reuse research/illustrations; test ElevenLabs Persian first);
   dashboard (Phase 5).
 - Owner is measuring Claude Code usage per video: start a fresh session per video and keep it focused.
 
 ## Credits
-- ElevenLabs: ~16k of ~127k monthly credits used (resets 2026-12-27; overage disabled).
+- ElevenLabs: ~19k of ~127k monthly credits used (resets 2026-12-27; overage disabled).
 
 ## Environment
 - Cloud environment "youtube-channel" (ElevenLabs key as a network secret; research hosts allowed).
