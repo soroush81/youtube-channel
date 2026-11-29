@@ -25,13 +25,36 @@
       "people-who-never-ask-for-help"
     ]
   },
-  "stage": "IDEA",
+  "stage": "ENGLISH_QC",
   "created_at": "2026-11-29T08:54:59+00:00",
   "history": [
     {
       "ts": "2026-11-29T08:54:59+00:00",
       "stage": "IDEA",
       "event": "project created"
+    },
+    {
+      "ts": "2026-11-29T09:04:31+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-11-29T09:04:31+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-11-29T09:04:47+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-11-29T09:04:59+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/why-we-dont-reach-out/scripts/script_v001.md"
     }
   ]
 }

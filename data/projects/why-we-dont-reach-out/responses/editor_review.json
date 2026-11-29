@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 95, "american": 100, "spoken": 96, "tone": 97},
+  "issues": [
+    {"paragraph": 18, "category": "naturalness", "severity": "minor", "excerpt": "message",
+     "suggestion": "keep", "message": "'message' is the core concept of the video; repetition reads naturally aloud."},
+    {"paragraph": 15, "category": "naturalness", "severity": "minor", "excerpt": "It showed up when... It showed up with...",
+     "suggestion": "keep", "message": "Deliberate repetition to show the effect replicating."}
+  ],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "Claims attributed to S1 (full text read) and limited to it; no percentages; 'nearly six thousand' matches KU release and summed sample sizes (~5,950). Weak-tie line phrased as 'misjudge it the most' (bigger gap), not 'appreciate most' (strong ties had higher absolute appreciation). Mechanism phrased as 'point to', not proof. Limits: US/UK samples, imagined scenarios, averages, positive relationships only, closeness not measured, the information-only intervention (S4) had no clear effect. Listen for: SoYon Rim (SOH-yon RIM), 'close' (adjective, klohs), 'preregistered'."
+}
