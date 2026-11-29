@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-29T09:05:15+00:00",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "major",
+      "area": "people",
+      "message": "“Social Psychology” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
+      "where": "narration"
+    }
+  ],
+  "checked_places": [
+    "narration",
+    "on-screen text"
+  ],
+  "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
+}
