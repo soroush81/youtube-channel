@@ -2,7 +2,7 @@
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-11-30T14:56:33+00:00
+- Checked: 2026-11-30T15:35:00+00:00
 - Words: 1217 · Estimated narration: 9.1 min
 - Editor review: complete
 
