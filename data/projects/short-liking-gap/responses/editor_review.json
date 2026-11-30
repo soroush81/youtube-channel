@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 96, "american": 100, "spoken": 96, "tone": 97},
+  "issues": [
+    {"paragraph": 3, "category": "naturalness", "severity": "minor", "excerpt": "They brought pairs of strangers",
+     "suggestion": "keep", "message": "'They' = the researchers; the on-screen card names Boothby, Cooney, Sandstrom & Clark (2018) since the setup sentence isn't in the excerpt."}
+  ],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "Verbatim excerpt of the owner-approved long-video script (script_v004) and its narration; no new words. Claims tagged [S1] (Boothby et al. 2018, read in full for video 2). Chart labelled as schematic."
+}

@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-11-30T21:09:26+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-liking-gap/scripts/script_v001.md",
+      "sha256": "478bb8eddff6556df2848b11e754b247d924711e0158525b13892aa9dab0ea2a",
+      "notes": "Owner asked for a Short of video 2 ('اره' to building it). Words and narration unchanged from the approved long video (script_v004)."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-11-30T21:09:26+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-liking-gap/scripts/script_v001.md",
+      "sha256": "478bb8eddff6556df2848b11e754b247d924711e0158525b13892aa9dab0ea2a",
+      "notes": "Owner asked for a Short of video 2 ('اره' to building it). Words and narration unchanged from the approved long video (script_v004).",
+      "event": "approved"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/short-liking-gap/thumbnails/thumbnail.jpg",
+  "small_preview": "/home/user/youtube-channel/data/projects/short-liking-gap/thumbnails/thumbnail_small.png",
+  "text": "Liked you",
+  "words": 2,
+  "contrast_ratio": 2.5,
+  "bytes": 62874,
+  "text_height_px_at_168w": 20.5,
+  "issues": [
+    "Low contrast (2.5:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
+}

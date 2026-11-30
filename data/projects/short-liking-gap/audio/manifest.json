@@ -1,0 +1,1217 @@
+{
+  "created_at": "2026-11-30T21:08:59+00:00",
+  "script_title": "He Was Sure She Didn't Like Him",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 0.95,
+    "source": "excerpt of the-liking-gap/audio/narration.wav"
+  },
+  "duration": 77.988,
+  "audio": "/home/user/youtube-channel/data/projects/short-liking-gap/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.073,
+      "end": 12.727,
+      "pause_after": 0.0,
+      "display_text": "It's one in the morning. Sam is lying in bed, replaying a conversation from six hours ago. \"I talked too much. That joke was weird. She was just being polite.\"",
+      "tts_text": "It's one in the morning. Sam is lying in bed, replaying a conversation from six hours ago. \"I talked too much. That joke was weird. She was just being polite.\"",
+      "key": "excerpt:0:0:None"
+    },
+    {
+      "index": 1,
+      "section": "HOOK",
+      "start": 13.513,
+      "end": 26.229,
+      "pause_after": 0.0,
+      "display_text": "Across town, the woman he talked to is telling her roommate, \"I met someone really nice tonight.\" One of them is wrong about that conversation. And research suggests it's probably Sam.",
+      "tts_text": "Across town, the woman he talked to is telling her roommate, \"I met someone really nice tonight.\" One of them is wrong about that conversation. And research suggests it's probably Sam.",
+      "key": "excerpt:1:0:None"
+    },
+    {
+      "index": 2,
+      "section": "INSIGHT",
+      "start": 27.088,
+      "end": 41.943,
+      "pause_after": 0.0,
+      "display_text": "They brought pairs of strangers into a lab and let them talk for about five minutes. Afterward, each person answered two questions in private. How much do you like your partner? And how much do you think your partner likes you?",
+      "tts_text": "They brought pairs of strangers into a lab and let them talk for about five minutes. Afterward, each person answered two questions in private. How much do you like your partner? And how much do you think your partner likes you?",
+      "key": "excerpt:6:15:None"
+    },
+    {
+      "index": 3,
+      "section": "INSIGHT",
+      "start": 42.734,
+      "end": 53.597,
+      "pause_after": 0.0,
+      "display_text": "The answers didn't match. Again and again, people underestimated how much the other person liked them. In other words, they were liked more than they knew.",
+      "tts_text": "The answers didn't match. Again and again, people underestimated how much the other person liked them. In other words, they were liked more than they knew.",
+      "key": "excerpt:7:0:26"
+    },
+    {
+      "index": 4,
+      "section": "SHIFT",
+      "start": 54.293,
+      "end": 64.651,
+      "pause_after": 0.0,
+      "display_text": "Which means that right now, there might be someone who enjoyed talking to you, and who's wondering whether you enjoyed talking to them. They probably liked you more than you think.",
+      "tts_text": "Which means that right now, there might be someone who enjoyed talking to you, and who's wondering whether you enjoyed talking to them. They probably liked you more than you think.",
+      "key": "excerpt:18:0:None"
+    },
+    {
+      "index": 5,
+      "section": "CONCLUSION",
+      "start": 65.439,
+      "end": 78.001,
+      "pause_after": 0.0,
+      "display_text": "So the next time you replay a conversation late at night, remember: you're only hearing your side. On the other side, someone might be saying, \"I met someone really nice tonight.\"",
+      "tts_text": "So the next time you replay a conversation late at night, remember: you're only hearing your side. On the other side, someone might be saying, \"I met someone really nice tonight.\"",
+      "key": "excerpt:25:0:None"
+    }
+  ],
+  "words": [
+    {
+      "text": "It's",
+      "start": 0.073,
+      "end": 0.179,
+      "paragraph": 0
+    },
+    {
+      "text": "one",
+      "start": 0.222,
+      "end": 0.348,
+      "paragraph": 0
+    },
+    {
+      "text": "in",
+      "start": 0.404,
+      "end": 0.516,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 0.537,
+      "end": 0.601,
+      "paragraph": 0
+    },
+    {
+      "text": "morning.",
+      "start": 0.653,
+      "end": 1.106,
+      "paragraph": 0
+    },
+    {
+      "text": "Sam",
+      "start": 1.337,
+      "end": 2.032,
+      "paragraph": 0
+    },
+    {
+      "text": "is",
+      "start": 2.088,
+      "end": 2.201,
+      "paragraph": 0
+    },
+    {
+      "text": "lying",
+      "start": 2.243,
+      "end": 2.453,
+      "paragraph": 0
+    },
+    {
+      "text": "in",
+      "start": 2.509,
+      "end": 2.622,
+      "paragraph": 0
+    },
+    {
+      "text": "bed,",
+      "start": 2.706,
+      "end": 3.127,
+      "paragraph": 0
+    },
+    {
+      "text": "replaying",
+      "start": 3.199,
+      "end": 3.716,
+      "paragraph": 0
+    },
+    {
+      "text": "a",
+      "start": 3.758,
+      "end": 3.801,
+      "paragraph": 0
+    },
+    {
+      "text": "conversation",
+      "start": 3.866,
+      "end": 4.643,
+      "paragraph": 0
+    },
+    {
+      "text": "from",
+      "start": 4.693,
+      "end": 4.895,
+      "paragraph": 0
+    },
+    {
+      "text": "six",
+      "start": 5.001,
+      "end": 5.316,
+      "paragraph": 0
+    },
+    {
+      "text": "hours",
+      "start": 5.372,
+      "end": 5.653,
+      "paragraph": 0
+    },
+    {
+      "text": "ago.",
+      "start": 5.758,
+      "end": 6.158,
+      "paragraph": 0
+    },
+    {
+      "text": "\"I",
+      "start": 6.664,
+      "end": 7.337,
+      "paragraph": 0
+    },
+    {
+      "text": "talked",
+      "start": 7.386,
+      "end": 7.674,
+      "paragraph": 0
+    },
+    {
+      "text": "too",
+      "start": 7.737,
+      "end": 7.927,
+      "paragraph": 0
+    },
+    {
+      "text": "much.",
+      "start": 7.994,
+      "end": 8.348,
+      "paragraph": 0
+    },
+    {
+      "text": "That",
+      "start": 8.499,
+      "end": 9.106,
+      "paragraph": 0
+    },
+    {
+      "text": "joke",
+      "start": 9.173,
+      "end": 9.443,
+      "paragraph": 0
+    },
+    {
+      "text": "was",
+      "start": 9.485,
+      "end": 9.611,
+      "paragraph": 0
+    },
+    {
+      "text": "weird.",
+      "start": 9.709,
+      "end": 10.369,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 10.601,
+      "end": 11.295,
+      "paragraph": 0
+    },
+    {
+      "text": "was",
+      "start": 11.337,
+      "end": 11.464,
+      "paragraph": 0
+    },
+    {
+      "text": "just",
+      "start": 11.514,
+      "end": 11.716,
+      "paragraph": 0
+    },
+    {
+      "text": "being",
+      "start": 11.772,
+      "end": 12.053,
+      "paragraph": 0
+    },
+    {
+      "text": "polite.\"",
+      "start": 12.126,
+      "end": 12.727,
+      "paragraph": 0
+    },
+    {
+      "text": "Across",
+      "start": 13.513,
+      "end": 13.934,
+      "paragraph": 1
+    },
+    {
+      "text": "town,",
+      "start": 14.001,
+      "end": 14.523,
+      "paragraph": 1
+    },
+    {
+      "text": "the",
+      "start": 14.544,
+      "end": 14.608,
+      "paragraph": 1
+    },
+    {
+      "text": "woman",
+      "start": 14.663,
+      "end": 14.944,
+      "paragraph": 1
+    },
+    {
+      "text": "he",
+      "start": 15.0,
+      "end": 15.113,
+      "paragraph": 1
+    },
+    {
+      "text": "talked",
+      "start": 15.161,
+      "end": 15.45,
+      "paragraph": 1
+    },
+    {
+      "text": "to",
+      "start": 15.505,
+      "end": 15.618,
+      "paragraph": 1
+    },
+    {
+      "text": "is",
+      "start": 15.674,
+      "end": 15.787,
+      "paragraph": 1
+    },
+    {
+      "text": "telling",
+      "start": 15.829,
+      "end": 16.123,
+      "paragraph": 1
+    },
+    {
+      "text": "her",
+      "start": 16.165,
+      "end": 16.292,
+      "paragraph": 1
+    },
+    {
+      "text": "roommate,",
+      "start": 16.338,
+      "end": 16.881,
+      "paragraph": 1
+    },
+    {
+      "text": "\"I",
+      "start": 17.176,
+      "end": 17.555,
+      "paragraph": 1
+    },
+    {
+      "text": "met",
+      "start": 17.618,
+      "end": 17.808,
+      "paragraph": 1
+    },
+    {
+      "text": "someone",
+      "start": 17.85,
+      "end": 18.144,
+      "paragraph": 1
+    },
+    {
+      "text": "really",
+      "start": 18.193,
+      "end": 18.481,
+      "paragraph": 1
+    },
+    {
+      "text": "nice",
+      "start": 18.549,
+      "end": 18.818,
+      "paragraph": 1
+    },
+    {
+      "text": "tonight.\"",
+      "start": 18.871,
+      "end": 19.323,
+      "paragraph": 1
+    },
+    {
+      "text": "One",
+      "start": 19.618,
+      "end": 20.502,
+      "paragraph": 1
+    },
+    {
+      "text": "of",
+      "start": 20.531,
+      "end": 20.587,
+      "paragraph": 1
+    },
+    {
+      "text": "them",
+      "start": 20.637,
+      "end": 20.839,
+      "paragraph": 1
+    },
+    {
+      "text": "is",
+      "start": 20.895,
+      "end": 21.008,
+      "paragraph": 1
+    },
+    {
+      "text": "wrong",
+      "start": 21.063,
+      "end": 21.344,
+      "paragraph": 1
+    },
+    {
+      "text": "about",
+      "start": 21.4,
+      "end": 21.681,
+      "paragraph": 1
+    },
+    {
+      "text": "that",
+      "start": 21.698,
+      "end": 21.765,
+      "paragraph": 1
+    },
+    {
+      "text": "conversation.",
+      "start": 21.831,
+      "end": 22.692,
+      "paragraph": 1
+    },
+    {
+      "text": "And",
+      "start": 22.86,
+      "end": 23.365,
+      "paragraph": 1
+    },
+    {
+      "text": "research",
+      "start": 23.421,
+      "end": 23.871,
+      "paragraph": 1
+    },
+    {
+      "text": "suggests",
+      "start": 23.945,
+      "end": 24.544,
+      "paragraph": 1
+    },
+    {
+      "text": "it's",
+      "start": 24.684,
+      "end": 25.05,
+      "paragraph": 1
+    },
+    {
+      "text": "probably",
+      "start": 25.115,
+      "end": 25.639,
+      "paragraph": 1
+    },
+    {
+      "text": "Sam.",
+      "start": 25.765,
+      "end": 26.229,
+      "paragraph": 1
+    },
+    {
+      "text": "They",
+      "start": 27.088,
+      "end": 27.964,
+      "paragraph": 2
+    },
+    {
+      "text": "brought",
+      "start": 28.006,
+      "end": 28.301,
+      "paragraph": 2
+    },
+    {
+      "text": "pairs",
+      "start": 28.343,
+      "end": 28.553,
+      "paragraph": 2
+    },
+    {
+      "text": "of",
+      "start": 28.609,
+      "end": 28.722,
+      "paragraph": 2
+    },
+    {
+      "text": "strangers",
+      "start": 28.772,
+      "end": 29.227,
+      "paragraph": 2
+    },
+    {
+      "text": "into",
+      "start": 29.278,
+      "end": 29.48,
+      "paragraph": 2
+    },
+    {
+      "text": "a",
+      "start": 29.564,
+      "end": 29.648,
+      "paragraph": 2
+    },
+    {
+      "text": "lab",
+      "start": 29.753,
+      "end": 30.069,
+      "paragraph": 2
+    },
+    {
+      "text": "and",
+      "start": 30.153,
+      "end": 30.406,
+      "paragraph": 2
+    },
+    {
+      "text": "let",
+      "start": 30.427,
+      "end": 30.49,
+      "paragraph": 2
+    },
+    {
+      "text": "them",
+      "start": 30.524,
+      "end": 30.659,
+      "paragraph": 2
+    },
+    {
+      "text": "talk",
+      "start": 30.726,
+      "end": 30.995,
+      "paragraph": 2
+    },
+    {
+      "text": "for",
+      "start": 31.017,
+      "end": 31.08,
+      "paragraph": 2
+    },
+    {
+      "text": "about",
+      "start": 31.135,
+      "end": 31.417,
+      "paragraph": 2
+    },
+    {
+      "text": "five",
+      "start": 31.484,
+      "end": 31.753,
+      "paragraph": 2
+    },
+    {
+      "text": "minutes.",
+      "start": 31.817,
+      "end": 32.427,
+      "paragraph": 2
+    },
+    {
+      "text": "Afterward,",
+      "start": 32.624,
+      "end": 34.195,
+      "paragraph": 2
+    },
+    {
+      "text": "each",
+      "start": 34.246,
+      "end": 34.448,
+      "paragraph": 2
+    },
+    {
+      "text": "person",
+      "start": 34.508,
+      "end": 34.869,
+      "paragraph": 2
+    },
+    {
+      "text": "answered",
+      "start": 34.925,
+      "end": 35.374,
+      "paragraph": 2
+    },
+    {
+      "text": "two",
+      "start": 35.417,
+      "end": 35.543,
+      "paragraph": 2
+    },
+    {
+      "text": "questions",
+      "start": 35.593,
+      "end": 36.048,
+      "paragraph": 2
+    },
+    {
+      "text": "in",
+      "start": 36.104,
+      "end": 36.217,
+      "paragraph": 2
+    },
+    {
+      "text": "private.",
+      "start": 36.29,
+      "end": 36.89,
+      "paragraph": 2
+    },
+    {
+      "text": "How",
+      "start": 37.122,
+      "end": 37.817,
+      "paragraph": 2
+    },
+    {
+      "text": "much",
+      "start": 37.867,
+      "end": 38.069,
+      "paragraph": 2
+    },
+    {
+      "text": "do",
+      "start": 38.125,
+      "end": 38.238,
+      "paragraph": 2
+    },
+    {
+      "text": "you",
+      "start": 38.259,
+      "end": 38.322,
+      "paragraph": 2
+    },
+    {
+      "text": "like",
+      "start": 38.355,
+      "end": 38.49,
+      "paragraph": 2
+    },
+    {
+      "text": "your",
+      "start": 38.524,
+      "end": 38.659,
+      "paragraph": 2
+    },
+    {
+      "text": "partner?",
+      "start": 38.722,
+      "end": 39.543,
+      "paragraph": 2
+    },
+    {
+      "text": "And",
+      "start": 39.638,
+      "end": 39.922,
+      "paragraph": 2
+    },
+    {
+      "text": "how",
+      "start": 39.964,
+      "end": 40.09,
+      "paragraph": 2
+    },
+    {
+      "text": "much",
+      "start": 40.124,
+      "end": 40.259,
+      "paragraph": 2
+    },
+    {
+      "text": "do",
+      "start": 40.314,
+      "end": 40.427,
+      "paragraph": 2
+    },
+    {
+      "text": "you",
+      "start": 40.448,
+      "end": 40.511,
+      "paragraph": 2
+    },
+    {
+      "text": "think",
+      "start": 40.54,
+      "end": 40.68,
+      "paragraph": 2
+    },
+    {
+      "text": "your",
+      "start": 40.713,
+      "end": 40.848,
+      "paragraph": 2
+    },
+    {
+      "text": "partner",
+      "start": 40.89,
+      "end": 41.185,
+      "paragraph": 2
+    },
+    {
+      "text": "likes",
+      "start": 41.241,
+      "end": 41.522,
+      "paragraph": 2
+    },
+    {
+      "text": "you?",
+      "start": 41.585,
+      "end": 41.943,
+      "paragraph": 2
+    },
+    {
+      "text": "The",
+      "start": 42.734,
+      "end": 42.902,
+      "paragraph": 3
+    },
+    {
+      "text": "answers",
+      "start": 42.955,
+      "end": 43.323,
+      "paragraph": 3
+    },
+    {
+      "text": "didn't",
+      "start": 43.391,
+      "end": 43.744,
+      "paragraph": 3
+    },
+    {
+      "text": "match.",
+      "start": 43.842,
+      "end": 45.008,
+      "paragraph": 3
+    },
+    {
+      "text": "Again",
+      "start": 45.12,
+      "end": 45.681,
+      "paragraph": 3
+    },
+    {
+      "text": "and",
+      "start": 45.723,
+      "end": 45.85,
+      "paragraph": 3
+    },
+    {
+      "text": "again,",
+      "start": 45.934,
+      "end": 46.692,
+      "paragraph": 3
+    },
+    {
+      "text": "people",
+      "start": 46.752,
+      "end": 47.113,
+      "paragraph": 3
+    },
+    {
+      "text": "underestimated",
+      "start": 47.169,
+      "end": 47.955,
+      "paragraph": 3
+    },
+    {
+      "text": "how",
+      "start": 47.997,
+      "end": 48.123,
+      "paragraph": 3
+    },
+    {
+      "text": "much",
+      "start": 48.174,
+      "end": 48.376,
+      "paragraph": 3
+    },
+    {
+      "text": "the",
+      "start": 48.397,
+      "end": 48.46,
+      "paragraph": 3
+    },
+    {
+      "text": "other",
+      "start": 48.502,
+      "end": 48.713,
+      "paragraph": 3
+    },
+    {
+      "text": "person",
+      "start": 48.773,
+      "end": 49.134,
+      "paragraph": 3
+    },
+    {
+      "text": "liked",
+      "start": 49.176,
+      "end": 49.386,
+      "paragraph": 3
+    },
+    {
+      "text": "them.",
+      "start": 49.454,
+      "end": 49.808,
+      "paragraph": 3
+    },
+    {
+      "text": "In",
+      "start": 50.116,
+      "end": 50.734,
+      "paragraph": 3
+    },
+    {
+      "text": "other",
+      "start": 50.762,
+      "end": 50.902,
+      "paragraph": 3
+    },
+    {
+      "text": "words,",
+      "start": 50.973,
+      "end": 51.744,
+      "paragraph": 3
+    },
+    {
+      "text": "they",
+      "start": 51.778,
+      "end": 51.913,
+      "paragraph": 3
+    },
+    {
+      "text": "were",
+      "start": 51.963,
+      "end": 52.165,
+      "paragraph": 3
+    },
+    {
+      "text": "liked",
+      "start": 52.221,
+      "end": 52.502,
+      "paragraph": 3
+    },
+    {
+      "text": "more",
+      "start": 52.553,
+      "end": 52.755,
+      "paragraph": 3
+    },
+    {
+      "text": "than",
+      "start": 52.789,
+      "end": 52.923,
+      "paragraph": 3
+    },
+    {
+      "text": "they",
+      "start": 52.94,
+      "end": 53.008,
+      "paragraph": 3
+    },
+    {
+      "text": "knew.",
+      "start": 53.109,
+      "end": 53.597,
+      "paragraph": 3
+    },
+    {
+      "text": "Which",
+      "start": 54.293,
+      "end": 54.462,
+      "paragraph": 4
+    },
+    {
+      "text": "means",
+      "start": 54.504,
+      "end": 54.714,
+      "paragraph": 4
+    },
+    {
+      "text": "that",
+      "start": 54.748,
+      "end": 54.883,
+      "paragraph": 4
+    },
+    {
+      "text": "right",
+      "start": 54.925,
+      "end": 55.135,
+      "paragraph": 4
+    },
+    {
+      "text": "now,",
+      "start": 55.22,
+      "end": 55.893,
+      "paragraph": 4
+    },
+    {
+      "text": "there",
+      "start": 55.922,
+      "end": 56.062,
+      "paragraph": 4
+    },
+    {
+      "text": "might",
+      "start": 56.104,
+      "end": 56.314,
+      "paragraph": 4
+    },
+    {
+      "text": "be",
+      "start": 56.37,
+      "end": 56.483,
+      "paragraph": 4
+    },
+    {
+      "text": "someone",
+      "start": 56.525,
+      "end": 56.82,
+      "paragraph": 4
+    },
+    {
+      "text": "who",
+      "start": 56.862,
+      "end": 56.988,
+      "paragraph": 4
+    },
+    {
+      "text": "enjoyed",
+      "start": 57.041,
+      "end": 57.409,
+      "paragraph": 4
+    },
+    {
+      "text": "talking",
+      "start": 57.462,
+      "end": 57.83,
+      "paragraph": 4
+    },
+    {
+      "text": "to",
+      "start": 57.886,
+      "end": 57.999,
+      "paragraph": 4
+    },
+    {
+      "text": "you,",
+      "start": 58.062,
+      "end": 58.672,
+      "paragraph": 4
+    },
+    {
+      "text": "and",
+      "start": 58.693,
+      "end": 58.756,
+      "paragraph": 4
+    },
+    {
+      "text": "who's",
+      "start": 58.799,
+      "end": 59.009,
+      "paragraph": 4
+    },
+    {
+      "text": "wondering",
+      "start": 59.06,
+      "end": 59.514,
+      "paragraph": 4
+    },
+    {
+      "text": "whether",
+      "start": 59.546,
+      "end": 59.767,
+      "paragraph": 4
+    },
+    {
+      "text": "you",
+      "start": 59.83,
+      "end": 60.02,
+      "paragraph": 4
+    },
+    {
+      "text": "enjoyed",
+      "start": 60.072,
+      "end": 60.441,
+      "paragraph": 4
+    },
+    {
+      "text": "talking",
+      "start": 60.493,
+      "end": 60.862,
+      "paragraph": 4
+    },
+    {
+      "text": "to",
+      "start": 60.918,
+      "end": 61.03,
+      "paragraph": 4
+    },
+    {
+      "text": "them.",
+      "start": 61.081,
+      "end": 61.451,
+      "paragraph": 4
+    },
+    {
+      "text": "They",
+      "start": 61.687,
+      "end": 62.63,
+      "paragraph": 4
+    },
+    {
+      "text": "probably",
+      "start": 62.676,
+      "end": 63.051,
+      "paragraph": 4
+    },
+    {
+      "text": "liked",
+      "start": 63.122,
+      "end": 63.472,
+      "paragraph": 4
+    },
+    {
+      "text": "you",
+      "start": 63.493,
+      "end": 63.556,
+      "paragraph": 4
+    },
+    {
+      "text": "more",
+      "start": 63.607,
+      "end": 63.809,
+      "paragraph": 4
+    },
+    {
+      "text": "than",
+      "start": 63.843,
+      "end": 63.978,
+      "paragraph": 4
+    },
+    {
+      "text": "you",
+      "start": 63.999,
+      "end": 64.062,
+      "paragraph": 4
+    },
+    {
+      "text": "think.",
+      "start": 64.132,
+      "end": 64.651,
+      "paragraph": 4
+    },
+    {
+      "text": "So",
+      "start": 65.439,
+      "end": 65.453,
+      "paragraph": 5
+    },
+    {
+      "text": "the",
+      "start": 65.495,
+      "end": 65.622,
+      "paragraph": 5
+    },
+    {
+      "text": "next",
+      "start": 65.672,
+      "end": 65.874,
+      "paragraph": 5
+    },
+    {
+      "text": "time",
+      "start": 65.942,
+      "end": 66.211,
+      "paragraph": 5
+    },
+    {
+      "text": "you",
+      "start": 66.253,
+      "end": 66.379,
+      "paragraph": 5
+    },
+    {
+      "text": "replay",
+      "start": 66.452,
+      "end": 66.885,
+      "paragraph": 5
+    },
+    {
+      "text": "a",
+      "start": 66.927,
+      "end": 66.969,
+      "paragraph": 5
+    },
+    {
+      "text": "conversation",
+      "start": 67.034,
+      "end": 67.811,
+      "paragraph": 5
+    },
+    {
+      "text": "late",
+      "start": 67.862,
+      "end": 68.064,
+      "paragraph": 5
+    },
+    {
+      "text": "at",
+      "start": 68.092,
+      "end": 68.148,
+      "paragraph": 5
+    },
+    {
+      "text": "night,",
+      "start": 68.218,
+      "end": 68.99,
+      "paragraph": 5
+    },
+    {
+      "text": "remember:",
+      "start": 69.055,
+      "end": 70.043,
+      "paragraph": 5
+    },
+    {
+      "text": "you're",
+      "start": 70.158,
+      "end": 70.59,
+      "paragraph": 5
+    },
+    {
+      "text": "only",
+      "start": 70.657,
+      "end": 70.927,
+      "paragraph": 5
+    },
+    {
+      "text": "hearing",
+      "start": 70.979,
+      "end": 71.348,
+      "paragraph": 5
+    },
+    {
+      "text": "your",
+      "start": 71.398,
+      "end": 71.601,
+      "paragraph": 5
+    },
+    {
+      "text": "side.",
+      "start": 71.702,
+      "end": 72.19,
+      "paragraph": 5
+    },
+    {
+      "text": "On",
+      "start": 72.527,
+      "end": 73.201,
+      "paragraph": 5
+    },
+    {
+      "text": "the",
+      "start": 73.222,
+      "end": 73.285,
+      "paragraph": 5
+    },
+    {
+      "text": "other",
+      "start": 73.327,
+      "end": 73.537,
+      "paragraph": 5
+    },
+    {
+      "text": "side,",
+      "start": 73.622,
+      "end": 74.295,
+      "paragraph": 5
+    },
+    {
+      "text": "someone",
+      "start": 74.337,
+      "end": 74.632,
+      "paragraph": 5
+    },
+    {
+      "text": "might",
+      "start": 74.674,
+      "end": 74.885,
+      "paragraph": 5
+    },
+    {
+      "text": "be",
+      "start": 74.913,
+      "end": 74.969,
+      "paragraph": 5
+    },
+    {
+      "text": "saying,",
+      "start": 75.042,
+      "end": 75.643,
+      "paragraph": 5
+    },
+    {
+      "text": "\"I",
+      "start": 75.853,
+      "end": 76.148,
+      "paragraph": 5
+    },
+    {
+      "text": "met",
+      "start": 76.19,
+      "end": 76.316,
+      "paragraph": 5
+    },
+    {
+      "text": "someone",
+      "start": 76.369,
+      "end": 76.737,
+      "paragraph": 5
+    },
+    {
+      "text": "really",
+      "start": 76.786,
+      "end": 77.074,
+      "paragraph": 5
+    },
+    {
+      "text": "nice",
+      "start": 77.142,
+      "end": 77.411,
+      "paragraph": 5
+    },
+    {
+      "text": "tonight.\"",
+      "start": 77.474,
+      "end": 78.001,
+      "paragraph": 5
+    }
+  ]
+}
