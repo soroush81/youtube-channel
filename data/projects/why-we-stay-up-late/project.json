@@ -25,7 +25,7 @@
     "created_at": "2026-11-30T14:47:39+00:00",
     "similar_to": []
   },
-  "stage": "VISUALS",
+  "stage": "FINAL_QC",
   "created_at": "2026-11-30T14:47:39+00:00",
   "history": [
     {
@@ -106,6 +106,23 @@
       "stage": "VISUALS",
       "event": "43 scenes",
       "storyboard": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-11-30T16:00:07+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered why-we-stay-up-late_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-11-30T16:00:59+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/exports/why-we-stay-up-late_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-11-30T16:02:01+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/exports/why-we-stay-up-late_final_16x9.mp4"
     }
   ],
   "narration_tempo": 0.95
