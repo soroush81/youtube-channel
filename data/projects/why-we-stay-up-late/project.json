@@ -1,0 +1,37 @@
+{
+  "video_id": "why-we-stay-up-late",
+  "format": "long",
+  "idea": {
+    "id": "why-we-stay-up-late",
+    "working_title": "Why You Stay Up Late Even When You're Exhausted",
+    "topic": "bedtime procrastination (online: 'revenge bedtime procrastination'): going to bed later than intended with nothing stopping you",
+    "target_audience": "busy adults who scroll or watch 'one more' at night although tired",
+    "viewer_problem": "I'm exhausted, I want to sleep, so why am I still up at 1 a.m.?",
+    "emotional_hook": "11:30 p.m.: 'just one more video'. 1:14 a.m.: still awake, the only hour of the day that felt like hers",
+    "main_takeaway": "It's usually not laziness: a draining day leaves little left for the hardest decision of the evening (stopping), and for night owls the clock itself works against them.",
+    "storytelling_angle": "one ordinary workday of a character, from a demanding day to the late-night phone glow",
+    "thumbnail_concept": "dark room, face lit by phone glow, clock 1:14 AM; text JUST ONE MORE.",
+    "format": "long",
+    "estimated_minutes": 8.0,
+    "research_requirements": [
+      "Kroese et al. 2014 Front Psychol 5:611 (read, PMC)",
+      "Kamphorst et al. 2018 Front Psychol 9:252 (read, PMC)",
+      "Kühnel, Syrek & Dreher 2018 Front Psychol 9:77 (read, PMC)",
+      "Nauts et al. 2019 Behav Sleep Med (not readable here; ask owner for PDF or leave out)"
+    ],
+    "originality_notes": "Owner chose it for search demand (Nov 30 2026). Honest about correlational evidence and the scientific debate (self-control vs chronotype). No medical advice; suggest a professional for persistent sleep problems.",
+    "evergreen_score": 8,
+    "status": "in_production",
+    "created_at": "2026-11-30T14:47:39+00:00",
+    "similar_to": []
+  },
+  "stage": "IDEA",
+  "created_at": "2026-11-30T14:47:39+00:00",
+  "history": [
+    {
+      "ts": "2026-11-30T14:47:39+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    }
+  ]
+}

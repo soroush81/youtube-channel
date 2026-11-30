@@ -1,0 +1,57 @@
+{
+  "video_id": "why-we-stay-up-late",
+  "updated_at": "2026-11-30T00:00:00+00:00",
+  "sources": [
+    {
+      "id": "S1",
+      "claim": "Bedtime procrastination is 'failing to go to bed at the intended time, while no external circumstances prevent a person from doing so' (abstract). Online survey, N=177 adults (Amazon Mechanical Turk, self-selected; 203 completed, 7 with sleep disorders and 19 night-shift workers excluded; 48.6% male; mean age 37.9, SD 11.0; employed 72.3%). New 9-item Bedtime Procrastination Scale (1 never - 5 always; alpha .92), items include 'I go to bed later than I had intended' (item wording from appendix: unverified, use paraphrase). Sleep: about 30% slept 6 hours or less on weeknights; about 84% felt they slept too little or were tired at least once a week. Bedtime procrastination correlated with insufficient sleep (r=.61), fewer hours (r=-.49), daytime fatigue (r=.46) and lower self-regulation (r=-.52); it predicted insufficient sleep beyond demographics and self-regulation (hierarchical regression, added R2 .09-.23). Authors: going to bed is a 'when' not an 'if' behavior; it is not unpleasant in itself, people seem reluctant to quit other activities; they suggest electronic devices and 24/7 entertainment may play a role and the problem may be relatively modern (speculation). Practical idea they propose: simple low-effort plans (implementation intentions, i.e. if-then plans) because the decision comes late in the day when self-control is low.",
+      "source_title": "Bedtime procrastination: introducing a new area of procrastination",
+      "url": "https://doi.org/10.3389/fpsyg.2014.00611",
+      "publisher": "Frontiers in Psychology 5:611 (June 2014), open access; read at PMC4062817",
+      "authors": "Floor M. Kroese, Denise T. D. De Ridder, Catharine Evers, Marieke A. Adriaanse",
+      "year": 2014,
+      "evidence_level": "emerging",
+      "notes": "Read in full via PMC (abstract, methods, results, tables, discussion verbatim; appendix item list and reference list not verbatim). Correlational, self-report, cross-sectional: 'does not allow for causal inferences'; reverse causation possible (less sleep -> less self-control). Country of participants not stated (MTurk).",
+      "verified": true,
+      "verified_by": "Claude (full-text read via PMC, Nov 30 2026)"
+    },
+    {
+      "id": "S2",
+      "claim": "'Too depleted to turn in': N=218 adults (MTurk; sleep disorders/night shifts excluded; mean age 35, range 18-75) reported, about the previous day, how many desires they had tried to resist in six 3-hour time slots, and their bedtime procrastination that night. People who had resisted more desires during the day reported more bedtime procrastination that night (Spearman r=.21, p=.001; minutes of procrastination r=.17); authors call it a small to moderate effect. Mean self-reported procrastination 22 minutes, but 67% reported none that night. An unpublished replication gave r=.27. Limitation (authors): people who procrastinated may have recalled more resist attempts because they felt more tired; design cannot show they lacked resources.",
+      "source_title": "Too Depleted to Turn In: The Relevance of End-of-the-Day Resource Depletion for Reducing Bedtime Procrastination",
+      "url": "https://doi.org/10.3389/fpsyg.2018.00252",
+      "publisher": "Frontiers in Psychology 9:252 (March 2018), open access; read at PMC5890113",
+      "authors": "Bart A. Kamphorst, Sanne Nauts, Denise T. D. De Ridder, Joel H. Anderson",
+      "year": 2018,
+      "evidence_level": "emerging",
+      "notes": "Read via PMC (abstract, intro, methods, results, discussion verbatim; references not). Retrospective one-day recall survey, not a multi-day diary. Correlational.",
+      "verified": true,
+      "verified_by": "Claude (full-text read via PMC, Nov 30 2026)"
+    },
+    {
+      "id": "S3",
+      "claim": "Daily diary study of 108 employees (non-shift, no sleep disorder; 46% female, mean age 41; German institutions; 5 work days, 399 day-to-next-day pairs). Chronotype measured with the Munich ChronoType Questionnaire (midpoint of sleep on free days). Later chronotypes ('night owls') tended to report more bedtime procrastination on work days, and for them it declined over the work week (strongest on Monday). Contrary to a pure self-control-failure view, on evenings with fewer momentary self-control resources employees showed LESS bedtime procrastination. Authors argue it can be 'an indicator of a mismatch between employees' endogenous, biological clocks (that is, chronotype) and societal requirements.' A published commentary by Kroese et al. (2018, Front Psychol 9:915, PMC6004502, read) disputes this and says it should not be reduced 'to a biological issue': scientists still debate the causes.",
+      "source_title": "Why Don't You Go to Bed on Time? A Daily Diary Study on the Relationships between Chronotype, Self-Control Resources and the Phenomenon of Bedtime Procrastination",
+      "url": "https://doi.org/10.3389/fpsyg.2018.00077",
+      "publisher": "Frontiers in Psychology 9:77 (Feb 2018), open access; read at PMC5801309",
+      "authors": "Jana Kühnel, Christine J. Syrek, Anja Dreher",
+      "year": 2018,
+      "evidence_level": "contested",
+      "notes": "Abstract, intro, methods and first half of results read verbatim; discussion/limitations only via summary, so do not use claims from those parts. Main chronotype effect alone was not significant (p=.09); the significant finding is the chronotype x day-of-week interaction. Say 'tended to'.",
+      "verified": true,
+      "verified_by": "Claude (PMC read, abstract+methods+results verbatim, Nov 30 2026)"
+    }
+  ],
+  "removed_or_qualified": [
+    "Never say bedtime procrastination CAUSES bad sleep, health problems or anything else: all studies are correlational/self-report.",
+    "'Revenge bedtime procrastination' is the internet's name; the papers say 'bedtime procrastination'. Do not claim a specific origin (Chinese phrase, a tweet): only secondary sources found, origin unverified.",
+    "Nauts et al. 2019 (Behav Sleep Med 17(6), 753-762; qualitative, 17 interviews; 'deliberate', 'mindless', 'strategic' delay; 'me time') NOT read: host unreachable. Leave out unless the owner supplies the PDF. Do not present 'me time' as a research finding; it can be the character's feeling only.",
+    "Kroese et al. 2016 J Health Psychol (Dutch sample >2,000, 12.7% figure) seen only in a BPS Research Digest summary: not used.",
+    "No sleep-health statistics (hours needed, disease risk): none read in a primary source. No medical advice; persistent sleep problems -> talk to a doctor.",
+    "No percentages framed as 'X% of people do this' beyond the S1 sample facts; say 'in one survey of 177 adults'."
+  ],
+  "open_questions": [
+    "All samples are online US-recruited (country not stated) or German employees; generalizability unclear.",
+    "Self-control vs body-clock explanations are debated (S3 vs Kroese et al. 2018 commentary)."
+  ]
+}
