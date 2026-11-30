@@ -10,6 +10,7 @@
 | 3 | why-we-say-im-fine | Why We Say "I'm Fine" When We're Not | Approved; planned Sat 2026-12-05 19:00 NL; thumbnail B (warm) recommended, A/B test optional |
 | S3 | short-im-fine | She Said "I'm Fine" Three Times (Short) | Approved; planned Mon 2026-12-07 19:30 NL (after video 3) |
 | 5 | why-we-stay-up-late | Revenge Bedtime Procrastination: Why We Stay Up Late | Approved 2026-11-30 ("Perfect"); upload package ready; proposed Sat 2026-12-12 19:00 NL (to confirm); thumbnail A (JUST ONE MORE.) |
+| S5 | short-stay-up-late | Why She's Still Awake at 1:14 A.M. (Short) | Built 2026-11-30 (1:11, narration reused, final QC PASS); preview sent; awaiting owner approval |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
@@ -18,7 +19,6 @@
 - Video 6: Spotlight effect (Gilovich, Medvec & Savitsky 2000, JPSP 78(2), 211-222): owner agreed in principle; verify the full text before writing. (Owner chose the trendier bedtime-procrastination topic for video 5.)
 - Video 5 source note: Nauts et al. 2019 full text was pasted by the owner (T&F not reachable).
 - Short from video 4 (e.g. the unsent message / reply scene), zero TTS cost.
-- Short from video 5 (1:14 a.m. hook or the three patterns), zero TTS cost.
 - Video 4 source note: the APA site blocks automated access; the owner supplied the PDF.
 - Optional later: Persian sister channel (reuse research/illustrations; test ElevenLabs Persian first);
   dashboard (Phase 5).

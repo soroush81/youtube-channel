@@ -1,0 +1,1163 @@
+{
+  "created_at": "2026-11-30T19:14:17+00:00",
+  "script_title": "Why She's Still Awake at 1:14 A.M.",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 0.95,
+    "source": "excerpt of why-we-stay-up-late/audio/narration.wav"
+  },
+  "duration": 70.68,
+  "audio": "/home/user/youtube-channel/data/projects/short-stay-up-late/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.077,
+      "end": 14.07,
+      "pause_after": 0.0,
+      "display_text": "It's one fourteen in the morning. Lena is lying in bed, and the only light in the room is her phone. Her eyes are burning. Her alarm is set for six thirty. She knows exactly how tomorrow is going to feel.",
+      "tts_text": "It's one fourteen in the morning. Lena is lying in bed, and the only light in the room is her phone. Her eyes are burning. Her alarm is set for six thirty. She knows exactly how tomorrow is going to feel.",
+      "key": "excerpt:0:0:None"
+    },
+    {
+      "index": 1,
+      "section": "HOOK",
+      "start": 14.86,
+      "end": 17.133,
+      "pause_after": 0.0,
+      "display_text": "She swipes to the next video anyway.",
+      "tts_text": "She swipes to the next video anyway.",
+      "key": "excerpt:1:0:None"
+    },
+    {
+      "index": 2,
+      "section": "HOOK",
+      "start": 18.003,
+      "end": 18.997,
+      "pause_after": 0.0,
+      "display_text": "Just one more.",
+      "tts_text": "Just one more.",
+      "key": "excerpt:2:0:None"
+    },
+    {
+      "index": 3,
+      "section": "INSIGHT",
+      "start": 19.867,
+      "end": 24.92,
+      "pause_after": 0.0,
+      "display_text": "Online, this has a dramatic name: revenge bedtime procrastination.",
+      "tts_text": "Online, this has a dramatic name: revenge bedtime procrastination.",
+      "key": "excerpt:12:0:9"
+    },
+    {
+      "index": 4,
+      "section": "INSIGHT",
+      "start": 25.557,
+      "end": 31.957,
+      "pause_after": 0.0,
+      "display_text": "It means failing to go to bed at the time you intended, when nothing outside of you is stopping you.",
+      "tts_text": "It means failing to go to bed at the time you intended, when nothing outside of you is stopping you.",
+      "key": "excerpt:12:31:None"
+    },
+    {
+      "index": 5,
+      "section": "INSIGHT",
+      "start": 32.741,
+      "end": 43.036,
+      "pause_after": 0.0,
+      "display_text": "One woman put it simply: \"I deserved it.\" Another, a woman of fifty, called it \"a way of revolting against all the obligations that you have.\"",
+      "tts_text": "One woman put it simply: \"I deserved it.\" Another, a woman of fifty, called it \"a way of revolting against all the obligations that you have.\"",
+      "key": "excerpt:16:28:None"
+    },
+    {
+      "index": 6,
+      "section": "INSIGHT",
+      "start": 43.823,
+      "end": 54.181,
+      "pause_after": 0.0,
+      "display_text": "Maybe that's why the dramatic name feels so true. It isn't aimed at anyone. It's a quiet protest against a day that belonged to everyone else.",
+      "tts_text": "Maybe that's why the dramatic name feels so true. It isn't aimed at anyone. It's a quiet protest against a day that belonged to everyone else.",
+      "key": "excerpt:17:0:None"
+    },
+    {
+      "index": 7,
+      "section": "SHIFT",
+      "start": 54.967,
+      "end": 61.788,
+      "pause_after": 0.0,
+      "display_text": "The need is real. The problem is that the only place she can find it is in the hours meant for sleep.",
+      "tts_text": "The need is real. The problem is that the only place she can find it is in the hours meant for sleep.",
+      "key": "excerpt:26:0:None"
+    },
+    {
+      "index": 8,
+      "section": "CONCLUSION",
+      "start": 62.526,
+      "end": 70.683,
+      "pause_after": 0.0,
+      "display_text": "Ask a softer question instead. What was I missing today? And how can I give it to myself a little earlier tomorrow?",
+      "tts_text": "Ask a softer question instead. What was I missing today? And how can I give it to myself a little earlier tomorrow?",
+      "key": "excerpt:35:17:None"
+    }
+  ],
+  "words": [
+    {
+      "text": "It's",
+      "start": 0.077,
+      "end": 0.259,
+      "paragraph": 0
+    },
+    {
+      "text": "one",
+      "start": 0.302,
+      "end": 0.428,
+      "paragraph": 0
+    },
+    {
+      "text": "fourteen",
+      "start": 0.484,
+      "end": 0.933,
+      "paragraph": 0
+    },
+    {
+      "text": "in",
+      "start": 0.989,
+      "end": 1.102,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 1.123,
+      "end": 1.186,
+      "paragraph": 0
+    },
+    {
+      "text": "morning.",
+      "start": 1.238,
+      "end": 1.691,
+      "paragraph": 0
+    },
+    {
+      "text": "Lena",
+      "start": 1.876,
+      "end": 2.617,
+      "paragraph": 0
+    },
+    {
+      "text": "is",
+      "start": 2.702,
+      "end": 2.87,
+      "paragraph": 0
+    },
+    {
+      "text": "lying",
+      "start": 2.912,
+      "end": 3.123,
+      "paragraph": 0
+    },
+    {
+      "text": "in",
+      "start": 3.178,
+      "end": 3.291,
+      "paragraph": 0
+    },
+    {
+      "text": "bed,",
+      "start": 3.375,
+      "end": 4.133,
+      "paragraph": 0
+    },
+    {
+      "text": "and",
+      "start": 4.154,
+      "end": 4.217,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 4.238,
+      "end": 4.302,
+      "paragraph": 0
+    },
+    {
+      "text": "only",
+      "start": 4.352,
+      "end": 4.554,
+      "paragraph": 0
+    },
+    {
+      "text": "light",
+      "start": 4.61,
+      "end": 4.891,
+      "paragraph": 0
+    },
+    {
+      "text": "in",
+      "start": 4.919,
+      "end": 4.975,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 4.996,
+      "end": 5.059,
+      "paragraph": 0
+    },
+    {
+      "text": "room",
+      "start": 5.11,
+      "end": 5.312,
+      "paragraph": 0
+    },
+    {
+      "text": "is",
+      "start": 5.368,
+      "end": 5.481,
+      "paragraph": 0
+    },
+    {
+      "text": "her",
+      "start": 5.544,
+      "end": 5.733,
+      "paragraph": 0
+    },
+    {
+      "text": "phone.",
+      "start": 5.804,
+      "end": 6.659,
+      "paragraph": 0
+    },
+    {
+      "text": "Her",
+      "start": 6.786,
+      "end": 7.165,
+      "paragraph": 0
+    },
+    {
+      "text": "eyes",
+      "start": 7.215,
+      "end": 7.417,
+      "paragraph": 0
+    },
+    {
+      "text": "are",
+      "start": 7.438,
+      "end": 7.502,
+      "paragraph": 0
+    },
+    {
+      "text": "burning.",
+      "start": 7.565,
+      "end": 8.091,
+      "paragraph": 0
+    },
+    {
+      "text": "Her",
+      "start": 8.259,
+      "end": 8.765,
+      "paragraph": 0
+    },
+    {
+      "text": "alarm",
+      "start": 8.821,
+      "end": 9.102,
+      "paragraph": 0
+    },
+    {
+      "text": "is",
+      "start": 9.157,
+      "end": 9.27,
+      "paragraph": 0
+    },
+    {
+      "text": "set",
+      "start": 9.312,
+      "end": 9.438,
+      "paragraph": 0
+    },
+    {
+      "text": "for",
+      "start": 9.481,
+      "end": 9.607,
+      "paragraph": 0
+    },
+    {
+      "text": "six",
+      "start": 9.691,
+      "end": 9.944,
+      "paragraph": 0
+    },
+    {
+      "text": "thirty.",
+      "start": 10.016,
+      "end": 10.617,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 10.828,
+      "end": 11.459,
+      "paragraph": 0
+    },
+    {
+      "text": "knows",
+      "start": 11.502,
+      "end": 11.712,
+      "paragraph": 0
+    },
+    {
+      "text": "exactly",
+      "start": 11.807,
+      "end": 12.47,
+      "paragraph": 0
+    },
+    {
+      "text": "how",
+      "start": 12.512,
+      "end": 12.638,
+      "paragraph": 0
+    },
+    {
+      "text": "tomorrow",
+      "start": 12.685,
+      "end": 13.059,
+      "paragraph": 0
+    },
+    {
+      "text": "is",
+      "start": 13.115,
+      "end": 13.228,
+      "paragraph": 0
+    },
+    {
+      "text": "going",
+      "start": 13.27,
+      "end": 13.481,
+      "paragraph": 0
+    },
+    {
+      "text": "to",
+      "start": 13.509,
+      "end": 13.565,
+      "paragraph": 0
+    },
+    {
+      "text": "feel.",
+      "start": 13.632,
+      "end": 14.07,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 14.86,
+      "end": 15.028,
+      "paragraph": 1
+    },
+    {
+      "text": "swipes",
+      "start": 15.084,
+      "end": 15.449,
+      "paragraph": 1
+    },
+    {
+      "text": "to",
+      "start": 15.505,
+      "end": 15.618,
+      "paragraph": 1
+    },
+    {
+      "text": "the",
+      "start": 15.639,
+      "end": 15.702,
+      "paragraph": 1
+    },
+    {
+      "text": "next",
+      "start": 15.752,
+      "end": 15.954,
+      "paragraph": 1
+    },
+    {
+      "text": "video",
+      "start": 16.039,
+      "end": 16.46,
+      "paragraph": 1
+    },
+    {
+      "text": "anyway.",
+      "start": 16.544,
+      "end": 17.133,
+      "paragraph": 1
+    },
+    {
+      "text": "Just",
+      "start": 18.003,
+      "end": 18.071,
+      "paragraph": 2
+    },
+    {
+      "text": "one",
+      "start": 18.155,
+      "end": 18.408,
+      "paragraph": 2
+    },
+    {
+      "text": "more.",
+      "start": 18.509,
+      "end": 18.997,
+      "paragraph": 2
+    },
+    {
+      "text": "Online,",
+      "start": 19.867,
+      "end": 20.541,
+      "paragraph": 3
+    },
+    {
+      "text": "this",
+      "start": 20.574,
+      "end": 20.709,
+      "paragraph": 3
+    },
+    {
+      "text": "has",
+      "start": 20.751,
+      "end": 20.878,
+      "paragraph": 3
+    },
+    {
+      "text": "a",
+      "start": 20.92,
+      "end": 20.962,
+      "paragraph": 3
+    },
+    {
+      "text": "dramatic",
+      "start": 21.027,
+      "end": 21.551,
+      "paragraph": 3
+    },
+    {
+      "text": "name:",
+      "start": 21.619,
+      "end": 22.52,
+      "paragraph": 3
+    },
+    {
+      "text": "revenge",
+      "start": 22.599,
+      "end": 23.151,
+      "paragraph": 3
+    },
+    {
+      "text": "bedtime",
+      "start": 23.225,
+      "end": 23.741,
+      "paragraph": 3
+    },
+    {
+      "text": "procrastination.",
+      "start": 23.797,
+      "end": 24.92,
+      "paragraph": 3
+    },
+    {
+      "text": "It",
+      "start": 25.557,
+      "end": 26.23,
+      "paragraph": 4
+    },
+    {
+      "text": "means",
+      "start": 26.286,
+      "end": 26.567,
+      "paragraph": 4
+    },
+    {
+      "text": "failing",
+      "start": 26.62,
+      "end": 26.988,
+      "paragraph": 4
+    },
+    {
+      "text": "to",
+      "start": 27.017,
+      "end": 27.072,
+      "paragraph": 4
+    },
+    {
+      "text": "go",
+      "start": 27.128,
+      "end": 27.241,
+      "paragraph": 4
+    },
+    {
+      "text": "to",
+      "start": 27.269,
+      "end": 27.325,
+      "paragraph": 4
+    },
+    {
+      "text": "bed",
+      "start": 27.409,
+      "end": 27.662,
+      "paragraph": 4
+    },
+    {
+      "text": "at",
+      "start": 27.718,
+      "end": 27.83,
+      "paragraph": 4
+    },
+    {
+      "text": "the",
+      "start": 27.851,
+      "end": 27.914,
+      "paragraph": 4
+    },
+    {
+      "text": "time",
+      "start": 27.965,
+      "end": 28.167,
+      "paragraph": 4
+    },
+    {
+      "text": "you",
+      "start": 28.209,
+      "end": 28.336,
+      "paragraph": 4
+    },
+    {
+      "text": "intended,",
+      "start": 28.401,
+      "end": 29.514,
+      "paragraph": 4
+    },
+    {
+      "text": "when",
+      "start": 29.565,
+      "end": 29.767,
+      "paragraph": 4
+    },
+    {
+      "text": "nothing",
+      "start": 29.82,
+      "end": 30.188,
+      "paragraph": 4
+    },
+    {
+      "text": "outside",
+      "start": 30.241,
+      "end": 30.609,
+      "paragraph": 4
+    },
+    {
+      "text": "of",
+      "start": 30.638,
+      "end": 30.693,
+      "paragraph": 4
+    },
+    {
+      "text": "you",
+      "start": 30.757,
+      "end": 30.946,
+      "paragraph": 4
+    },
+    {
+      "text": "is",
+      "start": 31.03,
+      "end": 31.199,
+      "paragraph": 4
+    },
+    {
+      "text": "stopping",
+      "start": 31.245,
+      "end": 31.62,
+      "paragraph": 4
+    },
+    {
+      "text": "you.",
+      "start": 31.683,
+      "end": 31.957,
+      "paragraph": 4
+    },
+    {
+      "text": "One",
+      "start": 32.741,
+      "end": 33.436,
+      "paragraph": 5
+    },
+    {
+      "text": "woman",
+      "start": 33.506,
+      "end": 33.857,
+      "paragraph": 5
+    },
+    {
+      "text": "put",
+      "start": 33.92,
+      "end": 34.11,
+      "paragraph": 5
+    },
+    {
+      "text": "it",
+      "start": 34.165,
+      "end": 34.278,
+      "paragraph": 5
+    },
+    {
+      "text": "simply:",
+      "start": 34.326,
+      "end": 34.699,
+      "paragraph": 5
+    },
+    {
+      "text": "\"I",
+      "start": 35.036,
+      "end": 35.457,
+      "paragraph": 5
+    },
+    {
+      "text": "deserved",
+      "start": 35.503,
+      "end": 35.878,
+      "paragraph": 5
+    },
+    {
+      "text": "it.\"",
+      "start": 35.934,
+      "end": 36.131,
+      "paragraph": 5
+    },
+    {
+      "text": "Another,",
+      "start": 36.289,
+      "end": 37.562,
+      "paragraph": 5
+    },
+    {
+      "text": "a",
+      "start": 37.604,
+      "end": 37.646,
+      "paragraph": 5
+    },
+    {
+      "text": "woman",
+      "start": 37.689,
+      "end": 37.899,
+      "paragraph": 5
+    },
+    {
+      "text": "of",
+      "start": 37.955,
+      "end": 38.067,
+      "paragraph": 5
+    },
+    {
+      "text": "fifty,",
+      "start": 38.152,
+      "end": 38.825,
+      "paragraph": 5
+    },
+    {
+      "text": "called",
+      "start": 38.861,
+      "end": 39.078,
+      "paragraph": 5
+    },
+    {
+      "text": "it",
+      "start": 39.134,
+      "end": 39.246,
+      "paragraph": 5
+    },
+    {
+      "text": "\"a",
+      "start": 39.415,
+      "end": 39.583,
+      "paragraph": 5
+    },
+    {
+      "text": "way",
+      "start": 39.646,
+      "end": 39.836,
+      "paragraph": 5
+    },
+    {
+      "text": "of",
+      "start": 39.892,
+      "end": 40.004,
+      "paragraph": 5
+    },
+    {
+      "text": "revolting",
+      "start": 40.067,
+      "end": 40.678,
+      "paragraph": 5
+    },
+    {
+      "text": "against",
+      "start": 40.731,
+      "end": 41.099,
+      "paragraph": 5
+    },
+    {
+      "text": "all",
+      "start": 41.162,
+      "end": 41.352,
+      "paragraph": 5
+    },
+    {
+      "text": "the",
+      "start": 41.394,
+      "end": 41.52,
+      "paragraph": 5
+    },
+    {
+      "text": "obligations",
+      "start": 41.583,
+      "end": 42.278,
+      "paragraph": 5
+    },
+    {
+      "text": "that",
+      "start": 42.295,
+      "end": 42.362,
+      "paragraph": 5
+    },
+    {
+      "text": "you",
+      "start": 42.404,
+      "end": 42.531,
+      "paragraph": 5
+    },
+    {
+      "text": "have.\"",
+      "start": 42.615,
+      "end": 43.036,
+      "paragraph": 5
+    },
+    {
+      "text": "Maybe",
+      "start": 43.823,
+      "end": 44.16,
+      "paragraph": 6
+    },
+    {
+      "text": "that's",
+      "start": 44.21,
+      "end": 44.496,
+      "paragraph": 6
+    },
+    {
+      "text": "why",
+      "start": 44.539,
+      "end": 44.665,
+      "paragraph": 6
+    },
+    {
+      "text": "the",
+      "start": 44.707,
+      "end": 44.833,
+      "paragraph": 6
+    },
+    {
+      "text": "dramatic",
+      "start": 44.889,
+      "end": 45.339,
+      "paragraph": 6
+    },
+    {
+      "text": "name",
+      "start": 45.406,
+      "end": 45.675,
+      "paragraph": 6
+    },
+    {
+      "text": "feels",
+      "start": 45.746,
+      "end": 46.096,
+      "paragraph": 6
+    },
+    {
+      "text": "so",
+      "start": 46.152,
+      "end": 46.265,
+      "paragraph": 6
+    },
+    {
+      "text": "true.",
+      "start": 46.366,
+      "end": 46.939,
+      "paragraph": 6
+    },
+    {
+      "text": "It",
+      "start": 47.163,
+      "end": 47.612,
+      "paragraph": 6
+    },
+    {
+      "text": "isn't",
+      "start": 47.675,
+      "end": 47.949,
+      "paragraph": 6
+    },
+    {
+      "text": "aimed",
+      "start": 48.02,
+      "end": 48.37,
+      "paragraph": 6
+    },
+    {
+      "text": "at",
+      "start": 48.399,
+      "end": 48.454,
+      "paragraph": 6
+    },
+    {
+      "text": "anyone.",
+      "start": 48.539,
+      "end": 49.212,
+      "paragraph": 6
+    },
+    {
+      "text": "It's",
+      "start": 49.521,
+      "end": 50.181,
+      "paragraph": 6
+    },
+    {
+      "text": "a",
+      "start": 50.202,
+      "end": 50.223,
+      "paragraph": 6
+    },
+    {
+      "text": "quiet",
+      "start": 50.293,
+      "end": 50.644,
+      "paragraph": 6
+    },
+    {
+      "text": "protest",
+      "start": 50.728,
+      "end": 51.317,
+      "paragraph": 6
+    },
+    {
+      "text": "against",
+      "start": 51.37,
+      "end": 51.739,
+      "paragraph": 6
+    },
+    {
+      "text": "a",
+      "start": 51.781,
+      "end": 51.823,
+      "paragraph": 6
+    },
+    {
+      "text": "day",
+      "start": 51.886,
+      "end": 52.075,
+      "paragraph": 6
+    },
+    {
+      "text": "that",
+      "start": 52.109,
+      "end": 52.244,
+      "paragraph": 6
+    },
+    {
+      "text": "belonged",
+      "start": 52.309,
+      "end": 52.833,
+      "paragraph": 6
+    },
+    {
+      "text": "to",
+      "start": 52.946,
+      "end": 53.17,
+      "paragraph": 6
+    },
+    {
+      "text": "everyone",
+      "start": 53.226,
+      "end": 53.675,
+      "paragraph": 6
+    },
+    {
+      "text": "else.",
+      "start": 53.76,
+      "end": 54.181,
+      "paragraph": 6
+    },
+    {
+      "text": "The",
+      "start": 54.967,
+      "end": 55.052,
+      "paragraph": 7
+    },
+    {
+      "text": "need",
+      "start": 55.102,
+      "end": 55.304,
+      "paragraph": 7
+    },
+    {
+      "text": "is",
+      "start": 55.36,
+      "end": 55.473,
+      "paragraph": 7
+    },
+    {
+      "text": "real.",
+      "start": 55.557,
+      "end": 56.357,
+      "paragraph": 7
+    },
+    {
+      "text": "The",
+      "start": 56.473,
+      "end": 56.82,
+      "paragraph": 7
+    },
+    {
+      "text": "problem",
+      "start": 56.894,
+      "end": 57.409,
+      "paragraph": 7
+    },
+    {
+      "text": "is",
+      "start": 57.438,
+      "end": 57.494,
+      "paragraph": 7
+    },
+    {
+      "text": "that",
+      "start": 57.544,
+      "end": 57.746,
+      "paragraph": 7
+    },
+    {
+      "text": "the",
+      "start": 57.767,
+      "end": 57.831,
+      "paragraph": 7
+    },
+    {
+      "text": "only",
+      "start": 57.915,
+      "end": 58.252,
+      "paragraph": 7
+    },
+    {
+      "text": "place",
+      "start": 58.322,
+      "end": 58.673,
+      "paragraph": 7
+    },
+    {
+      "text": "she",
+      "start": 58.736,
+      "end": 58.925,
+      "paragraph": 7
+    },
+    {
+      "text": "can",
+      "start": 58.946,
+      "end": 59.009,
+      "paragraph": 7
+    },
+    {
+      "text": "find",
+      "start": 59.094,
+      "end": 59.431,
+      "paragraph": 7
+    },
+    {
+      "text": "it",
+      "start": 59.486,
+      "end": 59.599,
+      "paragraph": 7
+    },
+    {
+      "text": "is",
+      "start": 59.739,
+      "end": 60.02,
+      "paragraph": 7
+    },
+    {
+      "text": "in",
+      "start": 60.048,
+      "end": 60.104,
+      "paragraph": 7
+    },
+    {
+      "text": "the",
+      "start": 60.146,
+      "end": 60.273,
+      "paragraph": 7
+    },
+    {
+      "text": "hours",
+      "start": 60.357,
+      "end": 60.778,
+      "paragraph": 7
+    },
+    {
+      "text": "meant",
+      "start": 60.82,
+      "end": 61.031,
+      "paragraph": 7
+    },
+    {
+      "text": "for",
+      "start": 61.073,
+      "end": 61.199,
+      "paragraph": 7
+    },
+    {
+      "text": "sleep.",
+      "start": 61.283,
+      "end": 61.788,
+      "paragraph": 7
+    },
+    {
+      "text": "Ask",
+      "start": 62.526,
+      "end": 62.936,
+      "paragraph": 8
+    },
+    {
+      "text": "a",
+      "start": 62.978,
+      "end": 63.02,
+      "paragraph": 8
+    },
+    {
+      "text": "softer",
+      "start": 63.08,
+      "end": 63.441,
+      "paragraph": 8
+    },
+    {
+      "text": "question",
+      "start": 63.497,
+      "end": 63.947,
+      "paragraph": 8
+    },
+    {
+      "text": "instead.",
+      "start": 64.031,
+      "end": 64.704,
+      "paragraph": 8
+    },
+    {
+      "text": "What",
+      "start": 64.907,
+      "end": 65.715,
+      "paragraph": 8
+    },
+    {
+      "text": "was",
+      "start": 65.778,
+      "end": 65.968,
+      "paragraph": 8
+    },
+    {
+      "text": "I",
+      "start": 66.052,
+      "end": 66.136,
+      "paragraph": 8
+    },
+    {
+      "text": "missing",
+      "start": 66.178,
+      "end": 66.473,
+      "paragraph": 8
+    },
+    {
+      "text": "today?",
+      "start": 66.557,
+      "end": 67.652,
+      "paragraph": 8
+    },
+    {
+      "text": "And",
+      "start": 67.673,
+      "end": 67.736,
+      "paragraph": 8
+    },
+    {
+      "text": "how",
+      "start": 67.778,
+      "end": 67.904,
+      "paragraph": 8
+    },
+    {
+      "text": "can",
+      "start": 67.947,
+      "end": 68.073,
+      "paragraph": 8
+    },
+    {
+      "text": "I",
+      "start": 68.157,
+      "end": 68.241,
+      "paragraph": 8
+    },
+    {
+      "text": "give",
+      "start": 68.275,
+      "end": 68.41,
+      "paragraph": 8
+    },
+    {
+      "text": "it",
+      "start": 68.466,
+      "end": 68.578,
+      "paragraph": 8
+    },
+    {
+      "text": "to",
+      "start": 68.607,
+      "end": 68.662,
+      "paragraph": 8
+    },
+    {
+      "text": "myself",
+      "start": 68.735,
+      "end": 69.168,
+      "paragraph": 8
+    },
+    {
+      "text": "a",
+      "start": 69.252,
+      "end": 69.336,
+      "paragraph": 8
+    },
+    {
+      "text": "little",
+      "start": 69.372,
+      "end": 69.589,
+      "paragraph": 8
+    },
+    {
+      "text": "earlier",
+      "start": 69.641,
+      "end": 70.01,
+      "paragraph": 8
+    },
+    {
+      "text": "tomorrow?",
+      "start": 70.075,
+      "end": 70.683,
+      "paragraph": 8
+    }
+  ]
+}

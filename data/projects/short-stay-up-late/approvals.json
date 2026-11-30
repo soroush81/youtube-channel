@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-11-30T19:10:12+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-stay-up-late/scripts/script_v001.md",
+      "sha256": "e7166c17effa57d9d21c9aec5f786f09dc0f3c016e5753c68fb41e8fc57265a0",
+      "notes": "Owner asked: 'Short ویدیوی ۵ رو بساز'. Words and narration unchanged from the approved long video (script_v002)."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-11-30T19:10:12+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-stay-up-late/scripts/script_v001.md",
+      "sha256": "e7166c17effa57d9d21c9aec5f786f09dc0f3c016e5753c68fb41e8fc57265a0",
+      "notes": "Owner asked: 'Short ویدیوی ۵ رو بساز'. Words and narration unchanged from the approved long video (script_v002).",
+      "event": "approved"
+    }
+  ]
+}
