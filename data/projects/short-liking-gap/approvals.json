@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-liking-gap/scripts/script_v001.md",
       "sha256": "478bb8eddff6556df2848b11e754b247d924711e0158525b13892aa9dab0ea2a",
       "notes": "Owner asked for a Short of video 2 ('اره' to building it). Words and narration unchanged from the approved long video (script_v004)."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-30T21:14:26+00:00",
+      "artifact": "data/projects/short-liking-gap/exports/short-liking-gap_final_9x16.mp4",
+      "sha256": "faa08ce2e57aab480b091a3ff582e4e332e7c9d98ded334af4c7b6d72e17fc81",
+      "notes": "Owner watched the preview and said: 'آره بده' (approve both Shorts S2 and S5 and prepare upload packages), Nov 30 2026"
     }
   },
   "log": [
@@ -17,6 +25,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-liking-gap/scripts/script_v001.md",
       "sha256": "478bb8eddff6556df2848b11e754b247d924711e0158525b13892aa9dab0ea2a",
       "notes": "Owner asked for a Short of video 2 ('اره' to building it). Words and narration unchanged from the approved long video (script_v004).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-30T21:14:26+00:00",
+      "artifact": "data/projects/short-liking-gap/exports/short-liking-gap_final_9x16.mp4",
+      "sha256": "faa08ce2e57aab480b091a3ff582e4e332e7c9d98ded334af4c7b6d72e17fc81",
+      "notes": "Owner watched the preview and said: 'آره بده' (approve both Shorts S2 and S5 and prepare upload packages), Nov 30 2026",
       "event": "approved"
     }
   ]

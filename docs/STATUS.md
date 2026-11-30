@@ -7,11 +7,11 @@
 | S0 | test-alone-at-a-full-table | Alone at a Full Table (Short) | Published 2026-11-28 |
 | S1 | short-never-ask-for-help | The Message She Kept Typing and Deleting (Short) | Scheduled 2026-11-29 19:30 NL |
 | 2 | the-liking-gap | They Probably Liked You More Than You Think | Approved; planned Tue 2026-12-01 19:00 NL |
-| S2 | short-liking-gap | He Was Sure She Didn't Like Him (Short) | Built 2026-11-30 (1:18, narration reused, final QC PASS); preview sent; proposed Thu 2026-12-03 19:30 NL; awaiting owner approval |
+| S2 | short-liking-gap | He Was Sure She Didn't Like Him (Short) | Approved 2026-11-30; upload package ready; proposed Thu 2026-12-03 19:30 NL (after video 2) |
 | 3 | why-we-say-im-fine | Why We Say "I'm Fine" When We're Not | Approved; planned Sat 2026-12-05 19:00 NL; thumbnail B (warm) recommended, A/B test optional |
 | S3 | short-im-fine | She Said "I'm Fine" Three Times (Short) | Approved; planned Mon 2026-12-07 19:30 NL (after video 3) |
 | 5 | why-we-stay-up-late | Revenge Bedtime Procrastination: Why We Stay Up Late | Approved 2026-11-30 ("Perfect"); upload package ready; proposed Sat 2026-12-12 19:00 NL (to confirm); thumbnail A (JUST ONE MORE.) |
-| S5 | short-stay-up-late | Why She's Still Awake at 1:14 A.M. (Short) | Built 2026-11-30 (1:11, narration reused, final QC PASS); preview sent; awaiting owner approval |
+| S5 | short-stay-up-late | Why She's Still Awake at 1:14 A.M. (Short) | Approved 2026-11-30; upload package ready; proposed Mon 2026-12-14 19:30 NL (after video 5) |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
