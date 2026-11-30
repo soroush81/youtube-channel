@@ -9,7 +9,7 @@
 | 2 | the-liking-gap | They Probably Liked You More Than You Think | Approved; planned Tue 2026-12-01 19:00 NL |
 | 3 | why-we-say-im-fine | Why We Say "I'm Fine" When We're Not | Approved; planned Sat 2026-12-05 19:00 NL; thumbnail B (warm) recommended, A/B test optional |
 | S3 | short-im-fine | She Said "I'm Fine" Three Times (Short) | Approved; planned Mon 2026-12-07 19:30 NL (after video 3) |
-| 5 | why-we-stay-up-late | Why We Stay Up Late When We're Exhausted (bedtime procrastination) | Script v001 sent to owner 2026-11-30; awaiting approval |
+| 5 | why-we-stay-up-late | Why We Stay Up Late When We're Exhausted (bedtime procrastination) | Script approved 2026-11-30; narration done (8:07, 2,969 credits); next: owner listens, then illustrations |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
@@ -24,7 +24,7 @@
 - Owner is measuring Claude Code usage per video: start a fresh session per video and keep it focused.
 
 ## Credits
-- ElevenLabs: ~19k of ~127k monthly credits used (resets 2026-12-27; overage disabled).
+- ElevenLabs: ~22k of ~127k monthly credits used (resets 2026-12-27; overage disabled).
 
 ## Environment
 - Cloud environment "youtube-channel" (ElevenLabs key as a network secret; research hosts allowed).

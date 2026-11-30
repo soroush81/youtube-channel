@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-30T15:05:56+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v001.md",
+      "sha256": "0ecaa9e7d53f8a538b43711888bc248c3fcbae2a32b80119d21430dbfb45f81b",
+      "notes": "Owner: 'تأیید می‌کنم، narration رو بساز' (approved script v001 and the ~3,000-credit narration cost, Nov 30 2026)"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-11-30T15:05:56+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v001.md",
+      "sha256": "0ecaa9e7d53f8a538b43711888bc248c3fcbae2a32b80119d21430dbfb45f81b",
+      "notes": "Owner: 'تأیید می‌کنم، narration رو بساز' (approved script v001 and the ~3,000-credit narration cost, Nov 30 2026)",
+      "event": "approved"
+    }
+  ]
+}
