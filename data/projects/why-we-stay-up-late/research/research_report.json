@@ -40,15 +40,29 @@
       "notes": "Abstract, intro, methods and first half of results read verbatim; discussion/limitations only via summary, so do not use claims from those parts. Main chronotype effect alone was not significant (p=.09); the significant finding is the chronotype x day-of-week interaction. Say 'tended to'.",
       "verified": true,
       "verified_by": "Claude (PMC read, abstract+methods+results verbatim, Nov 30 2026)"
+    },
+    {
+      "id": "S4",
+      "claim": "Qualitative interview study: 17 Dutch adults (10 men, 7 women, aged 20-62; varied jobs, e.g. administrative assistant, day care worker, IT consultant) who procrastinated on bedtime at least 3 days a week; no diagnosed sleep disorder or shift work; 30-60 min semistructured interviews plus a one-week evening diary; thematic analysis (saturation by the 9th interview). Three themes, often co-occurring in the same evening: (1) deliberate procrastination: knowingly delaying bedtime while expecting to be worse off; 16 of 17 mentioned at least one temptation they gave in to; activities included leisure but also chores ('vacuum the car'); talk of 'temptation' and 'inner conflict', a 'voice' telling them to go to bed; 6 of 17 said they felt they deserved leisure time; after a day of obligations they 'felt they deserved some time for themselves, time in which there is nothing they have to do.' A 50-year-old woman: 'It's a way of revolting against all the obligations that you have.' A 24-year-old woman: 'I deserved it.' Authors: it may be a tradeoff between two goals, sleep and 'time for oneself, to have the freedom to do as one pleases.' (2) mindless procrastination: a majority said they often lost track of time while immersed (TV, an arts project); wanted to 'take a quick peek' at a show or 'just check' the news and ended up browsing for hours; mindlessness is not changing one's mind about sleep. (3) strategic delay: going to bed late because they believe they could not fall asleep earlier; may be linked to undiagnosed insomnia. Many participants struggled to resist packing 'just one more' item into the day. Suggested (untested) interventions: reserve 'slack time' / downtime earlier in the evening so late-night 'me time' feels less needed; preset reminders or environmental cues of the time for mindless procrastination; for self-described night owls, coaching such as bright light in the morning and less light in the evening.",
+      "source_title": "The Explanations People Give for Going to Bed Late: A Qualitative Study of the Varieties of Bedtime Procrastination",
+      "url": "https://doi.org/10.1080/15402002.2018.1491850",
+      "publisher": "Behavioral Sleep Medicine 17(6), 753-762 (2019)",
+      "authors": "Sanne Nauts, Bart A. Kamphorst, Wim Stut, Denise T. D. De Ridder, Joel H. Anderson",
+      "year": 2019,
+      "evidence_level": "emerging",
+      "notes": "Read in full (full text pasted by the channel owner in chat, Nov 30 2026; T&F site not reachable from the container). Qualitative, 17 people, one country: describes reasons, not how common each type is ('more research is needed... on the prevalence'). Interventions are proposals, not tested here. Authors (Wim Stut) inferred from the citation listing; T&F page text pasted did not include the author line, so name only 'researchers in the Netherlands' / 'Nauts and colleagues'.",
+      "verified": true,
+      "verified_by": "Claude (full-text read, supplied by owner, Nov 30 2026)"
     }
   ],
   "removed_or_qualified": [
     "Never say bedtime procrastination CAUSES bad sleep, health problems or anything else: all studies are correlational/self-report.",
     "'Revenge bedtime procrastination' is the internet's name; the papers say 'bedtime procrastination'. Do not claim a specific origin (Chinese phrase, a tweet): only secondary sources found, origin unverified.",
-    "Nauts et al. 2019 (Behav Sleep Med 17(6), 753-762; qualitative, 17 interviews; 'deliberate', 'mindless', 'strategic' delay; 'me time') NOT read: host unreachable. Leave out unless the owner supplies the PDF. Do not present 'me time' as a research finding; it can be the character's feeling only.",
     "Kroese et al. 2016 J Health Psychol (Dutch sample >2,000, 12.7% figure) seen only in a BPS Research Digest summary: not used.",
     "No sleep-health statistics (hours needed, disease risk): none read in a primary source. No medical advice; persistent sleep problems -> talk to a doctor.",
-    "No percentages framed as 'X% of people do this' beyond the S1 sample facts; say 'in one survey of 177 adults'."
+    "No percentages framed as 'X% of people do this' beyond the S1 sample facts; say 'in one survey of 177 adults'.",
+    "'Me time' / 'revolting against obligations' is supported by S4 (6 of 17 interviewees), a small qualitative study: say 'in one small interview study, several people said...' and never 'most people'.",
+    "Strategic delay may signal insomnia (S4): mention gently with 'if you lie awake for a long time most nights, talk to a doctor'. No sleep-restriction therapy details."
   ],
   "open_questions": [
     "All samples are online US-recruited (country not stated) or German employees; generalizability unclear.",

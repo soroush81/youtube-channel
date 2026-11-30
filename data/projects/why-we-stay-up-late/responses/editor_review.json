@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 96, "american": 100, "spoken": 96, "tone": 97},
+  "issues": [
+    {"paragraph": 20, "category": "naturalness", "severity": "minor", "excerpt": "Maybe that's why the dramatic name feels so true.",
+     "suggestion": "keep", "message": "Changed from 'That's where the dramatic name comes from': the term's origin is unverified, so the line is now framed as interpretation, not fact."},
+    {"paragraph": 7, "category": "spoken", "severity": "minor", "excerpt": "Another episode you're barely following. More scrolling.",
+     "suggestion": "keep", "message": "Fragments are deliberate, conversational narration."}
+  ],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "S1 (Kroese et al. 2014, N=177, survey): definition, links with fewer hours/feeling short of sleep/daytime tiredness, explicitly correlational, 'going to bed isn't unpleasant', decision late in day, low-effort if-then plans proposed (not tested). S4 (Nauts et al. 2019, 17 interviews, Netherlands): three patterns, 6 of 17 'deserved' time, two short verbatim quotes (<25 words, attributed), mindless = majority, strategic delay may reflect undiagnosed insomnia, interventions are suggestions. S2 (Kamphorst et al. 2018, N=218): resisted desires -> more procrastination that night, small-to-moderate, recall-bias caveat. S3 (Kühnel et al. 2018, 108 employees, 5 work days): night owls 'tended to', especially early in week; debate with Kroese et al. 2018 commentary stated. No sleep-health statistics, no medical advice; doctor suggestion for frequent long wakefulness. 'Revenge' origin not claimed. Listen for: Utrecht (YOO-trekt), 'moderate' (adjective, MOD-er-it), 'a.m.' read as 'A M'."
+}
