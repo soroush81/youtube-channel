@@ -16,7 +16,7 @@
 
 ## Next
 - **ADHD idea (`adhd-just-focus`, status "later")**: owner wants it simple and non-clinical. Do NOT start it now; suggest it proactively when choosing video 6 or later (see notes in ideas.json).
-- Analyze video 1's Audience retention graph when the owner sends it (was still processing on 2026-11-28).
+- vidIQ connected (read-only use; 150 credits/month, resets 2026-12-31; ask before spending). First analysis: `docs/analytics/2026-11-30_vidiq.md` (video 1 retention: big drop in first 15 s and at the second research block).
 - Video 6: Spotlight effect (Gilovich, Medvec & Savitsky 2000, JPSP 78(2), 211-222): owner agreed in principle; verify the full text before writing. (Owner chose the trendier bedtime-procrastination topic for video 5.)
 - Video 5 source note: Nauts et al. 2019 full text was pasted by the owner (T&F not reachable).
 - Short from video 4 (e.g. the unsent message / reply scene), zero TTS cost.
