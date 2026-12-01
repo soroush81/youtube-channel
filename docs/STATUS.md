@@ -12,6 +12,7 @@
 | S3 | short-im-fine | She Said "I'm Fine" Three Times (Short) | Approved; planned Mon 2026-12-07 19:30 NL (after video 3) |
 | 5 | why-we-stay-up-late | Revenge Bedtime Procrastination: Why We Stay Up Late | Approved 2026-11-30 ("Perfect"); upload package ready; proposed Sat 2026-12-12 19:00 NL (to confirm); thumbnail A (JUST ONE MORE.) |
 | S5 | short-stay-up-late | Why She's Still Awake at 1:14 A.M. (Short) | Approved 2026-11-30; upload package ready; proposed Mon 2026-12-14 19:30 NL (after video 5) |
+| 6 | spotlight-effect | Nobody Noticed As Much As You Think | Approved 2026-12-01; upload package ready; planned Sat 2026-12-19 19:00 NL; thumbnail A (EVERYONE SAW?), B (MOST DIDN'T NOTICE.) for A/B |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
@@ -20,7 +21,8 @@
   ~7.6 min. Thumbnail B changed to "MOST DIDN'T NOTICE." (NOBODY SAW. was an overclaim). Owner approved script + cost 2026-12-01 ('Okay'). Narrated (7:40, audio QC PASS, mp3 committed as backup).
   Illustrations: 54 scenes in stories/spotlight_effect.py, script_v003 = v002 + 55 image directives (text identical,
   re-approved with note); QC/compliance/retention/packaging all pass. Owner: illustrations 'خوبه' (good). Final render done (7:40), final QC PASS (minor: auto thumbnail contrast, not
-  used; we upload thumbnail_A/B.png). 720p preview sent; waiting for owner's final approval, then approve-final + package.
+  used; we upload thumbnail_A/B.png). Owner final approval 2026-12-01 ('کوود', read as 'Good'); approve-final + package done; UPLOAD_GUIDE.md written.
+  Planned Sat 19 Dec 19:00 NL. Next: 3 Shorts from video 6 (zero TTS).
 - **CTR/retention system (2026-12-01):** packaging-first step (`responses/packaging.json`, `pipeline packaging`),
   retention check now also flags early CTAs, ending signals, missing end hand-off and slow visual pacing.
   Six concepts in `docs/strategy/CONCEPTS_2026-12.md`.

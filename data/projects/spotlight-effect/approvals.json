@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/spotlight-effect/scripts/script_v003.md",
       "sha256": "191899e3822fc8e70ff4b3eca847421ffc0f0d8142654bbb99ecb6c022014bba",
       "notes": "script_v003 = script_v002 (owner: 'Okay', 2026-12-01) + 55 image directives only; narration text verified identical paragraph by paragraph. Illustrations sent to owner as contact sheets for review."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-01T23:04:53+00:00",
+      "artifact": "data/projects/spotlight-effect/exports/spotlight-effect_final_16x9.mp4",
+      "sha256": "4b5c766e74e88549aa4801e0adc7c1294b83a83d6f89d1c3c40bc1b8d4bc873c",
+      "notes": "Owner replied 'کوود' (read as 'Good') after the 720p preview, final QC PASS. Keeps the current ending line (decided to judge it in the preview)."
     }
   },
   "log": [
@@ -26,6 +34,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/spotlight-effect/scripts/script_v003.md",
       "sha256": "191899e3822fc8e70ff4b3eca847421ffc0f0d8142654bbb99ecb6c022014bba",
       "notes": "script_v003 = script_v002 (owner: 'Okay', 2026-12-01) + 55 image directives only; narration text verified identical paragraph by paragraph. Illustrations sent to owner as contact sheets for review.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-01T23:04:53+00:00",
+      "artifact": "data/projects/spotlight-effect/exports/spotlight-effect_final_16x9.mp4",
+      "sha256": "4b5c766e74e88549aa4801e0adc7c1294b83a83d6f89d1c3c40bc1b8d4bc873c",
+      "notes": "Owner replied 'کوود' (read as 'Good') after the 720p preview, final QC PASS. Keeps the current ending line (decided to judge it in the preview).",
       "event": "approved"
     }
   ]
