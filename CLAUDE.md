@@ -11,6 +11,9 @@ language they use. Keep replies short and practical; the owner reads on a phone.
 - Shorts: cut from the approved long video (reuse its narration, zero TTS cost): `modules/short_excerpt.py`,
   examples `stories/never_ask_short.py`, `stories/im_fine_short.py`.
 - Playlist: "The Stories We Tell Ourselves" (long videos only).
+- **Strategy:** `docs/strategy/GROWTH_PLAN.md` (positioning, 4 content pillars, formats, retention framework,
+  monetization path, weekly schedule). Weekly numbers go in `docs/strategy/KPI_TRACKER.md`. Every idea has a
+  `pillar`; alternate pillars. Flagship Saturday 19:00 NL, Shorts Mon/Wed/Fri 19:30 NL.
 
 ## Non-negotiable rules
 - Never publish or upload anything. The owner uploads manually from `exports/upload_package/`.
@@ -56,7 +59,9 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
    `python main.py pipeline research <id>`.
 3. Script `scripts/script_v001.md` (format: see an existing project), `python main.py pipeline qc <id>`, then
    editor review JSON in `responses/editor_review.json` and `pipeline qc <id> --editor-review ...`.
-   Run `pipeline compliance <id>` and fix issues. Send the script to the owner; wait for approval.
+   Run `pipeline compliance <id>` and fix issues. Run `pipeline retention <id>` (hook ≤ 45 words, question by
+   0:40, research chunks ≤ 60 s, re-hook every ~90 s) and fix warnings or explain them. Send the script to the
+   owner; wait for approval.
 4. `pipeline approve-script <id> --by "Channel owner (approved in chat)"`; narrate with
    `ELEVENLABS_API_KEY=proxy-injected python main.py pipeline narrate <id> --approve-cost` (only after the owner
    approved the cost). Send `audio/narration.mp3`; flag names/heteronyms with timestamps.
@@ -65,7 +70,9 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
 6. `responses/metadata.json`, then render: `Project(<id>).produce(aspect="16:9", final=True, thumbnail_image=..., thumbnail_subject=...)`
    in the background (20–40 min). Send a 720p preview (big files don't download on the iPhone app).
 7. Before sending the preview: final QC must PASS (it includes the compliance check); mention any reviewed
-   "major" compliance items to the owner. After owner approval: `pipeline approve-final`, `pipeline package`, write `UPLOAD_GUIDE.md`.
+   "major" compliance items to the owner. After owner approval: `pipeline approve-final`, `pipeline package`, write `UPLOAD_GUIDE.md`
+   (include: end screen → next video in the same pillar, pinned comment with one specific question, playlist;
+   for Shorts: set the parent long video as "Related video").
 8. Commit and push to the working branch after each step.
 
 ## Status

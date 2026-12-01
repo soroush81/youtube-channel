@@ -3,17 +3,23 @@
 Write an ORIGINAL narration script in the format below. Use the channel profile, the idea,
 the research report, and the American English style guide that follow this template.
 
-## Required sections (in this order)
+## Required sections (in this order; retention framework v2, Dec 2026)
+Our own data (video 1): a third of viewers left in the first 15 s, and a second drop came in a long
+research block. So the question comes earlier and research never runs more than ~60 s without the story.
+
 | Section | Purpose | Length |
 |---|---|---|
-| `## HOOK` | Open inside a specific human moment. No greeting, no "in this video". | 5–15 seconds (15–40 words) |
-| `## SITUATION` | Make the moment relatable; widen it to the viewer's life. | 60–120 s |
-| `## QUESTION` | Name the central emotional/psychological question in one or two plain sentences. | 15–30 s |
-| `## STORY` | Develop the story with concrete detail and a turning point. | 2–3 min |
-| `## INSIGHT` | Explain the psychology responsibly. Every research claim gets a [S#] tag from the research report. Mark evidence level in the wording (established / emerging / interpretation). | 2–3 min |
-| `## SHIFT` | The perspective shift — what the viewer may see differently now. | 60–90 s |
-| `## REFLECTION` | A practical, gentle takeaway. Invite, don't instruct. No numbered "hacks". | 60–90 s |
-| `## CONCLUSION` | Return to the opening moment; end on one memorable line. | 20–40 s |
+| `## HOOK` | Open inside a specific human moment with a tension. No greeting, no "in this video". | ≤ 15 s (≤ 45 words) |
+| `## QUESTION` | The promise: name the question in the viewer's words AND hint that the answer is surprising ("...and the research says she's wrong, in a good way"). Must start by ~0:40. | 10–25 s |
+| `## SITUATION` | Widen it to the viewer's life ("Maybe you know this evening"). Short. | 30–60 s |
+| `## STORY` | Concrete detail, stakes, a turning point. | 2–3 min total |
+| `## INSIGHT` | The research, in chunks of ≤ 60 s (≤ 150 words). Every claim gets [S#]; mark evidence level. After each chunk, return to a character (a new `## STORY` block is fine: STORY / INSIGHT may alternate). | 2–3 min total |
+| `## SHIFT` | The perspective shift: what the viewer may see differently now. Place a twist or "here's the surprising part" around the midpoint. | 60–90 s |
+| `## REFLECTION` | 3 small, gentle takeaways. Invite, don't instruct. Don't announce the ending ("so, to wrap up"). | 60–90 s |
+| `## CONCLUSION` | Return to the opening moment; end on one memorable line. Then one sentence pointing to the next story (end screen). | 20–40 s |
+
+Re-hook at least every ~90 s after minute 2: a question, a turn in the story, or an open loop
+("we'll come back to that message"). Check with `python main.py pipeline retention <id>` (warnings only).
 
 ## Format rules
 - Front matter: `title`, `format: long`, `video_id`, `idea_id`.
@@ -38,6 +44,9 @@ idea_id: <idea id>
 <15–40 words: a person, a place, a small action, a tension>
 
 [PAUSE 1.2]
+
+## QUESTION
+<the question in the viewer's words + a hint that the answer is surprising>
 
 ## SITUATION
 ...

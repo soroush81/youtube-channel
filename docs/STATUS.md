@@ -1,4 +1,4 @@
-# Channel status (updated 2026-11-30)
+# Channel status (updated 2026-12-01)
 
 ## Videos
 | # | Project | Title | State |
@@ -15,6 +15,12 @@
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
+- **Strategy v1 (2026-12-01):** `docs/strategy/GROWTH_PLAN.md`. Path to YPP = long-form watch hours + subs;
+  lever = packaging + retention, not volume. New `pipeline retention <id>` check; long-form template v2
+  (question by 0:40, story/science sandwich). Approved queue (videos 2–5) stays as is; framework applies from
+  video 6. Ideas now carry a `pillar`; 6 new pillar ideas added (research still to verify).
+- Owner to confirm: Saturday 19:00 NL flagship slot from 19 Dec; Shorts Mon/Wed/Fri 19:30; YPP thresholds for
+  their country (Studio → Earn); optional vidIQ competitor pass (ask before spending credits).
 - **ADHD idea (`adhd-just-focus`, status "later")**: owner wants it simple and non-clinical. Do NOT start it now; suggest it proactively when choosing video 6 or later (see notes in ideas.json).
 - vidIQ connected (read-only use; 150 credits/month, resets 2026-12-31; ask before spending). First analysis: `docs/analytics/2026-11-30_vidiq.md` (video 1 retention: big drop in first 15 s and at the second research block).
 - Video 6: Spotlight effect (Gilovich, Medvec & Savitsky 2000, JPSP 78(2), 211-222): owner agreed in principle; verify the full text before writing. (Owner chose the trendier bedtime-procrastination topic for video 5.)
