@@ -18,7 +18,7 @@
 - **Video 6 spotlight-effect (target Sat 19 Dec):** research verified 2026-12-01 from the owner's PDF (Gilovich,
   Medvec & Savitsky 2000). script_v002: QC READY_FOR_HUMAN_APPROVAL, compliance PASS, retention OK, packaging OK,
   ~7.6 min. Thumbnail B changed to "MOST DIDN'T NOTICE." (NOBODY SAW. was an overclaim). Sent to owner; waiting
-  for script approval + narration cost approval (~6,300 credits estimate, see chat).
+  for script approval + narration cost approval (6,293 characters ≈ 3,150 credits, see chat).
 - **CTR/retention system (2026-12-01):** packaging-first step (`responses/packaging.json`, `pipeline packaging`),
   retention check now also flags early CTAs, ending signals, missing end hand-off and slow visual pacing.
   Six concepts in `docs/strategy/CONCEPTS_2026-12.md`.
