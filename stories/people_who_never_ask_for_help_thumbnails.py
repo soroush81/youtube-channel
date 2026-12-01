@@ -122,7 +122,18 @@ def concept_d(with_text=True) -> str:
     return _doc(defs + left_bg + right_bg, alone + together + divider, text)
 
 
-CONCEPTS = {"D_before_after": concept_d, "A_tower": concept_a, "B_ignored_message": concept_b, "C_tower_warm": concept_c}
+def concept_d_anton(with_text=True) -> str:
+    """Concept D (published), title redone in the channel's Anton style (like videos 3-5)."""
+    svg = concept_d(False)
+    if not with_text:
+        return svg
+    text = ('<text x="640" y="178" text-anchor="middle" font-family="Anton" font-weight="400" font-size="150" '
+            'stroke="#14161a" stroke-width="16" stroke-linejoin="round" style="paint-order:stroke">'
+            '<tspan fill="#ffffff">JUST </tspan><tspan fill="#E0552B">ASK.</tspan></text>')
+    return svg.replace("</svg>", text + "</svg>")
+
+
+CONCEPTS = {"D_before_after": concept_d, "A_tower": concept_a, "B_ignored_message": concept_b, "C_tower_warm": concept_c, "D_anton": concept_d_anton}
 
 if __name__ == "__main__":
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "output/thumbnail_concepts")
