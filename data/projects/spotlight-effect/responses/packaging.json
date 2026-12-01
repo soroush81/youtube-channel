@@ -1,0 +1,45 @@
+{
+  "concept": "Maya is sure the whole meeting saw the coffee stain and heard her voice crack. The next day she learns almost nobody noticed, because everyone was busy in their own spotlight.",
+  "pillar": "misjudging-others",
+  "viewer_promise": "Understand why one small mistake feels like everyone saw it, what research found when it measured who actually noticed, and how to turn the spotlight down.",
+  "titles": [
+    {"text": "Nobody Noticed As Much As You Think", "type": "browse"},
+    {"text": "Why You Think Everyone Noticed (The Spotlight Effect)", "type": "search"},
+    {"text": "The Psychology of People Who Replay Every Mistake", "type": "browse"},
+    {"text": "Everyone Saw It. (They Didn't.)", "type": "browse"}
+  ],
+  "chosen_title": "Nobody Noticed As Much As You Think",
+  "thumbnails": [
+    {"id": "A", "variant": "safe", "text": "EVERYONE SAW?",
+     "concept": "Maya at the front of a meeting under a huge stage spotlight, coffee stain on her shirt; the colleagues around the table look at their own phones and notes. Warm orange background."},
+    {"id": "B", "variant": "bold", "text": "NOBODY SAW.",
+     "concept": "One big close-up: Maya's face frozen in embarrassment, hand over the coffee stain, spotlight beam from above. 'NOBODY' in white, 'SAW.' in #E0552B. True in the story (Dev: 'What stain?') and, pending verification, in the research."}
+  ],
+  "hooks": [
+    "Thirty seconds before her first big presentation, Maya spills coffee down her shirt. A brown stain, right in the middle. She walks in anyway. And for the next ten minutes, she's sure that stain is the only thing anyone in that room can see.",
+    "You know that moment. Your voice cracks, you lose your place, you have something on your shirt, and you're certain everyone saw. You'll replay it tonight. But here's the thing: they probably won't.",
+    "Maya was sure the whole room saw the coffee stain. Dev, sitting three seats away, was sure the whole room saw his haircut. Neither of them noticed the other."
+  ],
+  "chosen_hook": 0,
+  "opening_scene": [
+    {"t": "0:00-0:03", "visual": "Close-up: coffee cup tipping, splash on a light blue shirt", "line": "Thirty seconds before her first big presentation, Maya spills coffee down her shirt.", "job": "stop the scroll: a specific, relatable disaster"},
+    {"t": "0:03-0:08", "visual": "Maya looks down at the stain, frozen; the meeting-room door behind her", "line": "A brown stain, right in the middle. She walks in anyway.", "job": "tension + stakes"},
+    {"t": "0:08-0:15", "visual": "Maya at the front; a stage spotlight beam on her; the stain glowing", "line": "And for the next ten minutes, she's sure that stain is the only thing anyone can see.", "job": "the feeling, made visible (spotlight metaphor = title)"},
+    {"t": "0:15-0:30", "visual": "Key text on screen: 'Did anyone notice?'; then the room: everyone looking at their own laptops", "line": "QUESTION section: the promise and the hint that the answer is surprising", "job": "confirm the title's promise in 30 s"}
+  ],
+  "ctas": {
+    "soft_subscribe_at": "right after the research reveal (~5:30): 'If this changes how you'll walk into tomorrow, this channel is all stories like this one.'",
+    "pinned_comment": "When was the last time you were sure everyone noticed something, and nobody did?",
+    "end_screen": "They Probably Liked You More Than You Think (same pillar, same 'we misjudge others' payoff)"
+  },
+  "why_it_works": {
+    "click": "Universal, slightly embarrassing feeling every viewer has had this week; the title promises relief ('nobody noticed') plus a curiosity gap ('as much as you think' — so how much?).",
+    "watch": "A ticking story (will anyone mention the stain?), a prediction prompt before the research reveal, and a two-heads twist (Dev was worried about his own haircut). The viewer stays to find out what Dev says.",
+    "evidence": "vidIQ outliers 2026-12-01: small-channel videos with 'Nobody is thinking about you as much as you think' and 'Nobody cares about you (and that's your advantage)' broke out; title shape 'X As Much As You Think' is proven in the niche."
+  },
+  "risks": [
+    "Research not yet verified: the Gilovich, Medvec & Savitsky (2000) full text must be read before the INSIGHT sections and the thumbnail B claim are final.",
+    "Don't overclaim: the finding is that people overestimate how much others notice, not that nobody ever notices.",
+    "Avoid making it about social anxiety disorder (no diagnosis); add a gentle line about professional help only if the script touches on persistent fear."
+  ]
+}

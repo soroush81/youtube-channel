@@ -223,6 +223,12 @@ def cmd_pipeline(a: argparse.Namespace) -> int:
             print(f"Retention: {r['result']} -> {p.dir / 'reports' / 'retention.md'}")
             for x in r["issues"]:
                 print(f"  - {x['severity']} [{x['rule']}] {x['message'][:160]}")
+        elif a.action == "packaging":
+            from modules.packaging_check import check_project as packaging_check
+            r = packaging_check(p.dir)
+            print(f"Packaging: {r['result']} -> {p.dir / 'reports' / 'packaging.md'}")
+            for x in r["issues"]:
+                print(f"  - {x['severity']} [{x['rule']}] {x['message'][:160]}")
         elif a.action == "package":
             from workflow.publishing_workflow import prepare_package
             print(f"Upload package (manual upload): {prepare_package(p.dir)}")
@@ -274,7 +280,7 @@ def build_parser() -> argparse.ArgumentParser:
     pr.add_argument("idea_id")
     pr.set_defaults(fn=cmd_project)
     pl = sub.add_parser("pipeline", help="run a video project through the production stages")
-    pl.add_argument("action", choices=["status", "script", "research", "qc", "compliance", "retention", "approve-script", "narrate", "produce",
+    pl.add_argument("action", choices=["status", "script", "research", "qc", "compliance", "retention", "packaging", "approve-script", "narrate", "produce",
                                        "approve-final", "package"])
     pl.add_argument("video_id")
     pl.add_argument("--by", help="your name, for approvals")

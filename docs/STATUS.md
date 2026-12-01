@@ -15,6 +15,14 @@
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
+- **Video 6 spotlight-effect (in production, target Sat 19 Dec):** packaging + draft script_v001 done (packaging OK,
+  compliance PASS). BLOCKED on research: the Gilovich, Medvec & Savitsky (2000) full text could not be read
+  (host www.psych.cornell.edu added to the environment, but the download was blocked by the session's
+  permission check; APA/PubMed not readable). Ask the owner for the PDF, then fill research slots A–D,
+  write research_report.json, re-run qc/compliance/retention/packaging.
+- **CTR/retention system (2026-12-01):** packaging-first step (`responses/packaging.json`, `pipeline packaging`),
+  retention check now also flags early CTAs, ending signals, missing end hand-off and slow visual pacing.
+  Six concepts in `docs/strategy/CONCEPTS_2026-12.md`.
 - **Strategy v1 (2026-12-01):** `docs/strategy/GROWTH_PLAN.md`. Path to YPP = long-form watch hours + subs;
   lever = packaging + retention, not volume. New `pipeline retention <id>` check; long-form template v2
   (question by 0:40, story/science sandwich). Approved queue (videos 2–5) stays as is; framework applies from

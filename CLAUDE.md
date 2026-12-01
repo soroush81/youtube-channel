@@ -54,13 +54,16 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
 - To save usage: review illustrations as ONE contact sheet, not image by image.
 
 ## Workflow (per video)
-1. Idea → `data/ideas/ideas.json`; `python main.py project new <id>`.
+1. Idea → `data/ideas/ideas.json`; `python main.py project new <id>`. **Packaging first:** write
+   `responses/packaging.json` (3 titles, thumbnails A "safe" + B "bold but true", 3 hooks, opening scene,
+   CTAs, why it works; template `config/templates/packaging.md`) and run `pipeline packaging <id>`.
 2. Research: read sources, write `data/projects/<id>/research/research_report.json` (verified claims only);
    `python main.py pipeline research <id>`.
 3. Script `scripts/script_v001.md` (format: see an existing project), `python main.py pipeline qc <id>`, then
    editor review JSON in `responses/editor_review.json` and `pipeline qc <id> --editor-review ...`.
    Run `pipeline compliance <id>` and fix issues. Run `pipeline retention <id>` (hook ≤ 45 words, question by
-   0:40, research chunks ≤ 60 s, re-hook every ~90 s) and fix warnings or explain them. Send the script to the
+   0:40, research chunks ≤ 60 s, re-hook every ~90 s, no CTA before 1:00, no ending signals, a new image every
+   ≤ 12 s) and `pipeline packaging <id>` again (title promise echoed in the first 45 s); fix or explain warnings. Send the script to the
    owner; wait for approval.
 4. `pipeline approve-script <id> --by "Channel owner (approved in chat)"`; narrate with
    `ELEVENLABS_API_KEY=proxy-injected python main.py pipeline narrate <id> --approve-cost` (only after the owner

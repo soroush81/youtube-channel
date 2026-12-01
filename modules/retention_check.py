@@ -23,7 +23,14 @@ RULES = {
     "rehook_every_seconds": 100,   # an open question or turn at least every ~100 s
     "min_minutes": 7.5,
     "max_minutes": 9.5,
+    "no_cta_before_seconds": 60,   # no "subscribe/like" before the viewer got value
+    "max_seconds_per_image": 12,   # a new illustration at least every ~12 s (when images are placed)
 }
+
+EARLY_CTA_RE = re.compile(r"\b(subscribe|hit the bell|like this video|smash (?:that|the) like|notification)\b", re.IGNORECASE)
+ENDING_SIGNAL_RE = re.compile(r"\b(in conclusion|to wrap (?:this )?up|to sum (?:it )?up|that'?s (?:all|it) for today|"
+                              r"before (?:you|we) go|thanks for watching)\b", re.IGNORECASE)
+NEXT_VIDEO_RE = re.compile(r"\b(next (?:story|video)|another story|in the next|this story|the story on your screen|(?:story|video) is (?:right )?(?:here|on your screen))\b", re.IGNORECASE)
 
 # Phrases that open a loop (tell the viewer something is still coming).
 OPEN_LOOP_RE = re.compile(
@@ -102,7 +109,31 @@ def check_script(script: Script) -> dict:
                        "message": f"No question or open loop between ~{_fmt(a)} and ~{_fmt(b)}. Consider a "
                                   f"re-hook (a question, a turn in the story, 'here's the surprising part')."})
 
-    # 5. Length
+    # 5. CTAs and ending signals
+    for st, p in timeline:
+        if st < RULES["no_cta_before_seconds"] and EARLY_CTA_RE.search(p.text):
+            issues.append({"severity": "warning", "rule": "early_cta",
+                           "message": f"Subscribe/like ask at ~{_fmt(st)}: no CTA before 1:00. Earn it first; ask after a payoff."})
+        if ENDING_SIGNAL_RE.search(p.text) and st < total - 15:
+            issues.append({"severity": "warning", "rule": "ending_signal",
+                           "message": f"Ending signal at ~{_fmt(st)} (\"{ENDING_SIGNAL_RE.search(p.text).group(0)}\"): viewers "
+                                      f"leave when they hear the video is ending. Just end."})
+    concl = " ".join(p.text for p in script.paragraphs if p.section.upper() == "CONCLUSION")
+    if concl and not NEXT_VIDEO_RE.search(concl):
+        issues.append({"severity": "info", "rule": "end_cta",
+                       "message": "CONCLUSION doesn't point to the next story; end with one line that hands viewers to the end-screen video."})
+
+    # 6. Visual pacing (only when image directives exist)
+    starts = [st for st, p in timeline if p.images for _ in p.images]
+    if starts:
+        n_images = len(starts)
+        avg = total / n_images
+        if avg > RULES["max_seconds_per_image"]:
+            issues.append({"severity": "warning", "rule": "visual_pacing",
+                           "message": f"{n_images} illustrations for {total / 60:.1f} min (~1 per {avg:.0f} s). Aim for a new "
+                                      f"image every ≤ {RULES['max_seconds_per_image']} s."})
+
+    # 7. Length
     minutes = total / 60
     if not RULES["min_minutes"] <= minutes <= RULES["max_minutes"]:
         issues.append({"severity": "warning", "rule": "length",

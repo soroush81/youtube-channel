@@ -18,6 +18,22 @@ research block. So the question comes earlier and research never runs more than 
 | `## REFLECTION` | 3 small, gentle takeaways. Invite, don't instruct. Don't announce the ending ("so, to wrap up"). | 60–90 s |
 | `## CONCLUSION` | Return to the opening moment; end on one memorable line. Then one sentence pointing to the next story (end screen). | 20–40 s |
 
+**Before writing:** the packaging brief (`config/templates/packaging.md`) is done and the title/thumbnail
+promise is fixed. The HOOK + QUESTION must confirm that promise within ~45 s (checked by `pipeline packaging`).
+
+**Retention techniques we use (pick, don't stack all):**
+- **Open loop:** plant something unresolved early ("She never sent that message. We'll come back to it.") and
+  close it in the CONCLUSION.
+- **Two heads:** show the same moment from the other person's side; the gap between them is the payoff.
+- **Prediction prompt:** before a finding, ask the viewer to guess ("How many people do you think noticed?").
+  Only with a verified number to reveal.
+- **Story/science sandwich:** story beat → ≤ 60 s research → back to the character, changed by what we learned.
+- **Midpoint turn (~4:30):** a fact or event that flips what the character believed.
+- **Pattern breaks:** a new illustration every ≤ 12 s; key words on screen; a [PAUSE] before big lines.
+- **No ending signals:** never "in conclusion", "to wrap up", "before you go". The last line hands over to the
+  next story (end screen).
+- **CTA:** no subscribe/like ask before 1:00; one soft ask right after the biggest insight.
+
 Re-hook at least every ~90 s after minute 2: a question, a turn in the story, or an open loop
 ("we'll come back to that message"). Check with `python main.py pipeline retention <id>` (warnings only).
 
