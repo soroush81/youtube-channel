@@ -118,7 +118,8 @@
       "the-liking-gap",
       "people-who-never-ask-for-help"
     ],
-    "pillar": "misjudging-others"
+    "pillar": "misjudging-others",
+    "short_note": "vidIQ 2026-12-01: a two-person micro-story Short ('2 years of Hey. Then we both had the same idea.') broke out; cut our Short as both sides waiting."
   },
   {
     "id": "adhd-just-focus",
@@ -185,11 +186,16 @@
     ],
     "originality_notes": "Owner agreed in principle (STATUS). Fits the core pillar.",
     "evergreen_score": 9,
-    "status": "new",
+    "status": "next",
     "created_at": "2026-12-01T12:00:00+00:00",
     "similar_to": [],
     "pillar": "misjudging-others",
-    "search_demand_note": "'spotlight effect' is an established search term; verify demand with vidIQ before titling"
+    "search_demand_note": "Confirmed by vidIQ outliers 2026-12-01: small-channel videos on 'nobody is thinking about you as much as you think' broke out.",
+    "title_options": [
+      "Nobody Noticed As Much As You Think (The Spotlight Effect)",
+      "The Psychology of People Who Think Everyone Noticed",
+      "Why You Think Everyone Noticed"
+    ]
   },
   {
     "id": "why-we-dont-give-compliments",
@@ -306,5 +312,31 @@
     "similar_to": [],
     "pillar": "working-against-ourselves",
     "search_demand_note": "rising search: 'why you avoid the things you actually love doing'"
+  },
+  {
+    "id": "why-we-imagine-fake-scenarios",
+    "working_title": "Why You Can't Stop Imagining Fake Scenarios",
+    "topic": "imagined conversations and scenarios (rehearsing arguments, replaying, daydreaming); mental simulation and rumination",
+    "target_audience": "adults who rehearse conversations in the shower or before sleep",
+    "viewer_problem": "Why do I keep imagining conversations that will never happen?",
+    "emotional_hook": "winning an argument in the shower with someone who isn't there",
+    "main_takeaway": "Imagined scenarios are the mind rehearsing; useful in small doses, and there are gentle ways to step out of the loop.",
+    "storytelling_angle": "one evening of imagined conversations, and the real one that went differently",
+    "thumbnail_concept": "Character in the shower with three thought-bubble versions of the same conversation. Text: NEVER HAPPENED.",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "Mental simulation / prospective imagery research: find, read full text, verify",
+      "Rumination vs problem-solving research: find and verify; avoid clinical framing"
+    ],
+    "originality_notes": "vidIQ 2026-12-01: two small-channel videos on this topic broke out (about 49× channel average). Our angle: the real conversation vs the imagined one.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": [
+      "the-liking-gap"
+    ],
+    "pillar": "working-against-ourselves",
+    "search_demand_note": "vidIQ outliers 2026-12-01"
   }
 ]

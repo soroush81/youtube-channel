@@ -19,13 +19,15 @@
   lever = packaging + retention, not volume. New `pipeline retention <id>` check; long-form template v2
   (question by 0:40, story/science sandwich). Approved queue (videos 2–5) stays as is; framework applies from
   video 6. Ideas now carry a `pillar`; 6 new pillar ideas added (research still to verify).
-- Owner to confirm: Saturday 19:00 NL flagship slot from 19 Dec; Shorts Mon/Wed/Fri 19:30; YPP thresholds for
-  their country (Studio → Earn); optional vidIQ competitor pass (ask before spending credits).
+- Owner confirmed (2026-12-01): "Saturday slot confirmed". Still to check: YPP thresholds for their country (Studio → Earn).
+- **vidIQ competitor analysis done (2026-12-01):** `docs/analytics/2026-12-01_vidiq_competitors.md` (20 credits;
+  110 left). Video 6 = spotlight effect (demand confirmed, title options in ideas.json). Short from video 4:
+  two-perspective "both waiting to write" (a matching Short broke out). New idea: imagining fake scenarios.
 - **ADHD idea (`adhd-just-focus`, status "later")**: owner wants it simple and non-clinical. Do NOT start it now; suggest it proactively when choosing video 6 or later (see notes in ideas.json).
-- vidIQ connected (read-only use; 150 credits/month, resets 2026-12-31; ask before spending). First analysis: `docs/analytics/2026-11-30_vidiq.md` (video 1 retention: big drop in first 15 s and at the second research block).
+- vidIQ connected (read-only use; 150 credits/month, 110 left, resets 2026-12-31; ask before spending). First analysis: `docs/analytics/2026-11-30_vidiq.md` (video 1 retention: big drop in first 15 s and at the second research block).
 - Video 6: Spotlight effect (Gilovich, Medvec & Savitsky 2000, JPSP 78(2), 211-222): owner agreed in principle; verify the full text before writing. (Owner chose the trendier bedtime-procrastination topic for video 5.)
 - Video 5 source note: Nauts et al. 2019 full text was pasted by the owner (T&F not reachable).
-- Short from video 4 (e.g. the unsent message / reply scene), zero TTS cost.
+- Short from video 4: both friends waiting for the other to write (see competitor report), zero TTS cost.
 - Video 4 source note: the APA site blocks automated access; the owner supplied the PDF.
 - Optional later: Persian sister channel (reuse research/illustrations; test ElevenLabs Persian first);
   dashboard (Phase 5).

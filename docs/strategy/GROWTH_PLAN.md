@@ -70,6 +70,15 @@ Watches at night and on the phone (so: big readable thumbnails, calm narration, 
 | Therapist talking heads | licensed clinicians on camera | Authority, personal | Needs a face and credentials; clinical framing |
 | "Dark psychology"/manipulation | many small channels | Clickbait gets clicks | Low trust, advertiser risk; we never go there |
 
+### vidIQ data (2026-12-01, `docs/analytics/2026-12-01_vidiq_competitors.md`)
+- Dozens of new faceless psychology channels launched in 2026; at least 3 describe themselves almost exactly
+  like us. **Our difference must be visible on screen and in packaging**, not just in the About text:
+  named recurring characters, researchers + year on screen, our "you're probably wrong, in a good way" payoff.
+- Volume channels (30–57 long videos) average under 100 views: volume doesn't win.
+- Small channels (200–300 subs) broke out 48–49× with titles like "The Psychology Of Overthinking" and
+  "Why You Can't Stop Imagining Fake Scenarios". Spotlight-effect demand confirmed.
+- Shorts reach in this space comes from relatable micro-stories (two people, one twist), not "psychology facts".
+
 ### Our position (the one sentence)
 > **Illustrated stories about the small moments everyone has and nobody talks about, and the real research
 > showing our minds misjudge them, usually in our favor.**
@@ -120,6 +129,11 @@ Format C is also our cheapest **topic test**: if a stand-alone Short on a study 
 - **Title = the viewer's experience in their own words + a curiosity gap.** Good: "They Probably Liked You More
   Than You Think". Weak: "The Liking Gap Explained". Use the research term only as a secondary search hook
   ("…(The Spotlight Effect)").
+- **Proven title shapes (vidIQ 2026-12-01):** "The Psychology of People Who [specific behavior]",
+  "Why You Can't Stop [X]", "Nobody [X] As Much As You Think". Use them honestly; never "dark psychology",
+  "rare traits" or famous-name bait.
+- **Shorts titles are a story line**, not a lesson: "2 years of 'Hey.' Then we both had the same idea." beats
+  "Psychology fact about friendship".
 - **Mix search and browse.** Roughly one in three flagships targets a phrase people already search
   (e.g. "revenge bedtime procrastination", "spotlight effect"); check with vidIQ before titling.
 - **Thumbnail:** one character, one clear emotion, 1–3 words in Anton (accent word #E0552B), readable at phone
