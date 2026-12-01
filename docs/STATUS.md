@@ -18,7 +18,8 @@
 - **Video 6 spotlight-effect (target Sat 19 Dec):** research verified 2026-12-01 from the owner's PDF (Gilovich,
   Medvec & Savitsky 2000). script_v002: QC READY_FOR_HUMAN_APPROVAL, compliance PASS, retention OK, packaging OK,
   ~7.6 min. Thumbnail B changed to "MOST DIDN'T NOTICE." (NOBODY SAW. was an overclaim). Owner approved script + cost 2026-12-01 ('Okay'). Narrated (7:40, audio QC PASS, mp3 committed as backup).
-  Next: owner listens to narration, then illustrations (stories/spotlight_effect.py).
+  Illustrations: 54 scenes in stories/spotlight_effect.py, script_v003 = v002 + 55 image directives (text identical,
+  re-approved with note); QC/compliance/retention/packaging all pass. Contact sheets sent to owner; next: metadata + render.
 - **CTR/retention system (2026-12-01):** packaging-first step (`responses/packaging.json`, `pipeline packaging`),
   retention check now also flags early CTAs, ending signals, missing end hand-off and slow visual pacing.
   Six concepts in `docs/strategy/CONCEPTS_2026-12.md`.

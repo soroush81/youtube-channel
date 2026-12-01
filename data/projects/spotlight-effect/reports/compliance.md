@@ -1,6 +1,6 @@
 # Compliance check: PASS
 
-Checked: narration
+Checked: illustration text, narration
 
 - No issues found.
 
