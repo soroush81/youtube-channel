@@ -6,7 +6,7 @@
 | 1 | people-who-never-ask-for-help | The Psychology of People Who Never Ask for Help | Published 2026-11-28 (thumbnail changed to "JUST ASK.") |
 | S0 | test-alone-at-a-full-table | Alone at a Full Table (Short) | Published 2026-11-28 |
 | S1 | short-never-ask-for-help | The Message She Kept Typing and Deleting (Short) | Scheduled 2026-11-29 19:30 NL |
-| 2 | the-liking-gap | They Probably Liked You More Than You Think | Approved; planned Tue 2026-12-01 19:00 NL |
+| 2 | the-liking-gap | They Probably Liked You More Than You Think | Approved; planned Tue 2026-12-01 19:00 NL; A/B test: A (split, THEY LIKED YOU.) vs B (new 2026-12-01, Sam + "Was I weird?" → YOU WEREN'T., `render_b()` in stories/the_liking_gap_thumbnail.py) |
 | S2 | short-liking-gap | He Was Sure She Didn't Like Him (Short) | Approved 2026-11-30; upload package ready; proposed Thu 2026-12-03 19:30 NL (after video 2) |
 | 3 | why-we-say-im-fine | Why We Say "I'm Fine" When We're Not | Approved; planned Sat 2026-12-05 19:00 NL; thumbnail B (warm) recommended, A/B test optional |
 | S3 | short-im-fine | She Said "I'm Fine" Three Times (Short) | Approved; planned Mon 2026-12-07 19:30 NL (after video 3) |
