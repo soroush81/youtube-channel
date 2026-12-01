@@ -19,7 +19,8 @@
   Medvec & Savitsky 2000). script_v002: QC READY_FOR_HUMAN_APPROVAL, compliance PASS, retention OK, packaging OK,
   ~7.6 min. Thumbnail B changed to "MOST DIDN'T NOTICE." (NOBODY SAW. was an overclaim). Owner approved script + cost 2026-12-01 ('Okay'). Narrated (7:40, audio QC PASS, mp3 committed as backup).
   Illustrations: 54 scenes in stories/spotlight_effect.py, script_v003 = v002 + 55 image directives (text identical,
-  re-approved with note); QC/compliance/retention/packaging all pass. Contact sheets sent to owner; next: metadata + render.
+  re-approved with note); QC/compliance/retention/packaging all pass. Owner: illustrations 'خوبه' (good). Final render done (7:40), final QC PASS (minor: auto thumbnail contrast, not
+  used; we upload thumbnail_A/B.png). 720p preview sent; waiting for owner's final approval, then approve-final + package.
 - **CTR/retention system (2026-12-01):** packaging-first step (`responses/packaging.json`, `pipeline packaging`),
   retention check now also flags early CTAs, ending signals, missing end hand-off and slow visual pacing.
   Six concepts in `docs/strategy/CONCEPTS_2026-12.md`.
