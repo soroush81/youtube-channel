@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-01T21:02:40+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/spotlight-effect/scripts/script_v002.md",
+      "sha256": "6351fce5984c2b5fedf0203ac1d91d7d52cd47a274b61eb98dadf92f1ef571ac",
+      "notes": "Owner replied 'Okay' to: approve script_v002 and narration cost (6,293 characters, about 3,150 credits)."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-01T21:02:40+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/spotlight-effect/scripts/script_v002.md",
+      "sha256": "6351fce5984c2b5fedf0203ac1d91d7d52cd47a274b61eb98dadf92f1ef571ac",
+      "notes": "Owner replied 'Okay' to: approve script_v002 and narration cost (6,293 characters, about 3,150 credits).",
+      "event": "approved"
+    }
+  ]
+}

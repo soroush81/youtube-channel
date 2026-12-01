@@ -17,8 +17,8 @@
 ## Next
 - **Video 6 spotlight-effect (target Sat 19 Dec):** research verified 2026-12-01 from the owner's PDF (Gilovich,
   Medvec & Savitsky 2000). script_v002: QC READY_FOR_HUMAN_APPROVAL, compliance PASS, retention OK, packaging OK,
-  ~7.6 min. Thumbnail B changed to "MOST DIDN'T NOTICE." (NOBODY SAW. was an overclaim). Sent to owner; waiting
-  for script approval + narration cost approval (6,293 characters ≈ 3,150 credits, see chat).
+  ~7.6 min. Thumbnail B changed to "MOST DIDN'T NOTICE." (NOBODY SAW. was an overclaim). Owner approved script + cost 2026-12-01 ('Okay'). Narrated (7:40, audio QC PASS, mp3 committed as backup).
+  Next: owner listens to narration, then illustrations (stories/spotlight_effect.py).
 - **CTR/retention system (2026-12-01):** packaging-first step (`responses/packaging.json`, `pipeline packaging`),
   retention check now also flags early CTAs, ending signals, missing end hand-off and slow visual pacing.
   Six concepts in `docs/strategy/CONCEPTS_2026-12.md`.
@@ -41,7 +41,7 @@
 - Owner is measuring Claude Code usage per video: start a fresh session per video and keep it focused.
 
 ## Credits
-- ElevenLabs: ~22k of ~127k monthly credits used (resets 2026-12-27; overage disabled).
+- ElevenLabs: ~25k of ~127k monthly credits used (incl. video 6, ~3,150) (resets 2026-12-27; overage disabled).
 
 ## Environment
 - Cloud environment "youtube-channel" (ElevenLabs key as a network secret; research hosts allowed).
