@@ -17,29 +17,29 @@
     },
     {
       "id": "S2",
-      "claim": "Narrative explorative review of studies 2012-2022 on time perception in adults with ADHD (PubMed, Medline, PSYNDEX); only 9 studies were included. Abstract: 'Time perception is impaired in adult ADHD.' 'the number of studies on time perception in adult ADHD is very scarce.' Some studies 'were able to demonstrate a distinct deficit in time estimation, time reproduction and time management', others 'were unable to demonstrate a clear association'; designs and methods varied. Introduction: 'Patients with ADHD often report problems with time management' (e.g., tardiness); time perception matters for 'scheduling, planning activities'.",
+      "claim": "Narrative explorative review of studies 2012-2022 on time perception in adults with ADHD (PubMed, Medline, PSYNDEX); only 9 studies were included. Abstract: 'Time perception is impaired in adult ADHD.' 'the number of studies on time perception in adult ADHD is very scarce.' Some studies 'were able to demonstrate a distinct deficit in time estimation, time reproduction and time management', others 'were unable to demonstrate a clear association'; designs and methods varied. Introduction: 'Patients with ADHD often report problems with time management' (e.g., tardiness); time perception matters for 'scheduling, planning activities'. Discussion: only a few studies in 10 years; some demonstrated a distinct deficit, others did not; effect sizes heterogeneous; no validated time-perception instruments; comorbidities and mostly male samples. 'clinicians report that patients with ADHD often report problems in maintaining appointments and/or agreements.' Conclusion: 'A distinct problem in TE, TR, and time management could be revealed in most of the studies'; 'it remains unclear whether the \"real-life\" experience of the patients can be represented in its entirety.'",
       "source_title": "Time Perception in Adult ADHD: Findings from a Decade-A Review",
       "url": "https://doi.org/10.3390/ijerph20043098",
       "publisher": "International Journal of Environmental Research and Public Health 20(4): 3098 (2023). Open access, PMC9962130",
       "authors": "Christian Mette",
       "year": 2023,
       "evidence_level": "emerging",
-      "notes": "PARTLY read: abstract, introduction, methods, results table (first ~40k of 136k characters, via web fetch; the site blocked direct download and Discussion/Conclusion were not read). Use only the abstract-level statements: evidence is scarce and mixed. Do not use 'time blindness' (not in the paper).",
+      "notes": "Read in full from the PDF the owner supplied (Dec 5 2026). Narrative review of 9 small studies; mixed methods and results. Use: few studies, most found problems with judging/managing time, a few didn't; people with ADHD often report time-management trouble. Do not use 'time blindness' (not in the paper). No treatment content (owner rule).",
       "verified": true,
-      "verified_by": "Claude (abstract, intro, methods, results read, Dec 5 2026)"
+      "verified_by": "Claude (full-text read from owner-supplied PDF, Dec 5 2026)"
     },
     {
       "id": "S3",
-      "claim": "54 undergraduate psychology/pedagogy students at Radboud University Nijmegen, Netherlands (50 women, 4 men; mean age 19.7), selected from 447 pre-screened for a range of self-reported ADHD-related behaviours (not a diagnosed sample). Abstract: 'Procrastination is defined as the tendency to delay activities that have to be completed before a deadline.' 'partial correlations (corrected for the other symptom domain of ADHD) indicated that only inattention was correlated with general procrastination.' Inattention vs general procrastination (PPS) r = 0.51 (partial 0.43); hyperactivity/impulsivity partial r near zero. Inattention was not significantly related to procrastination observed in a 30-minute lab task (r = -0.17). Authors: 'This specific and preliminary finding can stimulate future research in individuals diagnosed with ADHD.'",
+      "claim": "54 undergraduate psychology/pedagogy students at Radboud University Nijmegen, Netherlands (50 women, 4 men; mean age 19.7), selected from 447 pre-screened for a range of self-reported ADHD-related behaviours (not a diagnosed sample). Abstract: 'Procrastination is defined as the tendency to delay activities that have to be completed before a deadline.' 'partial correlations (corrected for the other symptom domain of ADHD) indicated that only inattention was correlated with general procrastination.' Inattention vs general procrastination (PPS) r = 0.51 (partial 0.43); hyperactivity/impulsivity partial r near zero. Inattention was not significantly related to procrastination observed in a 30-minute lab task (r = -0.17). Authors: 'This specific and preliminary finding can stimulate future research in individuals diagnosed with ADHD.' Discussion: 'this initial study only focused on well-functioning, highly educated individuals'; inattention not linked to academic procrastination; 'normal, undergraduate students, mainly females' limits generalisability; Conclusion: 'a positive correlation between ADHD-related symptoms of inattention and general procrastination in a sample of well-functioning students. This preliminary finding...'",
       "source_title": "The relation between procrastination and symptoms of attention-deficit hyperactivity disorder (ADHD) in undergraduate students",
       "url": "https://doi.org/10.1002/mpr.1440",
       "publisher": "International Journal of Methods in Psychiatric Research 23(4): 411-421 (2014). Open access, PMC6878228",
       "authors": "Hannah C. M. Niermann, Anouk Scheres",
       "year": 2014,
       "evidence_level": "emerging",
-      "notes": "PARTLY read: abstract, methods, results tables (first ~40k of 87k characters via web fetch; Discussion not read). Small, mostly female student sample, not diagnosed; self-report questionnaires; lab-observed delay was NOT linked. Frame as a small, early study.",
+      "notes": "Read in full from the PDF the owner supplied (Radboud repository copy, Dec 5 2026). Small, mostly female student sample, not diagnosed; self-report; lab-observed delay NOT linked. Frame as a small, early study.",
       "verified": true,
-      "verified_by": "Claude (abstract, methods, results read, Dec 5 2026)"
+      "verified_by": "Claude (full-text read from owner-supplied PDF, Dec 5 2026)"
     }
   ],
   "removed_or_qualified": [
@@ -50,6 +50,6 @@
     "S2/S3: evidence is scarce, mixed and early; say so."
   ],
   "open_questions": [
-    "Owner asked for reviews/large studies read in full: S2 and S3 only partly readable here (site blocked downloads). If the owner can send PDFs, re-check S2 Discussion and S3 Discussion."
+    "All three sources read in full (S2, S3 from owner-supplied PDFs)."
   ]
 }

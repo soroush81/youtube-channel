@@ -1,11 +1,17 @@
 {
-  "checked_at": "2026-12-05T20:32:59+00:00",
+  "checked_at": "2026-12-05T20:39:19+00:00",
   "result": "PASS",
   "issues": [
     {
       "severity": "major",
       "area": "medical_claims",
-      "message": "“diagnosis” … \"all, mostly women, and wasn't about people with a diagnosis. And the time research is still scarce and mixed.\"",
+      "message": "“diagnosis” … 'd changed how they saw themselves. Some hid their diagnosis. Some worked twice as hard just to avoid it.  If '",
+      "where": "narration"
+    },
+    {
+      "severity": "major",
+      "area": "people",
+      "message": "“Email Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
       "where": "narration"
     },
     {
