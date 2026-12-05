@@ -1,0 +1,6 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 95, "american": 100, "spoken": 96, "tone": 96},
+  "issues": [], "revised_paragraphs": [], "meaning_changes": "none",
+  "notes": "Verbatim excerpt of the approved long-video script (v003), cut at sentence boundaries; narration reused. The research claims keep their attribution on screen (Gilovich, Medvec & Savitsky 2000) and in the description; 46% vs 23% are the paper's Study 1 figures."
+}

@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-12-05T18:47:03+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-spotlight/scripts/script_v001.md",
+      "sha256": "814e9398a5a0a3a663c7fb410765627ca361b0e39e421d2f9531639920df1c2a",
+      "notes": "Owner asked: 'آره اول شورت ویدیوی شش رو بده'. Words and narration unchanged from the approved long video (script_v003)."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-12-05T18:47:03+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-spotlight/scripts/script_v001.md",
+      "sha256": "814e9398a5a0a3a663c7fb410765627ca361b0e39e421d2f9531639920df1c2a",
+      "notes": "Owner asked: 'آره اول شورت ویدیوی شش رو بده'. Words and narration unchanged from the approved long video (script_v003).",
+      "event": "approved"
+    }
+  ]
+}
