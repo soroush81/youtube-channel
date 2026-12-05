@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat: \"آره تأیید، بساز\")",
-      "at": "2026-12-05T20:39:56+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v001.md",
-      "sha256": "8c431779af9768e797d7bed78b0112cb608d9c0184e4d069e0002bc0892ed7ec",
-      "notes": "Script v001 and narration cost (~3,000 ElevenLabs credits) approved."
+      "at": "2026-12-05T20:45:01+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v002.md",
+      "sha256": "fa0c24f47e27d87ab28467072d5579debaea9cc3ca4e616bca044200aa6b5458",
+      "notes": "v002: 'five-minute email' restored (owner request); re-record 2 changed lines, ~100 credits approved."
     }
   },
   "log": [
@@ -17,6 +17,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v001.md",
       "sha256": "8c431779af9768e797d7bed78b0112cb608d9c0184e4d069e0002bc0892ed7ec",
       "notes": "Script v001 and narration cost (~3,000 ElevenLabs credits) approved.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: \"آره تأیید، بساز\")",
+      "at": "2026-12-05T20:45:01+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v002.md",
+      "sha256": "fa0c24f47e27d87ab28467072d5579debaea9cc3ca4e616bca044200aa6b5458",
+      "notes": "v002: 'five-minute email' restored (owner request); re-record 2 changed lines, ~100 credits approved.",
       "event": "approved"
     }
   ]

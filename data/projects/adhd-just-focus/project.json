@@ -98,6 +98,18 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 478.003
+    },
+    {
+      "ts": "2026-12-05T20:45:01+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"آره تأیید، بساز\")",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-05T20:45:24+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 479.936
     }
   ],
   "narration_tempo": 0.95
