@@ -21,7 +21,9 @@
 - Video 5 source note: Nauts et al. 2019 full text was pasted by the owner (T&F not reachable).
 - Short from video 4 (e.g. the unsent message / reply scene), zero TTS cost.
 - Video 4 source note: the APA site blocks automated access; the owner supplied the PDF.
-- Optional later: Persian sister channel (reuse research/illustrations; test ElevenLabs Persian first);
+- Persian sister channel: exploring (2026-12-05). vidIQ check: `docs/analytics/2026-12-05_persian_vidiq.md`
+  (vidIQ left: 70/150, shared with the English channel). Next: owner reads a 1-min sample script, then Persian TTS test.
+- Optional later:
   dashboard (Phase 5).
 - Owner is measuring Claude Code usage per video: start a fresh session per video and keep it focused.
 
