@@ -11,6 +11,9 @@ language they use. Keep replies short and practical; the owner reads on a phone.
 - Shorts: cut from the approved long video (reuse its narration, zero TTS cost): `modules/short_excerpt.py`,
   examples `stories/never_ask_short.py`, `stories/im_fine_short.py`.
 - Playlist: "The Stories We Tell Ourselves" (long videos only).
+- **Strategy:** `docs/strategy/GROWTH_PLAN.md` (positioning, 4 content pillars, formats, retention framework,
+  monetization path, weekly schedule). Weekly numbers go in `docs/strategy/KPI_TRACKER.md`. Every idea has a
+  `pillar`; alternate pillars. Flagship Saturday 19:00 NL, Shorts Mon/Wed/Fri 19:30 NL.
 
 ## Non-negotiable rules
 - Never publish or upload anything. The owner uploads manually from `exports/upload_package/`.
@@ -41,6 +44,41 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
   any critical item. Review every "major" item yourself, fix or explain it to the owner. It's a safety net,
   not legal advice: when in doubt, leave it out and tell the owner.
 
+## Owner's story rules (every video)
+- Never boring: the story keeps moving; research blocks short and straight back to the story; a mid-video twist.
+- **Plant and pay off** (owner, 2026-12-05): in the first ~30 s, promise something specific the viewer wants to see
+  later (a moment, a word, a line, a reveal), and pay it off clearly later in the video (name it again when it lands).
+  Ideally one early loop that pays off mid-video and one that pays off near the end.
+  `pipeline retention` checks this (rules `plant` / `payoff` in `modules/retention_check.py`).
+
+## Rules learned from the owner (keep adding)
+**Meta-rule (owner, 2026-12-05):** every improvement we agree on becomes a rule here for all future videos, the same
+day, plus an automatic check in the pipeline when it can be checked. Tell the owner what was added.
+- **Pitch before work:** before research or scripting, send the owner the angle in a few lines (story, main beats,
+  which studies, title idea) and wait for OK. (Video 8: started without pitching; owner objected.)
+- **Believable story details:** the problem in the story must feel real, not silly (a "two-line email" sounded absurd;
+  a "five-minute email" works). Avoid confusing number pairs; one clear number beats two.
+- **Plain story English:** natural spoken American English, short sentences; casual forms are fine in dialogue.
+- **Ask for PDFs:** if a source site blocks downloads, give the owner exact citations + DOI and ask for the PDFs;
+  use only what was actually read.
+- **Sensitive health topics** (ADHD etc.): the character has the condition; never diagnose viewers ("that isn't a
+  diagnosis"); no symptom lists, treatment or medication talk; no mocking; professional-help line at the end.
+- **Thumbnails:** warm channel theme only (no off-brand palettes); make sure the character doesn't blend into the
+  orange background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
+  Build them with the HTML/CSS template `modules/thumbnail_html.py` (same brand style + soft text shadow, glow behind
+  the character, subtle grain; example `stories/adhd_just_focus_thumbnail.py`). No neon or glass effects (off-brand).
+  If the owner leaves the choice to Claude, recommend one main + one test and record that in metadata.
+- **Cheap script fixes after narration:** narration segments are cached by position: never insert or delete a
+  paragraph; change or extend existing paragraphs, so only those are re-recorded. Quote cost from
+  `modules/narration.estimate()` before asking, not a guess. Re-check ElevenLabs usage a few minutes later (the
+  counter lags) and correct the owner if the real cost differed.
+- **Video library:** every finished long video also goes to `exports/library/NN_<id>/` (`video_1080p.mp4` < 100 MB,
+  two-pass ~1.1 Mbps, committed; `thumbnail_MAIN_*`, `thumbnail_TEST_*`, srt, metadata, UPLOAD_GUIDE) and a row in
+  `exports/library/README.md`. Earlier videos (1–6) are already uploaded by the owner.
+- **Re-sent files get a new name** (e.g. `exports/previews/<id>_narration_v3.mp3`): the phone app can show the old
+  copy of a file with the same name. For changed lines, also send short clips of just those moments.
+- **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
+
 ## Approved production choices
 - Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 0.95 (set `narration_tempo` in
   project.json). Mastered −16 LUFS. ~3,000 credits per 8-min video.
@@ -51,12 +89,17 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
 - To save usage: review illustrations as ONE contact sheet, not image by image.
 
 ## Workflow (per video)
-1. Idea → `data/ideas/ideas.json`; `python main.py project new <id>`.
+1. Idea → `data/ideas/ideas.json`; `python main.py project new <id>`. **Packaging first:** write
+   `responses/packaging.json` (3 titles, thumbnails A "safe" + B "bold but true", 3 hooks, opening scene,
+   CTAs, why it works; template `config/templates/packaging.md`) and run `pipeline packaging <id>`.
 2. Research: read sources, write `data/projects/<id>/research/research_report.json` (verified claims only);
    `python main.py pipeline research <id>`.
 3. Script `scripts/script_v001.md` (format: see an existing project), `python main.py pipeline qc <id>`, then
    editor review JSON in `responses/editor_review.json` and `pipeline qc <id> --editor-review ...`.
-   Run `pipeline compliance <id>` and fix issues. Send the script to the owner; wait for approval.
+   Run `pipeline compliance <id>` and fix issues. Run `pipeline retention <id>` (hook ≤ 45 words, question by
+   0:40, research chunks ≤ 60 s, re-hook every ~90 s, no CTA before 1:00, no ending signals, a new image every
+   ≤ 12 s) and `pipeline packaging <id>` again (title promise echoed in the first 45 s); fix or explain warnings. Send the script to the
+   owner; wait for approval.
 4. `pipeline approve-script <id> --by "Channel owner (approved in chat)"`; narrate with
    `ELEVENLABS_API_KEY=proxy-injected python main.py pipeline narrate <id> --approve-cost` (only after the owner
    approved the cost). Send `audio/narration.mp3`; flag names/heteronyms with timestamps.
@@ -65,7 +108,9 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
 6. `responses/metadata.json`, then render: `Project(<id>).produce(aspect="16:9", final=True, thumbnail_image=..., thumbnail_subject=...)`
    in the background (20–40 min). Send a 720p preview (big files don't download on the iPhone app).
 7. Before sending the preview: final QC must PASS (it includes the compliance check); mention any reviewed
-   "major" compliance items to the owner. After owner approval: `pipeline approve-final`, `pipeline package`, write `UPLOAD_GUIDE.md`.
+   "major" compliance items to the owner. After owner approval: `pipeline approve-final`, `pipeline package`, write `UPLOAD_GUIDE.md`
+   (include: end screen → next video in the same pillar, pinned comment with one specific question, playlist;
+   for Shorts: set the parent long video as "Related video").
 8. Commit and push to the working branch after each step.
 
 ## Status

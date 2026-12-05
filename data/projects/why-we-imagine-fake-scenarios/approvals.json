@@ -1,0 +1,49 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-05T19:38:29+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v002.md",
+      "sha256": "6e07ac3cfe09e344ffef8d98f68d0d784ddb79fb2784a013205a9298b3c49d58",
+      "notes": "script_v002 = v001 text unchanged + image directives. Owner saw the illustration contact sheet and said: 'آره خوبه، رندر کن', Dec 5 2026"
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: \"خوبه، تأیید، پکیج آپلود رو آماده کن\")",
+      "at": "2026-12-05T20:00:49+00:00",
+      "artifact": "data/projects/why-we-imagine-fake-scenarios/exports/why-we-imagine-fake-scenarios_final_16x9.mp4",
+      "sha256": "3ff0f3be8e842e2a703c06198fea76d58ae3243f4269aed7fe67e02483870b94",
+      "notes": "Owner watched the 720p preview. Thumbnail: B2 main, A for Test & Compare."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-05T19:20:41+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v001.md",
+      "sha256": "b76dbb7b29901658dfdf47c2321d53bb5bc1fba94a071621337cba9c53138a7d",
+      "notes": "Owner approved script_v001 and narration cost (~3,000 credits): 'آره تأیید، بساز', Dec 5 2026",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-05T19:38:29+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v002.md",
+      "sha256": "6e07ac3cfe09e344ffef8d98f68d0d784ddb79fb2784a013205a9298b3c49d58",
+      "notes": "script_v002 = v001 text unchanged + image directives. Owner saw the illustration contact sheet and said: 'آره خوبه، رندر کن', Dec 5 2026",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: \"خوبه، تأیید، پکیج آپلود رو آماده کن\")",
+      "at": "2026-12-05T20:00:49+00:00",
+      "artifact": "data/projects/why-we-imagine-fake-scenarios/exports/why-we-imagine-fake-scenarios_final_16x9.mp4",
+      "sha256": "3ff0f3be8e842e2a703c06198fea76d58ae3243f4269aed7fe67e02483870b94",
+      "notes": "Owner watched the 720p preview. Thumbnail: B2 main, A for Test & Compare.",
+      "event": "approved"
+    }
+  ]
+}

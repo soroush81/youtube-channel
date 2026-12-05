@@ -1,0 +1,207 @@
+"""Retention check for long-form scripts (warnings only, never blocks production).
+
+Built from our own retention data (docs/analytics/2026-11-30_vidiq.md, video 1):
+- a third of viewers left in the first 15 seconds, before the video said what it would answer;
+- a second drop came during a long research block with no return to the story.
+
+The checks estimate timing from word count, so they are approximate. See docs/strategy/GROWTH_PLAN.md
+(retention framework) for the reasoning behind each rule.
+"""
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
+from modules.script_format import Script, load_script
+
+WPM = 150.0  # narration speed estimate (Annie K at tempo 0.95 is close to this)
+
+RULES = {
+    "hook_max_words": 45,          # HOOK ends by ~18 s
+    "promise_by_seconds": 40,      # the viewer knows the question the video answers by ~0:40
+    "research_run_max_words": 150, # ~60 s of research at most before we return to a character
+    "rehook_every_seconds": 100,   # an open question or turn at least every ~100 s
+    "min_minutes": 7.5,
+    "max_minutes": 9.5,
+    "no_cta_before_seconds": 60,   # no "subscribe/like" before the viewer got value
+    "max_seconds_per_image": 12,   # a new illustration at least every ~12 s (when images are placed)
+    "plant_by_seconds": 40,        # owner rule (2026-12-05): promise something specific early...
+    "late_payoff_fraction": 0.5,   # ...and pay at least one promise off in the second half
+}
+
+EARLY_CTA_RE = re.compile(r"\b(subscribe|hit the bell|like this video|smash (?:that|the) like|notification)\b", re.IGNORECASE)
+ENDING_SIGNAL_RE = re.compile(r"\b(in conclusion|to wrap (?:this )?up|to sum (?:it )?up|that'?s (?:all|it) for today|"
+                              r"before (?:you|we) go|thanks for watching)\b", re.IGNORECASE)
+NEXT_VIDEO_RE = re.compile(r"\b(next (?:story|video)|another story|in the next|this story|the story on your screen|(?:story|video) is (?:right )?(?:here|on your screen))\b", re.IGNORECASE)
+
+# Phrases that open a loop (tell the viewer something is still coming).
+OPEN_LOOP_RE = re.compile(
+    r"\?|\bbut here'?s\b|\bhere'?s the (?:strange|surprising|interesting|hard) part\b|\bin a minute\b|"
+    r"\bwe'?ll come back\b|\blater\b|\bthat'?s not the whole story\b|\bwhat happened next\b|\bthe twist\b|"
+    r"\bwhat (?:she|he|they) didn'?t know\b|\bremember\b",
+    re.IGNORECASE,
+)
+
+
+# Owner rule "plant and pay off": an early, specific promise the viewer wants to see, paid off clearly later.
+PLANT_RE = re.compile(
+    r"\bby the end\b|\bwe'?ll (?:get to|come back to) (?:it|that|this|her|him|them)\b|\bremember (?:that|this)\b|"
+    r"\byou'?ll (?:hear|see|find out|learn)\b|\bkeep (?:that|this) in mind\b|\bhold (?:that|onto that) thought\b|"
+    r"\bone (?:word|sentence|line|question|thing) kept\b|\blater (?:in this|tonight|today)\b",
+    re.IGNORECASE,
+)
+PAYOFF_RE = re.compile(
+    r"\bhere'?s that\b|\bthat'?s the (?:sentence|word|line|moment|question|thing|one)\b|\bremember (?:the|that|when|how)\b|"
+    r"\bback to\b|\bhere it is\b|\bthis is the (?:sentence|word|line|moment)\b|\bthat word\b|\bthe word was\b",
+    re.IGNORECASE,
+)
+
+
+def _secs(words: int) -> float:
+    return words / WPM * 60.0
+
+
+def _fmt(s: float) -> str:
+    return f"{int(s // 60)}:{int(s % 60):02d}"
+
+
+def check_script(script: Script) -> dict:
+    issues: list[dict] = []
+    t = 0.0
+    timeline = []  # (start_seconds, paragraph)
+    for p in script.paragraphs:
+        timeline.append((t, p))
+        t += _secs(p.word_count) + p.pause_after
+    total = t
+
+    # 1. Hook length
+    hook_words = sum(p.word_count for p in script.paragraphs if p.section.upper() == "HOOK")
+    if hook_words > RULES["hook_max_words"]:
+        issues.append({"severity": "warning", "rule": "hook_length",
+                       "message": f"HOOK is {hook_words} words (~{_secs(hook_words):.0f} s). Keep it under "
+                                  f"{RULES['hook_max_words']} words: one specific moment, one tension."})
+
+    # 2. Promise: when does the viewer learn what question the video answers?
+    q_start = next((s for s, p in timeline if p.section.upper() == "QUESTION"), None)
+    if q_start is None:
+        issues.append({"severity": "warning", "rule": "promise",
+                       "message": "No QUESTION section: the viewer never hears what the video will answer."})
+    elif q_start > RULES["promise_by_seconds"]:
+        issues.append({"severity": "warning", "rule": "promise",
+                       "message": f"The central question starts at ~{_fmt(q_start)}. Move it (or a one-line "
+                                  f"promise of it) before ~{_fmt(RULES['promise_by_seconds'])}; on video 1 a third "
+                                  f"of viewers left in the first 15 s."})
+
+    # 3. Longest research run without returning to the story
+    run_words, run_start, worst = 0, 0.0, (0, 0.0)
+    for s, p in timeline:
+        if p.sources:
+            if run_words == 0:
+                run_start = s
+            run_words += p.word_count
+            if run_words > worst[0]:
+                worst = (run_words, run_start)
+        else:
+            run_words = 0
+    if worst[0] > RULES["research_run_max_words"]:
+        issues.append({"severity": "warning", "rule": "research_run",
+                       "message": f"Research block of {worst[0]} words (~{_secs(worst[0]):.0f} s) from "
+                                  f"~{_fmt(worst[1])} with no return to a character. Split it with a story beat "
+                                  f"(on video 1 the drop came in the second research block)."})
+
+    # 4. Re-hooks after the first two minutes
+    last_loop, gaps = 120.0, []
+    for s, p in timeline:
+        if s < 120:
+            continue
+        if OPEN_LOOP_RE.search(p.text):
+            if s - last_loop > RULES["rehook_every_seconds"]:
+                gaps.append((last_loop, s))
+            last_loop = s
+    if total - last_loop > RULES["rehook_every_seconds"] + 60:  # final stretch may close loops
+        gaps.append((last_loop, total))
+    for a, b in gaps:
+        issues.append({"severity": "info", "rule": "rehook",
+                       "message": f"No question or open loop between ~{_fmt(a)} and ~{_fmt(b)}. Consider a "
+                                  f"re-hook (a question, a turn in the story, 'here's the surprising part')."})
+
+    # 4b. Plant and pay off (owner rule)
+    plants = [st for st, p in timeline if st < RULES["plant_by_seconds"] and PLANT_RE.search(p.text)]
+    payoffs = [st for st, p in timeline if st >= RULES["plant_by_seconds"] and PAYOFF_RE.search(p.text)]
+    if not plants:
+        issues.append({"severity": "warning", "rule": "plant",
+                       "message": f"No specific promise in the first ~{_fmt(RULES['plant_by_seconds'])} (e.g. 'by the end, you'll "
+                                  f"hear...', 'one word kept showing up. We'll get to it.'). Owner rule: plant something the "
+                                  f"viewer wants to see, then pay it off."})
+    elif not payoffs:
+        issues.append({"severity": "warning", "rule": "payoff",
+                       "message": "A promise is planted early but never clearly paid off. Name it when it lands "
+                                  "('Here's that word.', 'That's the sentence.')."})
+    elif max(payoffs) < total * RULES["late_payoff_fraction"]:
+        issues.append({"severity": "info", "rule": "payoff",
+                       "message": f"All payoffs land before ~{_fmt(total * RULES['late_payoff_fraction'])}. Keep one promise "
+                                  f"open into the second half."})
+
+    # 5. CTAs and ending signals
+    for st, p in timeline:
+        if st < RULES["no_cta_before_seconds"] and EARLY_CTA_RE.search(p.text):
+            issues.append({"severity": "warning", "rule": "early_cta",
+                           "message": f"Subscribe/like ask at ~{_fmt(st)}: no CTA before 1:00. Earn it first; ask after a payoff."})
+        if ENDING_SIGNAL_RE.search(p.text) and st < total - 15:
+            issues.append({"severity": "warning", "rule": "ending_signal",
+                           "message": f"Ending signal at ~{_fmt(st)} (\"{ENDING_SIGNAL_RE.search(p.text).group(0)}\"): viewers "
+                                      f"leave when they hear the video is ending. Just end."})
+    concl = " ".join(p.text for p in script.paragraphs if p.section.upper() == "CONCLUSION")
+    if concl and not NEXT_VIDEO_RE.search(concl):
+        issues.append({"severity": "info", "rule": "end_cta",
+                       "message": "CONCLUSION doesn't point to the next story; end with one line that hands viewers to the end-screen video."})
+
+    # 6. Visual pacing (only when image directives exist)
+    starts = [st for st, p in timeline if p.images for _ in p.images]
+    if starts:
+        n_images = len(starts)
+        avg = total / n_images
+        if avg > RULES["max_seconds_per_image"]:
+            issues.append({"severity": "warning", "rule": "visual_pacing",
+                           "message": f"{n_images} illustrations for {total / 60:.1f} min (~1 per {avg:.0f} s). Aim for a new "
+                                      f"image every ≤ {RULES['max_seconds_per_image']} s."})
+
+    # 7. Length
+    minutes = total / 60
+    if not RULES["min_minutes"] <= minutes <= RULES["max_minutes"]:
+        issues.append({"severity": "warning", "rule": "length",
+                       "message": f"Estimated length {minutes:.1f} min; target {RULES['min_minutes']}–"
+                                  f"{RULES['max_minutes']} min."})
+
+    warnings = sum(1 for i in issues if i["severity"] == "warning")
+    return {"title": script.title, "estimated_minutes": round(minutes, 1), "hook_words": hook_words,
+            "question_at": _fmt(q_start) if q_start is not None else None,
+            "longest_research_run_words": worst[0], "issues": issues,
+            "result": "OK" if warnings == 0 else f"{warnings} warning(s)"}
+
+
+def report_markdown(r: dict) -> str:
+    lines = [f"# Retention check: {r['title']}", "",
+             f"Result: **{r['result']}** (warnings only; timings estimated at {WPM:.0f} wpm)", "",
+             f"- Estimated length: {r['estimated_minutes']} min",
+             f"- Hook: {r['hook_words']} words",
+             f"- Central question starts at: {r['question_at']}",
+             f"- Longest research run: {r['longest_research_run_words']} words", ""]
+    if r["issues"]:
+        lines.append("## Items")
+        lines += [f"- {i['severity']} [{i['rule']}] {i['message']}" for i in r["issues"]]
+    else:
+        lines.append("No items.")
+    return "\n".join(lines) + "\n"
+
+
+def check_project(project_dir: Path, script_path: Path | None = None) -> dict:
+    if script_path is None:
+        from workflow.production_pipeline import Project
+        script_path = Project(project_dir.name).latest_script()
+    r = check_script(load_script(script_path))
+    r["script"] = str(script_path)
+    out = project_dir / "reports" / "retention.md"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(report_markdown(r), encoding="utf-8")
+    return r

@@ -1,0 +1,7010 @@
+{
+  "created_at": "2026-12-05T21:03:30+00:00",
+  "script_title": "Why \"Just Focus\" Doesn't Work for Her",
+  "format": "long",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 0.95
+  },
+  "duration": 487.349,
+  "audio": "/home/user/youtube-channel/data/projects/adhd-just-focus/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.0,
+      "end": 10.095,
+      "pause_after": 1.0,
+      "display_text": "It's a five-minute email. Ellie opened it at nine fourteen this morning. It's now four forty. And it still says, \"Hi Mark.\"",
+      "tts_text": "[calm] It's a five-minute email. Ellie opened it at nine fourteen this morning. It's now four forty. And it still says, \"Hi Mark.\"",
+      "key": "fe12d03f431f33ff"
+    },
+    {
+      "index": 1,
+      "section": "HOOK",
+      "start": 11.545,
+      "end": 21.047,
+      "pause_after": 0.0,
+      "display_text": "She hasn't been lazy. She's been trying all day. And tonight, someone she loves will call her lazy anyway.",
+      "tts_text": "[softly] She hasn't been lazy. She's been trying all day. And tonight, someone she loves will call her lazy anyway.",
+      "key": "766b4e52d136cfa7"
+    },
+    {
+      "index": 2,
+      "section": "QUESTION",
+      "start": 21.497,
+      "end": 42.783,
+      "pause_after": 0.0,
+      "display_text": "So why can't she just focus? Ellie has ADHD. She was diagnosed two years ago. And when researchers asked adults like her what other people criticize them for, one word kept showing up. We'll get to it. And by the end, you'll hear the one sentence that finally got that email sent.",
+      "tts_text": "So why can't she just focus? Ellie has A. D. H. D. She was diagnosed two years ago. And when researchers asked adults like her what other people criticize them for, one word kept showing up. We'll get to it. And by the end, you'll hear the one sentence that finally got that email sent.",
+      "key": "b4445eeb3c9124d2"
+    },
+    {
+      "index": 3,
+      "section": "SITUATION",
+      "start": 43.233,
+      "end": 55.429,
+      "pause_after": 0.0,
+      "display_text": "Maybe you know an Ellie. Maybe you are one. The task is small. You know exactly what to write. And still, somehow, the whole day slides past it.",
+      "tts_text": "Maybe you know an Ellie. Maybe you are one. The task is small. You know exactly what to write. And still, somehow, the whole day slides past it.",
+      "key": "266483dc704d8687"
+    },
+    {
+      "index": 4,
+      "section": "STORY",
+      "start": 55.879,
+      "end": 67.99,
+      "pause_after": 0.0,
+      "display_text": "Nine fourteen. Ellie opens a new email to Mark, a client. All she needs to do is confirm Thursday and attach one file. She types, \"Hi Mark.\"",
+      "tts_text": "Nine fourteen. Ellie opens a new email to Mark, a client. All she needs to do is confirm Thursday and attach one file. She types, \"Hi Mark.\"",
+      "key": "66cb29489de96cc2"
+    },
+    {
+      "index": 5,
+      "section": "STORY",
+      "start": 68.44,
+      "end": 80.214,
+      "pause_after": 0.0,
+      "display_text": "Her phone lights up. She checks it, just for a second. One link becomes a tab. That tab becomes eleven more. When she comes back, the coffee is cold.",
+      "tts_text": "Her phone lights up. She checks it, just for a second. One link becomes a tab. That tab becomes eleven more. When she comes back, the coffee is cold.",
+      "key": "bc99f4ba7da55899"
+    },
+    {
+      "index": 6,
+      "section": "STORY",
+      "start": 80.664,
+      "end": 93.196,
+      "pause_after": 0.8,
+      "display_text": "She's not ignoring the email. She thinks about it constantly. She starts the first line four times. Each time, her attention slips off it, like a hand off a wet glass.",
+      "tts_text": "She's not ignoring the email. She thinks about it constantly. She starts the first line four times. Each time, her attention slips off it, like a hand off a wet glass.",
+      "key": "cd92ba92d52982ef"
+    },
+    {
+      "index": 7,
+      "section": "STORY",
+      "start": 94.446,
+      "end": 106.648,
+      "pause_after": 0.0,
+      "display_text": "At one, her phone buzzes. It's Ben, her boyfriend. \"Did you send the Mark email?\" She types back, \"Almost!\" It's not true. And she hates that it's not true.",
+      "tts_text": "At one, her phone buzzes. It's Ben, her boyfriend. \"Did you send the Mark email?\" She types back, \"Almost!\" It's not true. And she hates that it's not true.",
+      "key": "d93bbaca33c66c12"
+    },
+    {
+      "index": 8,
+      "section": "STORY",
+      "start": 107.098,
+      "end": 116.183,
+      "pause_after": 0.0,
+      "display_text": "She looks up at eleven. The next time she looks up, it's two. Where did those three hours go? She honestly doesn't know.",
+      "tts_text": "She looks up at eleven. The next time she looks up, it's two. Where did those three hours go? She honestly doesn't know.",
+      "key": "f50d7b04439d2ad9"
+    },
+    {
+      "index": 9,
+      "section": "STORY",
+      "start": 116.633,
+      "end": 132.873,
+      "pause_after": 0.0,
+      "display_text": "Here's the strange part. Last week, she stayed up until two in the morning redesigning a logo nobody asked for, and loved every minute. So it's not that she can't work. It's that she can't make herself start this.",
+      "tts_text": "Here's the strange part. Last week, she stayed up until two in the morning redesigning a logo nobody asked for, and loved every minute. So it's not that she can't work. It's that she can't make herself start this.",
+      "key": "2beb60ff48e985d5"
+    },
+    {
+      "index": 10,
+      "section": "INSIGHT",
+      "start": 133.323,
+      "end": 161.609,
+      "pause_after": 0.0,
+      "display_text": "That feeling about time is something many adults with ADHD describe. A 2023 review looked for studies on how these adults perceive time, and found only nine in ten years. Most of them found problems with judging and managing time. A few didn't. So the research is still thin. But people with this condition often report trouble with time management, like running late.",
+      "tts_text": "That feeling about time is something many adults with A. D. H. D. describe. A 2023 review looked for studies on how these adults perceive time, and found only nine in ten years. Most of them found problems with judging and managing time. A few didn't. So the research is still thin. But people with this condition often report trouble with time management, like running late.",
+      "key": "849a7cc71cc78d6d"
+    },
+    {
+      "index": 11,
+      "section": "INSIGHT",
+      "start": 162.059,
+      "end": 179.319,
+      "pause_after": 0.0,
+      "display_text": "There's a small study on putting things off, too. It followed fifty-four university students in the Netherlands. Those who reported more problems with attention also said they put things off more in daily life. The researchers called it an early finding.",
+      "tts_text": "There's a small study on putting things off, too. It followed fifty-four university students in the Netherlands. Those who reported more problems with attention also said they put things off more in daily life. The researchers called it an early finding.",
+      "key": "79e9d1d3e608d753"
+    },
+    {
+      "index": 12,
+      "section": "STORY",
+      "start": 179.769,
+      "end": 193.483,
+      "pause_after": 0.0,
+      "display_text": "At three, she writes a to-do list, to get organized. At the very top: \"Email Mark.\" She underlines it three times. Then she spends twenty minutes choosing the right color pen.",
+      "tts_text": "At three, she writes a to-do list, to get organized. At the very top: \"Email Mark.\" She underlines it three times. Then she spends twenty minutes choosing the right color pen.",
+      "key": "f08ba4100defd35d"
+    },
+    {
+      "index": 13,
+      "section": "STORY",
+      "start": 193.933,
+      "end": 211.094,
+      "pause_after": 0.0,
+      "display_text": "Four forty. The email still says, \"Hi Mark.\" Ellie feels sick about it. She's been \"working\" all day, and she has nothing to show for it. That's the part nobody sees: it's exhausting to fail at something this small.",
+      "tts_text": "Four forty. The email still says, \"Hi Mark.\" Ellie feels sick about it. She's been \"working\" all day, and she has nothing to show for it. That's the part nobody sees: it's exhausting to fail at something this small.",
+      "key": "16f59e56b5984826"
+    },
+    {
+      "index": 14,
+      "section": "STORY",
+      "start": 211.544,
+      "end": 218.354,
+      "pause_after": 0.0,
+      "display_text": "At six, Ben comes home. He sees the laptop, the same email. He's tired too.",
+      "tts_text": "At six, Ben comes home. He sees the laptop, the same email. He's tired too.",
+      "key": "02a0fe40ea8a01db"
+    },
+    {
+      "index": 15,
+      "section": "STORY",
+      "start": 218.804,
+      "end": 224.435,
+      "pause_after": 1.0,
+      "display_text": "\"You were home all day. It's one email. If you really cared, you'd just do it.\"",
+      "tts_text": "[frustrated] \"You were home all day. It's one email. If you really cared, you'd just do it.\"",
+      "key": "cd7a56ab873bdba3"
+    },
+    {
+      "index": 16,
+      "section": "STORY",
+      "start": 225.885,
+      "end": 235.812,
+      "pause_after": 0.0,
+      "display_text": "Ellie says, \"I know.\" She's heard versions of this her whole life. Messy. Careless. Lazy.",
+      "tts_text": "[softly] Ellie says, \"I know.\" She's heard versions of this her whole life. Messy. Careless. Lazy.",
+      "key": "1bbde08e696bc5b5"
+    },
+    {
+      "index": 17,
+      "section": "INSIGHT",
+      "start": 236.262,
+      "end": 267.746,
+      "pause_after": 0.0,
+      "display_text": "Here's that word. Researchers at the University of Sheffield asked a hundred sixty-two adults with ADHD, or strong ADHD traits, one open question. What criticism do you get from the people closest to you? The things they said were criticized most were about attention: being disorganized, running late, forgetting, losing focus. And the words people used for them included \"messy,\" \"careless\" and \"lazy.\"",
+      "tts_text": "Here's that word. Researchers at the University of Sheffield asked a hundred sixty-two adults with A. D. H. D., or strong A. D. H. D. traits, one open question. What criticism do you get from the people closest to you? The things they said were criticized most were about attention: being disorganized, running late, forgetting, losing focus. And the words people used for them included \"messy,\" \"careless\" and \"lazy.\"",
+      "key": "0e20ac2ae7640abf"
+    },
+    {
+      "index": 18,
+      "section": "INSIGHT",
+      "start": 268.196,
+      "end": 281.15,
+      "pause_after": 0.0,
+      "display_text": "One person wrote about their mother getting angry over a late task. She was, quote, \"implying that it is an easy task and if I really cared about getting it done I would.\" Almost exactly what Ben just said.",
+      "tts_text": "One person wrote about their mother getting angry over a late task. She was, quote, \"implying that it is an easy task and if I really cared about getting it done I would.\" Almost exactly what Ben just said.",
+      "key": "8c8a8e40341115f7"
+    },
+    {
+      "index": 19,
+      "section": "INSIGHT",
+      "start": 281.6,
+      "end": 291.521,
+      "pause_after": 0.0,
+      "display_text": "Many said the criticism stung deeply and changed how they saw themselves. Some hid their diagnosis. Some worked twice as hard just to avoid it.",
+      "tts_text": "Many said the criticism stung deeply and changed how they saw themselves. Some hid their diagnosis. Some worked twice as hard just to avoid it.",
+      "key": "79361501986c86ed"
+    },
+    {
+      "index": 20,
+      "section": "INSIGHT",
+      "start": 291.971,
+      "end": 299.539,
+      "pause_after": 0.0,
+      "display_text": "If you've ever been the Ellie or the Ben in this story, stay with me, because the next part surprised me.",
+      "tts_text": "If you've ever been the Ellie or the Ben in this story, stay with me, because the next part surprised me.",
+      "key": "ca528e61a492d257"
+    },
+    {
+      "index": 21,
+      "section": "SHIFT",
+      "start": 299.989,
+      "end": 307.973,
+      "pause_after": 0.0,
+      "display_text": "Later that night, Ellie does something she's never done. She doesn't apologize. She explains.",
+      "tts_text": "Later that night, Ellie does something she's never done. She doesn't apologize. She explains.",
+      "key": "b0f2d90458f1c6e7"
+    },
+    {
+      "index": 22,
+      "section": "SHIFT",
+      "start": 308.423,
+      "end": 324.154,
+      "pause_after": 1.0,
+      "display_text": "She shows Ben her day. Eleven open tabs. Four crossed-out first lines. A cup of coffee gone cold. \"I wasn't avoiding it,\" she says. \"I was trying to start it all day. Starting is the hard part.\"",
+      "tts_text": "She shows Ben her day. Eleven open tabs. Four crossed-out first lines. A cup of coffee gone cold. \"I wasn't avoiding it,\" she says. \"I was trying to start it all day. Starting is the hard part.\"",
+      "key": "bdf31044b367f583"
+    },
+    {
+      "index": 23,
+      "section": "SHIFT",
+      "start": 325.604,
+      "end": 335.36,
+      "pause_after": 0.0,
+      "display_text": "Ben is quiet for a moment. Then he asks, \"Why didn't you tell me?\" And she says, \"Because every time I try, it sounds like an excuse.\"",
+      "tts_text": "Ben is quiet for a moment. Then he asks, \"Why didn't you tell me?\" And she says, \"Because every time I try, it sounds like an excuse.\"",
+      "key": "d9b441f286b41165"
+    },
+    {
+      "index": 24,
+      "section": "SHIFT",
+      "start": 335.81,
+      "end": 342.358,
+      "pause_after": 0.0,
+      "display_text": "He had always read it as \"she doesn't care.\" It had never crossed his mind that she cared so much it hurt.",
+      "tts_text": "He had always read it as \"she doesn't care.\" It had never crossed his mind that she cared so much it hurt.",
+      "key": "6dd62115f7bfbebd"
+    },
+    {
+      "index": 25,
+      "section": "SHIFT",
+      "start": 342.808,
+      "end": 354.162,
+      "pause_after": 0.0,
+      "display_text": "The next morning, he doesn't say \"just focus.\" He sits down next to her with two coffees and says, \"Read me the first line.\" That's the sentence.",
+      "tts_text": "The next morning, he doesn't say \"just focus.\" He sits down next to her with two coffees and says, \"Read me the first line.\" That's the sentence.",
+      "key": "872794002105df17"
+    },
+    {
+      "index": 26,
+      "section": "SHIFT",
+      "start": 354.612,
+      "end": 360.066,
+      "pause_after": 0.0,
+      "display_text": "It takes five minutes. She hits send before her coffee even gets cold.",
+      "tts_text": "It takes five minutes. She hits send before her coffee even gets cold.",
+      "key": "e9ef28d4a19bc4a8"
+    },
+    {
+      "index": 27,
+      "section": "INSIGHT",
+      "start": 360.516,
+      "end": 383.325,
+      "pause_after": 0.0,
+      "display_text": "The same study found this too. Understanding seemed to change things. One participant wrote about a partner who used to call them lazy. Then this: \"The criticism has vanished entirely now that we both understand why I struggle.\" The researchers concluded that understanding someone's struggles encourages more support in place of blame.",
+      "tts_text": "The same study found this too. Understanding seemed to change things. One participant wrote about a partner who used to call them lazy. Then this: \"The criticism has vanished entirely now that we both understand why I struggle.\" The researchers concluded that understanding someone's struggles encourages more support in place of blame.",
+      "key": "48fa53fbd377a647"
+    },
+    {
+      "index": 28,
+      "section": "INSIGHT",
+      "start": 383.775,
+      "end": 410.457,
+      "pause_after": 0.0,
+      "display_text": "Now, a few honest limits. The Sheffield study collected written answers online, from people who chose to take part. It shows how criticism felt to them, not how often it happens. The student study was small and mostly women, and it didn't look at people with a diagnosis. And the time research is still scarce and mixed. Ellie's story is one example, not everyone's.",
+      "tts_text": "Now, a few honest limits. The Sheffield study collected written answers online, from people who chose to take part. It shows how criticism felt to them, not how often it happens. The student study was small and mostly women, and it didn't look at people with a diagnosis. And the time research is still scarce and mixed. Ellie's story is one example, not everyone's.",
+      "key": "61a5b381d2dccf9e"
+    },
+    {
+      "index": 29,
+      "section": "REFLECTION",
+      "start": 410.907,
+      "end": 415.02,
+      "pause_after": 0.0,
+      "display_text": "So what can we take from Ellie and Ben? Three small things.",
+      "tts_text": "So what can we take from Ellie and Ben? Three small things.",
+      "key": "785a6a7e46bf13dd"
+    },
+    {
+      "index": 30,
+      "section": "REFLECTION",
+      "start": 415.47,
+      "end": 424.631,
+      "pause_after": 0.0,
+      "display_text": "First, swap \"just focus\" for a question: \"What would help you start?\" It sounds small, but it turns blame into teamwork.",
+      "tts_text": "First, swap \"just focus\" for a question: \"What would help you start?\" It sounds small, but it turns blame into teamwork.",
+      "key": "eed9d41e71bc31d6"
+    },
+    {
+      "index": 31,
+      "section": "REFLECTION",
+      "start": 425.081,
+      "end": 442.414,
+      "pause_after": 0.0,
+      "display_text": "Second, make the opening step tiny. Not \"write the email.\" Just \"write one line.\" For a lot of people, starting is the wall. Lower the wall. Sitting next to someone, like Ben did, can make the wall lower, too.",
+      "tts_text": "Second, make the opening step tiny. Not \"write the email.\" Just \"write one line.\" For a lot of people, starting is the wall. Lower the wall. Sitting next to someone, like Ben did, can make the wall lower, too.",
+      "key": "67111a1e6c368530"
+    },
+    {
+      "index": 32,
+      "section": "REFLECTION",
+      "start": 442.864,
+      "end": 456.073,
+      "pause_after": 0.0,
+      "display_text": "Third, separate the behavior from the person. \"She forgot\" is not the same as \"she doesn't care.\" And if you're the one who struggles, that goes for how you talk to yourself, too.",
+      "tts_text": "Third, separate the behavior from the person. \"She forgot\" is not the same as \"she doesn't care.\" And if you're the one who struggles, that goes for how you talk to yourself, too.",
+      "key": "e8d24330db2160f8"
+    },
+    {
+      "index": 33,
+      "section": "REFLECTION",
+      "start": 456.523,
+      "end": 466.359,
+      "pause_after": 0.0,
+      "display_text": "And if you recognize yourself in Ellie, that isn't a diagnosis. But talking to a professional can help you understand what's going on, and what might make things easier.",
+      "tts_text": "And if you recognize yourself in Ellie, that isn't a diagnosis. But talking to a professional can help you understand what's going on, and what might make things easier.",
+      "key": "15965be20fbeae58"
+    },
+    {
+      "index": 34,
+      "section": "CONCLUSION",
+      "start": 466.809,
+      "end": 477.5,
+      "pause_after": 0.8,
+      "display_text": "On Friday, Ellie opens a new email. Her attention starts to drift. Then she sees the sticky note Ben left on her laptop: \"First line?\"",
+      "tts_text": "On Friday, Ellie opens a new email. Her attention starts to drift. Then she sees the sticky note Ben left on her laptop: \"First line?\"",
+      "key": "253c9be2872b0b39"
+    },
+    {
+      "index": 35,
+      "section": "CONCLUSION",
+      "start": 478.75,
+      "end": 480.596,
+      "pause_after": 0.0,
+      "display_text": "She smiles, and types it.",
+      "tts_text": "She smiles, and types it.",
+      "key": "b795ff71230128be"
+    },
+    {
+      "index": 36,
+      "section": "CONCLUSION",
+      "start": 481.046,
+      "end": 487.349,
+      "pause_after": 0.0,
+      "display_text": "Some nights, the hardest part isn't starting the day. It's ending it. That story is right here.",
+      "tts_text": "Some nights, the hardest part isn't starting the day. It's ending it. That story is right here.",
+      "key": "f55fa8f0dc043ba1"
+    }
+  ],
+  "words": [
+    {
+      "text": "It's",
+      "start": 0.1463157894736842,
+      "end": 0.2526315789473684,
+      "paragraph": 0
+    },
+    {
+      "text": "a",
+      "start": 0.2947368421052632,
+      "end": 0.3368421052631579,
+      "paragraph": 0
+    },
+    {
+      "text": "five-minute",
+      "start": 0.40421052631578946,
+      "end": 0.9263157894736842,
+      "paragraph": 0
+    },
+    {
+      "text": "email.",
+      "start": 0.9968421052631578,
+      "end": 1.431578947368421,
+      "paragraph": 0
+    },
+    {
+      "text": "Ellie",
+      "start": 1.6557894736842105,
+      "end": 2.7789473684210524,
+      "paragraph": 0
+    },
+    {
+      "text": "opened",
+      "start": 2.8273684210526313,
+      "end": 3.1157894736842104,
+      "paragraph": 0
+    },
+    {
+      "text": "it",
+      "start": 3.171578947368421,
+      "end": 3.2842105263157895,
+      "paragraph": 0
+    },
+    {
+      "text": "at",
+      "start": 3.34,
+      "end": 3.452631578947368,
+      "paragraph": 0
+    },
+    {
+      "text": "nine",
+      "start": 3.5199999999999996,
+      "end": 3.789473684210526,
+      "paragraph": 0
+    },
+    {
+      "text": "fourteen",
+      "start": 3.854736842105263,
+      "end": 4.378947368421053,
+      "paragraph": 0
+    },
+    {
+      "text": "this",
+      "start": 4.446315789473684,
+      "end": 4.715789473684211,
+      "paragraph": 0
+    },
+    {
+      "text": "morning.",
+      "start": 4.768421052631579,
+      "end": 5.221052631578947,
+      "paragraph": 0
+    },
+    {
+      "text": "It's",
+      "start": 5.445263157894737,
+      "end": 5.978947368421052,
+      "paragraph": 0
+    },
+    {
+      "text": "now",
+      "start": 6.063157894736841,
+      "end": 6.315789473684211,
+      "paragraph": 0
+    },
+    {
+      "text": "four",
+      "start": 6.366315789473684,
+      "end": 6.568421052631579,
+      "paragraph": 0
+    },
+    {
+      "text": "forty.",
+      "start": 6.666315789473684,
+      "end": 7.242105263157894,
+      "paragraph": 0
+    },
+    {
+      "text": "And",
+      "start": 7.4526315789473685,
+      "end": 8.084210526315788,
+      "paragraph": 0
+    },
+    {
+      "text": "it",
+      "start": 8.112631578947369,
+      "end": 8.168421052631578,
+      "paragraph": 0
+    },
+    {
+      "text": "still",
+      "start": 8.224210526315789,
+      "end": 8.505263157894737,
+      "paragraph": 0
+    },
+    {
+      "text": "says,",
+      "start": 8.606315789473683,
+      "end": 9.178947368421053,
+      "paragraph": 0
+    },
+    {
+      "text": "\"Hi",
+      "start": 9.263157894736842,
+      "end": 9.51578947368421,
+      "paragraph": 0
+    },
+    {
+      "text": "Mark.\"",
+      "start": 9.616842105263157,
+      "end": 10.105263157894736,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 11.766494631578947,
+      "end": 11.798073578947369,
+      "paragraph": 1
+    },
+    {
+      "text": "hasn't",
+      "start": 11.865442,
+      "end": 12.219126210526316,
+      "paragraph": 1
+    },
+    {
+      "text": "been",
+      "start": 12.269652526315788,
+      "end": 12.471757789473683,
+      "paragraph": 1
+    },
+    {
+      "text": "lazy.",
+      "start": 12.572810421052631,
+      "end": 13.06123147368421,
+      "paragraph": 1
+    },
+    {
+      "text": "She's",
+      "start": 13.187547263157894,
+      "end": 13.650705157894736,
+      "paragraph": 1
+    },
+    {
+      "text": "been",
+      "start": 13.667547263157894,
+      "end": 13.734915684210526,
+      "paragraph": 1
+    },
+    {
+      "text": "trying",
+      "start": 13.807547263157893,
+      "end": 14.240178842105262,
+      "paragraph": 1
+    },
+    {
+      "text": "all",
+      "start": 14.303336736842105,
+      "end": 14.492810421052631,
+      "paragraph": 1
+    },
+    {
+      "text": "day.",
+      "start": 14.598073578947368,
+      "end": 15.082284105263158,
+      "paragraph": 1
+    },
+    {
+      "text": "And",
+      "start": 15.313863052631579,
+      "end": 16.00859989473684,
+      "paragraph": 1
+    },
+    {
+      "text": "tonight,",
+      "start": 16.06123147368421,
+      "end": 16.513863052631578,
+      "paragraph": 1
+    },
+    {
+      "text": "someone",
+      "start": 16.66123147368421,
+      "end": 17.69281042105263,
+      "paragraph": 1
+    },
+    {
+      "text": "she",
+      "start": 17.755968315789474,
+      "end": 17.945442,
+      "paragraph": 1
+    },
+    {
+      "text": "loves",
+      "start": 18.071757789473683,
+      "end": 18.703336736842104,
+      "paragraph": 1
+    },
+    {
+      "text": "will",
+      "start": 18.804389368421052,
+      "end": 19.208599894736842,
+      "paragraph": 1
+    },
+    {
+      "text": "call",
+      "start": 19.259126210526315,
+      "end": 19.461231473684208,
+      "paragraph": 1
+    },
+    {
+      "text": "her",
+      "start": 19.503336736842105,
+      "end": 19.629652526315787,
+      "paragraph": 1
+    },
+    {
+      "text": "lazy",
+      "start": 19.74754726315789,
+      "end": 20.219126210526316,
+      "paragraph": 1
+    },
+    {
+      "text": "anyway.",
+      "start": 20.327547263157896,
+      "end": 21.06123147368421,
+      "paragraph": 1
+    },
+    {
+      "text": "So",
+      "start": 21.496553,
+      "end": 21.664974052631578,
+      "paragraph": 2
+    },
+    {
+      "text": "why",
+      "start": 21.72813194736842,
+      "end": 21.917605631578947,
+      "paragraph": 2
+    },
+    {
+      "text": "can't",
+      "start": 21.980763526315787,
+      "end": 22.254447736842103,
+      "paragraph": 2
+    },
+    {
+      "text": "she",
+      "start": 22.296553,
+      "end": 22.422868789473682,
+      "paragraph": 2
+    },
+    {
+      "text": "just",
+      "start": 22.473395105263158,
+      "end": 22.67550036842105,
+      "paragraph": 2
+    },
+    {
+      "text": "focus?",
+      "start": 22.78813194736842,
+      "end": 23.980763526315787,
+      "paragraph": 2
+    },
+    {
+      "text": "Ellie",
+      "start": 24.086026684210523,
+      "end": 24.61234247368421,
+      "paragraph": 2
+    },
+    {
+      "text": "has",
+      "start": 24.67550036842105,
+      "end": 24.864974052631577,
+      "paragraph": 2
+    },
+    {
+      "text": "ADHD.",
+      "start": 24.949184578947367,
+      "end": 25.95971089473684,
+      "paragraph": 2
+    },
+    {
+      "text": "She",
+      "start": 26.10707931578947,
+      "end": 26.54918457894737,
+      "paragraph": 2
+    },
+    {
+      "text": "was",
+      "start": 26.59128984210526,
+      "end": 26.717605631578945,
+      "paragraph": 2
+    },
+    {
+      "text": "diagnosed",
+      "start": 26.784974052631576,
+      "end": 27.391289842105262,
+      "paragraph": 2
+    },
+    {
+      "text": "two",
+      "start": 27.454447736842106,
+      "end": 27.64392142105263,
+      "paragraph": 2
+    },
+    {
+      "text": "years",
+      "start": 27.686026684210525,
+      "end": 27.896552999999997,
+      "paragraph": 2
+    },
+    {
+      "text": "ago.",
+      "start": 27.95971089473684,
+      "end": 28.233395105263156,
+      "paragraph": 2
+    },
+    {
+      "text": "And",
+      "start": 28.44392142105263,
+      "end": 29.07550036842105,
+      "paragraph": 2
+    },
+    {
+      "text": "when",
+      "start": 29.109184578947367,
+      "end": 29.24392142105263,
+      "paragraph": 2
+    },
+    {
+      "text": "researchers",
+      "start": 29.293395105263155,
+      "end": 29.833395105263158,
+      "paragraph": 2
+    },
+    {
+      "text": "asked",
+      "start": 29.90392142105263,
+      "end": 30.254447736842103,
+      "paragraph": 2
+    },
+    {
+      "text": "adults",
+      "start": 30.314447736842105,
+      "end": 30.67550036842105,
+      "paragraph": 2
+    },
+    {
+      "text": "like",
+      "start": 30.709184578947365,
+      "end": 30.84392142105263,
+      "paragraph": 2
+    },
+    {
+      "text": "her",
+      "start": 30.92813194736842,
+      "end": 31.180763526315786,
+      "paragraph": 2
+    },
+    {
+      "text": "what",
+      "start": 31.24813194736842,
+      "end": 31.517605631578945,
+      "paragraph": 2
+    },
+    {
+      "text": "other",
+      "start": 31.55971089473684,
+      "end": 31.770237210526314,
+      "paragraph": 2
+    },
+    {
+      "text": "people",
+      "start": 31.806026684210526,
+      "end": 32.022868789473684,
+      "paragraph": 2
+    },
+    {
+      "text": "criticize",
+      "start": 32.09023721052631,
+      "end": 32.696552999999994,
+      "paragraph": 2
+    },
+    {
+      "text": "them",
+      "start": 32.73023721052631,
+      "end": 32.86497405263158,
+      "paragraph": 2
+    },
+    {
+      "text": "for,",
+      "start": 32.94918457894737,
+      "end": 33.87550036842105,
+      "paragraph": 2
+    },
+    {
+      "text": "one",
+      "start": 33.959710894736844,
+      "end": 34.21234247368421,
+      "paragraph": 2
+    },
+    {
+      "text": "word",
+      "start": 34.27971089473684,
+      "end": 34.54918457894737,
+      "paragraph": 2
+    },
+    {
+      "text": "kept",
+      "start": 34.599710894736845,
+      "end": 34.801816157894734,
+      "paragraph": 2
+    },
+    {
+      "text": "showing",
+      "start": 34.84392142105263,
+      "end": 35.13865826315789,
+      "paragraph": 2
+    },
+    {
+      "text": "up.",
+      "start": 35.251289842105265,
+      "end": 35.476552999999996,
+      "paragraph": 2
+    },
+    {
+      "text": "We'll",
+      "start": 35.78392142105263,
+      "end": 36.48602668421052,
+      "paragraph": 2
+    },
+    {
+      "text": "get",
+      "start": 36.50707931578947,
+      "end": 36.570237210526315,
+      "paragraph": 2
+    },
+    {
+      "text": "to",
+      "start": 36.6544477368421,
+      "end": 36.82286878947368,
+      "paragraph": 2
+    },
+    {
+      "text": "it.",
+      "start": 36.87865826315789,
+      "end": 37.37023721052631,
+      "paragraph": 2
+    },
+    {
+      "text": "And",
+      "start": 37.464974052631575,
+      "end": 37.749184578947364,
+      "paragraph": 2
+    },
+    {
+      "text": "by",
+      "start": 37.80497405263158,
+      "end": 37.917605631578944,
+      "paragraph": 2
+    },
+    {
+      "text": "the",
+      "start": 37.959710894736844,
+      "end": 38.08602668421052,
+      "paragraph": 2
+    },
+    {
+      "text": "end,",
+      "start": 38.17023721052631,
+      "end": 38.675500368421055,
+      "paragraph": 2
+    },
+    {
+      "text": "you'll",
+      "start": 38.71760563157895,
+      "end": 38.92813194736841,
+      "paragraph": 2
+    },
+    {
+      "text": "hear",
+      "start": 38.9786582631579,
+      "end": 39.180763526315786,
+      "paragraph": 2
+    },
+    {
+      "text": "the",
+      "start": 39.24392142105263,
+      "end": 39.43339510526316,
+      "paragraph": 2
+    },
+    {
+      "text": "one",
+      "start": 39.496553,
+      "end": 39.686026684210525,
+      "paragraph": 2
+    },
+    {
+      "text": "sentence",
+      "start": 39.75128984210526,
+      "end": 40.27550036842105,
+      "paragraph": 2
+    },
+    {
+      "text": "that",
+      "start": 40.342868789473684,
+      "end": 40.61234247368421,
+      "paragraph": 2
+    },
+    {
+      "text": "finally",
+      "start": 40.696552999999994,
+      "end": 41.286026684210526,
+      "paragraph": 2
+    },
+    {
+      "text": "got",
+      "start": 41.37023721052631,
+      "end": 41.622868789473685,
+      "paragraph": 2
+    },
+    {
+      "text": "that",
+      "start": 41.656553,
+      "end": 41.79128984210526,
+      "paragraph": 2
+    },
+    {
+      "text": "email",
+      "start": 41.86181615789474,
+      "end": 42.2123424736842,
+      "paragraph": 2
+    },
+    {
+      "text": "sent.",
+      "start": 42.296553,
+      "end": 42.801816157894734,
+      "paragraph": 2
+    },
+    {
+      "text": "Maybe",
+      "start": 43.233356,
+      "end": 43.57019810526316,
+      "paragraph": 3
+    },
+    {
+      "text": "you",
+      "start": 43.633356,
+      "end": 43.822829684210525,
+      "paragraph": 3
+    },
+    {
+      "text": "know",
+      "start": 43.89019810526316,
+      "end": 44.159671789473684,
+      "paragraph": 3
+    },
+    {
+      "text": "an",
+      "start": 44.18809284210526,
+      "end": 44.24388231578948,
+      "paragraph": 3
+    },
+    {
+      "text": "Ellie.",
+      "start": 44.31440863157895,
+      "end": 44.74914547368421,
+      "paragraph": 3
+    },
+    {
+      "text": "Maybe",
+      "start": 44.88914547368421,
+      "end": 45.591250736842106,
+      "paragraph": 3
+    },
+    {
+      "text": "you",
+      "start": 45.654408631578946,
+      "end": 45.84388231578947,
+      "paragraph": 3
+    },
+    {
+      "text": "are",
+      "start": 45.90704021052632,
+      "end": 46.096513894736844,
+      "paragraph": 3
+    },
+    {
+      "text": "one.",
+      "start": 46.18072442105263,
+      "end": 46.51756652631579,
+      "paragraph": 3
+    },
+    {
+      "text": "The",
+      "start": 46.72809284210526,
+      "end": 47.35967178947369,
+      "paragraph": 3
+    },
+    {
+      "text": "task",
+      "start": 47.427040210526314,
+      "end": 47.69651389473684,
+      "paragraph": 3
+    },
+    {
+      "text": "is",
+      "start": 47.724934947368425,
+      "end": 47.78072442105263,
+      "paragraph": 3
+    },
+    {
+      "text": "small.",
+      "start": 47.851250736842104,
+      "end": 48.28598757894737,
+      "paragraph": 3
+    },
+    {
+      "text": "You",
+      "start": 48.433356,
+      "end": 48.875461263157895,
+      "paragraph": 3
+    },
+    {
+      "text": "know",
+      "start": 48.90914547368421,
+      "end": 49.043882315789475,
+      "paragraph": 3
+    },
+    {
+      "text": "exactly",
+      "start": 49.11756652631579,
+      "end": 49.633356,
+      "paragraph": 3
+    },
+    {
+      "text": "what",
+      "start": 49.66704021052632,
+      "end": 49.80177705263158,
+      "paragraph": 3
+    },
+    {
+      "text": "to",
+      "start": 49.85756652631579,
+      "end": 49.97019810526316,
+      "paragraph": 3
+    },
+    {
+      "text": "write.",
+      "start": 50.025987578947365,
+      "end": 50.3912507368421,
+      "paragraph": 3
+    },
+    {
+      "text": "And",
+      "start": 50.538619157894736,
+      "end": 50.980724421052635,
+      "paragraph": 3
+    },
+    {
+      "text": "still,",
+      "start": 51.06493494736842,
+      "end": 52.033356,
+      "paragraph": 3
+    },
+    {
+      "text": "somehow,",
+      "start": 52.101777052631576,
+      "end": 53.25440863157895,
+      "paragraph": 3
+    },
+    {
+      "text": "the",
+      "start": 53.29651389473684,
+      "end": 53.42282968421053,
+      "paragraph": 3
+    },
+    {
+      "text": "whole",
+      "start": 53.47861915789474,
+      "end": 53.759671789473686,
+      "paragraph": 3
+    },
+    {
+      "text": "day",
+      "start": 53.86493494736842,
+      "end": 54.18072442105263,
+      "paragraph": 3
+    },
+    {
+      "text": "slides",
+      "start": 54.264934947368424,
+      "end": 54.77019810526316,
+      "paragraph": 3
+    },
+    {
+      "text": "past",
+      "start": 54.85440863157895,
+      "end": 55.19125073684211,
+      "paragraph": 3
+    },
+    {
+      "text": "it.",
+      "start": 55.275461263157894,
+      "end": 55.44388231578947,
+      "paragraph": 3
+    },
+    {
+      "text": "Nine",
+      "start": 55.879116,
+      "end": 56.13174757894737,
+      "paragraph": 4
+    },
+    {
+      "text": "fourteen.",
+      "start": 56.206484421052636,
+      "end": 56.973852842105266,
+      "paragraph": 4
+    },
+    {
+      "text": "Ellie",
+      "start": 57.15595810526316,
+      "end": 58.06858968421053,
+      "paragraph": 4
+    },
+    {
+      "text": "opens",
+      "start": 58.12437915789474,
+      "end": 58.40543178947369,
+      "paragraph": 4
+    },
+    {
+      "text": "a",
+      "start": 58.44753705263158,
+      "end": 58.489642315789474,
+      "paragraph": 4
+    },
+    {
+      "text": "new",
+      "start": 58.55280021052632,
+      "end": 58.74227389473685,
+      "paragraph": 4
+    },
+    {
+      "text": "email",
+      "start": 58.82648442105263,
+      "end": 59.247537052631586,
+      "paragraph": 4
+    },
+    {
+      "text": "to",
+      "start": 59.30332652631579,
+      "end": 59.41595810526316,
+      "paragraph": 4
+    },
+    {
+      "text": "Mark,",
+      "start": 59.50016863157895,
+      "end": 60.089642315789476,
+      "paragraph": 4
+    },
+    {
+      "text": "a",
+      "start": 60.23701073684211,
+      "end": 60.38437915789474,
+      "paragraph": 4
+    },
+    {
+      "text": "client.",
+      "start": 60.426484421052635,
+      "end": 61.01595810526316,
+      "paragraph": 4
+    },
+    {
+      "text": "All",
+      "start": 61.142273894736846,
+      "end": 61.5212212631579,
+      "paragraph": 4
+    },
+    {
+      "text": "she",
+      "start": 61.56332652631579,
+      "end": 61.68964231578948,
+      "paragraph": 4
+    },
+    {
+      "text": "needs",
+      "start": 61.745431789473685,
+      "end": 62.026484421052636,
+      "paragraph": 4
+    },
+    {
+      "text": "to",
+      "start": 62.054905473684215,
+      "end": 62.11069494736842,
+      "paragraph": 4
+    },
+    {
+      "text": "do",
+      "start": 62.194905473684216,
+      "end": 62.363326526315795,
+      "paragraph": 4
+    },
+    {
+      "text": "is",
+      "start": 62.419116,
+      "end": 62.531747578947375,
+      "paragraph": 4
+    },
+    {
+      "text": "confirm",
+      "start": 62.605431789473684,
+      "end": 63.1212212631579,
+      "paragraph": 4
+    },
+    {
+      "text": "Thursday",
+      "start": 63.19595810526316,
+      "end": 63.79490547368421,
+      "paragraph": 4
+    },
+    {
+      "text": "and",
+      "start": 63.83701073684211,
+      "end": 63.96332652631579,
+      "paragraph": 4
+    },
+    {
+      "text": "attach",
+      "start": 64.03595810526316,
+      "end": 64.46858968421053,
+      "paragraph": 4
+    },
+    {
+      "text": "one",
+      "start": 64.55280021052631,
+      "end": 64.80543178947369,
+      "paragraph": 4
+    },
+    {
+      "text": "file.",
+      "start": 64.88964231578947,
+      "end": 65.64753705263158,
+      "paragraph": 4
+    },
+    {
+      "text": "She",
+      "start": 65.77385284210527,
+      "end": 66.15280021052632,
+      "paragraph": 4
+    },
+    {
+      "text": "types,",
+      "start": 66.22332652631579,
+      "end": 66.65806336842105,
+      "paragraph": 4
+    },
+    {
+      "text": "\"Hi",
+      "start": 66.99490547368421,
+      "end": 67.41595810526316,
+      "paragraph": 4
+    },
+    {
+      "text": "Mark.\"",
+      "start": 67.50016863157894,
+      "end": 68.00543178947369,
+      "paragraph": 4
+    },
+    {
+      "text": "Her",
+      "start": 68.439864,
+      "end": 68.52407452631579,
+      "paragraph": 5
+    },
+    {
+      "text": "phone",
+      "start": 68.56617978947368,
+      "end": 68.77670610526316,
+      "paragraph": 5
+    },
+    {
+      "text": "lights",
+      "start": 68.83670610526316,
+      "end": 69.1977587368421,
+      "paragraph": 5
+    },
+    {
+      "text": "up.",
+      "start": 69.28196926315789,
+      "end": 69.53460084210526,
+      "paragraph": 5
+    },
+    {
+      "text": "She",
+      "start": 69.70302189473684,
+      "end": 70.20828505263158,
+      "paragraph": 5
+    },
+    {
+      "text": "checks",
+      "start": 70.25670610526316,
+      "end": 70.54512715789474,
+      "paragraph": 5
+    },
+    {
+      "text": "it,",
+      "start": 70.60091663157894,
+      "end": 70.7977587368421,
+      "paragraph": 5
+    },
+    {
+      "text": "just",
+      "start": 70.83144294736842,
+      "end": 70.96617978947368,
+      "paragraph": 5
+    },
+    {
+      "text": "for",
+      "start": 71.00828505263158,
+      "end": 71.13460084210526,
+      "paragraph": 5
+    },
+    {
+      "text": "a",
+      "start": 71.17670610526316,
+      "end": 71.21881136842106,
+      "paragraph": 5
+    },
+    {
+      "text": "second.",
+      "start": 71.29144294736842,
+      "end": 71.80828505263158,
+      "paragraph": 5
+    },
+    {
+      "text": "One",
+      "start": 72.0819692631579,
+      "end": 72.90302189473684,
+      "paragraph": 5
+    },
+    {
+      "text": "link",
+      "start": 72.97039031578947,
+      "end": 73.239864,
+      "paragraph": 5
+    },
+    {
+      "text": "becomes",
+      "start": 73.29249557894737,
+      "end": 73.66091663157894,
+      "paragraph": 5
+    },
+    {
+      "text": "a",
+      "start": 73.70302189473684,
+      "end": 73.74512715789474,
+      "paragraph": 5
+    },
+    {
+      "text": "tab.",
+      "start": 73.87144294736842,
+      "end": 74.33460084210526,
+      "paragraph": 5
+    },
+    {
+      "text": "That",
+      "start": 74.48617978947368,
+      "end": 75.09249557894736,
+      "paragraph": 5
+    },
+    {
+      "text": "tab",
+      "start": 75.1977587368421,
+      "end": 75.51354821052631,
+      "paragraph": 5
+    },
+    {
+      "text": "becomes",
+      "start": 75.58723242105263,
+      "end": 76.10302189473684,
+      "paragraph": 5
+    },
+    {
+      "text": "eleven",
+      "start": 76.1756534736842,
+      "end": 76.60828505263157,
+      "paragraph": 5
+    },
+    {
+      "text": "more.",
+      "start": 76.6756534736842,
+      "end": 77.11354821052632,
+      "paragraph": 5
+    },
+    {
+      "text": "When",
+      "start": 77.29881136842106,
+      "end": 78.039864,
+      "paragraph": 5
+    },
+    {
+      "text": "she",
+      "start": 78.10302189473684,
+      "end": 78.29249557894737,
+      "paragraph": 5
+    },
+    {
+      "text": "comes",
+      "start": 78.33460084210526,
+      "end": 78.54512715789474,
+      "paragraph": 5
+    },
+    {
+      "text": "back,",
+      "start": 78.61249557894737,
+      "end": 78.96617978947368,
+      "paragraph": 5
+    },
+    {
+      "text": "the",
+      "start": 78.98723242105262,
+      "end": 79.05039031578947,
+      "paragraph": 5
+    },
+    {
+      "text": "coffee",
+      "start": 79.11039031578947,
+      "end": 79.47144294736842,
+      "paragraph": 5
+    },
+    {
+      "text": "is",
+      "start": 79.499864,
+      "end": 79.5556534736842,
+      "paragraph": 5
+    },
+    {
+      "text": "cold.",
+      "start": 79.65670610526315,
+      "end": 80.22933768421052,
+      "paragraph": 5
+    },
+    {
+      "text": "She's",
+      "start": 80.664036,
+      "end": 80.83245705263157,
+      "paragraph": 6
+    },
+    {
+      "text": "not",
+      "start": 80.87456231578948,
+      "end": 81.00087810526315,
+      "paragraph": 6
+    },
+    {
+      "text": "ignoring",
+      "start": 81.06614126315789,
+      "end": 81.59035178947369,
+      "paragraph": 6
+    },
+    {
+      "text": "the",
+      "start": 81.61140442105263,
+      "end": 81.67456231578947,
+      "paragraph": 6
+    },
+    {
+      "text": "email.",
+      "start": 81.77245705263158,
+      "end": 82.68508863157895,
+      "paragraph": 6
+    },
+    {
+      "text": "She",
+      "start": 82.79035178947368,
+      "end": 83.1061412631579,
+      "paragraph": 6
+    },
+    {
+      "text": "thinks",
+      "start": 83.1419307368421,
+      "end": 83.35877284210525,
+      "paragraph": 6
+    },
+    {
+      "text": "about",
+      "start": 83.41456231578947,
+      "end": 83.69561494736841,
+      "paragraph": 6
+    },
+    {
+      "text": "it",
+      "start": 83.75140442105263,
+      "end": 83.864036,
+      "paragraph": 6
+    },
+    {
+      "text": "constantly.",
+      "start": 83.95561494736842,
+      "end": 85.4219307368421,
+      "paragraph": 6
+    },
+    {
+      "text": "She",
+      "start": 85.55877284210526,
+      "end": 85.96929915789474,
+      "paragraph": 6
+    },
+    {
+      "text": "starts",
+      "start": 86.0177202105263,
+      "end": 86.30614126315788,
+      "paragraph": 6
+    },
+    {
+      "text": "the",
+      "start": 86.32719389473684,
+      "end": 86.39035178947368,
+      "paragraph": 6
+    },
+    {
+      "text": "first",
+      "start": 86.4461412631579,
+      "end": 86.72719389473684,
+      "paragraph": 6
+    },
+    {
+      "text": "line",
+      "start": 86.79456231578946,
+      "end": 87.064036,
+      "paragraph": 6
+    },
+    {
+      "text": "four",
+      "start": 87.13140442105262,
+      "end": 87.40087810526316,
+      "paragraph": 6
+    },
+    {
+      "text": "times.",
+      "start": 87.49877284210525,
+      "end": 88.15877284210526,
+      "paragraph": 6
+    },
+    {
+      "text": "Each",
+      "start": 88.29350968421052,
+      "end": 88.83245705263157,
+      "paragraph": 6
+    },
+    {
+      "text": "time,",
+      "start": 88.91666757894737,
+      "end": 89.4219307368421,
+      "paragraph": 6
+    },
+    {
+      "text": "her",
+      "start": 89.44298336842105,
+      "end": 89.50614126315789,
+      "paragraph": 6
+    },
+    {
+      "text": "attention",
+      "start": 89.56508863157894,
+      "end": 90.09561494736842,
+      "paragraph": 6
+    },
+    {
+      "text": "slips",
+      "start": 90.1661412631579,
+      "end": 90.51666757894736,
+      "paragraph": 6
+    },
+    {
+      "text": "off",
+      "start": 90.57982547368421,
+      "end": 90.76929915789474,
+      "paragraph": 6
+    },
+    {
+      "text": "it,",
+      "start": 90.82508863157895,
+      "end": 91.27456231578947,
+      "paragraph": 6
+    },
+    {
+      "text": "like",
+      "start": 91.30824652631578,
+      "end": 91.44298336842105,
+      "paragraph": 6
+    },
+    {
+      "text": "a",
+      "start": 91.48508863157895,
+      "end": 91.52719389473684,
+      "paragraph": 6
+    },
+    {
+      "text": "hand",
+      "start": 91.61140442105263,
+      "end": 91.94824652631578,
+      "paragraph": 6
+    },
+    {
+      "text": "off",
+      "start": 91.99035178947368,
+      "end": 92.11666757894736,
+      "paragraph": 6
+    },
+    {
+      "text": "a",
+      "start": 92.15877284210526,
+      "end": 92.20087810526316,
+      "paragraph": 6
+    },
+    {
+      "text": "wet",
+      "start": 92.26403599999999,
+      "end": 92.45350968421052,
+      "paragraph": 6
+    },
+    {
+      "text": "glass.",
+      "start": 92.55140442105262,
+      "end": 93.21140442105263,
+      "paragraph": 6
+    },
+    {
+      "text": "At",
+      "start": 94.445714,
+      "end": 94.61413505263157,
+      "paragraph": 7
+    },
+    {
+      "text": "one,",
+      "start": 94.71939821052631,
+      "end": 95.2036087368421,
+      "paragraph": 7
+    },
+    {
+      "text": "her",
+      "start": 95.24571399999999,
+      "end": 95.37202978947369,
+      "paragraph": 7
+    },
+    {
+      "text": "phone",
+      "start": 95.41413505263158,
+      "end": 95.62466136842104,
+      "paragraph": 7
+    },
+    {
+      "text": "buzzes.",
+      "start": 95.67518768421053,
+      "end": 96.38255610526315,
+      "paragraph": 7
+    },
+    {
+      "text": "It's",
+      "start": 96.46676663157895,
+      "end": 96.71939821052631,
+      "paragraph": 7
+    },
+    {
+      "text": "Ben,",
+      "start": 96.82466136842105,
+      "end": 97.22466136842105,
+      "paragraph": 7
+    },
+    {
+      "text": "her",
+      "start": 97.26676663157895,
+      "end": 97.39308242105263,
+      "paragraph": 7
+    },
+    {
+      "text": "boyfriend.",
+      "start": 97.45202978947368,
+      "end": 98.06676663157894,
+      "paragraph": 7
+    },
+    {
+      "text": "\"Did",
+      "start": 98.36150347368421,
+      "end": 98.82466136842105,
+      "paragraph": 7
+    },
+    {
+      "text": "you",
+      "start": 98.845714,
+      "end": 98.90887189473683,
+      "paragraph": 7
+    },
+    {
+      "text": "send",
+      "start": 98.94255610526315,
+      "end": 99.07729294736842,
+      "paragraph": 7
+    },
+    {
+      "text": "the",
+      "start": 99.09834557894736,
+      "end": 99.1615034736842,
+      "paragraph": 7
+    },
+    {
+      "text": "Mark",
+      "start": 99.22887189473684,
+      "end": 99.49834557894737,
+      "paragraph": 7
+    },
+    {
+      "text": "email?\"",
+      "start": 99.55413505263158,
+      "end": 100.0036087368421,
+      "paragraph": 7
+    },
+    {
+      "text": "She",
+      "start": 100.19308242105262,
+      "end": 100.7615034736842,
+      "paragraph": 7
+    },
+    {
+      "text": "types",
+      "start": 100.81729294736841,
+      "end": 101.09834557894736,
+      "paragraph": 7
+    },
+    {
+      "text": "back,",
+      "start": 101.165714,
+      "end": 101.77202978947368,
+      "paragraph": 7
+    },
+    {
+      "text": "\"Almost!\"",
+      "start": 101.81413505263157,
+      "end": 102.61413505263157,
+      "paragraph": 7
+    },
+    {
+      "text": "It's",
+      "start": 102.89518768421053,
+      "end": 103.58255610526315,
+      "paragraph": 7
+    },
+    {
+      "text": "not",
+      "start": 103.61413505263158,
+      "end": 103.70887189473683,
+      "paragraph": 7
+    },
+    {
+      "text": "true.",
+      "start": 103.79308242105263,
+      "end": 104.46676663157893,
+      "paragraph": 7
+    },
+    {
+      "text": "And",
+      "start": 104.55097715789474,
+      "end": 104.8036087368421,
+      "paragraph": 7
+    },
+    {
+      "text": "she",
+      "start": 104.845714,
+      "end": 104.97202978947368,
+      "paragraph": 7
+    },
+    {
+      "text": "hates",
+      "start": 105.06992452631579,
+      "end": 105.56150347368421,
+      "paragraph": 7
+    },
+    {
+      "text": "that",
+      "start": 105.59518768421052,
+      "end": 105.72992452631578,
+      "paragraph": 7
+    },
+    {
+      "text": "it's",
+      "start": 105.75834557894737,
+      "end": 105.89834557894736,
+      "paragraph": 7
+    },
+    {
+      "text": "not",
+      "start": 105.94045084210526,
+      "end": 106.06676663157894,
+      "paragraph": 7
+    },
+    {
+      "text": "true.",
+      "start": 106.15097715789473,
+      "end": 106.65624031578946,
+      "paragraph": 7
+    },
+    {
+      "text": "She",
+      "start": 107.097619,
+      "end": 107.26604005263157,
+      "paragraph": 8
+    },
+    {
+      "text": "looks",
+      "start": 107.30814531578947,
+      "end": 107.51867163157894,
+      "paragraph": 8
+    },
+    {
+      "text": "up",
+      "start": 107.57446110526315,
+      "end": 107.68709268421053,
+      "paragraph": 8
+    },
+    {
+      "text": "at",
+      "start": 107.7155137368421,
+      "end": 107.77130321052631,
+      "paragraph": 8
+    },
+    {
+      "text": "eleven.",
+      "start": 107.84393478947368,
+      "end": 108.36077689473683,
+      "paragraph": 8
+    },
+    {
+      "text": "The",
+      "start": 108.59235584210526,
+      "end": 109.28709268421052,
+      "paragraph": 8
+    },
+    {
+      "text": "next",
+      "start": 109.33761899999999,
+      "end": 109.5397242631579,
+      "paragraph": 8
+    },
+    {
+      "text": "time",
+      "start": 109.59025057894736,
+      "end": 109.79235584210525,
+      "paragraph": 8
+    },
+    {
+      "text": "she",
+      "start": 109.83446110526316,
+      "end": 109.96077689473684,
+      "paragraph": 8
+    },
+    {
+      "text": "looks",
+      "start": 110.00288215789473,
+      "end": 110.21340847368421,
+      "paragraph": 8
+    },
+    {
+      "text": "up,",
+      "start": 110.297619,
+      "end": 110.55025057894736,
+      "paragraph": 8
+    },
+    {
+      "text": "it's",
+      "start": 110.60604005263157,
+      "end": 110.80288215789473,
+      "paragraph": 8
+    },
+    {
+      "text": "two.",
+      "start": 110.90814531578947,
+      "end": 111.30814531578947,
+      "paragraph": 8
+    },
+    {
+      "text": "Where",
+      "start": 111.47656636842105,
+      "end": 112.31867163157894,
+      "paragraph": 8
+    },
+    {
+      "text": "did",
+      "start": 112.36077689473683,
+      "end": 112.48709268421052,
+      "paragraph": 8
+    },
+    {
+      "text": "those",
+      "start": 112.52919794736842,
+      "end": 112.73972426315788,
+      "paragraph": 8
+    },
+    {
+      "text": "three",
+      "start": 112.7955137368421,
+      "end": 113.07656636842104,
+      "paragraph": 8
+    },
+    {
+      "text": "hours",
+      "start": 113.16077689473684,
+      "end": 113.58182952631579,
+      "paragraph": 8
+    },
+    {
+      "text": "go?",
+      "start": 113.69446110526316,
+      "end": 114.00288215789473,
+      "paragraph": 8
+    },
+    {
+      "text": "She",
+      "start": 114.21340847368421,
+      "end": 114.84498742105262,
+      "paragraph": 8
+    },
+    {
+      "text": "honestly",
+      "start": 114.90077689473684,
+      "end": 115.35025057894737,
+      "paragraph": 8
+    },
+    {
+      "text": "doesn't",
+      "start": 115.39235584210526,
+      "end": 115.68709268421053,
+      "paragraph": 8
+    },
+    {
+      "text": "know.",
+      "start": 115.75446110526315,
+      "end": 116.19235584210526,
+      "paragraph": 8
+    },
+    {
+      "text": "Here's",
+      "start": 116.63335599999999,
+      "end": 116.88598757894736,
+      "paragraph": 9
+    },
+    {
+      "text": "the",
+      "start": 116.9070402105263,
+      "end": 116.97019810526315,
+      "paragraph": 9
+    },
+    {
+      "text": "strange",
+      "start": 117.02282968421052,
+      "end": 117.3912507368421,
+      "paragraph": 9
+    },
+    {
+      "text": "part.",
+      "start": 117.45861915789473,
+      "end": 117.89651389473683,
+      "paragraph": 9
+    },
+    {
+      "text": "Last",
+      "start": 118.06493494736841,
+      "end": 118.73861915789473,
+      "paragraph": 9
+    },
+    {
+      "text": "week,",
+      "start": 118.80598757894737,
+      "end": 119.49651389473684,
+      "paragraph": 9
+    },
+    {
+      "text": "she",
+      "start": 119.55967178947368,
+      "end": 119.74914547368421,
+      "paragraph": 9
+    },
+    {
+      "text": "stayed",
+      "start": 119.78493494736841,
+      "end": 120.00177705263157,
+      "paragraph": 9
+    },
+    {
+      "text": "up",
+      "start": 120.05756652631578,
+      "end": 120.17019810526315,
+      "paragraph": 9
+    },
+    {
+      "text": "until",
+      "start": 120.22598757894735,
+      "end": 120.50704021052631,
+      "paragraph": 9
+    },
+    {
+      "text": "two",
+      "start": 120.5912507368421,
+      "end": 120.84388231578947,
+      "paragraph": 9
+    },
+    {
+      "text": "in",
+      "start": 120.92809284210526,
+      "end": 121.09651389473683,
+      "paragraph": 9
+    },
+    {
+      "text": "the",
+      "start": 121.11756652631578,
+      "end": 121.18072442105262,
+      "paragraph": 9
+    },
+    {
+      "text": "morning",
+      "start": 121.24388231578946,
+      "end": 121.68598757894736,
+      "paragraph": 9
+    },
+    {
+      "text": "redesigning",
+      "start": 121.77019810526315,
+      "end": 122.52809284210525,
+      "paragraph": 9
+    },
+    {
+      "text": "a",
+      "start": 122.57019810526315,
+      "end": 122.61230336842104,
+      "paragraph": 9
+    },
+    {
+      "text": "logo",
+      "start": 122.69651389473684,
+      "end": 123.033356,
+      "paragraph": 9
+    },
+    {
+      "text": "nobody",
+      "start": 123.1291454736842,
+      "end": 123.7070402105263,
+      "paragraph": 9
+    },
+    {
+      "text": "asked",
+      "start": 123.76282968421052,
+      "end": 124.04388231578946,
+      "paragraph": 9
+    },
+    {
+      "text": "for,",
+      "start": 124.1070402105263,
+      "end": 124.88598757894736,
+      "paragraph": 9
+    },
+    {
+      "text": "and",
+      "start": 124.92809284210526,
+      "end": 125.05440863157894,
+      "paragraph": 9
+    },
+    {
+      "text": "loved",
+      "start": 125.12493494736842,
+      "end": 125.47546126315788,
+      "paragraph": 9
+    },
+    {
+      "text": "every",
+      "start": 125.55967178947367,
+      "end": 125.98072442105263,
+      "paragraph": 9
+    },
+    {
+      "text": "minute.",
+      "start": 126.04072442105263,
+      "end": 126.48598757894736,
+      "paragraph": 9
+    },
+    {
+      "text": "So",
+      "start": 126.82282968421052,
+      "end": 127.49651389473684,
+      "paragraph": 9
+    },
+    {
+      "text": "it's",
+      "start": 127.58072442105262,
+      "end": 127.833356,
+      "paragraph": 9
+    },
+    {
+      "text": "not",
+      "start": 127.89651389473683,
+      "end": 128.08598757894737,
+      "paragraph": 9
+    },
+    {
+      "text": "that",
+      "start": 128.11967178947367,
+      "end": 128.25440863157894,
+      "paragraph": 9
+    },
+    {
+      "text": "she",
+      "start": 128.31756652631577,
+      "end": 128.5070402105263,
+      "paragraph": 9
+    },
+    {
+      "text": "can't",
+      "start": 128.61230336842104,
+      "end": 129.01230336842104,
+      "paragraph": 9
+    },
+    {
+      "text": "work.",
+      "start": 129.13019810526316,
+      "end": 129.68598757894736,
+      "paragraph": 9
+    },
+    {
+      "text": "It's",
+      "start": 129.88282968421052,
+      "end": 130.35967178947368,
+      "paragraph": 9
+    },
+    {
+      "text": "that",
+      "start": 130.37651389473683,
+      "end": 130.44388231578947,
+      "paragraph": 9
+    },
+    {
+      "text": "she",
+      "start": 130.5070402105263,
+      "end": 130.69651389473682,
+      "paragraph": 9
+    },
+    {
+      "text": "can't",
+      "start": 130.73861915789473,
+      "end": 130.9491454736842,
+      "paragraph": 9
+    },
+    {
+      "text": "make",
+      "start": 130.98282968421051,
+      "end": 131.11756652631578,
+      "paragraph": 9
+    },
+    {
+      "text": "herself",
+      "start": 131.18072442105262,
+      "end": 131.62282968421053,
+      "paragraph": 9
+    },
+    {
+      "text": "start",
+      "start": 131.70704021052632,
+      "end": 132.12809284210525,
+      "paragraph": 9
+    },
+    {
+      "text": "this.",
+      "start": 132.26282968421052,
+      "end": 132.88598757894735,
+      "paragraph": 9
+    },
+    {
+      "text": "That",
+      "start": 133.32258499999998,
+      "end": 133.49100605263155,
+      "paragraph": 10
+    },
+    {
+      "text": "feeling",
+      "start": 133.54363763157892,
+      "end": 133.9120586842105,
+      "paragraph": 10
+    },
+    {
+      "text": "about",
+      "start": 133.9541639473684,
+      "end": 134.16469026315787,
+      "paragraph": 10
+    },
+    {
+      "text": "time",
+      "start": 134.28258499999998,
+      "end": 134.7541639473684,
+      "paragraph": 10
+    },
+    {
+      "text": "is",
+      "start": 134.86679552631577,
+      "end": 135.09100605263154,
+      "paragraph": 10
+    },
+    {
+      "text": "something",
+      "start": 135.12469026315787,
+      "end": 135.42784815789472,
+      "paragraph": 10
+    },
+    {
+      "text": "many",
+      "start": 135.5120586842105,
+      "end": 135.84890078947365,
+      "paragraph": 10
+    },
+    {
+      "text": "adults",
+      "start": 135.90890078947365,
+      "end": 136.2699534210526,
+      "paragraph": 10
+    },
+    {
+      "text": "with",
+      "start": 136.3036376315789,
+      "end": 136.43837447368418,
+      "paragraph": 10
+    },
+    {
+      "text": "ADHD",
+      "start": 136.52258499999996,
+      "end": 137.19626921052628,
+      "paragraph": 10
+    },
+    {
+      "text": "describe.",
+      "start": 137.27100605263155,
+      "end": 138.0383744736842,
+      "paragraph": 10
+    },
+    {
+      "text": "A",
+      "start": 138.6278481578947,
+      "end": 139.21732184210524,
+      "paragraph": 10
+    },
+    {
+      "text": "2023",
+      "start": 139.30153236842102,
+      "end": 140.05942710526313,
+      "paragraph": 10
+    },
+    {
+      "text": "review",
+      "start": 140.1320586842105,
+      "end": 140.56469026315787,
+      "paragraph": 10
+    },
+    {
+      "text": "looked",
+      "start": 140.62469026315787,
+      "end": 140.98574289473683,
+      "paragraph": 10
+    },
+    {
+      "text": "for",
+      "start": 141.0278481578947,
+      "end": 141.1541639473684,
+      "paragraph": 10
+    },
+    {
+      "text": "studies",
+      "start": 141.21732184210524,
+      "end": 141.65942710526312,
+      "paragraph": 10
+    },
+    {
+      "text": "on",
+      "start": 141.74363763157893,
+      "end": 141.9120586842105,
+      "paragraph": 10
+    },
+    {
+      "text": "how",
+      "start": 141.97521657894734,
+      "end": 142.16469026315787,
+      "paragraph": 10
+    },
+    {
+      "text": "these",
+      "start": 142.20679552631577,
+      "end": 142.41732184210525,
+      "paragraph": 10
+    },
+    {
+      "text": "adults",
+      "start": 142.47732184210523,
+      "end": 142.83837447368418,
+      "paragraph": 10
+    },
+    {
+      "text": "perceive",
+      "start": 142.89416394736838,
+      "end": 143.34363763157893,
+      "paragraph": 10
+    },
+    {
+      "text": "time,",
+      "start": 143.42784815789472,
+      "end": 144.2699534210526,
+      "paragraph": 10
+    },
+    {
+      "text": "and",
+      "start": 144.3120586842105,
+      "end": 144.43837447368418,
+      "paragraph": 10
+    },
+    {
+      "text": "found",
+      "start": 144.4941639473684,
+      "end": 144.77521657894735,
+      "paragraph": 10
+    },
+    {
+      "text": "only",
+      "start": 144.84258499999999,
+      "end": 145.1120586842105,
+      "paragraph": 10
+    },
+    {
+      "text": "nine",
+      "start": 145.24679552631576,
+      "end": 145.7857428947368,
+      "paragraph": 10
+    },
+    {
+      "text": "in",
+      "start": 145.9541639473684,
+      "end": 146.29100605263156,
+      "paragraph": 10
+    },
+    {
+      "text": "ten",
+      "start": 146.37521657894735,
+      "end": 146.6278481578947,
+      "paragraph": 10
+    },
+    {
+      "text": "years.",
+      "start": 146.7120586842105,
+      "end": 147.21732184210524,
+      "paragraph": 10
+    },
+    {
+      "text": "Most",
+      "start": 147.50363763157893,
+      "end": 148.64890078947366,
+      "paragraph": 10
+    },
+    {
+      "text": "of",
+      "start": 148.70469026315786,
+      "end": 148.81732184210523,
+      "paragraph": 10
+    },
+    {
+      "text": "them",
+      "start": 148.8678481578947,
+      "end": 149.06995342105262,
+      "paragraph": 10
+    },
+    {
+      "text": "found",
+      "start": 149.12574289473682,
+      "end": 149.40679552631576,
+      "paragraph": 10
+    },
+    {
+      "text": "problems",
+      "start": 149.4720586842105,
+      "end": 149.9962692105263,
+      "paragraph": 10
+    },
+    {
+      "text": "with",
+      "start": 150.0299534210526,
+      "end": 150.16469026315787,
+      "paragraph": 10
+    },
+    {
+      "text": "judging",
+      "start": 150.2383744736842,
+      "end": 150.7541639473684,
+      "paragraph": 10
+    },
+    {
+      "text": "and",
+      "start": 150.7962692105263,
+      "end": 150.92258499999997,
+      "paragraph": 10
+    },
+    {
+      "text": "managing",
+      "start": 150.98784815789472,
+      "end": 151.5120586842105,
+      "paragraph": 10
+    },
+    {
+      "text": "time.",
+      "start": 151.5962692105263,
+      "end": 152.01732184210525,
+      "paragraph": 10
+    },
+    {
+      "text": "A",
+      "start": 152.2278481578947,
+      "end": 152.43837447368418,
+      "paragraph": 10
+    },
+    {
+      "text": "few",
+      "start": 152.501532368421,
+      "end": 152.69100605263156,
+      "paragraph": 10
+    },
+    {
+      "text": "didn't.",
+      "start": 152.74153236842102,
+      "end": 153.19626921052628,
+      "paragraph": 10
+    },
+    {
+      "text": "So",
+      "start": 153.36469026315785,
+      "end": 153.70153236842103,
+      "paragraph": 10
+    },
+    {
+      "text": "the",
+      "start": 153.76469026315786,
+      "end": 153.9541639473684,
+      "paragraph": 10
+    },
+    {
+      "text": "research",
+      "start": 154.00995342105261,
+      "end": 154.45942710526313,
+      "paragraph": 10
+    },
+    {
+      "text": "is",
+      "start": 154.54363763157892,
+      "end": 154.7120586842105,
+      "paragraph": 10
+    },
+    {
+      "text": "still",
+      "start": 154.76784815789472,
+      "end": 155.04890078947366,
+      "paragraph": 10
+    },
+    {
+      "text": "thin.",
+      "start": 155.13311131578945,
+      "end": 155.72258499999998,
+      "paragraph": 10
+    },
+    {
+      "text": "But",
+      "start": 155.9120586842105,
+      "end": 156.48047973684209,
+      "paragraph": 10
+    },
+    {
+      "text": "people",
+      "start": 156.52890078947365,
+      "end": 156.81732184210523,
+      "paragraph": 10
+    },
+    {
+      "text": "with",
+      "start": 156.85100605263156,
+      "end": 156.9857428947368,
+      "paragraph": 10
+    },
+    {
+      "text": "this",
+      "start": 157.03626921052629,
+      "end": 157.2383744736842,
+      "paragraph": 10
+    },
+    {
+      "text": "condition",
+      "start": 157.29732184210525,
+      "end": 157.82784815789472,
+      "paragraph": 10
+    },
+    {
+      "text": "often",
+      "start": 157.89837447368419,
+      "end": 158.24890078947365,
+      "paragraph": 10
+    },
+    {
+      "text": "report",
+      "start": 158.30890078947365,
+      "end": 158.6699534210526,
+      "paragraph": 10
+    },
+    {
+      "text": "trouble",
+      "start": 158.7120586842105,
+      "end": 159.00679552631576,
+      "paragraph": 10
+    },
+    {
+      "text": "with",
+      "start": 159.05732184210524,
+      "end": 159.25942710526314,
+      "paragraph": 10
+    },
+    {
+      "text": "time",
+      "start": 159.3099534210526,
+      "end": 159.5120586842105,
+      "paragraph": 10
+    },
+    {
+      "text": "management,",
+      "start": 159.57311131578945,
+      "end": 160.52258499999996,
+      "paragraph": 10
+    },
+    {
+      "text": "like",
+      "start": 160.5562692105263,
+      "end": 160.69100605263156,
+      "paragraph": 10
+    },
+    {
+      "text": "running",
+      "start": 160.73311131578944,
+      "end": 161.0278481578947,
+      "paragraph": 10
+    },
+    {
+      "text": "late.",
+      "start": 161.09521657894734,
+      "end": 161.61732184210524,
+      "paragraph": 10
+    },
+    {
+      "text": "There's",
+      "start": 162.05886599999997,
+      "end": 162.22728705263154,
+      "paragraph": 11
+    },
+    {
+      "text": "a",
+      "start": 162.26939231578945,
+      "end": 162.31149757894732,
+      "paragraph": 11
+    },
+    {
+      "text": "small",
+      "start": 162.35360284210523,
+      "end": 162.5641291578947,
+      "paragraph": 11
+    },
+    {
+      "text": "study",
+      "start": 162.63465547368418,
+      "end": 162.98518178947364,
+      "paragraph": 11
+    },
+    {
+      "text": "on",
+      "start": 163.01360284210523,
+      "end": 163.06939231578943,
+      "paragraph": 11
+    },
+    {
+      "text": "putting",
+      "start": 163.1220238947368,
+      "end": 163.4904449473684,
+      "paragraph": 11
+    },
+    {
+      "text": "things",
+      "start": 163.53886599999996,
+      "end": 163.82728705263153,
+      "paragraph": 11
+    },
+    {
+      "text": "off,",
+      "start": 163.91149757894735,
+      "end": 164.2483396842105,
+      "paragraph": 11
+    },
+    {
+      "text": "too.",
+      "start": 164.31149757894732,
+      "end": 164.58518178947364,
+      "paragraph": 11
+    },
+    {
+      "text": "It",
+      "start": 164.9220238947368,
+      "end": 165.59570810526313,
+      "paragraph": 11
+    },
+    {
+      "text": "followed",
+      "start": 165.63360284210523,
+      "end": 165.93255021052627,
+      "paragraph": 11
+    },
+    {
+      "text": "fifty-four",
+      "start": 165.9883396842105,
+      "end": 166.6062344210526,
+      "paragraph": 11
+    },
+    {
+      "text": "university",
+      "start": 166.6599186315789,
+      "end": 167.19570810526312,
+      "paragraph": 11
+    },
+    {
+      "text": "students",
+      "start": 167.2420238947368,
+      "end": 167.61676073684208,
+      "paragraph": 11
+    },
+    {
+      "text": "in",
+      "start": 167.67255021052628,
+      "end": 167.78518178947365,
+      "paragraph": 11
+    },
+    {
+      "text": "the",
+      "start": 167.8062344210526,
+      "end": 167.86939231578944,
+      "paragraph": 11
+    },
+    {
+      "text": "Netherlands.",
+      "start": 167.92518178947364,
+      "end": 168.71149757894733,
+      "paragraph": 11
+    },
+    {
+      "text": "Those",
+      "start": 168.9083396842105,
+      "end": 169.8904449473684,
+      "paragraph": 11
+    },
+    {
+      "text": "who",
+      "start": 169.91149757894735,
+      "end": 169.97465547368418,
+      "paragraph": 11
+    },
+    {
+      "text": "reported",
+      "start": 170.0399186315789,
+      "end": 170.5641291578947,
+      "paragraph": 11
+    },
+    {
+      "text": "more",
+      "start": 170.63149757894735,
+      "end": 170.90097126315786,
+      "paragraph": 11
+    },
+    {
+      "text": "problems",
+      "start": 170.94728705263154,
+      "end": 171.32202389473682,
+      "paragraph": 11
+    },
+    {
+      "text": "with",
+      "start": 171.35570810526312,
+      "end": 171.4904449473684,
+      "paragraph": 11
+    },
+    {
+      "text": "attention",
+      "start": 171.57465547368417,
+      "end": 172.33255021052628,
+      "paragraph": 11
+    },
+    {
+      "text": "also",
+      "start": 172.4504449473684,
+      "end": 172.9220238947368,
+      "paragraph": 11
+    },
+    {
+      "text": "said",
+      "start": 172.98939231578944,
+      "end": 173.25886599999995,
+      "paragraph": 11
+    },
+    {
+      "text": "they",
+      "start": 173.30939231578944,
+      "end": 173.51149757894734,
+      "paragraph": 11
+    },
+    {
+      "text": "put",
+      "start": 173.57465547368417,
+      "end": 173.7641291578947,
+      "paragraph": 11
+    },
+    {
+      "text": "things",
+      "start": 173.8125502105263,
+      "end": 174.10097126315787,
+      "paragraph": 11
+    },
+    {
+      "text": "off",
+      "start": 174.1641291578947,
+      "end": 174.35360284210523,
+      "paragraph": 11
+    },
+    {
+      "text": "more",
+      "start": 174.43781336842102,
+      "end": 174.77465547368416,
+      "paragraph": 11
+    },
+    {
+      "text": "in",
+      "start": 174.8304449473684,
+      "end": 174.94307652631576,
+      "paragraph": 11
+    },
+    {
+      "text": "daily",
+      "start": 174.99886599999996,
+      "end": 175.2799186315789,
+      "paragraph": 11
+    },
+    {
+      "text": "life.",
+      "start": 175.38097126315785,
+      "end": 175.86939231578944,
+      "paragraph": 11
+    },
+    {
+      "text": "The",
+      "start": 176.14307652631575,
+      "end": 176.96412915789472,
+      "paragraph": 11
+    },
+    {
+      "text": "researchers",
+      "start": 177.01991863157892,
+      "end": 177.637813368421,
+      "paragraph": 11
+    },
+    {
+      "text": "called",
+      "start": 177.67360284210523,
+      "end": 177.8904449473684,
+      "paragraph": 11
+    },
+    {
+      "text": "it",
+      "start": 177.97465547368418,
+      "end": 178.14307652631575,
+      "paragraph": 11
+    },
+    {
+      "text": "an",
+      "start": 178.17149757894734,
+      "end": 178.22728705263154,
+      "paragraph": 11
+    },
+    {
+      "text": "early",
+      "start": 178.31149757894732,
+      "end": 178.73255021052628,
+      "paragraph": 11
+    },
+    {
+      "text": "finding.",
+      "start": 178.78518178947365,
+      "end": 179.32202389473682,
+      "paragraph": 11
+    },
+    {
+      "text": "At",
+      "start": 179.76875299999995,
+      "end": 179.93717405263152,
+      "paragraph": 12
+    },
+    {
+      "text": "three,",
+      "start": 180.007700368421,
+      "end": 180.52664773684205,
+      "paragraph": 12
+    },
+    {
+      "text": "she",
+      "start": 180.56875299999996,
+      "end": 180.69506878947362,
+      "paragraph": 12
+    },
+    {
+      "text": "writes",
+      "start": 180.73085826315784,
+      "end": 180.947700368421,
+      "paragraph": 12
+    },
+    {
+      "text": "a",
+      "start": 180.9898056315789,
+      "end": 181.0319108947368,
+      "paragraph": 12
+    },
+    {
+      "text": "to-do",
+      "start": 181.087700368421,
+      "end": 181.36875299999994,
+      "paragraph": 12
+    },
+    {
+      "text": "list,",
+      "start": 181.45296352631573,
+      "end": 181.8740161578947,
+      "paragraph": 12
+    },
+    {
+      "text": "to",
+      "start": 182.04243721052626,
+      "end": 182.37927931578943,
+      "paragraph": 12
+    },
+    {
+      "text": "get",
+      "start": 182.4213845789473,
+      "end": 182.547700368421,
+      "paragraph": 12
+    },
+    {
+      "text": "organized.",
+      "start": 182.62348984210522,
+      "end": 183.3898056315789,
+      "paragraph": 12
+    },
+    {
+      "text": "At",
+      "start": 183.67085826315784,
+      "end": 184.23191089473679,
+      "paragraph": 12
+    },
+    {
+      "text": "the",
+      "start": 184.25296352631574,
+      "end": 184.31612142105257,
+      "paragraph": 12
+    },
+    {
+      "text": "very",
+      "start": 184.3834898421052,
+      "end": 184.65296352631574,
+      "paragraph": 12
+    },
+    {
+      "text": "top:",
+      "start": 184.75822668421048,
+      "end": 185.45296352631573,
+      "paragraph": 12
+    },
+    {
+      "text": "\"Email",
+      "start": 185.64243721052625,
+      "end": 186.25296352631574,
+      "paragraph": 12
+    },
+    {
+      "text": "Mark.\"",
+      "start": 186.35401615789468,
+      "end": 186.84243721052627,
+      "paragraph": 12
+    },
+    {
+      "text": "She",
+      "start": 187.05296352631575,
+      "end": 187.68454247368416,
+      "paragraph": 12
+    },
+    {
+      "text": "underlines",
+      "start": 187.74033194736836,
+      "end": 188.2740161578947,
+      "paragraph": 12
+    },
+    {
+      "text": "it",
+      "start": 188.30243721052625,
+      "end": 188.35822668421048,
+      "paragraph": 12
+    },
+    {
+      "text": "three",
+      "start": 188.41401615789468,
+      "end": 188.69506878947362,
+      "paragraph": 12
+    },
+    {
+      "text": "times.",
+      "start": 188.79296352631573,
+      "end": 189.36875299999994,
+      "paragraph": 12
+    },
+    {
+      "text": "Then",
+      "start": 189.60454247368415,
+      "end": 190.547700368421,
+      "paragraph": 12
+    },
+    {
+      "text": "she",
+      "start": 190.58980563157888,
+      "end": 190.71612142105258,
+      "paragraph": 12
+    },
+    {
+      "text": "spends",
+      "start": 190.77612142105258,
+      "end": 191.13717405263154,
+      "paragraph": 12
+    },
+    {
+      "text": "twenty",
+      "start": 191.1855951052631,
+      "end": 191.47401615789468,
+      "paragraph": 12
+    },
+    {
+      "text": "minutes",
+      "start": 191.52664773684205,
+      "end": 191.89506878947364,
+      "paragraph": 12
+    },
+    {
+      "text": "choosing",
+      "start": 191.94138457894732,
+      "end": 192.31612142105257,
+      "paragraph": 12
+    },
+    {
+      "text": "the",
+      "start": 192.33717405263153,
+      "end": 192.40033194736836,
+      "paragraph": 12
+    },
+    {
+      "text": "right",
+      "start": 192.44243721052626,
+      "end": 192.65296352631574,
+      "paragraph": 12
+    },
+    {
+      "text": "color",
+      "start": 192.70875299999994,
+      "end": 192.9898056315789,
+      "paragraph": 12
+    },
+    {
+      "text": "pen.",
+      "start": 193.07401615789468,
+      "end": 193.49506878947363,
+      "paragraph": 12
+    },
+    {
+      "text": "Four",
+      "start": 193.93349199999994,
+      "end": 194.01770252631573,
+      "paragraph": 13
+    },
+    {
+      "text": "forty.",
+      "start": 194.10191305263152,
+      "end": 194.60717621052626,
+      "paragraph": 13
+    },
+    {
+      "text": "The",
+      "start": 194.83875515789467,
+      "end": 195.53349199999994,
+      "paragraph": 13
+    },
+    {
+      "text": "email",
+      "start": 195.58928147368417,
+      "end": 195.8703341052631,
+      "paragraph": 13
+    },
+    {
+      "text": "still",
+      "start": 195.9261235789473,
+      "end": 196.20717621052626,
+      "paragraph": 13
+    },
+    {
+      "text": "says,",
+      "start": 196.29138673684204,
+      "end": 196.7966498947368,
+      "paragraph": 13
+    },
+    {
+      "text": "\"Hi",
+      "start": 197.04928147368415,
+      "end": 197.4703341052631,
+      "paragraph": 13
+    },
+    {
+      "text": "Mark.\"",
+      "start": 197.5545446315789,
+      "end": 198.05980778947364,
+      "paragraph": 13
+    },
+    {
+      "text": "Ellie",
+      "start": 198.29875515789467,
+      "end": 199.49138673684206,
+      "paragraph": 13
+    },
+    {
+      "text": "feels",
+      "start": 199.56191305263152,
+      "end": 199.912439368421,
+      "paragraph": 13
+    },
+    {
+      "text": "sick",
+      "start": 199.97980778947363,
+      "end": 200.24928147368416,
+      "paragraph": 13
+    },
+    {
+      "text": "about",
+      "start": 200.29138673684204,
+      "end": 200.50191305263152,
+      "paragraph": 13
+    },
+    {
+      "text": "it.",
+      "start": 200.55770252631572,
+      "end": 200.75454463157888,
+      "paragraph": 13
+    },
+    {
+      "text": "She's",
+      "start": 200.92296568421048,
+      "end": 201.51243936842098,
+      "paragraph": 13
+    },
+    {
+      "text": "been",
+      "start": 201.56296568421047,
+      "end": 201.76507094736837,
+      "paragraph": 13
+    },
+    {
+      "text": "\"working\"",
+      "start": 201.97559726315785,
+      "end": 202.69138673684205,
+      "paragraph": 13
+    },
+    {
+      "text": "all",
+      "start": 202.75454463157888,
+      "end": 202.9440183157894,
+      "paragraph": 13
+    },
+    {
+      "text": "day,",
+      "start": 203.00717621052627,
+      "end": 203.28086042105258,
+      "paragraph": 13
+    },
+    {
+      "text": "and",
+      "start": 203.32296568421046,
+      "end": 203.44928147368415,
+      "paragraph": 13
+    },
+    {
+      "text": "she",
+      "start": 203.4703341052631,
+      "end": 203.53349199999994,
+      "paragraph": 13
+    },
+    {
+      "text": "has",
+      "start": 203.5966498947368,
+      "end": 203.7861235789473,
+      "paragraph": 13
+    },
+    {
+      "text": "nothing",
+      "start": 203.84928147368416,
+      "end": 204.29138673684204,
+      "paragraph": 13
+    },
+    {
+      "text": "to",
+      "start": 204.34717621052627,
+      "end": 204.45980778947362,
+      "paragraph": 13
+    },
+    {
+      "text": "show",
+      "start": 204.5103341052631,
+      "end": 204.712439368421,
+      "paragraph": 13
+    },
+    {
+      "text": "for",
+      "start": 204.77559726315783,
+      "end": 204.96507094736836,
+      "paragraph": 13
+    },
+    {
+      "text": "it.",
+      "start": 205.0208604210526,
+      "end": 205.21770252631575,
+      "paragraph": 13
+    },
+    {
+      "text": "That's",
+      "start": 205.40296568421047,
+      "end": 206.1861235789473,
+      "paragraph": 13
+    },
+    {
+      "text": "the",
+      "start": 206.1966498947368,
+      "end": 206.2282288421052,
+      "paragraph": 13
+    },
+    {
+      "text": "part",
+      "start": 206.29559726315784,
+      "end": 206.56507094736835,
+      "paragraph": 13
+    },
+    {
+      "text": "nobody",
+      "start": 206.62507094736836,
+      "end": 206.9861235789473,
+      "paragraph": 13
+    },
+    {
+      "text": "sees:",
+      "start": 207.08717621052625,
+      "end": 207.912439368421,
+      "paragraph": 13
+    },
+    {
+      "text": "it's",
+      "start": 207.96822884210522,
+      "end": 208.16507094736835,
+      "paragraph": 13
+    },
+    {
+      "text": "exhausting",
+      "start": 208.22612357894732,
+      "end": 208.8387551578947,
+      "paragraph": 13
+    },
+    {
+      "text": "to",
+      "start": 208.8945446315789,
+      "end": 209.00717621052627,
+      "paragraph": 13
+    },
+    {
+      "text": "fail",
+      "start": 209.09138673684205,
+      "end": 209.4282288421052,
+      "paragraph": 13
+    },
+    {
+      "text": "at",
+      "start": 209.48401831578943,
+      "end": 209.5966498947368,
+      "paragraph": 13
+    },
+    {
+      "text": "something",
+      "start": 209.64717621052625,
+      "end": 210.10191305263152,
+      "paragraph": 13
+    },
+    {
+      "text": "this",
+      "start": 210.1861235789473,
+      "end": 210.52296568421048,
+      "paragraph": 13
+    },
+    {
+      "text": "small.",
+      "start": 210.60717621052626,
+      "end": 211.112439368421,
+      "paragraph": 13
+    },
+    {
+      "text": "At",
+      "start": 211.54412699999995,
+      "end": 211.71254805263152,
+      "paragraph": 14
+    },
+    {
+      "text": "six,",
+      "start": 211.81781121052626,
+      "end": 212.38623226315784,
+      "paragraph": 14
+    },
+    {
+      "text": "Ben",
+      "start": 212.42833752631574,
+      "end": 212.5546533157894,
+      "paragraph": 14
+    },
+    {
+      "text": "comes",
+      "start": 212.61044278947364,
+      "end": 212.89149542105258,
+      "paragraph": 14
+    },
+    {
+      "text": "home.",
+      "start": 212.94202173684207,
+      "end": 213.22833752631573,
+      "paragraph": 14
+    },
+    {
+      "text": "He",
+      "start": 213.45254805263153,
+      "end": 213.90202173684204,
+      "paragraph": 14
+    },
+    {
+      "text": "sees",
+      "start": 213.96939015789468,
+      "end": 214.23886384210522,
+      "paragraph": 14
+    },
+    {
+      "text": "the",
+      "start": 214.25991647368414,
+      "end": 214.323074368421,
+      "paragraph": 14
+    },
+    {
+      "text": "laptop,",
+      "start": 214.4072848947368,
+      "end": 215.41781121052625,
+      "paragraph": 14
+    },
+    {
+      "text": "the",
+      "start": 215.4388638421052,
+      "end": 215.50202173684204,
+      "paragraph": 14
+    },
+    {
+      "text": "same",
+      "start": 215.58623226315785,
+      "end": 215.923074368421,
+      "paragraph": 14
+    },
+    {
+      "text": "email.",
+      "start": 216.00728489473678,
+      "end": 216.51254805263153,
+      "paragraph": 14
+    },
+    {
+      "text": "He's",
+      "start": 216.84939015789467,
+      "end": 217.60728489473678,
+      "paragraph": 14
+    },
+    {
+      "text": "tired",
+      "start": 217.67781121052627,
+      "end": 218.02833752631574,
+      "paragraph": 14
+    },
+    {
+      "text": "too.",
+      "start": 218.09149542105257,
+      "end": 218.36517963157888,
+      "paragraph": 14
+    },
+    {
+      "text": "\"You",
+      "start": 218.9088681578947,
+      "end": 218.97202605263152,
+      "paragraph": 15
+    },
+    {
+      "text": "were",
+      "start": 219.00571026315785,
+      "end": 219.1404471052631,
+      "paragraph": 15
+    },
+    {
+      "text": "home",
+      "start": 219.2246576315789,
+      "end": 219.56149973684205,
+      "paragraph": 15
+    },
+    {
+      "text": "all",
+      "start": 219.6667628947368,
+      "end": 219.982552368421,
+      "paragraph": 15
+    },
+    {
+      "text": "day.",
+      "start": 220.08781552631575,
+      "end": 220.48781552631573,
+      "paragraph": 15
+    },
+    {
+      "text": "It's",
+      "start": 220.54360499999996,
+      "end": 220.74044710526312,
+      "paragraph": 15
+    },
+    {
+      "text": "one",
+      "start": 220.84571026315786,
+      "end": 221.16149973684205,
+      "paragraph": 15
+    },
+    {
+      "text": "email.",
+      "start": 221.27413131578942,
+      "end": 222.08781552631575,
+      "paragraph": 15
+    },
+    {
+      "text": "If",
+      "start": 222.17202605263154,
+      "end": 222.3404471052631,
+      "paragraph": 15
+    },
+    {
+      "text": "you",
+      "start": 222.36149973684206,
+      "end": 222.4246576315789,
+      "paragraph": 15
+    },
+    {
+      "text": "really",
+      "start": 222.4846576315789,
+      "end": 222.84571026315786,
+      "paragraph": 15
+    },
+    {
+      "text": "cared,",
+      "start": 222.91623657894732,
+      "end": 223.43518394736836,
+      "paragraph": 15
+    },
+    {
+      "text": "you'd",
+      "start": 223.4562365789473,
+      "end": 223.60360499999996,
+      "paragraph": 15
+    },
+    {
+      "text": "just",
+      "start": 223.6541313157894,
+      "end": 223.85623657894732,
+      "paragraph": 15
+    },
+    {
+      "text": "do",
+      "start": 223.9404471052631,
+      "end": 224.10886815789468,
+      "paragraph": 15
+    },
+    {
+      "text": "it.\"",
+      "start": 224.19307868421046,
+      "end": 224.44571026315785,
+      "paragraph": 15
+    },
+    {
+      "text": "Ellie",
+      "start": 226.2352193157894,
+      "end": 226.3057456315789,
+      "paragraph": 16
+    },
+    {
+      "text": "says,",
+      "start": 226.3899561578947,
+      "end": 227.10574563157888,
+      "paragraph": 16
+    },
+    {
+      "text": "\"I",
+      "start": 227.2952193157894,
+      "end": 227.6531140526315,
+      "paragraph": 16
+    },
+    {
+      "text": "know.\"",
+      "start": 227.72048247368414,
+      "end": 228.07416668421047,
+      "paragraph": 16
+    },
+    {
+      "text": "She's",
+      "start": 228.45311405263152,
+      "end": 229.67416668421046,
+      "paragraph": 16
+    },
+    {
+      "text": "heard",
+      "start": 229.71627194736837,
+      "end": 229.92679826315785,
+      "paragraph": 16
+    },
+    {
+      "text": "versions",
+      "start": 229.97311405263153,
+      "end": 230.34785089473678,
+      "paragraph": 16
+    },
+    {
+      "text": "of",
+      "start": 230.403640368421,
+      "end": 230.51627194736835,
+      "paragraph": 16
+    },
+    {
+      "text": "this",
+      "start": 230.56679826315784,
+      "end": 230.76890352631574,
+      "paragraph": 16
+    },
+    {
+      "text": "her",
+      "start": 230.83206142105257,
+      "end": 231.0215351052631,
+      "paragraph": 16
+    },
+    {
+      "text": "whole",
+      "start": 231.063640368421,
+      "end": 231.27416668421046,
+      "paragraph": 16
+    },
+    {
+      "text": "life.",
+      "start": 231.37521931578942,
+      "end": 231.863640368421,
+      "paragraph": 16
+    },
+    {
+      "text": "Messy.",
+      "start": 232.0657456315789,
+      "end": 233.12679826315784,
+      "paragraph": 16
+    },
+    {
+      "text": "Careless.",
+      "start": 233.31206142105256,
+      "end": 234.47416668421047,
+      "paragraph": 16
+    },
+    {
+      "text": "Lazy.",
+      "start": 234.70995615789468,
+      "end": 235.8215351052631,
+      "paragraph": 16
+    },
+    {
+      "text": "Here's",
+      "start": 236.26151799999994,
+      "end": 236.5141495789473,
+      "paragraph": 17
+    },
+    {
+      "text": "that",
+      "start": 236.54783378947363,
+      "end": 236.6825706315789,
+      "paragraph": 17
+    },
+    {
+      "text": "word.",
+      "start": 236.76678115789468,
+      "end": 237.81941273684205,
+      "paragraph": 17
+    },
+    {
+      "text": "Researchers",
+      "start": 237.87941273684206,
+      "end": 238.53520221052625,
+      "paragraph": 17
+    },
+    {
+      "text": "at",
+      "start": 238.56362326315784,
+      "end": 238.61941273684204,
+      "paragraph": 17
+    },
+    {
+      "text": "the",
+      "start": 238.66151799999994,
+      "end": 238.7878337894736,
+      "paragraph": 17
+    },
+    {
+      "text": "University",
+      "start": 238.84888642105258,
+      "end": 239.46151799999993,
+      "paragraph": 17
+    },
+    {
+      "text": "of",
+      "start": 239.4899390526315,
+      "end": 239.54572852631574,
+      "paragraph": 17
+    },
+    {
+      "text": "Sheffield",
+      "start": 239.61309694736835,
+      "end": 240.21941273684203,
+      "paragraph": 17
+    },
+    {
+      "text": "asked",
+      "start": 240.28993905263152,
+      "end": 240.640465368421,
+      "paragraph": 17
+    },
+    {
+      "text": "a",
+      "start": 240.72467589473678,
+      "end": 240.80888642105256,
+      "paragraph": 17
+    },
+    {
+      "text": "hundred",
+      "start": 240.85099168421047,
+      "end": 241.14572852631574,
+      "paragraph": 17
+    },
+    {
+      "text": "sixty-two",
+      "start": 241.2162548421052,
+      "end": 241.73520221052627,
+      "paragraph": 17
+    },
+    {
+      "text": "adults",
+      "start": 241.80783378947362,
+      "end": 242.24046536842098,
+      "paragraph": 17
+    },
+    {
+      "text": "with",
+      "start": 242.27414957894732,
+      "end": 242.40888642105256,
+      "paragraph": 17
+    },
+    {
+      "text": "ADHD,",
+      "start": 242.49309694736837,
+      "end": 243.84046536842098,
+      "paragraph": 17
+    },
+    {
+      "text": "or",
+      "start": 243.86888642105257,
+      "end": 243.9246758947368,
+      "paragraph": 17
+    },
+    {
+      "text": "strong",
+      "start": 243.99730747368415,
+      "end": 244.4299390526315,
+      "paragraph": 17
+    },
+    {
+      "text": "ADHD",
+      "start": 244.5562548421052,
+      "end": 245.18888642105256,
+      "paragraph": 17
+    },
+    {
+      "text": "traits,",
+      "start": 245.2720443157894,
+      "end": 245.94572852631572,
+      "paragraph": 17
+    },
+    {
+      "text": "one",
+      "start": 246.11414957894732,
+      "end": 246.61941273684204,
+      "paragraph": 17
+    },
+    {
+      "text": "open",
+      "start": 246.70362326315782,
+      "end": 247.040465368421,
+      "paragraph": 17
+    },
+    {
+      "text": "question.",
+      "start": 247.10572852631572,
+      "end": 247.7141495789473,
+      "paragraph": 17
+    },
+    {
+      "text": "What",
+      "start": 247.89941273684204,
+      "end": 248.640465368421,
+      "paragraph": 17
+    },
+    {
+      "text": "criticism",
+      "start": 248.69941273684205,
+      "end": 249.22993905263152,
+      "paragraph": 17
+    },
+    {
+      "text": "do",
+      "start": 249.28572852631572,
+      "end": 249.3983601052631,
+      "paragraph": 17
+    },
+    {
+      "text": "you",
+      "start": 249.440465368421,
+      "end": 249.56678115789467,
+      "paragraph": 17
+    },
+    {
+      "text": "get",
+      "start": 249.62993905263153,
+      "end": 249.81941273684205,
+      "paragraph": 17
+    },
+    {
+      "text": "from",
+      "start": 249.85309694736836,
+      "end": 249.98783378947363,
+      "paragraph": 17
+    },
+    {
+      "text": "the",
+      "start": 250.00888642105258,
+      "end": 250.0720443157894,
+      "paragraph": 17
+    },
+    {
+      "text": "people",
+      "start": 250.13204431578941,
+      "end": 250.49309694736837,
+      "paragraph": 17
+    },
+    {
+      "text": "closest",
+      "start": 250.5562548421052,
+      "end": 250.9983601052631,
+      "paragraph": 17
+    },
+    {
+      "text": "to",
+      "start": 251.02678115789467,
+      "end": 251.08257063157888,
+      "paragraph": 17
+    },
+    {
+      "text": "you?",
+      "start": 251.14572852631574,
+      "end": 251.50362326315783,
+      "paragraph": 17
+    },
+    {
+      "text": "The",
+      "start": 251.7141495789473,
+      "end": 252.34572852631572,
+      "paragraph": 17
+    },
+    {
+      "text": "things",
+      "start": 252.3941495789473,
+      "end": 252.68257063157887,
+      "paragraph": 17
+    },
+    {
+      "text": "they",
+      "start": 252.7162548421052,
+      "end": 252.85099168421047,
+      "paragraph": 17
+    },
+    {
+      "text": "said",
+      "start": 252.9183601052631,
+      "end": 253.18783378947361,
+      "paragraph": 17
+    },
+    {
+      "text": "were",
+      "start": 253.22151799999995,
+      "end": 253.3562548421052,
+      "paragraph": 17
+    },
+    {
+      "text": "criticized",
+      "start": 253.41730747368416,
+      "end": 254.0299390526315,
+      "paragraph": 17
+    },
+    {
+      "text": "most",
+      "start": 254.13099168421047,
+      "end": 254.53520221052625,
+      "paragraph": 17
+    },
+    {
+      "text": "were",
+      "start": 254.60257063157889,
+      "end": 254.87204431578942,
+      "paragraph": 17
+    },
+    {
+      "text": "about",
+      "start": 254.92783378947362,
+      "end": 255.20888642105257,
+      "paragraph": 17
+    },
+    {
+      "text": "attention:",
+      "start": 255.2762548421052,
+      "end": 256.640465368421,
+      "paragraph": 17
+    },
+    {
+      "text": "being",
+      "start": 256.66888642105255,
+      "end": 256.8088864210526,
+      "paragraph": 17
+    },
+    {
+      "text": "disorganized,",
+      "start": 256.89309694736835,
+      "end": 258.0720443157894,
+      "paragraph": 17
+    },
+    {
+      "text": "running",
+      "start": 258.1141495789473,
+      "end": 258.40888642105256,
+      "paragraph": 17
+    },
+    {
+      "text": "late,",
+      "start": 258.4930969473684,
+      "end": 259.2509916842105,
+      "paragraph": 17
+    },
+    {
+      "text": "forgetting,",
+      "start": 259.3120443157894,
+      "end": 260.42993905263154,
+      "paragraph": 17
+    },
+    {
+      "text": "losing",
+      "start": 260.4783601052631,
+      "end": 260.7667811578947,
+      "paragraph": 17
+    },
+    {
+      "text": "focus.",
+      "start": 260.86467589473676,
+      "end": 261.440465368421,
+      "paragraph": 17
+    },
+    {
+      "text": "And",
+      "start": 261.67204431578944,
+      "end": 262.36678115789465,
+      "paragraph": 17
+    },
+    {
+      "text": "the",
+      "start": 262.38783378947363,
+      "end": 262.45099168421046,
+      "paragraph": 17
+    },
+    {
+      "text": "words",
+      "start": 262.5067811578947,
+      "end": 262.7878337894736,
+      "paragraph": 17
+    },
+    {
+      "text": "people",
+      "start": 262.8478337894736,
+      "end": 263.20888642105257,
+      "paragraph": 17
+    },
+    {
+      "text": "used",
+      "start": 263.27625484210523,
+      "end": 263.5457285263157,
+      "paragraph": 17
+    },
+    {
+      "text": "for",
+      "start": 263.5878337894736,
+      "end": 263.7141495789473,
+      "paragraph": 17
+    },
+    {
+      "text": "them",
+      "start": 263.7646758947368,
+      "end": 263.9667811578947,
+      "paragraph": 17
+    },
+    {
+      "text": "included",
+      "start": 264.04151799999994,
+      "end": 264.640465368421,
+      "paragraph": 17
+    },
+    {
+      "text": "\"messy,\"",
+      "start": 264.8088864210526,
+      "end": 265.4825706315789,
+      "paragraph": 17
+    },
+    {
+      "text": "\"careless\"",
+      "start": 265.73520221052627,
+      "end": 266.57730747368413,
+      "paragraph": 17
+    },
+    {
+      "text": "and",
+      "start": 266.70362326315785,
+      "end": 267.0825706315789,
+      "paragraph": 17
+    },
+    {
+      "text": "\"lazy.\"",
+      "start": 267.12467589473675,
+      "end": 267.7562548421052,
+      "paragraph": 17
+    },
+    {
+      "text": "One",
+      "start": 268.1955319999999,
+      "end": 268.3639530526315,
+      "paragraph": 18
+    },
+    {
+      "text": "person",
+      "start": 268.4239530526315,
+      "end": 268.78500568421043,
+      "paragraph": 18
+    },
+    {
+      "text": "wrote",
+      "start": 268.82711094736834,
+      "end": 269.0376372631578,
+      "paragraph": 18
+    },
+    {
+      "text": "about",
+      "start": 269.07974252631567,
+      "end": 269.29026884210515,
+      "paragraph": 18
+    },
+    {
+      "text": "their",
+      "start": 269.31868989473674,
+      "end": 269.4586898947367,
+      "paragraph": 18
+    },
+    {
+      "text": "mother",
+      "start": 269.50711094736835,
+      "end": 269.7955319999999,
+      "paragraph": 18
+    },
+    {
+      "text": "getting",
+      "start": 269.82711094736834,
+      "end": 270.04816357894725,
+      "paragraph": 18
+    },
+    {
+      "text": "angry",
+      "start": 270.11868989473675,
+      "end": 270.4692162105262,
+      "paragraph": 18
+    },
+    {
+      "text": "over",
+      "start": 270.51974252631567,
+      "end": 270.7218477894736,
+      "paragraph": 18
+    },
+    {
+      "text": "a",
+      "start": 270.7639530526315,
+      "end": 270.80605831578936,
+      "paragraph": 18
+    },
+    {
+      "text": "late",
+      "start": 270.85658463157887,
+      "end": 271.05868989473674,
+      "paragraph": 18
+    },
+    {
+      "text": "task.",
+      "start": 271.1597425263157,
+      "end": 271.6481635789473,
+      "paragraph": 18
+    },
+    {
+      "text": "She",
+      "start": 271.8376372631578,
+      "end": 272.4060583157894,
+      "paragraph": 18
+    },
+    {
+      "text": "was,",
+      "start": 272.4481635789473,
+      "end": 272.65868989473677,
+      "paragraph": 18
+    },
+    {
+      "text": "quote,",
+      "start": 272.71447936842094,
+      "end": 272.99658463157886,
+      "paragraph": 18
+    },
+    {
+      "text": "\"implying",
+      "start": 273.24816357894724,
+      "end": 274.09026884210516,
+      "paragraph": 18
+    },
+    {
+      "text": "that",
+      "start": 274.12395305263146,
+      "end": 274.25868989473673,
+      "paragraph": 18
+    },
+    {
+      "text": "it",
+      "start": 274.2871109473683,
+      "end": 274.34290042105255,
+      "paragraph": 18
+    },
+    {
+      "text": "is",
+      "start": 274.3986898947367,
+      "end": 274.5113214736841,
+      "paragraph": 18
+    },
+    {
+      "text": "an",
+      "start": 274.56711094736835,
+      "end": 274.6797425263157,
+      "paragraph": 18
+    },
+    {
+      "text": "easy",
+      "start": 274.7639530526315,
+      "end": 275.10079515789465,
+      "paragraph": 18
+    },
+    {
+      "text": "task",
+      "start": 275.20184778947356,
+      "end": 275.60605831578937,
+      "paragraph": 18
+    },
+    {
+      "text": "and",
+      "start": 275.6481635789473,
+      "end": 275.77447936842094,
+      "paragraph": 18
+    },
+    {
+      "text": "if",
+      "start": 275.83026884210517,
+      "end": 275.9429004210525,
+      "paragraph": 18
+    },
+    {
+      "text": "I",
+      "start": 276.0271109473683,
+      "end": 276.1113214736841,
+      "paragraph": 18
+    },
+    {
+      "text": "really",
+      "start": 276.14711094736833,
+      "end": 276.3639530526315,
+      "paragraph": 18
+    },
+    {
+      "text": "cared",
+      "start": 276.4197425263157,
+      "end": 276.7007951578946,
+      "paragraph": 18
+    },
+    {
+      "text": "about",
+      "start": 276.7429004210525,
+      "end": 276.953426736842,
+      "paragraph": 18
+    },
+    {
+      "text": "getting",
+      "start": 276.9850056842104,
+      "end": 277.2060583157894,
+      "paragraph": 18
+    },
+    {
+      "text": "it",
+      "start": 277.234479368421,
+      "end": 277.29026884210515,
+      "paragraph": 18
+    },
+    {
+      "text": "done",
+      "start": 277.37447936842096,
+      "end": 277.7113214736841,
+      "paragraph": 18
+    },
+    {
+      "text": "I",
+      "start": 277.8797425263157,
+      "end": 278.04816357894725,
+      "paragraph": 18
+    },
+    {
+      "text": "would.\"",
+      "start": 278.1039530526315,
+      "end": 278.4692162105262,
+      "paragraph": 18
+    },
+    {
+      "text": "Almost",
+      "start": 278.6492162105262,
+      "end": 279.73237410526303,
+      "paragraph": 18
+    },
+    {
+      "text": "exactly",
+      "start": 279.78500568421043,
+      "end": 280.153426736842,
+      "paragraph": 18
+    },
+    {
+      "text": "what",
+      "start": 280.1871109473683,
+      "end": 280.32184778947357,
+      "paragraph": 18
+    },
+    {
+      "text": "Ben",
+      "start": 280.38500568421046,
+      "end": 280.57447936842095,
+      "paragraph": 18
+    },
+    {
+      "text": "just",
+      "start": 280.6250056842104,
+      "end": 280.82711094736834,
+      "paragraph": 18
+    },
+    {
+      "text": "said.",
+      "start": 280.8776372631578,
+      "end": 281.1639530526315,
+      "paragraph": 18
+    },
+    {
+      "text": "Many",
+      "start": 281.59956799999986,
+      "end": 281.85219957894725,
+      "paragraph": 19
+    },
+    {
+      "text": "said",
+      "start": 281.9027258947367,
+      "end": 282.1048311578946,
+      "paragraph": 19
+    },
+    {
+      "text": "the",
+      "start": 282.1469364210525,
+      "end": 282.27325221052615,
+      "paragraph": 19
+    },
+    {
+      "text": "criticism",
+      "start": 282.3321995789472,
+      "end": 282.8627258947367,
+      "paragraph": 19
+    },
+    {
+      "text": "stung",
+      "start": 282.9469364210525,
+      "end": 283.4521995789472,
+      "paragraph": 19
+    },
+    {
+      "text": "deeply",
+      "start": 283.53641010526303,
+      "end": 284.04167326315775,
+      "paragraph": 19
+    },
+    {
+      "text": "and",
+      "start": 284.1469364210525,
+      "end": 284.4627258947367,
+      "paragraph": 19
+    },
+    {
+      "text": "changed",
+      "start": 284.51535747368405,
+      "end": 284.88377852631567,
+      "paragraph": 19
+    },
+    {
+      "text": "how",
+      "start": 284.9048311578946,
+      "end": 284.9679890526314,
+      "paragraph": 19
+    },
+    {
+      "text": "they",
+      "start": 285.0016732631578,
+      "end": 285.136410105263,
+      "paragraph": 19
+    },
+    {
+      "text": "saw",
+      "start": 285.1995679999999,
+      "end": 285.3890416842104,
+      "paragraph": 19
+    },
+    {
+      "text": "themselves.",
+      "start": 285.4427258947367,
+      "end": 286.06272589473673,
+      "paragraph": 19
+    },
+    {
+      "text": "Some",
+      "start": 286.2311469473683,
+      "end": 286.9048311578946,
+      "paragraph": 19
+    },
+    {
+      "text": "hid",
+      "start": 286.9469364210525,
+      "end": 287.07325221052616,
+      "paragraph": 19
+    },
+    {
+      "text": "their",
+      "start": 287.10167326315775,
+      "end": 287.24167326315774,
+      "paragraph": 19
+    },
+    {
+      "text": "diagnosis.",
+      "start": 287.32588378947355,
+      "end": 288.16798905263147,
+      "paragraph": 19
+    },
+    {
+      "text": "Some",
+      "start": 288.3195679999999,
+      "end": 288.9258837894736,
+      "paragraph": 19
+    },
+    {
+      "text": "worked",
+      "start": 288.9858837894735,
+      "end": 289.3469364210525,
+      "paragraph": 19
+    },
+    {
+      "text": "twice",
+      "start": 289.41746273684197,
+      "end": 289.76798905263144,
+      "paragraph": 19
+    },
+    {
+      "text": "as",
+      "start": 289.82377852631566,
+      "end": 289.936410105263,
+      "paragraph": 19
+    },
+    {
+      "text": "hard",
+      "start": 290.00377852631567,
+      "end": 290.27325221052615,
+      "paragraph": 19
+    },
+    {
+      "text": "just",
+      "start": 290.35746273684197,
+      "end": 290.6943048421051,
+      "paragraph": 19
+    },
+    {
+      "text": "to",
+      "start": 290.75009431578934,
+      "end": 290.8627258947367,
+      "paragraph": 19
+    },
+    {
+      "text": "avoid",
+      "start": 290.9332522105262,
+      "end": 291.28377852631564,
+      "paragraph": 19
+    },
+    {
+      "text": "it.",
+      "start": 291.3395679999999,
+      "end": 291.53641010526303,
+      "paragraph": 19
+    },
+    {
+      "text": "If",
+      "start": 291.97079199999985,
+      "end": 292.1392130526314,
+      "paragraph": 20
+    },
+    {
+      "text": "you've",
+      "start": 292.1813183157893,
+      "end": 292.47605515789456,
+      "paragraph": 20
+    },
+    {
+      "text": "ever",
+      "start": 292.5097393684209,
+      "end": 292.64447621052614,
+      "paragraph": 20
+    },
+    {
+      "text": "been",
+      "start": 292.69500252631565,
+      "end": 292.8971077894735,
+      "paragraph": 20
+    },
+    {
+      "text": "the",
+      "start": 292.93921305263143,
+      "end": 293.0655288421051,
+      "paragraph": 20
+    },
+    {
+      "text": "Ellie",
+      "start": 293.1497393684209,
+      "end": 293.57079199999987,
+      "paragraph": 20
+    },
+    {
+      "text": "or",
+      "start": 293.71079199999986,
+      "end": 293.9918446315788,
+      "paragraph": 20
+    },
+    {
+      "text": "the",
+      "start": 294.01289726315775,
+      "end": 294.0760551578946,
+      "paragraph": 20
+    },
+    {
+      "text": "Ben",
+      "start": 294.1813183157893,
+      "end": 294.49710778947355,
+      "paragraph": 20
+    },
+    {
+      "text": "in",
+      "start": 294.5528972631577,
+      "end": 294.6655288421051,
+      "paragraph": 20
+    },
+    {
+      "text": "this",
+      "start": 294.7160551578946,
+      "end": 294.9181604210525,
+      "paragraph": 20
+    },
+    {
+      "text": "story,",
+      "start": 294.98868673684194,
+      "end": 295.92868673684194,
+      "paragraph": 20
+    },
+    {
+      "text": "stay",
+      "start": 295.9960551578946,
+      "end": 296.2655288421051,
+      "paragraph": 20
+    },
+    {
+      "text": "with",
+      "start": 296.3160551578946,
+      "end": 296.51816042105247,
+      "paragraph": 20
+    },
+    {
+      "text": "me,",
+      "start": 296.5739498947367,
+      "end": 297.2760551578946,
+      "paragraph": 20
+    },
+    {
+      "text": "because",
+      "start": 297.307634105263,
+      "end": 297.52868673684196,
+      "paragraph": 20
+    },
+    {
+      "text": "the",
+      "start": 297.57079199999987,
+      "end": 297.69710778947353,
+      "paragraph": 20
+    },
+    {
+      "text": "next",
+      "start": 297.76447621052614,
+      "end": 298.0339498947367,
+      "paragraph": 20
+    },
+    {
+      "text": "part",
+      "start": 298.10131831578934,
+      "end": 298.3707919999998,
+      "paragraph": 20
+    },
+    {
+      "text": "surprised",
+      "start": 298.44658147368403,
+      "end": 299.1286867368419,
+      "paragraph": 20
+    },
+    {
+      "text": "me.",
+      "start": 299.24131831578933,
+      "end": 299.5497393684209,
+      "paragraph": 20
+    },
+    {
+      "text": "Later",
+      "start": 299.98938599999985,
+      "end": 300.24201757894724,
+      "paragraph": 21
+    },
+    {
+      "text": "that",
+      "start": 300.2925438947367,
+      "end": 300.49464915789457,
+      "paragraph": 21
+    },
+    {
+      "text": "night,",
+      "start": 300.5504386315788,
+      "end": 301.3367544210525,
+      "paragraph": 21
+    },
+    {
+      "text": "Ellie",
+      "start": 301.3925438947367,
+      "end": 301.67359652631563,
+      "paragraph": 21
+    },
+    {
+      "text": "does",
+      "start": 301.7241228421051,
+      "end": 301.926228105263,
+      "paragraph": 21
+    },
+    {
+      "text": "something",
+      "start": 301.96833336842093,
+      "end": 302.347280736842,
+      "paragraph": 21
+    },
+    {
+      "text": "she's",
+      "start": 302.43149126315774,
+      "end": 302.8525438947367,
+      "paragraph": 21
+    },
+    {
+      "text": "never",
+      "start": 302.8946491578946,
+      "end": 303.1051754736841,
+      "paragraph": 21
+    },
+    {
+      "text": "done.",
+      "start": 303.18938599999984,
+      "end": 303.8630702105262,
+      "paragraph": 21
+    },
+    {
+      "text": "She",
+      "start": 304.0525438947367,
+      "end": 304.6209649473683,
+      "paragraph": 21
+    },
+    {
+      "text": "doesn't",
+      "start": 304.66307021052614,
+      "end": 304.95780705263144,
+      "paragraph": 21
+    },
+    {
+      "text": "apologize.",
+      "start": 305.0504386315788,
+      "end": 306.38938599999983,
+      "paragraph": 21
+    },
+    {
+      "text": "She",
+      "start": 306.51570178947355,
+      "end": 306.8946491578946,
+      "paragraph": 21
+    },
+    {
+      "text": "explains.",
+      "start": 306.97885968421036,
+      "end": 307.98938599999985,
+      "paragraph": 21
+    },
+    {
+      "text": "She",
+      "start": 308.42283299999986,
+      "end": 308.5912540526314,
+      "paragraph": 22
+    },
+    {
+      "text": "shows",
+      "start": 308.64704352631566,
+      "end": 308.9280961578946,
+      "paragraph": 22
+    },
+    {
+      "text": "Ben",
+      "start": 308.99125405263146,
+      "end": 309.18072773684196,
+      "paragraph": 22
+    },
+    {
+      "text": "her",
+      "start": 309.22283299999987,
+      "end": 309.34914878947353,
+      "paragraph": 22
+    },
+    {
+      "text": "day.",
+      "start": 309.43335931578935,
+      "end": 309.7702014210525,
+      "paragraph": 22
+    },
+    {
+      "text": "Eleven",
+      "start": 309.92704352631563,
+      "end": 310.86493826315774,
+      "paragraph": 22
+    },
+    {
+      "text": "open",
+      "start": 310.9323066842104,
+      "end": 311.2017803684209,
+      "paragraph": 22
+    },
+    {
+      "text": "tabs.",
+      "start": 311.30283299999985,
+      "end": 311.87546457894723,
+      "paragraph": 22
+    },
+    {
+      "text": "Four",
+      "start": 312.0102014210525,
+      "end": 312.5491487894735,
+      "paragraph": 22
+    },
+    {
+      "text": "crossed-out",
+      "start": 312.61230668421035,
+      "end": 313.22283299999987,
+      "paragraph": 22
+    },
+    {
+      "text": "first",
+      "start": 313.27862247368404,
+      "end": 313.559675105263,
+      "paragraph": 22
+    },
+    {
+      "text": "lines.",
+      "start": 313.6438856315788,
+      "end": 314.14914878947354,
+      "paragraph": 22
+    },
+    {
+      "text": "A",
+      "start": 314.40178036842093,
+      "end": 314.65441194736826,
+      "paragraph": 22
+    },
+    {
+      "text": "cup",
+      "start": 314.7175698421051,
+      "end": 314.90704352631565,
+      "paragraph": 22
+    },
+    {
+      "text": "of",
+      "start": 314.93546457894723,
+      "end": 314.99125405263146,
+      "paragraph": 22
+    },
+    {
+      "text": "coffee",
+      "start": 315.0512540526314,
+      "end": 315.41230668421036,
+      "paragraph": 22
+    },
+    {
+      "text": "gone",
+      "start": 315.479675105263,
+      "end": 315.74914878947357,
+      "paragraph": 22
+    },
+    {
+      "text": "cold.",
+      "start": 315.8333593157893,
+      "end": 316.2544119473683,
+      "paragraph": 22
+    },
+    {
+      "text": "\"I",
+      "start": 316.8438856315788,
+      "end": 317.5175698421051,
+      "paragraph": 22
+    },
+    {
+      "text": "wasn't",
+      "start": 317.58493826315777,
+      "end": 317.93862247368406,
+      "paragraph": 22
+    },
+    {
+      "text": "avoiding",
+      "start": 318.0038856315788,
+      "end": 318.5280961578946,
+      "paragraph": 22
+    },
+    {
+      "text": "it,\"",
+      "start": 318.61230668421035,
+      "end": 319.0333593157893,
+      "paragraph": 22
+    },
+    {
+      "text": "she",
+      "start": 319.09651721052614,
+      "end": 319.2859908947367,
+      "paragraph": 22
+    },
+    {
+      "text": "says.",
+      "start": 319.3702014210525,
+      "end": 319.7912540526314,
+      "paragraph": 22
+    },
+    {
+      "text": "\"I",
+      "start": 319.959675105263,
+      "end": 320.2544119473683,
+      "paragraph": 22
+    },
+    {
+      "text": "was",
+      "start": 320.2859908947367,
+      "end": 320.38072773684195,
+      "paragraph": 22
+    },
+    {
+      "text": "trying",
+      "start": 320.44072773684195,
+      "end": 320.8017803684209,
+      "paragraph": 22
+    },
+    {
+      "text": "to",
+      "start": 320.85756984210514,
+      "end": 320.9702014210525,
+      "paragraph": 22
+    },
+    {
+      "text": "start",
+      "start": 321.0259908947367,
+      "end": 321.3070435263156,
+      "paragraph": 22
+    },
+    {
+      "text": "it",
+      "start": 321.36283299999985,
+      "end": 321.4754645789472,
+      "paragraph": 22
+    },
+    {
+      "text": "all",
+      "start": 321.5175698421051,
+      "end": 321.6438856315788,
+      "paragraph": 22
+    },
+    {
+      "text": "day.",
+      "start": 321.7702014210525,
+      "end": 322.2333593157893,
+      "paragraph": 22
+    },
+    {
+      "text": "Starting",
+      "start": 322.33651721052615,
+      "end": 323.15967510526303,
+      "paragraph": 22
+    },
+    {
+      "text": "is",
+      "start": 323.2154645789472,
+      "end": 323.3280961578946,
+      "paragraph": 22
+    },
+    {
+      "text": "the",
+      "start": 323.34914878947353,
+      "end": 323.41230668421036,
+      "paragraph": 22
+    },
+    {
+      "text": "hard",
+      "start": 323.4628329999999,
+      "end": 323.66493826315775,
+      "paragraph": 22
+    },
+    {
+      "text": "part.\"",
+      "start": 323.73230668421036,
+      "end": 324.17020142105247,
+      "paragraph": 22
+    },
+    {
+      "text": "Ben",
+      "start": 325.60371699999985,
+      "end": 325.7721380526314,
+      "paragraph": 23
+    },
+    {
+      "text": "is",
+      "start": 325.82792752631565,
+      "end": 325.940559105263,
+      "paragraph": 23
+    },
+    {
+      "text": "quiet",
+      "start": 325.9963485789472,
+      "end": 326.27740121052614,
+      "paragraph": 23
+    },
+    {
+      "text": "for",
+      "start": 326.31950647368404,
+      "end": 326.44582226315777,
+      "paragraph": 23
+    },
+    {
+      "text": "a",
+      "start": 326.4879275263156,
+      "end": 326.5300327894735,
+      "paragraph": 23
+    },
+    {
+      "text": "moment.",
+      "start": 326.5900327894735,
+      "end": 327.03529594736824,
+      "paragraph": 23
+    },
+    {
+      "text": "Then",
+      "start": 327.1700327894735,
+      "end": 327.7089801578946,
+      "paragraph": 23
+    },
+    {
+      "text": "he",
+      "start": 327.7647696315788,
+      "end": 327.87740121052616,
+      "paragraph": 23
+    },
+    {
+      "text": "asks,",
+      "start": 327.961611736842,
+      "end": 328.4668748947367,
+      "paragraph": 23
+    },
+    {
+      "text": "\"Why",
+      "start": 328.93003278947356,
+      "end": 329.4774012105262,
+      "paragraph": 23
+    },
+    {
+      "text": "didn't",
+      "start": 329.5110854210525,
+      "end": 329.7300327894735,
+      "paragraph": 23
+    },
+    {
+      "text": "you",
+      "start": 329.7510854210525,
+      "end": 329.8142433157893,
+      "paragraph": 23
+    },
+    {
+      "text": "tell",
+      "start": 329.88161173684193,
+      "end": 330.15108542105247,
+      "paragraph": 23
+    },
+    {
+      "text": "me?\"",
+      "start": 330.2068748947367,
+      "end": 330.9931906842104,
+      "paragraph": 23
+    },
+    {
+      "text": "And",
+      "start": 331.03529594736824,
+      "end": 331.16161173684196,
+      "paragraph": 23
+    },
+    {
+      "text": "she",
+      "start": 331.2247696315788,
+      "end": 331.4142433157893,
+      "paragraph": 23
+    },
+    {
+      "text": "says,",
+      "start": 331.4984538421051,
+      "end": 332.0037169999998,
+      "paragraph": 23
+    },
+    {
+      "text": "\"Because",
+      "start": 332.2142433157893,
+      "end": 332.67740121052617,
+      "paragraph": 23
+    },
+    {
+      "text": "every",
+      "start": 332.7195064736841,
+      "end": 332.93003278947356,
+      "paragraph": 23
+    },
+    {
+      "text": "time",
+      "start": 332.980559105263,
+      "end": 333.1826643684209,
+      "paragraph": 23
+    },
+    {
+      "text": "I",
+      "start": 333.2668748947367,
+      "end": 333.35108542105246,
+      "paragraph": 23
+    },
+    {
+      "text": "try,",
+      "start": 333.4563485789472,
+      "end": 333.85634857894723,
+      "paragraph": 23
+    },
+    {
+      "text": "it",
+      "start": 333.9121380526314,
+      "end": 334.0247696315788,
+      "paragraph": 23
+    },
+    {
+      "text": "sounds",
+      "start": 334.060559105263,
+      "end": 334.27740121052614,
+      "paragraph": 23
+    },
+    {
+      "text": "like",
+      "start": 334.3110854210525,
+      "end": 334.44582226315777,
+      "paragraph": 23
+    },
+    {
+      "text": "an",
+      "start": 334.4742433157893,
+      "end": 334.5300327894735,
+      "paragraph": 23
+    },
+    {
+      "text": "excuse.\"",
+      "start": 334.6258222631577,
+      "end": 335.37213805263144,
+      "paragraph": 23
+    },
+    {
+      "text": "He",
+      "start": 335.81011199999983,
+      "end": 335.89432252631565,
+      "paragraph": 24
+    },
+    {
+      "text": "had",
+      "start": 335.9364277894735,
+      "end": 336.0627435789472,
+      "paragraph": 24
+    },
+    {
+      "text": "always",
+      "start": 336.1111646315788,
+      "end": 336.39958568421036,
+      "paragraph": 24
+    },
+    {
+      "text": "read",
+      "start": 336.43326989473667,
+      "end": 336.56800673684194,
+      "paragraph": 24
+    },
+    {
+      "text": "it",
+      "start": 336.62379621052617,
+      "end": 336.7364277894735,
+      "paragraph": 24
+    },
+    {
+      "text": "as",
+      "start": 336.8206383157893,
+      "end": 336.9890593684209,
+      "paragraph": 24
+    },
+    {
+      "text": "\"she",
+      "start": 337.11537515789456,
+      "end": 337.32590147368404,
+      "paragraph": 24
+    },
+    {
+      "text": "doesn't",
+      "start": 337.36800673684195,
+      "end": 337.6627435789472,
+      "paragraph": 24
+    },
+    {
+      "text": "care.\"",
+      "start": 337.746954105263,
+      "end": 338.2522172631577,
+      "paragraph": 24
+    },
+    {
+      "text": "It",
+      "start": 338.5048488421051,
+      "end": 339.0101119999998,
+      "paragraph": 24
+    },
+    {
+      "text": "had",
+      "start": 339.0311646315788,
+      "end": 339.09432252631564,
+      "paragraph": 24
+    },
+    {
+      "text": "never",
+      "start": 339.13642778947354,
+      "end": 339.34695410526297,
+      "paragraph": 24
+    },
+    {
+      "text": "crossed",
+      "start": 339.3890593684209,
+      "end": 339.68379621052617,
+      "paragraph": 24
+    },
+    {
+      "text": "his",
+      "start": 339.725901473684,
+      "end": 339.85221726315774,
+      "paragraph": 24
+    },
+    {
+      "text": "mind",
+      "start": 339.91958568421035,
+      "end": 340.1890593684209,
+      "paragraph": 24
+    },
+    {
+      "text": "that",
+      "start": 340.2227435789472,
+      "end": 340.35748042105246,
+      "paragraph": 24
+    },
+    {
+      "text": "she",
+      "start": 340.39958568421036,
+      "end": 340.52590147368403,
+      "paragraph": 24
+    },
+    {
+      "text": "cared",
+      "start": 340.58169094736826,
+      "end": 340.8627435789472,
+      "paragraph": 24
+    },
+    {
+      "text": "so",
+      "start": 340.9753751578946,
+      "end": 341.1995856842104,
+      "paragraph": 24
+    },
+    {
+      "text": "much",
+      "start": 341.266954105263,
+      "end": 341.5364277894735,
+      "paragraph": 24
+    },
+    {
+      "text": "it",
+      "start": 341.6206383157893,
+      "end": 341.7890593684209,
+      "paragraph": 24
+    },
+    {
+      "text": "hurt.",
+      "start": 341.87326989473667,
+      "end": 342.37853305263144,
+      "paragraph": 24
+    },
+    {
+      "text": "The",
+      "start": 342.8080939999998,
+      "end": 342.8923045263156,
+      "paragraph": 25
+    },
+    {
+      "text": "next",
+      "start": 342.9428308421051,
+      "end": 343.14493610526296,
+      "paragraph": 25
+    },
+    {
+      "text": "morning,",
+      "start": 343.19756768421036,
+      "end": 343.8186203157893,
+      "paragraph": 25
+    },
+    {
+      "text": "he",
+      "start": 343.8744097894735,
+      "end": 343.9870413684209,
+      "paragraph": 25
+    },
+    {
+      "text": "doesn't",
+      "start": 344.0291466315788,
+      "end": 344.40809399999983,
+      "paragraph": 25
+    },
+    {
+      "text": "say",
+      "start": 344.5133571578946,
+      "end": 344.82914663157874,
+      "paragraph": 25
+    },
+    {
+      "text": "\"just",
+      "start": 344.99756768421037,
+      "end": 345.3344097894735,
+      "paragraph": 25
+    },
+    {
+      "text": "focus.\"",
+      "start": 345.4323045263156,
+      "end": 346.1765150526314,
+      "paragraph": 25
+    },
+    {
+      "text": "He",
+      "start": 346.5417782105261,
+      "end": 347.2712518947367,
+      "paragraph": 25
+    },
+    {
+      "text": "sits",
+      "start": 347.3386203157893,
+      "end": 347.6080939999998,
+      "paragraph": 25
+    },
+    {
+      "text": "down",
+      "start": 347.6417782105261,
+      "end": 347.7765150526314,
+      "paragraph": 25
+    },
+    {
+      "text": "next",
+      "start": 347.82704136842085,
+      "end": 348.0291466315788,
+      "paragraph": 25
+    },
+    {
+      "text": "to",
+      "start": 348.08493610526295,
+      "end": 348.19756768421036,
+      "paragraph": 25
+    },
+    {
+      "text": "her",
+      "start": 348.2186203157893,
+      "end": 348.2817782105261,
+      "paragraph": 25
+    },
+    {
+      "text": "with",
+      "start": 348.3491466315788,
+      "end": 348.61862031578926,
+      "paragraph": 25
+    },
+    {
+      "text": "two",
+      "start": 348.66072557894717,
+      "end": 348.7870413684209,
+      "paragraph": 25
+    },
+    {
+      "text": "coffees",
+      "start": 348.8544097894735,
+      "end": 349.2923045263156,
+      "paragraph": 25
+    },
+    {
+      "text": "and",
+      "start": 349.3344097894735,
+      "end": 349.4607255789472,
+      "paragraph": 25
+    },
+    {
+      "text": "says,",
+      "start": 349.544936105263,
+      "end": 350.0501992631577,
+      "paragraph": 25
+    },
+    {
+      "text": "\"Read",
+      "start": 350.38704136842085,
+      "end": 350.8923045263156,
+      "paragraph": 25
+    },
+    {
+      "text": "me",
+      "start": 350.92072557894716,
+      "end": 350.9765150526314,
+      "paragraph": 25
+    },
+    {
+      "text": "the",
+      "start": 350.99756768421037,
+      "end": 351.0607255789472,
+      "paragraph": 25
+    },
+    {
+      "text": "first",
+      "start": 351.11651505263137,
+      "end": 351.39756768421034,
+      "paragraph": 25
+    },
+    {
+      "text": "line.\"",
+      "start": 351.4817782105261,
+      "end": 351.90283084210506,
+      "paragraph": 25
+    },
+    {
+      "text": "That's",
+      "start": 352.1723045263156,
+      "end": 353.3344097894735,
+      "paragraph": 25
+    },
+    {
+      "text": "the",
+      "start": 353.35546242105244,
+      "end": 353.41862031578927,
+      "paragraph": 25
+    },
+    {
+      "text": "sentence.",
+      "start": 353.49335715789454,
+      "end": 354.1765150526314,
+      "paragraph": 25
+    },
+    {
+      "text": "It",
+      "start": 354.6123119999998,
+      "end": 354.6965225263156,
+      "paragraph": 26
+    },
+    {
+      "text": "takes",
+      "start": 354.73862778947347,
+      "end": 354.94915410526295,
+      "paragraph": 26
+    },
+    {
+      "text": "five",
+      "start": 355.0165225263156,
+      "end": 355.2859962105261,
+      "paragraph": 26
+    },
+    {
+      "text": "minutes.",
+      "start": 355.3386277894735,
+      "end": 355.79125936842087,
+      "paragraph": 26
+    },
+    {
+      "text": "She",
+      "start": 356.0859962105261,
+      "end": 356.97020673684193,
+      "paragraph": 26
+    },
+    {
+      "text": "hits",
+      "start": 357.03757515789454,
+      "end": 357.3070488421051,
+      "paragraph": 26
+    },
+    {
+      "text": "send",
+      "start": 357.39125936842083,
+      "end": 357.72810147368403,
+      "paragraph": 26
+    },
+    {
+      "text": "before",
+      "start": 357.78810147368404,
+      "end": 358.14915410526294,
+      "paragraph": 26
+    },
+    {
+      "text": "her",
+      "start": 358.19125936842084,
+      "end": 358.31757515789457,
+      "paragraph": 26
+    },
+    {
+      "text": "coffee",
+      "start": 358.3775751578945,
+      "end": 358.73862778947347,
+      "paragraph": 26
+    },
+    {
+      "text": "even",
+      "start": 358.80599621052613,
+      "end": 359.07546989473667,
+      "paragraph": 26
+    },
+    {
+      "text": "gets",
+      "start": 359.1428383157893,
+      "end": 359.4123119999998,
+      "paragraph": 26
+    },
+    {
+      "text": "cold.",
+      "start": 359.5133646315787,
+      "end": 360.0859962105261,
+      "paragraph": 26
+    },
+    {
+      "text": "The",
+      "start": 360.5158489999998,
+      "end": 360.6000595263156,
+      "paragraph": 27
+    },
+    {
+      "text": "same",
+      "start": 360.65058584210504,
+      "end": 360.8526911052629,
+      "paragraph": 27
+    },
+    {
+      "text": "study",
+      "start": 360.90848057894715,
+      "end": 361.18953321052606,
+      "paragraph": 27
+    },
+    {
+      "text": "found",
+      "start": 361.231638473684,
+      "end": 361.44216478947345,
+      "paragraph": 27
+    },
+    {
+      "text": "this",
+      "start": 361.5095332105261,
+      "end": 361.7790068947366,
+      "paragraph": 27
+    },
+    {
+      "text": "too.",
+      "start": 361.88427005263134,
+      "end": 362.2011121578945,
+      "paragraph": 27
+    },
+    {
+      "text": "Understanding",
+      "start": 362.29690163157875,
+      "end": 363.54848057894714,
+      "paragraph": 27
+    },
+    {
+      "text": "seemed",
+      "start": 363.60848057894714,
+      "end": 363.9695332105261,
+      "paragraph": 27
+    },
+    {
+      "text": "to",
+      "start": 364.0253226842103,
+      "end": 364.13795426315767,
+      "paragraph": 27
+    },
+    {
+      "text": "change",
+      "start": 364.19795426315767,
+      "end": 364.5590068947366,
+      "paragraph": 27
+    },
+    {
+      "text": "things.",
+      "start": 364.631638473684,
+      "end": 365.14848057894716,
+      "paragraph": 27
+    },
+    {
+      "text": "One",
+      "start": 365.38005952631556,
+      "end": 366.07479636842083,
+      "paragraph": 27
+    },
+    {
+      "text": "participant",
+      "start": 366.12427005263135,
+      "end": 366.66427005263137,
+      "paragraph": 27
+    },
+    {
+      "text": "wrote",
+      "start": 366.72005952631554,
+      "end": 367.0011121578945,
+      "paragraph": 27
+    },
+    {
+      "text": "about",
+      "start": 367.0295332105261,
+      "end": 367.1695332105261,
+      "paragraph": 27
+    },
+    {
+      "text": "a",
+      "start": 367.2537437368419,
+      "end": 367.33795426315766,
+      "paragraph": 27
+    },
+    {
+      "text": "partner",
+      "start": 367.38005952631556,
+      "end": 367.6747963684208,
+      "paragraph": 27
+    },
+    {
+      "text": "who",
+      "start": 367.7169016315787,
+      "end": 367.84321742105243,
+      "paragraph": 27
+    },
+    {
+      "text": "used",
+      "start": 367.8937437368419,
+      "end": 368.09584899999976,
+      "paragraph": 27
+    },
+    {
+      "text": "to",
+      "start": 368.151638473684,
+      "end": 368.26427005263133,
+      "paragraph": 27
+    },
+    {
+      "text": "call",
+      "start": 368.2979542631577,
+      "end": 368.43269110526296,
+      "paragraph": 27
+    },
+    {
+      "text": "them",
+      "start": 368.46637531578926,
+      "end": 368.60111215789453,
+      "paragraph": 27
+    },
+    {
+      "text": "lazy.",
+      "start": 368.70216478947344,
+      "end": 369.2747963684208,
+      "paragraph": 27
+    },
+    {
+      "text": "Then",
+      "start": 369.42637531578924,
+      "end": 370.0326911052629,
+      "paragraph": 27
+    },
+    {
+      "text": "this:",
+      "start": 370.15058584210504,
+      "end": 370.7063753157893,
+      "paragraph": 27
+    },
+    {
+      "text": "\"The",
+      "start": 371.1695332105261,
+      "end": 371.9274279473682,
+      "paragraph": 27
+    },
+    {
+      "text": "criticism",
+      "start": 371.9569016315787,
+      "end": 372.2221647894735,
+      "paragraph": 27
+    },
+    {
+      "text": "has",
+      "start": 372.26427005263133,
+      "end": 372.39058584210505,
+      "paragraph": 27
+    },
+    {
+      "text": "vanished",
+      "start": 372.43690163157873,
+      "end": 372.81163847368396,
+      "paragraph": 27
+    },
+    {
+      "text": "entirely",
+      "start": 372.89584899999977,
+      "end": 373.5695332105261,
+      "paragraph": 27
+    },
+    {
+      "text": "now",
+      "start": 373.63269110526295,
+      "end": 373.82216478947345,
+      "paragraph": 27
+    },
+    {
+      "text": "that",
+      "start": 373.85584899999975,
+      "end": 373.990585842105,
+      "paragraph": 27
+    },
+    {
+      "text": "we",
+      "start": 374.04637531578925,
+      "end": 374.1590068947366,
+      "paragraph": 27
+    },
+    {
+      "text": "both",
+      "start": 374.2095332105261,
+      "end": 374.411638473684,
+      "paragraph": 27
+    },
+    {
+      "text": "understand",
+      "start": 374.4653226842103,
+      "end": 375.0011121578945,
+      "paragraph": 27
+    },
+    {
+      "text": "why",
+      "start": 375.10637531578925,
+      "end": 375.42216478947347,
+      "paragraph": 27
+    },
+    {
+      "text": "I",
+      "start": 375.5063753157892,
+      "end": 375.59058584210504,
+      "paragraph": 27
+    },
+    {
+      "text": "struggle.\"",
+      "start": 375.64637531578927,
+      "end": 376.1800595263156,
+      "paragraph": 27
+    },
+    {
+      "text": "The",
+      "start": 376.4747963684208,
+      "end": 377.35900689473664,
+      "paragraph": 27
+    },
+    {
+      "text": "researchers",
+      "start": 377.4011121578945,
+      "end": 377.86427005263135,
+      "paragraph": 27
+    },
+    {
+      "text": "concluded",
+      "start": 377.9232174210524,
+      "end": 378.4537437368419,
+      "paragraph": 27
+    },
+    {
+      "text": "that",
+      "start": 378.50427005263134,
+      "end": 378.7063753157893,
+      "paragraph": 27
+    },
+    {
+      "text": "understanding",
+      "start": 378.76005952631556,
+      "end": 379.4642700526314,
+      "paragraph": 27
+    },
+    {
+      "text": "someone's",
+      "start": 379.5063753157892,
+      "end": 379.8853226842103,
+      "paragraph": 27
+    },
+    {
+      "text": "struggles",
+      "start": 379.95269110526294,
+      "end": 380.5590068947366,
+      "paragraph": 27
+    },
+    {
+      "text": "encourages",
+      "start": 380.6200595263156,
+      "end": 381.2326911052629,
+      "paragraph": 27
+    },
+    {
+      "text": "more",
+      "start": 381.3000595263156,
+      "end": 381.5695332105261,
+      "paragraph": 27
+    },
+    {
+      "text": "support",
+      "start": 381.6432174210524,
+      "end": 382.1590068947366,
+      "paragraph": 27
+    },
+    {
+      "text": "in",
+      "start": 382.2147963684208,
+      "end": 382.3274279473682,
+      "paragraph": 27
+    },
+    {
+      "text": "place",
+      "start": 382.3832174210524,
+      "end": 382.66427005263137,
+      "paragraph": 27
+    },
+    {
+      "text": "of",
+      "start": 382.69269110526295,
+      "end": 382.7484805789471,
+      "paragraph": 27
+    },
+    {
+      "text": "blame.",
+      "start": 382.83269110526294,
+      "end": 383.33795426315766,
+      "paragraph": 27
+    },
+    {
+      "text": "Now,",
+      "start": 383.7748289999998,
+      "end": 384.11167110526293,
+      "paragraph": 28
+    },
+    {
+      "text": "a",
+      "start": 384.23798689473665,
+      "end": 384.3643026842103,
+      "paragraph": 28
+    },
+    {
+      "text": "few",
+      "start": 384.4485132105261,
+      "end": 384.70114478947346,
+      "paragraph": 28
+    },
+    {
+      "text": "honest",
+      "start": 384.76114478947346,
+      "end": 385.1221974210524,
+      "paragraph": 28
+    },
+    {
+      "text": "limits.",
+      "start": 385.1948289999998,
+      "end": 385.71167110526295,
+      "paragraph": 28
+    },
+    {
+      "text": "The",
+      "start": 385.98535531578926,
+      "end": 386.8064079473682,
+      "paragraph": 28
+    },
+    {
+      "text": "Sheffield",
+      "start": 386.85693426315765,
+      "end": 387.3116711052629,
+      "paragraph": 28
+    },
+    {
+      "text": "study",
+      "start": 387.36746057894715,
+      "end": 387.6485132105261,
+      "paragraph": 28
+    },
+    {
+      "text": "collected",
+      "start": 387.6990395263156,
+      "end": 388.15377636842084,
+      "paragraph": 28
+    },
+    {
+      "text": "written",
+      "start": 388.19588163157874,
+      "end": 388.490618473684,
+      "paragraph": 28
+    },
+    {
+      "text": "answers",
+      "start": 388.5537763684208,
+      "end": 388.99588163157875,
+      "paragraph": 28
+    },
+    {
+      "text": "online,",
+      "start": 389.0685132105261,
+      "end": 389.92219742105243,
+      "paragraph": 28
+    },
+    {
+      "text": "from",
+      "start": 389.95588163157873,
+      "end": 390.090618473684,
+      "paragraph": 28
+    },
+    {
+      "text": "people",
+      "start": 390.13903952631557,
+      "end": 390.42746057894715,
+      "paragraph": 28
+    },
+    {
+      "text": "who",
+      "start": 390.46956584210506,
+      "end": 390.5958816315787,
+      "paragraph": 28
+    },
+    {
+      "text": "chose",
+      "start": 390.68009215789453,
+      "end": 391.1011447894735,
+      "paragraph": 28
+    },
+    {
+      "text": "to",
+      "start": 391.129565842105,
+      "end": 391.18535531578925,
+      "paragraph": 28
+    },
+    {
+      "text": "take",
+      "start": 391.2358816315787,
+      "end": 391.43798689473664,
+      "paragraph": 28
+    },
+    {
+      "text": "part.",
+      "start": 391.53903952631555,
+      "end": 392.02746057894717,
+      "paragraph": 28
+    },
+    {
+      "text": "It",
+      "start": 392.3085132105261,
+      "end": 392.86956584210503,
+      "paragraph": 28
+    },
+    {
+      "text": "shows",
+      "start": 392.92535531578926,
+      "end": 393.20640794736823,
+      "paragraph": 28
+    },
+    {
+      "text": "how",
+      "start": 393.2485132105261,
+      "end": 393.3748289999998,
+      "paragraph": 28
+    },
+    {
+      "text": "criticism",
+      "start": 393.4337763684208,
+      "end": 393.96430268421034,
+      "paragraph": 28
+    },
+    {
+      "text": "felt",
+      "start": 394.0485132105261,
+      "end": 394.38535531578924,
+      "paragraph": 28
+    },
+    {
+      "text": "to",
+      "start": 394.44114478947347,
+      "end": 394.5537763684208,
+      "paragraph": 28
+    },
+    {
+      "text": "them,",
+      "start": 394.6043026842103,
+      "end": 395.0590395263156,
+      "paragraph": 28
+    },
+    {
+      "text": "not",
+      "start": 395.14325005263134,
+      "end": 395.39588163157873,
+      "paragraph": 28
+    },
+    {
+      "text": "how",
+      "start": 395.43798689473664,
+      "end": 395.5643026842103,
+      "paragraph": 28
+    },
+    {
+      "text": "often",
+      "start": 395.62009215789453,
+      "end": 395.90114478947345,
+      "paragraph": 28
+    },
+    {
+      "text": "it",
+      "start": 395.9569342631577,
+      "end": 396.069565842105,
+      "paragraph": 28
+    },
+    {
+      "text": "happens.",
+      "start": 396.15377636842084,
+      "end": 396.8274605789471,
+      "paragraph": 28
+    },
+    {
+      "text": "The",
+      "start": 397.0590395263156,
+      "end": 397.75377636842086,
+      "paragraph": 28
+    },
+    {
+      "text": "student",
+      "start": 397.7958816315787,
+      "end": 398.090618473684,
+      "paragraph": 28
+    },
+    {
+      "text": "study",
+      "start": 398.14640794736823,
+      "end": 398.42746057894715,
+      "paragraph": 28
+    },
+    {
+      "text": "was",
+      "start": 398.46956584210506,
+      "end": 398.5958816315787,
+      "paragraph": 28
+    },
+    {
+      "text": "small",
+      "start": 398.6664079473682,
+      "end": 399.0169342631577,
+      "paragraph": 28
+    },
+    {
+      "text": "and",
+      "start": 399.0800921578945,
+      "end": 399.26956584210507,
+      "paragraph": 28
+    },
+    {
+      "text": "mostly",
+      "start": 399.32956584210507,
+      "end": 399.69061847368397,
+      "paragraph": 28
+    },
+    {
+      "text": "women,",
+      "start": 399.76114478947346,
+      "end": 400.5327237368419,
+      "paragraph": 28
+    },
+    {
+      "text": "and",
+      "start": 400.5537763684208,
+      "end": 400.6169342631577,
+      "paragraph": 28
+    },
+    {
+      "text": "it",
+      "start": 400.6727237368419,
+      "end": 400.7853553157893,
+      "paragraph": 28
+    },
+    {
+      "text": "didn't",
+      "start": 400.8190395263156,
+      "end": 401.0379868947366,
+      "paragraph": 28
+    },
+    {
+      "text": "look",
+      "start": 401.07167110526296,
+      "end": 401.2064079473682,
+      "paragraph": 28
+    },
+    {
+      "text": "at",
+      "start": 401.23482899999976,
+      "end": 401.290618473684,
+      "paragraph": 28
+    },
+    {
+      "text": "people",
+      "start": 401.33903952631556,
+      "end": 401.62746057894714,
+      "paragraph": 28
+    },
+    {
+      "text": "with",
+      "start": 401.6611447894735,
+      "end": 401.7958816315787,
+      "paragraph": 28
+    },
+    {
+      "text": "a",
+      "start": 402.0064079473682,
+      "end": 402.21693426315767,
+      "paragraph": 28
+    },
+    {
+      "text": "diagnosis.",
+      "start": 402.2590395263156,
+      "end": 402.8064079473682,
+      "paragraph": 28
+    },
+    {
+      "text": "And",
+      "start": 402.93272373684187,
+      "end": 403.3116711052629,
+      "paragraph": 28
+    },
+    {
+      "text": "the",
+      "start": 403.3537763684208,
+      "end": 403.48009215789455,
+      "paragraph": 28
+    },
+    {
+      "text": "time",
+      "start": 403.5643026842103,
+      "end": 403.90114478947345,
+      "paragraph": 28
+    },
+    {
+      "text": "research",
+      "start": 403.9569342631577,
+      "end": 404.4064079473682,
+      "paragraph": 28
+    },
+    {
+      "text": "is",
+      "start": 404.4621974210524,
+      "end": 404.5748289999998,
+      "paragraph": 28
+    },
+    {
+      "text": "still",
+      "start": 404.6169342631577,
+      "end": 404.8274605789471,
+      "paragraph": 28
+    },
+    {
+      "text": "scarce",
+      "start": 404.91167110526294,
+      "end": 405.41693426315766,
+      "paragraph": 28
+    },
+    {
+      "text": "and",
+      "start": 405.48009215789455,
+      "end": 405.66956584210504,
+      "paragraph": 28
+    },
+    {
+      "text": "mixed.",
+      "start": 405.75377636842086,
+      "end": 406.2590395263156,
+      "paragraph": 28
+    },
+    {
+      "text": "Ellie's",
+      "start": 406.45588163157873,
+      "end": 407.5221974210524,
+      "paragraph": 28
+    },
+    {
+      "text": "story",
+      "start": 407.5779868947366,
+      "end": 407.85903952631554,
+      "paragraph": 28
+    },
+    {
+      "text": "is",
+      "start": 407.91482899999977,
+      "end": 408.02746057894717,
+      "paragraph": 28
+    },
+    {
+      "text": "one",
+      "start": 408.090618473684,
+      "end": 408.2800921578945,
+      "paragraph": 28
+    },
+    {
+      "text": "example,",
+      "start": 408.3537763684208,
+      "end": 409.290618473684,
+      "paragraph": 28
+    },
+    {
+      "text": "not",
+      "start": 409.3748289999998,
+      "end": 409.62746057894714,
+      "paragraph": 28
+    },
+    {
+      "text": "everyone's.",
+      "start": 409.7021974210524,
+      "end": 410.46956584210506,
+      "paragraph": 28
+    },
+    {
+      "text": "So",
+      "start": 410.9074819999998,
+      "end": 410.9916925263156,
+      "paragraph": 29
+    },
+    {
+      "text": "what",
+      "start": 411.0253767368419,
+      "end": 411.1601135789472,
+      "paragraph": 29
+    },
+    {
+      "text": "can",
+      "start": 411.202218842105,
+      "end": 411.32853463157875,
+      "paragraph": 29
+    },
+    {
+      "text": "we",
+      "start": 411.3843241052629,
+      "end": 411.4969556842103,
+      "paragraph": 29
+    },
+    {
+      "text": "take",
+      "start": 411.5306398947366,
+      "end": 411.6653767368419,
+      "paragraph": 29
+    },
+    {
+      "text": "from",
+      "start": 411.6990609473682,
+      "end": 411.83379778947346,
+      "paragraph": 29
+    },
+    {
+      "text": "Ellie",
+      "start": 411.8895872631577,
+      "end": 412.1706398947366,
+      "paragraph": 29
+    },
+    {
+      "text": "and",
+      "start": 412.1916925263156,
+      "end": 412.2548504210524,
+      "paragraph": 29
+    },
+    {
+      "text": "Ben?",
+      "start": 412.3390609473682,
+      "end": 412.6759030526314,
+      "paragraph": 29
+    },
+    {
+      "text": "Three",
+      "start": 412.87274515789454,
+      "end": 413.85485042105245,
+      "paragraph": 29
+    },
+    {
+      "text": "small",
+      "start": 413.9253767368419,
+      "end": 414.27590305263135,
+      "paragraph": 29
+    },
+    {
+      "text": "things.",
+      "start": 414.3716925263156,
+      "end": 415.03379778947345,
+      "paragraph": 29
+    },
+    {
+      "text": "First,",
+      "start": 415.4703839999998,
+      "end": 416.2282787368419,
+      "paragraph": 30
+    },
+    {
+      "text": "swap",
+      "start": 416.3124892631577,
+      "end": 416.64933136842086,
+      "paragraph": 30
+    },
+    {
+      "text": "\"just",
+      "start": 416.7335418947366,
+      "end": 417.0703839999998,
+      "paragraph": 30
+    },
+    {
+      "text": "focus\"",
+      "start": 417.1545945263156,
+      "end": 417.65985768421035,
+      "paragraph": 30
+    },
+    {
+      "text": "for",
+      "start": 417.7019629473682,
+      "end": 417.8282787368419,
+      "paragraph": 30
+    },
+    {
+      "text": "a",
+      "start": 417.8703839999998,
+      "end": 417.9124892631577,
+      "paragraph": 30
+    },
+    {
+      "text": "question:",
+      "start": 417.9682787368419,
+      "end": 418.5019629473682,
+      "paragraph": 30
+    },
+    {
+      "text": "\"What",
+      "start": 418.9651208421051,
+      "end": 419.59669978947346,
+      "paragraph": 30
+    },
+    {
+      "text": "would",
+      "start": 419.62512084210505,
+      "end": 419.76512084210503,
+      "paragraph": 30
+    },
+    {
+      "text": "help",
+      "start": 419.81564715789455,
+      "end": 420.0177524210524,
+      "paragraph": 30
+    },
+    {
+      "text": "you",
+      "start": 420.05985768421033,
+      "end": 420.186173473684,
+      "paragraph": 30
+    },
+    {
+      "text": "start?\"",
+      "start": 420.2703839999998,
+      "end": 420.7756471578945,
+      "paragraph": 30
+    },
+    {
+      "text": "It",
+      "start": 421.11248926315767,
+      "end": 421.786173473684,
+      "paragraph": 30
+    },
+    {
+      "text": "sounds",
+      "start": 421.8345945263156,
+      "end": 422.12301557894716,
+      "paragraph": 30
+    },
+    {
+      "text": "small,",
+      "start": 422.19354189473665,
+      "end": 422.7966997894735,
+      "paragraph": 30
+    },
+    {
+      "text": "but",
+      "start": 422.81775242105243,
+      "end": 422.88091031578927,
+      "paragraph": 30
+    },
+    {
+      "text": "it",
+      "start": 422.90933136842085,
+      "end": 422.9651208421051,
+      "paragraph": 30
+    },
+    {
+      "text": "turns",
+      "start": 423.02091031578925,
+      "end": 423.3019629473682,
+      "paragraph": 30
+    },
+    {
+      "text": "blame",
+      "start": 423.3724892631577,
+      "end": 423.7230155789472,
+      "paragraph": 30
+    },
+    {
+      "text": "into",
+      "start": 423.77354189473664,
+      "end": 423.9756471578945,
+      "paragraph": 30
+    },
+    {
+      "text": "teamwork.",
+      "start": 424.0409103157893,
+      "end": 424.64933136842086,
+      "paragraph": 30
+    },
+    {
+      "text": "Second,",
+      "start": 425.0808379999998,
+      "end": 425.5861011578945,
+      "paragraph": 31
+    },
+    {
+      "text": "make",
+      "start": 425.70399589473664,
+      "end": 426.17557484210505,
+      "paragraph": 31
+    },
+    {
+      "text": "the",
+      "start": 426.21768010526296,
+      "end": 426.3439958947366,
+      "paragraph": 31
+    },
+    {
+      "text": "opening",
+      "start": 426.396627473684,
+      "end": 426.7650485263156,
+      "paragraph": 31
+    },
+    {
+      "text": "step",
+      "start": 426.83241694736824,
+      "end": 427.1018906315787,
+      "paragraph": 31
+    },
+    {
+      "text": "tiny.",
+      "start": 427.2029432631577,
+      "end": 427.94399589473664,
+      "paragraph": 31
+    },
+    {
+      "text": "Not",
+      "start": 428.1545222105261,
+      "end": 428.78610115789456,
+      "paragraph": 31
+    },
+    {
+      "text": "\"write",
+      "start": 429.0387327368419,
+      "end": 429.45978536842085,
+      "paragraph": 31
+    },
+    {
+      "text": "the",
+      "start": 429.50189063157876,
+      "end": 429.6282064210524,
+      "paragraph": 31
+    },
+    {
+      "text": "email.\"",
+      "start": 429.6987327368419,
+      "end": 430.21768010526296,
+      "paragraph": 31
+    },
+    {
+      "text": "Just",
+      "start": 430.38610115789453,
+      "end": 431.0597853684209,
+      "paragraph": 31
+    },
+    {
+      "text": "\"write",
+      "start": 431.3124169473682,
+      "end": 431.817680105263,
+      "paragraph": 31
+    },
+    {
+      "text": "one",
+      "start": 431.8808379999998,
+      "end": 432.0703116842103,
+      "paragraph": 31
+    },
+    {
+      "text": "line.\"",
+      "start": 432.1545222105261,
+      "end": 432.5755748421051,
+      "paragraph": 31
+    },
+    {
+      "text": "For",
+      "start": 432.8071537894735,
+      "end": 433.50189063157876,
+      "paragraph": 31
+    },
+    {
+      "text": "a",
+      "start": 433.54399589473667,
+      "end": 433.5861011578945,
+      "paragraph": 31
+    },
+    {
+      "text": "lot",
+      "start": 433.6492590526314,
+      "end": 433.8387327368419,
+      "paragraph": 31
+    },
+    {
+      "text": "of",
+      "start": 433.8671537894735,
+      "end": 433.9229432631577,
+      "paragraph": 31
+    },
+    {
+      "text": "people,",
+      "start": 433.9829432631577,
+      "end": 434.596627473684,
+      "paragraph": 31
+    },
+    {
+      "text": "starting",
+      "start": 434.65241694736824,
+      "end": 435.1018906315787,
+      "paragraph": 31
+    },
+    {
+      "text": "is",
+      "start": 435.15768010526295,
+      "end": 435.27031168421036,
+      "paragraph": 31
+    },
+    {
+      "text": "the",
+      "start": 435.2913643157893,
+      "end": 435.3545222105261,
+      "paragraph": 31
+    },
+    {
+      "text": "wall.",
+      "start": 435.4387327368419,
+      "end": 436.02820642105246,
+      "paragraph": 31
+    },
+    {
+      "text": "Lower",
+      "start": 436.1545222105261,
+      "end": 436.78610115789456,
+      "paragraph": 31
+    },
+    {
+      "text": "the",
+      "start": 436.8071537894735,
+      "end": 436.8703116842103,
+      "paragraph": 31
+    },
+    {
+      "text": "wall.",
+      "start": 436.9713643157893,
+      "end": 437.96504852631557,
+      "paragraph": 31
+    },
+    {
+      "text": "Sitting",
+      "start": 438.0387327368419,
+      "end": 438.5545222105261,
+      "paragraph": 31
+    },
+    {
+      "text": "next",
+      "start": 438.6050485263156,
+      "end": 438.8071537894735,
+      "paragraph": 31
+    },
+    {
+      "text": "to",
+      "start": 438.8355748421051,
+      "end": 438.89136431578925,
+      "paragraph": 31
+    },
+    {
+      "text": "someone,",
+      "start": 438.95452221052614,
+      "end": 439.5650485263156,
+      "paragraph": 31
+    },
+    {
+      "text": "like",
+      "start": 439.5987327368419,
+      "end": 439.73346957894717,
+      "paragraph": 31
+    },
+    {
+      "text": "Ben",
+      "start": 439.796627473684,
+      "end": 439.98610115789455,
+      "paragraph": 31
+    },
+    {
+      "text": "did,",
+      "start": 440.0703116842103,
+      "end": 440.65978536842084,
+      "paragraph": 31
+    },
+    {
+      "text": "can",
+      "start": 440.70189063157875,
+      "end": 440.8282064210524,
+      "paragraph": 31
+    },
+    {
+      "text": "make",
+      "start": 440.8618906315788,
+      "end": 440.996627473684,
+      "paragraph": 31
+    },
+    {
+      "text": "the",
+      "start": 441.0387327368419,
+      "end": 441.16504852631556,
+      "paragraph": 31
+    },
+    {
+      "text": "wall",
+      "start": 441.21557484210507,
+      "end": 441.41768010526295,
+      "paragraph": 31
+    },
+    {
+      "text": "lower,",
+      "start": 441.45978536842085,
+      "end": 441.7545222105261,
+      "paragraph": 31
+    },
+    {
+      "text": "too.",
+      "start": 441.8387327368419,
+      "end": 442.42820642105244,
+      "paragraph": 31
+    },
+    {
+      "text": "Third,",
+      "start": 442.8637859999998,
+      "end": 443.3690491578945,
+      "paragraph": 32
+    },
+    {
+      "text": "separate",
+      "start": 443.4816807368419,
+      "end": 444.379575473684,
+      "paragraph": 32
+    },
+    {
+      "text": "the",
+      "start": 444.4006281052629,
+      "end": 444.4637859999998,
+      "paragraph": 32
+    },
+    {
+      "text": "behavior",
+      "start": 444.5290491578945,
+      "end": 445.05325968421033,
+      "paragraph": 32
+    },
+    {
+      "text": "from",
+      "start": 445.12062810526294,
+      "end": 445.3901017894735,
+      "paragraph": 32
+    },
+    {
+      "text": "the",
+      "start": 445.4111544210524,
+      "end": 445.47431231578923,
+      "paragraph": 32
+    },
+    {
+      "text": "person.",
+      "start": 445.55852284210505,
+      "end": 446.31641757894715,
+      "paragraph": 32
+    },
+    {
+      "text": "\"She",
+      "start": 446.56904915789454,
+      "end": 446.9058912631577,
+      "paragraph": 32
+    },
+    {
+      "text": "forgot\"",
+      "start": 447.0016807368419,
+      "end": 447.74799652631555,
+      "paragraph": 32
+    },
+    {
+      "text": "is",
+      "start": 447.83220705263136,
+      "end": 448.00062810526293,
+      "paragraph": 32
+    },
+    {
+      "text": "not",
+      "start": 448.06378599999977,
+      "end": 448.2532596842103,
+      "paragraph": 32
+    },
+    {
+      "text": "the",
+      "start": 448.31641757894715,
+      "end": 448.50589126315765,
+      "paragraph": 32
+    },
+    {
+      "text": "same",
+      "start": 448.55641757894716,
+      "end": 448.75852284210504,
+      "paragraph": 32
+    },
+    {
+      "text": "as",
+      "start": 448.8711544210524,
+      "end": 449.0953649473682,
+      "paragraph": 32
+    },
+    {
+      "text": "\"she",
+      "start": 449.30589126315766,
+      "end": 449.60062810526296,
+      "paragraph": 32
+    },
+    {
+      "text": "doesn't",
+      "start": 449.6427333684208,
+      "end": 450.1058912631577,
+      "paragraph": 32
+    },
+    {
+      "text": "care.\"",
+      "start": 450.1564175789471,
+      "end": 450.99010178947344,
+      "paragraph": 32
+    },
+    {
+      "text": "And",
+      "start": 451.1479965263156,
+      "end": 451.6216807368419,
+      "paragraph": 32
+    },
+    {
+      "text": "if",
+      "start": 451.6774702105261,
+      "end": 451.79010178947345,
+      "paragraph": 32
+    },
+    {
+      "text": "you're",
+      "start": 451.83220705263136,
+      "end": 452.04273336842084,
+      "paragraph": 32
+    },
+    {
+      "text": "the",
+      "start": 452.06378599999977,
+      "end": 452.1269438947366,
+      "paragraph": 32
+    },
+    {
+      "text": "one",
+      "start": 452.1901017894735,
+      "end": 452.379575473684,
+      "paragraph": 32
+    },
+    {
+      "text": "who",
+      "start": 452.4006281052629,
+      "end": 452.4637859999998,
+      "paragraph": 32
+    },
+    {
+      "text": "struggles,",
+      "start": 452.5311544210524,
+      "end": 453.6427333684208,
+      "paragraph": 32
+    },
+    {
+      "text": "that",
+      "start": 453.67641757894717,
+      "end": 453.81115442105244,
+      "paragraph": 32
+    },
+    {
+      "text": "goes",
+      "start": 453.8616807368419,
+      "end": 454.06378599999977,
+      "paragraph": 32
+    },
+    {
+      "text": "for",
+      "start": 454.1058912631577,
+      "end": 454.23220705263134,
+      "paragraph": 32
+    },
+    {
+      "text": "how",
+      "start": 454.27431231578925,
+      "end": 454.4006281052629,
+      "paragraph": 32
+    },
+    {
+      "text": "you",
+      "start": 454.4427333684208,
+      "end": 454.56904915789454,
+      "paragraph": 32
+    },
+    {
+      "text": "talk",
+      "start": 454.60273336842084,
+      "end": 454.7374702105261,
+      "paragraph": 32
+    },
+    {
+      "text": "to",
+      "start": 454.7932596842103,
+      "end": 454.9058912631577,
+      "paragraph": 32
+    },
+    {
+      "text": "yourself,",
+      "start": 454.9711544210524,
+      "end": 455.579575473684,
+      "paragraph": 32
+    },
+    {
+      "text": "too.",
+      "start": 455.6427333684208,
+      "end": 456.08483863157875,
+      "paragraph": 32
+    },
+    {
+      "text": "And",
+      "start": 456.52294699999976,
+      "end": 456.6071575263156,
+      "paragraph": 33
+    },
+    {
+      "text": "if",
+      "start": 456.66294699999975,
+      "end": 456.77557857894715,
+      "paragraph": 33
+    },
+    {
+      "text": "you",
+      "start": 456.817683842105,
+      "end": 456.9439996315787,
+      "paragraph": 33
+    },
+    {
+      "text": "recognize",
+      "start": 456.9945259473682,
+      "end": 457.44926278947344,
+      "paragraph": 33
+    },
+    {
+      "text": "yourself",
+      "start": 457.4955785789471,
+      "end": 457.8703154210524,
+      "paragraph": 33
+    },
+    {
+      "text": "in",
+      "start": 457.898736473684,
+      "end": 457.95452594736815,
+      "paragraph": 33
+    },
+    {
+      "text": "Ellie,",
+      "start": 458.02505226315765,
+      "end": 458.7124206842103,
+      "paragraph": 33
+    },
+    {
+      "text": "that",
+      "start": 458.76294699999977,
+      "end": 458.96505226315765,
+      "paragraph": 33
+    },
+    {
+      "text": "isn't",
+      "start": 459.0282101578945,
+      "end": 459.3861048947366,
+      "paragraph": 33
+    },
+    {
+      "text": "a",
+      "start": 459.4282101578945,
+      "end": 459.4703154210524,
+      "paragraph": 33
+    },
+    {
+      "text": "diagnosis.",
+      "start": 459.5545259473682,
+      "end": 460.48084173684185,
+      "paragraph": 33
+    },
+    {
+      "text": "But",
+      "start": 460.6492627894734,
+      "end": 461.1545259473682,
+      "paragraph": 33
+    },
+    {
+      "text": "talking",
+      "start": 461.19663121052605,
+      "end": 461.49136805263134,
+      "paragraph": 33
+    },
+    {
+      "text": "to",
+      "start": 461.5471575263156,
+      "end": 461.6597891052629,
+      "paragraph": 33
+    },
+    {
+      "text": "a",
+      "start": 461.7018943684208,
+      "end": 461.74399963157873,
+      "paragraph": 33
+    },
+    {
+      "text": "professional",
+      "start": 461.78926278947347,
+      "end": 462.3334733157892,
+      "paragraph": 33
+    },
+    {
+      "text": "can",
+      "start": 462.3966312105261,
+      "end": 462.5861048947366,
+      "paragraph": 33
+    },
+    {
+      "text": "help",
+      "start": 462.6197891052629,
+      "end": 462.75452594736817,
+      "paragraph": 33
+    },
+    {
+      "text": "you",
+      "start": 462.7966312105261,
+      "end": 462.92294699999974,
+      "paragraph": 33
+    },
+    {
+      "text": "understand",
+      "start": 462.9839996315787,
+      "end": 463.5966312105261,
+      "paragraph": 33
+    },
+    {
+      "text": "what's",
+      "start": 463.61347331578924,
+      "end": 463.76505226315766,
+      "paragraph": 33
+    },
+    {
+      "text": "going",
+      "start": 463.80715752631556,
+      "end": 464.01768384210504,
+      "paragraph": 33
+    },
+    {
+      "text": "on,",
+      "start": 464.1303154210524,
+      "end": 464.69136805263133,
+      "paragraph": 33
+    },
+    {
+      "text": "and",
+      "start": 464.75452594736817,
+      "end": 464.9439996315787,
+      "paragraph": 33
+    },
+    {
+      "text": "what",
+      "start": 464.977683842105,
+      "end": 465.1124206842103,
+      "paragraph": 33
+    },
+    {
+      "text": "might",
+      "start": 465.1408417368419,
+      "end": 465.28084173684186,
+      "paragraph": 33
+    },
+    {
+      "text": "make",
+      "start": 465.31452594736817,
+      "end": 465.44926278947344,
+      "paragraph": 33
+    },
+    {
+      "text": "things",
+      "start": 465.497683842105,
+      "end": 465.7861048947366,
+      "paragraph": 33
+    },
+    {
+      "text": "easier.",
+      "start": 465.8461048947366,
+      "end": 466.3755785789471,
+      "paragraph": 33
+    },
+    {
+      "text": "On",
+      "start": 466.80902399999974,
+      "end": 466.89323452631555,
+      "paragraph": 34
+    },
+    {
+      "text": "Friday,",
+      "start": 466.9774450526313,
+      "end": 467.65112926315766,
+      "paragraph": 34
+    },
+    {
+      "text": "Ellie",
+      "start": 467.7069187368418,
+      "end": 467.9879713684208,
+      "paragraph": 34
+    },
+    {
+      "text": "opens",
+      "start": 468.05849768421024,
+      "end": 468.40902399999976,
+      "paragraph": 34
+    },
+    {
+      "text": "a",
+      "start": 468.4511292631576,
+      "end": 468.4932345263155,
+      "paragraph": 34
+    },
+    {
+      "text": "new",
+      "start": 468.5353397894734,
+      "end": 468.6616555789471,
+      "paragraph": 34
+    },
+    {
+      "text": "email.",
+      "start": 468.7458661052629,
+      "end": 469.33533978947344,
+      "paragraph": 34
+    },
+    {
+      "text": "Her",
+      "start": 469.482708210526,
+      "end": 469.92481347368397,
+      "paragraph": 34
+    },
+    {
+      "text": "attention",
+      "start": 469.9753397894734,
+      "end": 470.4300766315787,
+      "paragraph": 34
+    },
+    {
+      "text": "starts",
+      "start": 470.4900766315787,
+      "end": 470.85112926315765,
+      "paragraph": 34
+    },
+    {
+      "text": "to",
+      "start": 470.9069187368418,
+      "end": 471.0195503157892,
+      "paragraph": 34
+    },
+    {
+      "text": "drift.",
+      "start": 471.07533978947345,
+      "end": 471.4406029473682,
+      "paragraph": 34
+    },
+    {
+      "text": "Then",
+      "start": 471.71007663157866,
+      "end": 472.7879713684208,
+      "paragraph": 34
+    },
+    {
+      "text": "she",
+      "start": 472.85112926315765,
+      "end": 473.04060294736814,
+      "paragraph": 34
+    },
+    {
+      "text": "sees",
+      "start": 473.09112926315765,
+      "end": 473.29323452631553,
+      "paragraph": 34
+    },
+    {
+      "text": "the",
+      "start": 473.33533978947344,
+      "end": 473.4616555789471,
+      "paragraph": 34
+    },
+    {
+      "text": "sticky",
+      "start": 473.5216555789471,
+      "end": 473.88270821052606,
+      "paragraph": 34
+    },
+    {
+      "text": "note",
+      "start": 473.9332345263155,
+      "end": 474.13533978947345,
+      "paragraph": 34
+    },
+    {
+      "text": "Ben",
+      "start": 474.1984976842103,
+      "end": 474.3879713684208,
+      "paragraph": 34
+    },
+    {
+      "text": "left",
+      "start": 474.4384976842103,
+      "end": 474.64060294736817,
+      "paragraph": 34
+    },
+    {
+      "text": "on",
+      "start": 474.6963924210524,
+      "end": 474.80902399999974,
+      "paragraph": 34
+    },
+    {
+      "text": "her",
+      "start": 474.83007663157866,
+      "end": 474.89323452631555,
+      "paragraph": 34
+    },
+    {
+      "text": "laptop:",
+      "start": 474.9774450526313,
+      "end": 476.32481347368395,
+      "paragraph": 34
+    },
+    {
+      "text": "\"First",
+      "start": 476.36691873684185,
+      "end": 476.83007663157866,
+      "paragraph": 34
+    },
+    {
+      "text": "line?\"",
+      "start": 476.9479713684208,
+      "end": 477.503760842105,
+      "paragraph": 34
+    },
+    {
+      "text": "She",
+      "start": 478.7500669999997,
+      "end": 478.9184880526313,
+      "paragraph": 35
+    },
+    {
+      "text": "smiles,",
+      "start": 479.0026985789471,
+      "end": 479.59217226315764,
+      "paragraph": 35
+    },
+    {
+      "text": "and",
+      "start": 479.6763827894734,
+      "end": 479.9290143684208,
+      "paragraph": 35
+    },
+    {
+      "text": "types",
+      "start": 479.98480384210495,
+      "end": 480.2658564736839,
+      "paragraph": 35
+    },
+    {
+      "text": "it.",
+      "start": 480.35006699999974,
+      "end": 480.60269857894707,
+      "paragraph": 35
+    },
+    {
+      "text": "Some",
+      "start": 481.0455319999997,
+      "end": 481.21395305263127,
+      "paragraph": 36
+    },
+    {
+      "text": "nights,",
+      "start": 481.27395305263127,
+      "end": 481.8034267368418,
+      "paragraph": 36
+    },
+    {
+      "text": "the",
+      "start": 481.8244793684207,
+      "end": 481.8876372631576,
+      "paragraph": 36
+    },
+    {
+      "text": "hardest",
+      "start": 481.94026884210496,
+      "end": 482.3086898947365,
+      "paragraph": 36
+    },
+    {
+      "text": "part",
+      "start": 482.3760583157892,
+      "end": 482.6455319999997,
+      "paragraph": 36
+    },
+    {
+      "text": "isn't",
+      "start": 482.68763726315757,
+      "end": 482.89816357894705,
+      "paragraph": 36
+    },
+    {
+      "text": "starting",
+      "start": 482.9539530526313,
+      "end": 483.4034267368418,
+      "paragraph": 36
+    },
+    {
+      "text": "the",
+      "start": 483.42447936842075,
+      "end": 483.4876372631576,
+      "paragraph": 36
+    },
+    {
+      "text": "day.",
+      "start": 483.5507951578944,
+      "end": 483.8244793684207,
+      "paragraph": 36
+    },
+    {
+      "text": "It's",
+      "start": 484.0213214736839,
+      "end": 484.49816357894707,
+      "paragraph": 36
+    },
+    {
+      "text": "ending",
+      "start": 484.54658463157864,
+      "end": 484.8350056842102,
+      "paragraph": 36
+    },
+    {
+      "text": "it.",
+      "start": 484.91921621052603,
+      "end": 485.5507951578944,
+      "paragraph": 36
+    },
+    {
+      "text": "That",
+      "start": 485.6434267368418,
+      "end": 486.0139530526313,
+      "paragraph": 36
+    },
+    {
+      "text": "story",
+      "start": 486.0844793684208,
+      "end": 486.43500568421024,
+      "paragraph": 36
+    },
+    {
+      "text": "is",
+      "start": 486.519216210526,
+      "end": 486.68763726315757,
+      "paragraph": 36
+    },
+    {
+      "text": "right",
+      "start": 486.7297425263155,
+      "end": 486.94026884210496,
+      "paragraph": 36
+    },
+    {
+      "text": "here.",
+      "start": 487.02447936842077,
+      "end": 487.3613214736839,
+      "paragraph": 36
+    }
+  ]
+}

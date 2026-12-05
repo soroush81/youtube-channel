@@ -18,9 +18,10 @@
     ],
     "originality_notes": "Built on the 2022 finding about helpers' feelings (not just compliance); includes study limits.",
     "evergreen_score": 9,
-    "status": "in_production",
+    "status": "published",
     "created_at": "2026-11-28T12:02:05+00:00",
-    "similar_to": []
+    "similar_to": [],
+    "pillar": "misjudging-others"
   },
   {
     "id": "the-liking-gap",
@@ -42,11 +43,12 @@
     ],
     "originality_notes": "Told from both sides of one conversation; connects to the channel theme of misjudging others; includes practical steps and limits.",
     "evergreen_score": 9,
-    "status": "in_production",
+    "status": "approved",
     "created_at": "2026-11-28T17:52:07+00:00",
     "similar_to": [
       "people-who-never-ask-for-help"
-    ]
+    ],
+    "pillar": "misjudging-others"
   },
   {
     "id": "why-starting-over-feels-so-hard",
@@ -67,7 +69,8 @@
     "evergreen_score": 8,
     "status": "new",
     "created_at": "2026-11-28T17:52:07+00:00",
-    "similar_to": []
+    "similar_to": [],
+    "pillar": "connection-and-change"
   },
   {
     "id": "why-we-say-im-fine",
@@ -87,9 +90,10 @@
     ],
     "originality_notes": "Continues the 'Always fine' moment from the help video.",
     "evergreen_score": 8,
-    "status": "new",
+    "status": "approved",
     "created_at": "2026-11-28T17:52:07+00:00",
-    "similar_to": []
+    "similar_to": [],
+    "pillar": "what-we-dont-say"
   },
   {
     "id": "why-we-dont-reach-out",
@@ -108,12 +112,14 @@
     ],
     "originality_notes": "Continues the channel theme of misjudging others; owner chose it as video 4 (Nov 29 2026). Video 5 planned: spotlight effect.",
     "evergreen_score": 9,
-    "status": "new",
+    "status": "approved",
     "created_at": "2026-11-29T08:54:59+00:00",
     "similar_to": [
       "the-liking-gap",
       "people-who-never-ask-for-help"
-    ]
+    ],
+    "pillar": "misjudging-others",
+    "short_note": "vidIQ 2026-12-01: a two-person micro-story Short ('2 years of Hey. Then we both had the same idea.') broke out; cut our Short as both sides waiting."
   },
   {
     "id": "adhd-just-focus",
@@ -135,7 +141,8 @@
     "status": "later",
     "created_at": "2026-11-29T20:13:17+00:00",
     "similar_to": [],
-    "when": "Suggest proactively after a few more 'stories we tell ourselves' videos (not before video 6). Owner asked to be reminded at the right time."
+    "when": "Suggest proactively after a few more 'stories we tell ourselves' videos (not before video 6). Owner asked to be reminded at the right time.",
+    "pillar": "working-against-ourselves"
   },
   {
     "id": "why-we-stay-up-late",
@@ -157,8 +164,179 @@
     ],
     "originality_notes": "Owner chose it for search demand (Nov 30 2026). Honest about correlational evidence and the scientific debate (self-control vs chronotype). No medical advice; suggest a professional for persistent sleep problems.",
     "evergreen_score": 8,
-    "status": "in_production",
+    "status": "approved",
     "created_at": "2026-11-30T14:47:39+00:00",
-    "similar_to": []
+    "similar_to": [],
+    "pillar": "working-against-ourselves"
+  },
+  {
+    "id": "spotlight-effect",
+    "working_title": "Why You Think Everyone Noticed (The Spotlight Effect)",
+    "topic": "the spotlight effect: overestimating how much others notice our appearance and mistakes",
+    "target_audience": "adults who replay small embarrassments",
+    "viewer_problem": "I made one mistake and I'm sure everyone saw it.",
+    "emotional_hook": "walking into a room in an embarrassing T-shirt; later, nobody remembers it",
+    "main_takeaway": "Others notice us far less than we think; the spotlight is mostly in our own head.",
+    "storytelling_angle": "one awkward morning seen from the inside and from the room",
+    "thumbnail_concept": "Character under a huge spotlight; others in the room looking at their phones. Text: NOBODY SAW.",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "Gilovich, Medvec & Savitsky (2000), JPSP 78(2), 211-222: read the full text, verify designs and numbers"
+    ],
+    "originality_notes": "Owner agreed in principle (STATUS). Fits the core pillar.",
+    "evergreen_score": 9,
+    "status": "in_production",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": [],
+    "pillar": "misjudging-others",
+    "search_demand_note": "Confirmed by vidIQ outliers 2026-12-01: small-channel videos on 'nobody is thinking about you as much as you think' broke out.",
+    "title_options": [
+      "Nobody Noticed As Much As You Think (The Spotlight Effect)",
+      "The Psychology of People Who Think Everyone Noticed",
+      "Why You Think Everyone Noticed"
+    ]
+  },
+  {
+    "id": "why-we-dont-give-compliments",
+    "working_title": "Why We Keep Compliments to Ourselves",
+    "topic": "underestimating how good a compliment makes someone feel; overestimating awkwardness",
+    "target_audience": "adults who think nice things about people but don't say them",
+    "viewer_problem": "Why does saying something nice feel so awkward?",
+    "emotional_hook": "typing 'you were great today' to a coworker, deleting it",
+    "main_takeaway": "A compliment usually lands better than we expect; the awkwardness is mostly in our forecast.",
+    "storytelling_angle": "one day of unsaid compliments in an office",
+    "thumbnail_concept": "A heart-shaped speech bubble the character is holding back. Text: SAY IT.",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "Zhao & Epley (2021), compliments research (journal and title to verify): find, read full text, verify"
+    ],
+    "originality_notes": "Same mechanism family as videos 1, 2, 4: strong binge path inside the core pillar.",
+    "evergreen_score": 9,
+    "status": "new",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": [],
+    "pillar": "misjudging-others",
+    "search_demand_note": "check demand with vidIQ"
+  },
+  {
+    "id": "conversations-end-wrong-time",
+    "working_title": "Why Conversations Never End When We Want Them To",
+    "topic": "mismatch between when people want a conversation to end and when it does",
+    "target_audience": "adults who find small talk and goodbyes awkward",
+    "viewer_problem": "How do I know when the other person wants to leave?",
+    "emotional_hook": "two people at a party both waiting for the other to leave",
+    "main_takeaway": "We are bad at guessing when the other person wants to stop; asking is kinder than guessing.",
+    "storytelling_angle": "one party conversation from both heads, like the liking-gap video",
+    "thumbnail_concept": "Two characters smiling politely with thought bubbles: 'Should I go?' Text: SHOULD I GO?",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "Mastroianni, Gilbert, Cooney & Wilson (2021), PNAS, 'Do conversations end when people want them to?': read full text, verify"
+    ],
+    "originality_notes": "Reuses the two-perspective structure that worked for the liking gap.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": [],
+    "pillar": "misjudging-others",
+    "search_demand_note": "check demand with vidIQ"
+  },
+  {
+    "id": "talking-to-strangers",
+    "working_title": "Why We Don't Talk to Strangers (And What Happens When We Do)",
+    "topic": "underestimating how pleasant talking to strangers is",
+    "target_audience": "adults who feel lonely but stay in their headphones",
+    "viewer_problem": "Why do I avoid talking to people I don't know?",
+    "emotional_hook": "a train ride, two people with headphones, one almost says hello",
+    "main_takeaway": "Small talk with strangers tends to feel better than we predict, for both sides.",
+    "storytelling_angle": "one commute, two strangers",
+    "thumbnail_concept": "Two characters on a train, one headphone half off. Text: SAY HELLO.",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "Epley & Schroeder (2014), 'Mistakenly seeking solitude', Journal of Experimental Psychology: General: read full text, verify"
+    ],
+    "originality_notes": "Connects loneliness to the core 'we misjudge others' idea.",
+    "evergreen_score": 9,
+    "status": "new",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": [],
+    "pillar": "connection-and-change",
+    "search_demand_note": "check demand with vidIQ"
+  },
+  {
+    "id": "beautiful-mess-effect",
+    "working_title": "Why Being Vulnerable Looks Braver From the Outside",
+    "topic": "the beautiful mess effect: we see our own vulnerability as weakness, others' as courage",
+    "target_audience": "adults afraid to admit mistakes or feelings",
+    "viewer_problem": "Why does showing weakness feel so risky?",
+    "emotional_hook": "saying 'I was wrong' in a meeting, and waiting for the reaction",
+    "main_takeaway": "Others often see our honest moments more kindly than we do.",
+    "storytelling_angle": "one meeting where someone admits a mistake",
+    "thumbnail_concept": "Character with a cracked mask; colleagues looking warmly. Text: SAY IT ANYWAY.",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "Bruk, Scholl & Bless (2018), JPSP, 'Beautiful mess effect': read full text, verify; check overlap with video 3 (I'm fine) first"
+    ],
+    "originality_notes": "May overlap with video 3: only use if the angle (admitting mistakes) is clearly different.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": [],
+    "pillar": "what-we-dont-say",
+    "search_demand_note": "check demand with vidIQ"
+  },
+  {
+    "id": "why-we-avoid-what-we-love",
+    "working_title": "Why We Avoid the Things We Actually Love Doing",
+    "topic": "avoiding meaningful activities (hobbies, creative work) we enjoy; procrastination as mood repair",
+    "target_audience": "adults who stopped drawing, playing music, writing, though they miss it",
+    "viewer_problem": "Why do I avoid the things I actually love?",
+    "emotional_hook": "a guitar in its case in the corner for two years",
+    "main_takeaway": "Avoidance often protects us from a feeling, not from the activity; starting tiny lowers the feeling.",
+    "storytelling_angle": "one evening: the guitar, the phone, the couch",
+    "thumbnail_concept": "Character on the couch looking at a dusty guitar case. Text: WHY NOT TODAY?",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "Procrastination as short-term mood repair (e.g. Sirois & Pychyl 2013): find, read full text, verify",
+      "Any research specific to avoiding enjoyable/meaningful activities: find and verify; otherwise frame as interpretation"
+    ],
+    "originality_notes": "Rising search (+192%, vidIQ 2026-11-30).",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": [],
+    "pillar": "working-against-ourselves",
+    "search_demand_note": "rising search: 'why you avoid the things you actually love doing'"
+  },
+  {
+    "id": "why-we-imagine-fake-scenarios",
+    "working_title": "Why You Can't Stop Imagining Fake Scenarios",
+    "topic": "imagined conversations and scenarios (rehearsing arguments, replaying, daydreaming); mental simulation and rumination",
+    "target_audience": "adults who rehearse conversations in the shower or before sleep",
+    "viewer_problem": "Why do I keep imagining conversations that will never happen?",
+    "emotional_hook": "winning an argument in the shower with someone who isn't there",
+    "main_takeaway": "Imagined scenarios are the mind rehearsing; useful in small doses, and there are gentle ways to step out of the loop.",
+    "storytelling_angle": "one evening of imagined conversations, and the real one that went differently",
+    "thumbnail_concept": "Character in the shower with three thought-bubble versions of the same conversation. Text: NEVER HAPPENED.",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "Mental simulation / prospective imagery research: find, read full text, verify",
+      "Rumination vs problem-solving research: find and verify; avoid clinical framing"
+    ],
+    "originality_notes": "vidIQ 2026-12-01: two small-channel videos on this topic broke out (about 49× channel average). Our angle: the real conversation vs the imagined one.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": [
+      "the-liking-gap"
+    ],
+    "pillar": "working-against-ourselves",
+    "search_demand_note": "vidIQ outliers 2026-12-01"
   }
 ]

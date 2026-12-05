@@ -1,0 +1,31 @@
+# KPI tracker (fill every Monday; source: YouTube Studio or vidIQ read-only)
+
+Targets (v1, adjust after 5 videos): 30-s retention ≥ 70% · avg % viewed ≥ 35% · browse CTR ≥ 5%.
+YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 4,000 h (full YPP).
+
+## Channel totals
+| Week of | Subs | Long-form watch hours (12 mo) | Views (7 d) | Notes |
+|---|---|---|---|---|
+| 2026-11-30 | 2 | ~1 | 199 (3 days) | First vidIQ read; video 1 AVD 2:08 (24%) |
+| 2026-12-03 | (n/a) | (analytics lag) | snapshot | Public counters: video 2 104 views at ~39 h (video 1: 95 total after 5 days); Short S2 135 views (published 2 Dec 06:30 UTC, ~12 h after video 2). Detailed analytics empty (YouTube API lag); re-check scheduled 5 Dec. |
+
+## Per flagship (7 days after publishing)
+| # | Video | Pillar | Framework v2? | Views | CTR | 30-s retention | AVD | Avg % viewed | Subs gained | Top traffic source |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | people-who-never-ask-for-help | misjudging-others | no | | | ~57% at 0:16 | 2:08 | 24.3% | 1 | Suggested |
+| 2 | the-liking-gap (6:39), days 1-4 | misjudging-others | no | 85 (29 engaged) | (n/a) | ~66% at 0:20 | 2:05 (Browse) | 31.4% (Browse) | | Browse features 74 of 85 |
+
+## Per Short (7 days)
+| # | Short | Parent | Views | Viewed vs swiped | Subs gained |
+|---|---|---|---|---|---|
+| S0 | Lonely at a Full Table | (none) | 76 (5 days, counter) | | |
+| S1 | The Message She Kept Typing and Deleting | video 1 | 45 (4 days, counter) | | |
+| S2 | He Was Sure She Didn't Like Him | video 2 | 135 (~37 h, counter) | | |
+
+## Notes
+- 2026-12-05 video 2 (vidIQ, 10 credits, ~29 viewers in the retention curve; small sample): Browse features 74 views
+  (AVD 2:05, 31%), search 4, channel page 3, other YouTube pages 3 (watched ~100%), external 1. Retention: 100% → 66%
+  by ~0:20 (same early loss as video 1), 41% at ~2:08 (video 1: ~32%), slide from ~3:55 to ~5:15 down to 24%
+  (the long research stretch the retention check flagged: research run from ~2:53, no re-hook 2:53-5:22),
+  17% at the end (video 1: 14%). Relative retention vs similar videos: ~0.3 early, ~0.7 near the end.
+  Whether Short S2 fed it can't be read from these numbers (at most the 3 'other YouTube page' views).

@@ -1,0 +1,184 @@
+{
+  "video_id": "adhd-just-focus",
+  "format": "long",
+  "idea": {
+    "id": "adhd-just-focus",
+    "working_title": "Why \"Just Focus\" Doesn't Work for Her (ADHD)",
+    "topic": "everyday struggles people with ADHD often describe (starting tasks, time, forgetting, being called lazy)",
+    "target_audience": "adults with ADHD and the people around them",
+    "viewer_problem": "Why can't she just focus like everyone else?",
+    "emotional_hook": "a five-minute email that takes all afternoon to start",
+    "main_takeaway": "It isn't laziness; understanding replaces 'just try harder'.",
+    "storytelling_angle": "one ordinary day of a character who has an ADHD diagnosis",
+    "thumbnail_concept": "character surrounded by sticky notes, one unopened email",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "only reviews/large studies, read in full; no clinical detail"
+    ],
+    "originality_notes": "Owner's rules: simple, non-clinical, everyday struggles. Character HAS a diagnosis; never diagnose viewers ('many people with ADHD say...'); no treatment/medication talk; no 'signs you have ADHD' titles; no stereotypes or mocking; end with 'talking to a professional can help' + care line. Run compliance check.",
+    "evergreen_score": 9,
+    "status": "later",
+    "created_at": "2026-11-29T20:13:17+00:00",
+    "similar_to": []
+  },
+  "stage": "FINAL_APPROVED",
+  "created_at": "2026-12-05T20:29:26+00:00",
+  "history": [
+    {
+      "ts": "2026-12-05T20:29:26+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-05T20:32:58+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-05T20:33:23+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-05T20:33:24+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-05T20:39:00+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-05T20:39:00+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-05T20:39:10+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-05T20:39:18+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-05T20:39:18+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-05T20:39:56+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"آره تأیید، بساز\")",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-05T20:42:10+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 478.003
+    },
+    {
+      "ts": "2026-12-05T20:43:39+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-05T20:43:58+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 478.003
+    },
+    {
+      "ts": "2026-12-05T20:45:01+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"آره تأیید، بساز\")",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-05T20:45:24+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 479.936
+    },
+    {
+      "ts": "2026-12-05T21:00:00+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-05T21:00:08+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-05T21:03:05+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"تأیید، بساز\")",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-05T21:03:36+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 487.349
+    },
+    {
+      "ts": "2026-12-05T21:11:38+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-05T21:11:38+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-05T21:11:39+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"آره شنیدم، خوبه، تصویرها رو شروع کن\")",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-05T21:34:39+00:00",
+      "stage": "SUBTITLES",
+      "event": "159 cues, 1 issues"
+    },
+    {
+      "ts": "2026-12-05T21:34:48+00:00",
+      "stage": "VISUALS",
+      "event": "64 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/adhd-just-focus/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-12-05T21:52:18+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered adhd-just-focus_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-05T21:52:58+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-05T22:02:27+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"خوبه\")"
+    }
+  ],
+  "narration_tempo": 0.95
+}
