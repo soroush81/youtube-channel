@@ -21,8 +21,12 @@
 - Video 5 source note: Nauts et al. 2019 full text was pasted by the owner (T&F not reachable).
 - Short from video 4 (e.g. the unsent message / reply scene), zero TTS cost.
 - Video 4 source note: the APA site blocks automated access; the owner supplied the PDF.
-- Persian sister channel: exploring (2026-12-05). vidIQ check: `docs/analytics/2026-12-05_persian_vidiq.md`
-  (vidIQ left: 70/150, shared with the English channel). Next: owner reads a 1-min sample script, then Persian TTS test.
+- Persian sister channel: ON HOLD (owner, 2026-12-05: "فعلاً کانال فارسی رو بذاریم کنار").
+  Reason: no ElevenLabs voice good enough. Tested on eleven_v3: Aylin, Hengameh, Meisam, Kasra ("خیلی بدن"),
+  Annie K speaking Persian ("لهجه داره"). ~1,800 credits spent on tests (approved).
+  Done so far: vidIQ check `docs/analytics/2026-12-05_persian_vidiq.md`; samples in `docs/persian/`.
+  If revived: first video = bedtime procrastination (owner liked the modern style; topic choice was mine,
+  owner preferred "I'm fine"), second = "خوبم". Options: a real human narrator, or retest when TTS improves.
 - Optional later:
   dashboard (Phase 5).
 - Owner is measuring Claude Code usage per video: start a fresh session per video and keep it focused.
