@@ -1,15 +1,9 @@
 {
-  "checked_at": "2026-12-05T19:10:46+00:00",
+  "checked_at": "2026-12-05T19:35:44+00:00",
   "result": "PASS",
-  "issues": [
-    {
-      "severity": "major",
-      "area": "people",
-      "message": "“Hi Lauren” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
-      "where": "narration"
-    }
-  ],
+  "issues": [],
   "checked_places": [
+    "illustration text",
     "narration"
   ],
   "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."

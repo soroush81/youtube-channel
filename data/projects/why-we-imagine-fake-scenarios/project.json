@@ -25,7 +25,7 @@
       "the-liking-gap"
     ]
   },
-  "stage": "AUDIO_QC",
+  "stage": "RESEARCH",
   "created_at": "2026-12-05T19:04:10+00:00",
   "history": [
     {
@@ -71,6 +71,17 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 470.458
+    },
+    {
+      "ts": "2026-12-05T19:35:43+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-05T19:35:43+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
     }
   ],
   "narration_tempo": 0.95
