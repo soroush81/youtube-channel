@@ -7,7 +7,7 @@ idea_id: adhd-just-focus
 
 ## HOOK
 <!-- visual: Ellie at her laptop, an email that only says "Hi Mark," and a clock at 4:40 -->
-[calm] It's a five-minute email. Ellie opened it at nine fourteen this morning. It's now four forty. And it still says, "Hi Mark."
+[calm] It's a two-line email. Ellie opened it at nine fourteen this morning. It's now four forty. And it still says, "Hi Mark."
 
 [PAUSE 1.0]
 
@@ -92,8 +92,8 @@ He had always read it as "she doesn't care." It had never crossed his mind that 
 <!-- visual: next morning, Ben sitting beside Ellie with two mugs -->
 The next morning, he doesn't say "just focus." He sits down next to her with two coffees and says, "Read me the first line."
 
-<!-- visual: the email being sent, a small checkmark, a clock at 9:22 -->
-She sends the email at nine twenty two. It took eight minutes.
+<!-- visual: the email being sent, a small checkmark, a steaming mug -->
+Two lines. She hits send before her coffee even gets cold.
 
 ## INSIGHT
 <!-- visual: key text "Understanding" with two speech bubbles side by side -->

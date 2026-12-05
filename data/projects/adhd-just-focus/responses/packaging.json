@@ -32,7 +32,7 @@
     }
   ],
   "hooks": [
-    "It's a five-minute email. Ellie opened it at nine fourteen this morning. It's now four forty. And it still says, 'Hi Mark.' She hasn't been lazy. She's been trying all day.",
+    "It's a two-line email. Ellie opened it at nine fourteen this morning. It's now four forty. And it still says, 'Hi Mark.' She hasn't been lazy. She's been trying all day.",
     "Ellie has started the same email four times today. Tonight, someone will call her lazy.",
     "'If you really cared, you'd just do it.' Ellie has heard this her whole life."
   ],
@@ -41,7 +41,7 @@
     {
       "t": "0:00-0:10",
       "visual": "Laptop, 'Hi Mark,', clock 4:40",
-      "line": "It's a five-minute email... it still says, 'Hi Mark.'",
+      "line": "It's a two-line email... it still says, 'Hi Mark.'",
       "job": "stop the scroll: instantly relatable, a little absurd"
     },
     {
