@@ -2,8 +2,8 @@
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-05T20:43:39+00:00
-- Words: 1091 · Estimated narration: 8.2 min
+- Checked: 2026-12-05T21:00:08+00:00
+- Words: 1109 · Estimated narration: 8.3 min
 - Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
@@ -14,7 +14,7 @@
 | Naturalness (native fluency) | 95.0 | PASS |
 | American English | 99.0 | PASS |
 | Spoken fluency | 97.0 | PASS |
-| Tone | 94.5 | PASS |
+| Tone | 94.6 | PASS |
 | Pronunciation (100 = no risk) | 93.5 | PASS |
 
 **Pronunciation risk score:** 6.5 / 100 (lower is better)
@@ -22,7 +22,7 @@
 ## Statistics
 
 - Paragraphs: 37
-- Sentences: 138
+- Sentences: 140
 - Avg sentence words: 7.9
 - Longest sentence words: 21
 - Flesch reading ease: 86.6
