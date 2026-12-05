@@ -13,6 +13,7 @@
 | 5 | why-we-stay-up-late | Revenge Bedtime Procrastination: Why We Stay Up Late | Approved 2026-11-30 ("Perfect"); upload package ready; proposed Sat 2026-12-12 19:00 NL (to confirm); thumbnail A (JUST ONE MORE.) |
 | S5 | short-stay-up-late | Why She's Still Awake at 1:14 A.M. (Short) | Approved 2026-11-30; upload package ready; proposed Mon 2026-12-14 19:30 NL (after video 5) |
 | 6 | spotlight-effect | Nobody Noticed As Much As You Think | Approved 2026-12-01; upload package ready; planned Sat 2026-12-19 19:00 NL; thumbnail A (EVERYONE SAW?), B (MOST DIDN'T NOTICE.) for A/B |
+| S6 | short-spotlight | She Was Sure Everyone Saw the Stain (Short) | Approved 2026-12-05 ("خوبه"); upload package ready; planned Mon 2026-12-21 19:30 NL (after video 6); `stories/spotlight_short.py` |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
@@ -22,7 +23,7 @@
   Illustrations: 54 scenes in stories/spotlight_effect.py, script_v003 = v002 + 55 image directives (text identical,
   re-approved with note); QC/compliance/retention/packaging all pass. Owner: illustrations 'خوبه' (good). Final render done (7:40), final QC PASS (minor: auto thumbnail contrast, not
   used; we upload thumbnail_A/B.png). Owner final approval 2026-12-01 ('کوود', read as 'Good'); approve-final + package done; UPLOAD_GUIDE.md written.
-  Planned Sat 19 Dec 19:00 NL. Next: 3 Shorts from video 6 (zero TTS).
+  Planned Sat 19 Dec 19:00 NL. Short S6 done 2026-12-05 (Maya/Dev stain + Study 1); more Shorts from video 6 possible (zero TTS).
 - **CTR/retention system (2026-12-01):** packaging-first step (`responses/packaging.json`, `pipeline packaging`),
   retention check now also flags early CTAs, ending signals, missing end hand-off and slow visual pacing.
   Six concepts in `docs/strategy/CONCEPTS_2026-12.md`.
