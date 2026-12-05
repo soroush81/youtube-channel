@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T21:34:31+00:00",
+  "checked_at": "2026-12-05T21:52:58+00:00",
   "result": "PASS",
   "issues": [
     {
@@ -16,6 +16,12 @@
     },
     {
       "severity": "major",
+      "area": "medical_claims",
+      "message": "“diagnosis” … 'l information. It is not medical advice and not a diagnosis. If you recognize yourself in this story, talking'",
+      "where": "description"
+    },
+    {
+      "severity": "major",
       "area": "people",
       "message": "“Email Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
       "where": "narration"
@@ -28,8 +34,13 @@
     }
   ],
   "checked_places": [
+    "description",
     "illustration text",
-    "narration"
+    "narration",
+    "pinned comment",
+    "tags",
+    "thumbnail text",
+    "title"
   ],
   "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
 }
