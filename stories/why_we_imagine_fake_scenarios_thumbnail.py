@@ -1,0 +1,62 @@
+"""Thumbnails for 'Why You Can't Stop Imagining Fake Scenarios' (1280x720), channel style (Anton, warm, heavy outline).
+
+A (safe):  Noah in the shower, three thought bubbles with versions of the same argument. "ROUND 47."
+B (bold but true): Noah's face, fist raised in triumph, alone. "IT NEVER HAPPENED." (true: the hook's argument never happened)
+Run:  python stories/why_we_imagine_fake_scenarios_thumbnail.py
+"""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from modules.illustration_kit import render_svg, thought_bubble  # noqa: E402
+from stories.people_who_never_ask_for_help_thumbnails import _doc  # noqa: E402
+from stories.why_we_imagine_fake_scenarios import LAUREN, NOAH  # noqa: E402
+from stories.why_we_stay_up_late import up  # noqa: E402
+
+STYLE = ('font-family="Anton" font-weight="400" font-size="{fs}" stroke="#14161a" stroke-width="18" '
+         'stroke-linejoin="round" style="paint-order:stroke"')
+
+
+def _steam():
+    return "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#ffffff" opacity="0.35"/>' for x, y, r in [(120, 120, 110), (620, 640, 140), (80, 600, 120)])
+
+
+def thumb_a(with_text=True) -> str:
+    bg = '<rect width="1280" height="720" fill="url(#warm)"/>'
+    tiles = '<rect width="780" height="720" fill="#bcd3db"/>' + "".join(
+        f'<rect x="{c * 130 + (65 if r % 2 else 0) - 65}" y="{r * 110}" width="122" height="102" rx="10" fill="#cfe0e6"/>' for r in range(7) for c in range(7) if c * 130 + (65 if r % 2 else 0) - 65 + 122 <= 780)
+    art = [tiles, '<rect x="760" width="20" height="720" fill="#14161a" opacity="0.15"/>', _steam(), up(NOAH, 300, 470, 1.25, "strain"),
+           f'<g transform="translate(330 140) scale(1.25) translate(-330 -140)">{thought_bubble(200, 140, "Then I say...", w=260)}</g>',
+           f'<g opacity="0.45">{up(LAUREN, 640, 540, 0.85, "sad")}</g>',
+           '<rect width="1280" height="720" fill="url(#vig)"/>']
+    text = ""
+    if with_text:
+        text = (f'<text x="1245" y="300" text-anchor="end" {STYLE.format(fs=170)} fill="#ffffff">ROUND</text>'
+                f'<text x="1245" y="520" text-anchor="end" {STYLE.format(fs=210)} fill="#E0552B">47.</text>')
+    return _doc(bg, "".join(art), text)
+
+
+def thumb_b(with_text=True) -> str:
+    bg = '<rect width="1280" height="720" fill="url(#warm)"/><circle cx="360" cy="420" r="380" fill="url(#g)" opacity="0.5"/>'
+    x, y, s = 360, 340, 1.5
+    art = ['<circle cx="360" cy="420" r="330" fill="#3a4766"/>', up(NOAH, x, y, s, "laugh"),
+           f'<path d="M{x + 140 * s},{y + 40 * s} Q{x + 230 * s},{y - 40 * s} {x + 210 * s},{y - 150 * s}" stroke="{NOAH["shirt"]}" '
+           f'stroke-width="{44 * s}" stroke-linecap="round" fill="none"/><circle cx="{x + 210 * s}" cy="{y - 170 * s}" r="{34 * s}" fill="{NOAH["skin"]}"/>',
+           '<rect width="1280" height="720" fill="url(#vig)"/>']
+    text = ""
+    if with_text:
+        text = (f'<text x="1250" y="200" text-anchor="end" {STYLE.format(fs=140)} fill="#ffffff">IT NEVER</text>'
+                f'<text x="1250" y="400" text-anchor="end" {STYLE.format(fs=140)} fill="#E0552B">HAPPENED.</text>')
+    return _doc(bg, "".join(art), text)
+
+
+if __name__ == "__main__":
+    out = Path(__file__).resolve().parent.parent / "data" / "projects" / "why-we-imagine-fake-scenarios" / "thumbnails"
+    out.mkdir(parents=True, exist_ok=True)
+    for name, fn in (("A", thumb_a), ("B", thumb_b)):
+        render_svg(fn(True), out / f"thumbnail_{name}.png", 1280, 720)
+        render_svg(fn(False), out / f"thumbnail_{name}_bg.png", 1280, 720)
+    print(out)
