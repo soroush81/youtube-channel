@@ -51,6 +51,29 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
   Ideally one early loop that pays off mid-video and one that pays off near the end.
   `pipeline retention` checks this (rules `plant` / `payoff` in `modules/retention_check.py`).
 
+## Rules learned from the owner (keep adding)
+**Meta-rule (owner, 2026-12-05):** every improvement we agree on becomes a rule here for all future videos, the same
+day, plus an automatic check in the pipeline when it can be checked. Tell the owner what was added.
+- **Pitch before work:** before research or scripting, send the owner the angle in a few lines (story, main beats,
+  which studies, title idea) and wait for OK. (Video 8: started without pitching; owner objected.)
+- **Believable story details:** the problem in the story must feel real, not silly (a "two-line email" sounded absurd;
+  a "five-minute email" works). Avoid confusing number pairs; one clear number beats two.
+- **Plain story English:** natural spoken American English, short sentences; casual forms are fine in dialogue.
+- **Ask for PDFs:** if a source site blocks downloads, give the owner exact citations + DOI and ask for the PDFs;
+  use only what was actually read.
+- **Sensitive health topics** (ADHD etc.): the character has the condition; never diagnose viewers ("that isn't a
+  diagnosis"); no symptom lists, treatment or medication talk; no mocking; professional-help line at the end.
+- **Thumbnails:** warm channel theme only (no off-brand palettes); make sure the character doesn't blend into the
+  orange background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
+- **Cheap script fixes after narration:** narration segments are cached by position: never insert or delete a
+  paragraph; change or extend existing paragraphs, so only those are re-recorded. Quote cost from
+  `modules/narration.estimate()` before asking, not a guess. Re-check ElevenLabs usage a few minutes later (the
+  counter lags) and correct the owner if the real cost differed.
+- **Video library:** every finished long video also goes to `exports/library/NN_<id>/` (`video_1080p.mp4` < 100 MB,
+  two-pass ~1.1 Mbps, committed; `thumbnail_MAIN_*`, `thumbnail_TEST_*`, srt, metadata, UPLOAD_GUIDE) and a row in
+  `exports/library/README.md`. Earlier videos (1–6) are already uploaded by the owner.
+- **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
+
 ## Approved production choices
 - Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 0.95 (set `narration_tempo` in
   project.json). Mastered −16 LUFS. ~3,000 credits per 8-min video.
