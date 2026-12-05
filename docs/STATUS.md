@@ -1,4 +1,4 @@
-# Channel status (updated 2026-12-01)
+# Channel status (updated 2026-12-05)
 
 ## Videos
 | # | Project | Title | State |
@@ -14,12 +14,14 @@
 | S5 | short-stay-up-late | Why She's Still Awake at 1:14 A.M. (Short) | Approved 2026-11-30; upload package ready; proposed Mon 2026-12-14 19:30 NL (after video 5) |
 | 6 | spotlight-effect | Nobody Noticed As Much As You Think | Approved 2026-12-01; upload package ready; planned Sat 2026-12-19 19:00 NL; thumbnail A (EVERYONE SAW?), B (MOST DIDN'T NOTICE.) for A/B |
 | S6 | short-spotlight | She Was Sure Everyone Saw the Stain (Short) | Approved 2026-12-05 ("خوبه"); upload package ready; planned Mon 2026-12-21 19:30 NL (after video 6); `stories/spotlight_short.py` |
+| 7 | why-we-imagine-fake-scenarios | Why You Can't Stop Imagining Fake Scenarios | Approved 2026-12-05 ("خوبه، تأیید، پکیج آپلود رو آماده کن"); upload package ready; proposed Sat 2026-12-26 19:00 NL (to confirm); thumbnail B2 (I WON. / (IN MY HEAD)) main, A (ROUND 47.) for Test & Compare |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
 - **Video 7 = "Why You Can't Stop Imagining Fake Scenarios"** (idea `why-we-imagine-fake-scenarios`, concept 2 in
-  `docs/strategy/CONCEPTS_2026-12.md`). Owner agreed 2026-12-05 ('خوبه'). Research not read yet: find and read
-  primary sources before writing (no unread claims; keep it non-clinical).
+  `docs/strategy/CONCEPTS_2026-12.md`). Owner agreed 2026-12-05 ('خوبه'). DONE 2026-12-05: 3 sources read in full (Honeycutt 2015,
+  Stawarczyk 2013, LaFreniere & Newman 2020); script + cost approved ('آره تأیید، بساز'); narrated 7:50; 55 illustrations;
+  thumbnail B2 main / A test; final QC PASS; final approval ('خوبه، تأیید، پکیج آپلود رو آماده کن'); package + UPLOAD_GUIDE.md ready.
   **Owner's rule for this and every video: the script must never get boring; the story must not lose momentum.**
   Apply: story always moving; each research block ≤ ~30 s and straight back to the story; one open loop to the end
   (the real Friday conversation); 1–2 striking numbers max; a mid-video twist; no filler or repetition.
