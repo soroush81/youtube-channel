@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: \"آره تأیید، بساز\")",
+      "at": "2026-12-05T20:39:56+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v001.md",
+      "sha256": "8c431779af9768e797d7bed78b0112cb608d9c0184e4d069e0002bc0892ed7ec",
+      "notes": "Script v001 and narration cost (~3,000 ElevenLabs credits) approved."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: \"آره تأیید، بساز\")",
+      "at": "2026-12-05T20:39:56+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v001.md",
+      "sha256": "8c431779af9768e797d7bed78b0112cb608d9c0184e4d069e0002bc0892ed7ec",
+      "notes": "Script v001 and narration cost (~3,000 ElevenLabs credits) approved.",
+      "event": "approved"
+    }
+  ]
+}
