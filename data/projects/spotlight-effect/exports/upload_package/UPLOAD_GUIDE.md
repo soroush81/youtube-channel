@@ -3,7 +3,8 @@
 Planned: **Saturday 19 December 2026, 19:00 (NL time)**. You upload manually; nothing is published automatically.
 
 ## Files in this folder
-- `spotlight-effect_final_16x9.mp4` (7:40, final QC PASS, approved by you: "کوود")
+- `spotlight-effect_1080p_small.mp4` (47 MB, 1080p): **upload this one** (same video as the master, re-encoded smaller so it downloads on the phone)
+- `spotlight-effect_final_16x9.mp4` (225 MB master, 7:40, final QC PASS, approved by you: "کوود")
 - `thumbnail_A.png` → upload this one (EVERYONE SAW?)
 - `thumbnail_B.png` → for Test & Compare later (MOST DIDN'T NOTICE.)
 - `subtitles.en.srt` → English subtitles
@@ -11,7 +12,7 @@ Planned: **Saturday 19 December 2026, 19:00 (NL time)**. You upload manually; no
 - (`thumbnail.jpg` is the automatic one: don't use it)
 
 ## Steps (phone app or computer)
-1. **Upload** the mp4. Title: **Nobody Noticed As Much As You Think**
+1. **Upload** `spotlight-effect_1080p_small.mp4`. Title: **Nobody Noticed As Much As You Think**
 2. **Description:** copy the whole "Description" block from `metadata.md` (it includes chapters, sources and the AI-voice line).
 3. **Thumbnail:** `thumbnail_A.png`.
 4. **Playlist:** "The Stories We Tell Ourselves".
