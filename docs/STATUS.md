@@ -1,6 +1,8 @@
 # Channel status (updated 2026-12-05)
 
 ## Videos
+Owner (2026-12-05): all videos before video 7 are already uploaded/scheduled ("همه رو گذاشتم تا حالا"). Finished videos from now on: `exports/library/NN_<id>/` (small mp4 committed).
+
 | # | Project | Title | State |
 |---|---|---|---|
 | 1 | people-who-never-ask-for-help | The Psychology of People Who Never Ask for Help | Published 2026-11-28 (thumbnail changed to "JUST ASK.") |
