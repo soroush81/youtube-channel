@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-05T19:20:41+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v001.md",
+      "sha256": "b76dbb7b29901658dfdf47c2321d53bb5bc1fba94a071621337cba9c53138a7d",
+      "notes": "Owner approved script_v001 and narration cost (~3,000 credits): 'آره تأیید، بساز', Dec 5 2026"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-05T19:20:41+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v001.md",
+      "sha256": "b76dbb7b29901658dfdf47c2321d53bb5bc1fba94a071621337cba9c53138a7d",
+      "notes": "Owner approved script_v001 and narration cost (~3,000 credits): 'آره تأیید، بساز', Dec 5 2026",
+      "event": "approved"
+    }
+  ]
+}
