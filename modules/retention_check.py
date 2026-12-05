@@ -25,6 +25,8 @@ RULES = {
     "max_minutes": 9.5,
     "no_cta_before_seconds": 60,   # no "subscribe/like" before the viewer got value
     "max_seconds_per_image": 12,   # a new illustration at least every ~12 s (when images are placed)
+    "plant_by_seconds": 40,        # owner rule (2026-12-05): promise something specific early...
+    "late_payoff_fraction": 0.5,   # ...and pay at least one promise off in the second half
 }
 
 EARLY_CTA_RE = re.compile(r"\b(subscribe|hit the bell|like this video|smash (?:that|the) like|notification)\b", re.IGNORECASE)
@@ -37,6 +39,20 @@ OPEN_LOOP_RE = re.compile(
     r"\?|\bbut here'?s\b|\bhere'?s the (?:strange|surprising|interesting|hard) part\b|\bin a minute\b|"
     r"\bwe'?ll come back\b|\blater\b|\bthat'?s not the whole story\b|\bwhat happened next\b|\bthe twist\b|"
     r"\bwhat (?:she|he|they) didn'?t know\b|\bremember\b",
+    re.IGNORECASE,
+)
+
+
+# Owner rule "plant and pay off": an early, specific promise the viewer wants to see, paid off clearly later.
+PLANT_RE = re.compile(
+    r"\bby the end\b|\bwe'?ll (?:get to|come back to) (?:it|that|this|her|him|them)\b|\bremember (?:that|this)\b|"
+    r"\byou'?ll (?:hear|see|find out|learn)\b|\bkeep (?:that|this) in mind\b|\bhold (?:that|onto that) thought\b|"
+    r"\bone (?:word|sentence|line|question|thing) kept\b|\blater (?:in this|tonight|today)\b",
+    re.IGNORECASE,
+)
+PAYOFF_RE = re.compile(
+    r"\bhere'?s that\b|\bthat'?s the (?:sentence|word|line|moment|question|thing|one)\b|\bremember (?:the|that|when|how)\b|"
+    r"\bback to\b|\bhere it is\b|\bthis is the (?:sentence|word|line|moment)\b|\bthat word\b|\bthe word was\b",
     re.IGNORECASE,
 )
 
@@ -108,6 +124,23 @@ def check_script(script: Script) -> dict:
         issues.append({"severity": "info", "rule": "rehook",
                        "message": f"No question or open loop between ~{_fmt(a)} and ~{_fmt(b)}. Consider a "
                                   f"re-hook (a question, a turn in the story, 'here's the surprising part')."})
+
+    # 4b. Plant and pay off (owner rule)
+    plants = [st for st, p in timeline if st < RULES["plant_by_seconds"] and PLANT_RE.search(p.text)]
+    payoffs = [st for st, p in timeline if st >= RULES["plant_by_seconds"] and PAYOFF_RE.search(p.text)]
+    if not plants:
+        issues.append({"severity": "warning", "rule": "plant",
+                       "message": f"No specific promise in the first ~{_fmt(RULES['plant_by_seconds'])} (e.g. 'by the end, you'll "
+                                  f"hear...', 'one word kept showing up. We'll get to it.'). Owner rule: plant something the "
+                                  f"viewer wants to see, then pay it off."})
+    elif not payoffs:
+        issues.append({"severity": "warning", "rule": "payoff",
+                       "message": "A promise is planted early but never clearly paid off. Name it when it lands "
+                                  "('Here's that word.', 'That's the sentence.')."})
+    elif max(payoffs) < total * RULES["late_payoff_fraction"]:
+        issues.append({"severity": "info", "rule": "payoff",
+                       "message": f"All payoffs land before ~{_fmt(total * RULES['late_payoff_fraction'])}. Keep one promise "
+                                  f"open into the second half."})
 
     # 5. CTAs and ending signals
     for st, p in timeline:
