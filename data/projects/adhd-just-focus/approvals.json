@@ -2,11 +2,11 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (approved in chat: \"تأیید، بساز\")",
-      "at": "2026-12-05T21:03:05+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v003.md",
-      "sha256": "1629d40325e64f245193e2e76ff2bf5a2850917d33edd6cff1c20e242f42a05e",
-      "notes": "v003: plant-and-payoff lines ('the one sentence' / 'That's the sentence.'); re-record 2 paragraphs, ~216 credits approved."
+      "approved_by": "Channel owner (approved in chat: \"آره شنیدم، خوبه، تصویرها رو شروع کن\")",
+      "at": "2026-12-05T21:11:39+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v004.md",
+      "sha256": "aef85a5cddfcb81d066c5b721e4518ed8614dda7aca8fc81117b867bb32df453",
+      "notes": "v004 = v003 text unchanged + 64 image directives (illustrations requested by owner); contact sheet to be reviewed by owner."
     }
   },
   "log": [
@@ -35,6 +35,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v003.md",
       "sha256": "1629d40325e64f245193e2e76ff2bf5a2850917d33edd6cff1c20e242f42a05e",
       "notes": "v003: plant-and-payoff lines ('the one sentence' / 'That's the sentence.'); re-record 2 paragraphs, ~216 credits approved.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: \"آره شنیدم، خوبه، تصویرها رو شروع کن\")",
+      "at": "2026-12-05T21:11:39+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v004.md",
+      "sha256": "aef85a5cddfcb81d066c5b721e4518ed8614dda7aca8fc81117b867bb32df453",
+      "notes": "v004 = v003 text unchanged + 64 image directives (illustrations requested by owner); contact sheet to be reviewed by owner.",
       "event": "approved"
     }
   ]

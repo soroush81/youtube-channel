@@ -22,7 +22,7 @@
     "created_at": "2026-11-29T20:13:17+00:00",
     "similar_to": []
   },
-  "stage": "AUDIO_QC",
+  "stage": "SCRIPT_APPROVED",
   "created_at": "2026-12-05T20:29:26+00:00",
   "history": [
     {
@@ -134,6 +134,23 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 487.349
+    },
+    {
+      "ts": "2026-12-05T21:11:38+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-05T21:11:38+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-05T21:11:39+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"آره شنیدم، خوبه، تصویرها رو شروع کن\")",
+      "script": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v004.md"
     }
   ],
   "narration_tempo": 0.95
