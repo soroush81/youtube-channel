@@ -72,6 +72,8 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Video library:** every finished long video also goes to `exports/library/NN_<id>/` (`video_1080p.mp4` < 100 MB,
   two-pass ~1.1 Mbps, committed; `thumbnail_MAIN_*`, `thumbnail_TEST_*`, srt, metadata, UPLOAD_GUIDE) and a row in
   `exports/library/README.md`. Earlier videos (1–6) are already uploaded by the owner.
+- **Re-sent files get a new name** (e.g. `exports/previews/<id>_narration_v3.mp3`): the phone app can show the old
+  copy of a file with the same name. For changed lines, also send short clips of just those moments.
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
 
 ## Approved production choices
