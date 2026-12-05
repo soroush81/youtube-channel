@@ -60,3 +60,32 @@ if __name__ == "__main__":
         render_svg(fn(True), out / f"thumbnail_{name}.png", 1280, 720)
         render_svg(fn(False), out / f"thumbnail_{name}_bg.png", 1280, 720)
     print(out)
+
+
+def thumb_c(with_text=True) -> str:
+    """C (bold but true): Noah in the shower, fist up, winning against a faded, speechless imagined manager. 'I WON.' + '(in my head)'."""
+    tiles = '<rect width="1280" height="720" fill="#bcd3db"/>' + "".join(
+        f'<rect x="{c * 130 + (65 if r % 2 else 0) - 65}" y="{r * 110}" width="122" height="102" rx="10" fill="#cfe0e6"/>' for r in range(7) for c in range(11))
+    x, y, s = 330, 360, 1.35
+    art = [tiles, '<rect width="1280" height="720" fill="#e0552b" opacity="0.18"/>', _steam(),
+           f'<g opacity="0.35">{up(LAUREN, 760, 470, 1.0, "sad")}</g>',
+           f'<circle cx="760" cy="380" r="120" fill="none" stroke="#ffffff" stroke-width="6" stroke-dasharray="16 12" opacity="0.8"/>',
+           up(NOAH, x, y, s, "laugh"),
+           f'<path d="M{x + 140 * s},{y + 40 * s} Q{x + 230 * s},{y - 40 * s} {x + 205 * s},{y - 150 * s}" stroke="{NOAH["shirt"]}" '
+           f'stroke-width="{44 * s}" stroke-linecap="round" fill="none"/><circle cx="{x + 205 * s}" cy="{y - 170 * s}" r="{36 * s}" fill="{NOAH["skin"]}"/>',
+           '<rect width="1280" height="720" fill="url(#vig)"/>']
+    text = ""
+    if with_text:
+        text = (f'<text x="1250" y="250" text-anchor="end" {STYLE.format(fs=200)} fill="#ffffff">I WON.</text>'
+                f'<text x="1250" y="400" text-anchor="end" {STYLE.format(fs=96)} fill="#E0552B">(IN MY HEAD)</text>')
+    return _doc(bg_c(), "".join(art), text)
+
+
+def bg_c() -> str:
+    return '<rect width="1280" height="720" fill="url(#warm)"/>'
+
+
+if __name__ == "__main__":
+    out = Path(__file__).resolve().parent.parent / "data" / "projects" / "why-we-imagine-fake-scenarios" / "thumbnails"
+    render_svg(thumb_c(True), out / "thumbnail_C.png", 1280, 720)
+    render_svg(thumb_c(False), out / "thumbnail_C_bg.png", 1280, 720)
