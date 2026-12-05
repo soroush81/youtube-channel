@@ -44,6 +44,12 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
   any critical item. Review every "major" item yourself, fix or explain it to the owner. It's a safety net,
   not legal advice: when in doubt, leave it out and tell the owner.
 
+## Owner's story rules (every video)
+- Never boring: the story keeps moving; research blocks short and straight back to the story; a mid-video twist.
+- **Plant and pay off** (owner, 2026-12-05): in the first ~30 s, promise something specific the viewer wants to see
+  later (a moment, a word, a line, a reveal), and pay it off clearly later in the video (name it again when it lands).
+  Ideally one early loop that pays off mid-video and one that pays off near the end.
+
 ## Approved production choices
 - Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 0.95 (set `narration_tempo` in
   project.json). Mastered −16 LUFS. ~3,000 credits per 8-min video.
