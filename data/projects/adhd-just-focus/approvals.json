@@ -2,11 +2,11 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (approved in chat: \"آره تأیید، بساز\")",
-      "at": "2026-12-05T20:45:01+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v002.md",
-      "sha256": "fa0c24f47e27d87ab28467072d5579debaea9cc3ca4e616bca044200aa6b5458",
-      "notes": "v002: 'five-minute email' restored (owner request); re-record 2 changed lines, ~100 credits approved."
+      "approved_by": "Channel owner (approved in chat: \"تأیید، بساز\")",
+      "at": "2026-12-05T21:03:05+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v003.md",
+      "sha256": "1629d40325e64f245193e2e76ff2bf5a2850917d33edd6cff1c20e242f42a05e",
+      "notes": "v003: plant-and-payoff lines ('the one sentence' / 'That's the sentence.'); re-record 2 paragraphs, ~216 credits approved."
     }
   },
   "log": [
@@ -26,6 +26,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v002.md",
       "sha256": "fa0c24f47e27d87ab28467072d5579debaea9cc3ca4e616bca044200aa6b5458",
       "notes": "v002: 'five-minute email' restored (owner request); re-record 2 changed lines, ~100 credits approved.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: \"تأیید، بساز\")",
+      "at": "2026-12-05T21:03:05+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v003.md",
+      "sha256": "1629d40325e64f245193e2e76ff2bf5a2850917d33edd6cff1c20e242f42a05e",
+      "notes": "v003: plant-and-payoff lines ('the one sentence' / 'That's the sentence.'); re-record 2 paragraphs, ~216 credits approved.",
       "event": "approved"
     }
   ]
