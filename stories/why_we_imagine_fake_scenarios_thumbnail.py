@@ -89,3 +89,18 @@ if __name__ == "__main__":
     out = Path(__file__).resolve().parent.parent / "data" / "projects" / "why-we-imagine-fake-scenarios" / "thumbnails"
     render_svg(thumb_c(True), out / "thumbnail_C.png", 1280, 720)
     render_svg(thumb_c(False), out / "thumbnail_C_bg.png", 1280, 720)
+
+
+def thumb_b2(with_text=True) -> str:
+    """B2: B's art (warm theme), text 'I WON.' + '(IN MY HEAD)'. True: the hook's argument happened only in his head."""
+    svg = thumb_b(False)
+    if not with_text:
+        return svg
+    t = (f'<text x="1250" y="250" text-anchor="end" {STYLE.format(fs=200)} fill="#ffffff">I WON.</text>'
+         f'<text x="1250" y="400" text-anchor="end" {STYLE.format(fs=100)} fill="#E0552B">(IN MY HEAD)</text>')
+    return svg.replace("</svg>", t + "</svg>")
+
+
+if __name__ == "__main__":
+    out = Path(__file__).resolve().parent.parent / "data" / "projects" / "why-we-imagine-fake-scenarios" / "thumbnails"
+    render_svg(thumb_b2(True), out / "thumbnail_B2.png", 1280, 720)
