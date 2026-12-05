@@ -9,3 +9,4 @@ Nothing is uploaded automatically. Upload whenever you want; spacing them out is
 | # | Folder | Title | Status |
 |---|---|---|---|
 | 7 | [07_why-we-imagine-fake-scenarios](07_why-we-imagine-fake-scenarios/) | Why You Can't Stop Imagining Fake Scenarios | Approved 2026-12-05, not uploaded yet |
+| 8 | [08_adhd-just-focus](08_adhd-just-focus/) | Why "Just Focus" Doesn't Work (ADHD) | Approved 2026-12-05, not uploaded yet |

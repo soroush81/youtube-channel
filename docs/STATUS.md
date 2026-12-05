@@ -17,6 +17,7 @@ Owner (2026-12-05): all videos before video 7 are already uploaded/scheduled ("�
 | 6 | spotlight-effect | Nobody Noticed As Much As You Think | Approved 2026-12-01; upload package ready; planned Sat 2026-12-19 19:00 NL; thumbnail A (EVERYONE SAW?), B (MOST DIDN'T NOTICE.) for A/B |
 | S6 | short-spotlight | She Was Sure Everyone Saw the Stain (Short) | Approved 2026-12-05 ("خوبه"); upload package ready; planned Mon 2026-12-21 19:30 NL (after video 6); `stories/spotlight_short.py` |
 | 7 | why-we-imagine-fake-scenarios | Why You Can't Stop Imagining Fake Scenarios | Approved 2026-12-05 ("خوبه، تأیید، پکیج آپلود رو آماده کن"); upload package ready; proposed Sat 2026-12-26 19:00 NL (to confirm); thumbnail B2 (I WON. / (IN MY HEAD)) main, A (ROUND 47.) for Test & Compare |
+| 8 | adhd-just-focus | Why "Just Focus" Doesn't Work (ADHD) | Approved 2026-12-05 ("خوبه"); library folder exports/library/08_adhd-just-focus; proposed Sat 2027-01-02 19:00 NL (to confirm); thumbnail B (NOT LAZY.) main, A (ALL DAY.) test |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next

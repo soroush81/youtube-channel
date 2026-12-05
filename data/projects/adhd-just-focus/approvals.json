@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v004.md",
       "sha256": "aef85a5cddfcb81d066c5b721e4518ed8614dda7aca8fc81117b867bb32df453",
       "notes": "v004 = v003 text unchanged + 64 image directives (illustrations requested by owner); contact sheet to be reviewed by owner."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\")",
+      "at": "2026-12-05T22:02:18+00:00",
+      "artifact": "data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4",
+      "sha256": "bd9c92030bbb1870d36902636d5446e2ee3003a401f945cae5773336b6b65bbe",
+      "notes": "Owner watched the 720p preview. Thumbnail: B (NOT LAZY.) main, A (ALL DAY.) test (owner deferred to Claude)."
     }
   },
   "log": [
@@ -44,6 +52,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v004.md",
       "sha256": "aef85a5cddfcb81d066c5b721e4518ed8614dda7aca8fc81117b867bb32df453",
       "notes": "v004 = v003 text unchanged + 64 image directives (illustrations requested by owner); contact sheet to be reviewed by owner.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\")",
+      "at": "2026-12-05T22:02:18+00:00",
+      "artifact": "data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4",
+      "sha256": "bd9c92030bbb1870d36902636d5446e2ee3003a401f945cae5773336b6b65bbe",
+      "notes": "Owner watched the 720p preview. Thumbnail: B (NOT LAZY.) main, A (ALL DAY.) test (owner deferred to Claude).",
       "event": "approved"
     }
   ]
