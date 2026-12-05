@@ -17,6 +17,13 @@
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
+- **Video 7 = "Why You Can't Stop Imagining Fake Scenarios"** (idea `why-we-imagine-fake-scenarios`, concept 2 in
+  `docs/strategy/CONCEPTS_2026-12.md`). Owner agreed 2026-12-05 ('خوبه'). Research not read yet: find and read
+  primary sources before writing (no unread claims; keep it non-clinical).
+  **Owner's rule for this and every video: the script must never get boring; the story must not lose momentum.**
+  Apply: story always moving; each research block ≤ ~30 s and straight back to the story; one open loop to the end
+  (the real Friday conversation); 1–2 striking numbers max; a mid-video twist; no filler or repetition.
+  Check with `pipeline retention` plus a separate "boring spots" read-through before sending to the owner.
 - **Video 6 spotlight-effect (target Sat 19 Dec):** research verified 2026-12-01 from the owner's PDF (Gilovich,
   Medvec & Savitsky 2000). script_v002: QC READY_FOR_HUMAN_APPROVAL, compliance PASS, retention OK, packaging OK,
   ~7.6 min. Thumbnail B changed to "MOST DIDN'T NOTICE." (NOBODY SAW. was an overclaim). Owner approved script + cost 2026-12-01 ('Okay'). Narrated (7:40, audio QC PASS, mp3 committed as backup).
