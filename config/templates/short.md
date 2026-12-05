@@ -13,3 +13,11 @@ A Short must be a complete experience: hook, one insight, one landing line. It i
 - Front matter: `title`, `format: short`, `video_id`, `idea_id`, optional `parent_video_id`.
 - Sentences ≤ 16 words. No `[PAUSE]` longer than 0.8 s.
 - No "Follow for more", no "Part 2", no clickbait.
+
+## Click and retention (Shorts)
+- The first frame IS the thumbnail: a face mid-emotion + 1–4 words on screen. No logo, no intro.
+- First line in ≤ 1.5 s, written as a story line, not a lesson ("He was sure she hated him." not "Psychology
+  fact:"). vidIQ 2026-12-01: two-person micro-stories ("2 years of 'Hey.' Then we both had the same idea.") win.
+- Title = the story line (≤ 50 characters), no hashtag lists; at most #shorts + one topic tag.
+- Loop: the last line should lead naturally back into the first, so a replay feels seamless.
+- Set the parent long video as "Related video" in Studio.
