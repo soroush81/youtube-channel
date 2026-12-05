@@ -65,6 +65,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   diagnosis"); no symptom lists, treatment or medication talk; no mocking; professional-help line at the end.
 - **Thumbnails:** warm channel theme only (no off-brand palettes); make sure the character doesn't blend into the
   orange background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
+  Build them with the HTML/CSS template `modules/thumbnail_html.py` (same brand style + soft text shadow, glow behind
+  the character, subtle grain; example `stories/adhd_just_focus_thumbnail.py`). No neon or glass effects (off-brand).
+  If the owner leaves the choice to Claude, recommend one main + one test and record that in metadata.
 - **Cheap script fixes after narration:** narration segments are cached by position: never insert or delete a
   paragraph; change or extend existing paragraphs, so only those are re-recorded. Quote cost from
   `modules/narration.estimate()` before asking, not a guess. Re-check ElevenLabs usage a few minutes later (the
