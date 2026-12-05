@@ -2,8 +2,8 @@
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-05T20:39:18+00:00
-- Words: 1089 · Estimated narration: 8.1 min
+- Checked: 2026-12-05T20:43:39+00:00
+- Words: 1091 · Estimated narration: 8.2 min
 - Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
@@ -25,7 +25,7 @@
 - Sentences: 138
 - Avg sentence words: 7.9
 - Longest sentence words: 21
-- Flesch reading ease: 86.7
+- Flesch reading ease: 86.6
 - Sections: ['HOOK', 'QUESTION', 'SITUATION', 'STORY', 'INSIGHT', 'SHIFT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
@@ -48,8 +48,8 @@
 
 ### Info
 
+- [¶1] **Pronunciation** — Heteronym: two pronunciations exist. “minute” → _Listen for this word in the narration._
 - [¶3] **Pronunciation** — Known term — TTS alias will be applied. “ADHD” → _A. D. H. D._
-- [¶10] **Pronunciation** — Heteronym: two pronunciations exist. “minute” → _Listen for this word in the narration._
 - [¶22] **Pronunciation** — Heteronym: two pronunciations exist. “does” → _Listen for this word in the narration._
 - [¶24] **Pronunciation** — Heteronym: two pronunciations exist. “excuse” → _Listen for this word in the narration._
 - [¶25] **Pronunciation** — Heteronym: two pronunciations exist. “read” → _Listen for this word in the narration._
@@ -59,8 +59,8 @@
 
 | Term | TTS alias | IPA | Alias applied | Note |
 |---|---|---|---|---|
-| ADHD | A. D. H. D. |  | yes |  |
 | minute |  |  | no | Heteronym — listen to confirm the intended pronunciation |
+| ADHD | A. D. H. D. |  | yes |  |
 | does |  |  | no | Heteronym — listen to confirm the intended pronunciation |
 | excuse |  |  | no | Heteronym — listen to confirm the intended pronunciation |
 | read |  |  | no | Heteronym — listen to confirm the intended pronunciation |
