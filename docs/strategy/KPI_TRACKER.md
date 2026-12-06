@@ -15,6 +15,7 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
 | 1 | people-who-never-ask-for-help | misjudging-others | no | | | ~57% at 0:16 | 2:08 | 24.3% | 1 | Suggested |
 | 2 | the-liking-gap (6:39), days 1-4 | misjudging-others | no | 85 (29 engaged) | (n/a) | ~66% at 0:20 | 2:05 (Browse) | 31.4% (Browse) | | Browse features 74 of 85 |
 | 3 | why-we-say-im-fine, day 1 (~24 h) | what-we-dont-say | no | 8 (7 engaged) | 6.6% (61 impressions) | | ~2:00 | | | |
+| 3 | why-we-say-im-fine, 24 h | what-we-dont-say | yes (S3, day 1) | 14 | (100 impressions) | | | | | |
 
 ## Per Short (7 days)
 | # | Short | Parent | Views | Viewed vs swiped | Subs gained |
@@ -31,5 +32,6 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   17% at the end (video 1: 14%). Relative retention vs similar videos: ~0.3 early, ~0.7 near the end.
   Whether Short S2 fed it can't be read from these numbers (at most the 3 'other YouTube page' views).
 - 2026-12-06 video 3 day 1 (owner's Studio numbers): 61 impressions, CTR 6.6%, 8 views (7 engaged), AVD ~2:00.
+- 2026-12-06 video 3 at 24 h: 100 impressions, 14 views; Short S3 live since ~6 h. Advice: no changes for 48 h, keep the Mon/Wed/Fri Shorts schedule.
   Read: packaging works (CTR fine); the bottleneck is reach (YouTube barely showed it yet) and keeping viewers past the
   first minutes. Same ~2:00 AVD as videos 1-2. Videos 7-8 have the new plant-and-payoff opening; compare them.
