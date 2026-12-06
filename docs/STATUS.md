@@ -12,6 +12,7 @@ Owner (2026-12-05): all videos before video 7 are already uploaded/scheduled ("�
 | S2 | short-liking-gap | He Was Sure She Didn't Like Him (Short) | Approved 2026-11-30; upload package ready; proposed Thu 2026-12-03 19:30 NL (after video 2) |
 | 3 | why-we-say-im-fine | Why We Say "I'm Fine" When We're Not | Published 2026-12-05 19:00 NL (day 1: 61 impressions, CTR 6.6%, 8 views, AVD ~2:00); thumbnail B (warm) recommended, A/B test optional; new D ("I'm fine!" / SHE'S NOT., bold but true) made 2026-12-05 for Test & Compare (`thumbnail_d()`) |
 | S3 | short-im-fine | She Said "I'm Fine" Three Times (Short) | Published by owner 2026-12-06 (earlier than planned Mon 12-07) |
+| S3b | short-im-fine-2 | She Called Her Friend Brave. Then Judged Herself. (Short) | Approved 2026-12-06 ("اگه تو‌میگی خوبه اوکیه"); upload package ready; planned Mon 2026-12-07 19:30 NL; `stories/im_fine_short2.py` |
 | 5 | why-we-stay-up-late | Revenge Bedtime Procrastination: Why We Stay Up Late | Approved 2026-11-30 ("Perfect"); upload package ready; proposed Sat 2026-12-12 19:00 NL (to confirm); thumbnail A (JUST ONE MORE.) |
 | S5 | short-stay-up-late | Why She's Still Awake at 1:14 A.M. (Short) | Approved 2026-11-30; upload package ready; proposed Mon 2026-12-14 19:30 NL (after video 5) |
 | 6 | spotlight-effect | Nobody Noticed As Much As You Think | Approved 2026-12-01; upload package ready; planned Sat 2026-12-19 19:00 NL; thumbnail A (EVERYONE SAW?), B (MOST DIDN'T NOTICE.) for A/B |
