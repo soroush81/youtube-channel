@@ -1,0 +1,65 @@
+{
+  "video_id": "short-im-fine-2",
+  "format": "short",
+  "idea": {
+    "id": "short-im-fine-2",
+    "working_title": "She Called Her Friend Brave. Then Judged Herself. (Short)",
+    "topic": "emotional concealment, emotional suppression and disclosure",
+    "target_audience": "people who hide how they feel",
+    "viewer_problem": "Why can't I tell people when I'm struggling?",
+    "emotional_hook": "'How are you?' 'Fine!' while crying in the car afterwards",
+    "main_takeaway": "We judge our own vulnerability as weakness but see the same thing in others as courage; a small honest answer is usually received better than we fear.",
+    "storytelling_angle": "one day of 'I'm fine' moments",
+    "thumbnail_concept": "Before/after: smiling mask vs real face with a friend",
+    "format": "short",
+    "estimated_minutes": 1.0,
+    "research_requirements": [
+      "Bruk, Scholl & Bless (2018), Beautiful mess effect, JPSP 115(2), 192-205: abstract verified (Mannheim repository)",
+      "Bruk, Scholl & Bless (2022), You and I Both, PSPB 48(7), 1054-1067: full text verified (PMC, open access)"
+    ],
+    "originality_notes": "Cut-down of the long video; reuses its narration.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-11-28T17:52:07+00:00",
+    "similar_to": []
+  },
+  "stage": "VISUALS",
+  "created_at": "2026-12-06T19:39:45+00:00",
+  "source_video": "why-we-say-im-fine",
+  "history": [
+    {
+      "ts": "2026-12-06T19:40:56+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-im-fine-2/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-06T19:40:56+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-im-fine-2/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-06T19:41:11+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-06T19:41:11+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "script": "/home/user/youtube-channel/data/projects/short-im-fine-2/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-06T19:41:15+00:00",
+      "stage": "SUBTITLES",
+      "event": "21 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-06T19:41:16+00:00",
+      "stage": "VISUALS",
+      "event": "7 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-im-fine-2/visuals/storyboard_9x16.png"
+    }
+  ]
+}

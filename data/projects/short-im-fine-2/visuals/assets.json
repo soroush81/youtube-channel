@@ -1,0 +1,86 @@
+[
+  {
+    "id": "bg_9x16_000_illus_dani_call_v",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine-2/visuals/bg_9x16_000_illus_dani_call_v.png",
+    "source": "illustration dani_call_v.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 0,
+    "duration": 9.246,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-06T19:41:15+00:00"
+  },
+  {
+    "id": "bg_9x16_001_illus_leah_admires_v",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine-2/visuals/bg_9x16_001_illus_leah_admires_v.png",
+    "source": "illustration leah_admires_v.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 1,
+    "duration": 6.787,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-06T19:41:15+00:00"
+  },
+  {
+    "id": "bg_9x16_002_illus_leah_admires_v",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine-2/visuals/bg_9x16_002_illus_leah_admires_v.png",
+    "source": "illustration leah_admires_v.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 2,
+    "duration": 3.191,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-06T19:41:16+00:00"
+  },
+  {
+    "id": "bg_9x16_003_illus_leah_doubt_v",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine-2/visuals/bg_9x16_003_illus_leah_doubt_v.png",
+    "source": "illustration leah_doubt_v.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 3,
+    "duration": 8.708,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-06T19:41:16+00:00"
+  },
+  {
+    "id": "bg_9x16_004_illus_two_verdicts_v",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine-2/visuals/bg_9x16_004_illus_two_verdicts_v.png",
+    "source": "illustration two_verdicts_v.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 4,
+    "duration": 9.794,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-06T19:41:16+00:00"
+  },
+  {
+    "id": "bg_9x16_005_illus_verdicts_vertical",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine-2/visuals/bg_9x16_005_illus_verdicts_vertical.png",
+    "source": "illustration verdicts_vertical.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 5,
+    "duration": 14.556,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-06T19:41:16+00:00"
+  },
+  {
+    "id": "bg_9x16_006_illus_friend_mirror_v",
+    "file": "/home/user/youtube-channel/data/projects/short-im-fine-2/visuals/bg_9x16_006_illus_friend_mirror_v.png",
+    "source": "illustration friend_mirror_v.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 6,
+    "duration": 12.509,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-06T19:41:16+00:00"
+  }
+]
