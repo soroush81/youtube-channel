@@ -77,6 +77,8 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   `exports/library/README.md`. Earlier videos (1–6) are already uploaded by the owner.
 - **Re-sent files get a new name** (e.g. `exports/previews/<id>_narration_v3.mp3`): the phone app can show the old
   copy of a file with the same name. For changed lines, also send short clips of just those moments.
+- **Shorts captions** (owner, 2026-12-06, after checking on the phone): burned-in captions sit lower (bottom margin
+  440 px of 1920, set in `modules/video_editor.py`), still clear of the Shorts title and buttons.
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
 
 ## Approved production choices

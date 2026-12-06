@@ -93,6 +93,28 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-im-fine-2/exports/short-im-fine-2_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-06T19:51:22+00:00",
+      "stage": "SUBTITLES",
+      "event": "21 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-06T19:51:24+00:00",
+      "stage": "VISUALS",
+      "event": "7 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-im-fine-2/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-06T19:53:53+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-im-fine-2_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-06T19:53:59+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-im-fine-2/exports/short-im-fine-2_final_9x16.mp4"
     }
   ]
 }
