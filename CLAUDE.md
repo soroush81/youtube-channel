@@ -56,6 +56,10 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
 day, plus an automatic check in the pipeline when it can be checked. Tell the owner what was added.
 - **Pitch before work:** before research or scripting, send the owner the angle in a few lines (story, main beats,
   which studies, title idea) and wait for OK. (Video 8: started without pitching; owner objected.)
+- **Search check before pitching** (owner, 2026-12-08; vidIQ bottleneck test: our first bottleneck is low
+  impressions = idea/words): run vidIQ keyword research (5 credits per call) on the topic, put the result in
+  `packaging.json` as `search_check` {keyword, monthly_searches, competition, source}, show it in the pitch, and
+  write the title in the viewer's search words. `pipeline packaging` warns if it is missing or unused.
 - **Believable story details:** the problem in the story must feel real, not silly (a "two-line email" sounded absurd;
   a "five-minute email" works). Avoid confusing number pairs; one clear number beats two.
 - **Plain story English:** natural spoken American English, short sentences; casual forms are fine in dialogue.

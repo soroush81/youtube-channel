@@ -45,6 +45,13 @@ def check_packaging(pkg: dict, narration_text: str | None = None, rules: dict | 
 
     titles = [t["text"] if isinstance(t, dict) else t for t in pkg.get("titles", [])]
     chosen = pkg.get("chosen_title") or (titles[0] if titles else "")
+    # Search check (owner, 2026-12-08): titles use the words viewers actually search (vidIQ keyword research)
+    sc = pkg.get("search_check") or {}
+    if not sc.get("keyword") or sc.get("monthly_searches") in (None, ""):
+        add("warning", "search_check", "No search check: add \"search_check\": {keyword, monthly_searches, competition, "
+                                       "source} from vidIQ keyword research, and use the viewer's words in the title.")
+    elif chosen and not (_content(sc["keyword"], stop) & _content(chosen, stop)):
+        add("warning", "search_words", f"Chosen title shares no words with the searched keyword '{sc['keyword']}'.")
     if len(titles) < r["title"]["min_options"]:
         add("warning", "title_options", f"{len(titles)} title option(s); write at least {r['title']['min_options']}.")
     if not chosen:
