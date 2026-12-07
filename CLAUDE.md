@@ -79,6 +79,10 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   copy of a file with the same name. For changed lines, also send short clips of just those moments.
 - **Shorts captions** (owner, 2026-12-06, after checking on the phone): burned-in captions sit lower (bottom margin
   440 px of 1920, set in `modules/video_editor.py`), still clear of the Shorts title and buttons.
+- **Shorts open on the strongest line** (owner, 2026-12-07; S3 opened on calm small talk and only 45% stayed):
+  the first 1–3 s are a confession, a conflict line or a surprising moment, never scene-setting. Target "stayed to
+  watch" ≥ 60%; keep Shorts ≤ ~70 s. `pipeline retention` runs Shorts-specific checks (`check_short`); judge the
+  first line yourself too.
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
 
 ## Approved production choices

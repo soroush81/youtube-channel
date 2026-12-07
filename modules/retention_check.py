@@ -65,7 +65,43 @@ def _fmt(s: float) -> str:
     return f"{int(s // 60)}:{int(s % 60):02d}"
 
 
+SHORT_OPEN_MAX_WORDS = 15
+SCENE_SETTING_RE = re.compile(r"^(?:a (?:week|day|month|year)s? later|later that|one day|last (?:week|night|year)|"
+                              r"(?:at|by) (?:nine|ten|eleven|noon|one|two|three|four|five|six|seven|eight)|it'?s (?:a|an|now)|"
+                              r"so\b|this is|meet\b|here'?s)", re.I)
+
+
+def check_short(script: Script) -> dict:
+    """Shorts (owner, 2026-12-07, after S3 kept only 45% of viewers): open on the most gripping line
+    (a confession, a line of dialogue, a surprising moment), not on scene-setting. Target 'stayed to watch' >= 60%."""
+    issues: list[dict] = []
+    first = script.paragraphs[0].text.strip() if script.paragraphs else ""
+    m = re.match(r'(.+?[.?!]["”]?)(?:\s|$)', first)
+    sent = m.group(1) if m else first
+    n = len(sent.split())
+    if n > SHORT_OPEN_MAX_WORDS:
+        issues.append({"severity": "warning", "rule": "short_open_length",
+                       "message": f"First sentence is {n} words; the first ~3 s decide 'stayed vs swiped'. Keep it ≤ {SHORT_OPEN_MAX_WORDS}."})
+    if SCENE_SETTING_RE.match(sent):
+        issues.append({"severity": "warning", "rule": "short_open_scene",
+                       "message": f"Opens with scene-setting ('{sent[:40]}'). Start on the confession/conflict line instead."})
+    if not re.search(r'["“?]|\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fourteen|twenty|thirty|forty|fifty|hundred)\b', sent, re.I):
+        issues.append({"severity": "warning", "rule": "short_open_tension",
+                       "message": "First sentence has no dialogue, question or number: likely too calm for the Shorts feed."})
+    issues.append({"severity": "info", "rule": "short_open_review",
+                   "message": f"Human check: is '{sent[:60]}' the most gripping line of this Short? (S3 opened on calm "
+                              f"small talk: 45% stayed.) Target 'stayed to watch' ≥ 60%."})
+    secs = sum(_secs(p.word_count) + p.pause_after for p in script.paragraphs)
+    if secs > 75:
+        issues.append({"severity": "warning", "rule": "short_length", "message": f"~{secs:.0f} s; keep Shorts ≤ ~70 s."})
+    warnings = sum(1 for i in issues if i["severity"] == "warning")
+    return {"title": script.title, "estimated_minutes": round(secs / 60, 1), "hook_words": n, "question_at": None,
+            "longest_research_run_words": 0, "issues": issues, "result": "OK" if warnings == 0 else f"{warnings} warning(s)"}
+
+
 def check_script(script: Script) -> dict:
+    if script.format == "short":
+        return check_short(script)
     issues: list[dict] = []
     t = 0.0
     timeline = []  # (start_seconds, paragraph)
