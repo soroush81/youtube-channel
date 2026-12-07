@@ -766,5 +766,17 @@
     "aspect_ratio": "16:9",
     "motif": "illustration",
     "created_at": "2026-12-07T22:55:44+00:00"
+  },
+  {
+    "id": "bg_16x9_064_illus_end_card",
+    "file": "/home/user/youtube-channel/data/projects/positive-thinking/visuals/bg_16x9_064_illus_end_card.png",
+    "source": "illustration end_card.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 64,
+    "duration": 5.663,
+    "resolution": "2208x1242",
+    "aspect_ratio": "16:9",
+    "motif": "illustration",
+    "created_at": "2026-12-07T22:55:44+00:00"
   }
 ]

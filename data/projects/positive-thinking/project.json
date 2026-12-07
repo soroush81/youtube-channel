@@ -26,7 +26,7 @@
       "why-we-stay-up-late"
     ]
   },
-  "stage": "SUBTITLES",
+  "stage": "VISUALS",
   "created_at": "2026-12-07T22:22:59+00:00",
   "history": [
     {
@@ -120,6 +120,12 @@
       "ts": "2026-12-07T22:55:38+00:00",
       "stage": "SUBTITLES",
       "event": "137 cues, 1 issues"
+    },
+    {
+      "ts": "2026-12-07T22:55:47+00:00",
+      "stage": "VISUALS",
+      "event": "65 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/positive-thinking/visuals/storyboard_16x9.png"
     }
   ],
   "narration_tempo": 1.0
