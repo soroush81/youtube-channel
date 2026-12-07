@@ -67,7 +67,7 @@ def _fmt(s: float) -> str:
 
 SHORT_OPEN_MAX_WORDS = 15
 SCENE_SETTING_RE = re.compile(r"^(?:a (?:week|day|month|year)s? later|later that|one day|last (?:week|night|year)|"
-                              r"(?:at|by) (?:nine|ten|eleven|noon|one|two|three|four|five|six|seven|eight)|it'?s (?:a|an|now)|"
+                              r"(?:at|by) (?:nine|ten|eleven|noon|one|two|three|four|five|six|seven|eight)|it'?s (?:a|an|now|\d|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|midnight|morning|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b|"
                               r"so\b|this is|meet\b|here'?s)", re.I)
 
 
