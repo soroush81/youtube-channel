@@ -26,16 +26,16 @@
   "chosen_title": "Why Positive Thinking Doesn't Work (And What Does)",
   "thumbnails": [
     {
-      "id": "C",
+      "id": "E",
       "variant": "safe",
-      "text": "FEELS GOOD. GOES NOWHERE.",
-      "concept": "Two panels, same Nora: DREAM (laughing at her bakery) vs REAL LIFE (sad at her desk). True: the hook (two years of dreaming, no change)."
+      "text": "DON'T JUST DREAM.",
+      "concept": "Before/after split: grey Nora, sad, with only a dream bubble of her bakery | warm Nora laughing with her own bread. True: the story and message."
     },
     {
-      "id": "D",
+      "id": "F",
       "variant": "bold",
-      "text": "YOU'RE DREAMING WRONG.",
-      "concept": "Nora close-up, blissful, next to her dream bubble with an 'IF...' note. True: the video contrasts dreaming alone with dream + obstacle + if-then plan (S1-S3)."
+      "text": "THINK POSITIVE?",
+      "concept": "Same split; pairs with the title: the grey side shows positive thinking alone didn't work; the video answers what does."
     }
   ],
   "hooks": [
@@ -79,5 +79,5 @@
     "S1 correlational; S2 student lab experiments; S3 small study: limits named in the script.",
     "No 'WOOP' (trademark-like name, not in papers read)."
   ],
-  "thumbnails_rejected": "v1 A '2 YEARS.' and B 'STOP DREAMING?': owner 2026-12-07 'تامبنیلا واقعا ضعیفن... هیچیو نشون نمیده'"
+  "thumbnails_rejected": "v1 A '2 YEARS.' / B 'STOP DREAMING?' and v2 C 'FEELS GOOD. GOES NOWHERE.' / D 'YOU'RE DREAMING WRONG.': owner 2026-12-07 ('هیچیو نشون نمیده'; 'بدتر شد... طولانی شلوغ')"
 }

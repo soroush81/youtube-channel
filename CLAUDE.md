@@ -72,9 +72,11 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   Build them with the HTML/CSS template `modules/thumbnail_html.py` (same brand style + soft text shadow, glow behind
   the character, subtle grain; example `stories/adhd_just_focus_thumbnail.py`). No neon or glass effects (off-brand).
   If the owner leaves the choice to Claude, recommend one main + one test and record that in metadata.
-  **The image alone must show the conflict** (owner, 2026-12-07, video 9: "2 YEARS." / "STOP DREAMING?" showed nothing):
-  a stranger must get the story without the title (e.g. DREAM vs REAL LIFE panels, the same character twice); big
-  faces; the text adds the tension or payoff the image can't show, never a bare number or phrase that needs context.
+  **Default = the channel's before/after split** (owner, 2026-12-07, video 9, after rejecting a bare "2 YEARS." and a
+  cluttered two-panel design: "مگه ما از این فرمت بیفور افتر نداشتیم"): left grey/desaturated "before", right warm
+  "after", the same character big on both sides, max ~3 words of Anton across the top with one accent word
+  (template: `stories/positive_thinking_thumbnail_v3.py`, like videos 2–4). The image alone tells the story; text is
+  short, never a bare number or phrase that needs context, never long. Try another format only if the owner asks.
 - **Cheap script fixes after narration:** narration segments are cached by position: never insert or delete a
   paragraph; change or extend existing paragraphs, so only those are re-recorded. Quote cost from
   `modules/narration.estimate()` before asking, not a guess. Re-check ElevenLabs usage a few minutes later (the
