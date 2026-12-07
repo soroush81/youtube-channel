@@ -239,3 +239,11 @@ steady weekly rhythm.
 3. Shorts: which ones brought subscribers (not just views)?
 4. Progress toward 500 / 1,000 subs and 3,000 / 4,000 hours; update the scenario in section 1.
 5. Update this plan (new version number) and `docs/STATUS.md`.
+
+## Monetization bar change (checked 2026-12-07)
+From 1 Feb 2027, new YPP applicants need 1,000 subscribers + 8,000 watch hours (12 months) or 20M Shorts views (90 days)
+(was 4,000 h / 10M). Reported by Forbes (2026-08-11) and trade sites; confirm on YouTube's Help Center.
+Math at today's ~2:00 average view duration: 8,000 h ≈ 240,000 long-video views a year. Raising AVD is the biggest lever
+(at 4:00 it halves to ~120,000). Shorts watch time does not count toward the hours.
+Faceless channels that monetized in 6–12 months exist, but most public "case studies" are composites or marketing; no
+verified psychology-storytelling example found.
