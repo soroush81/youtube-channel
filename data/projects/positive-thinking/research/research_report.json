@@ -1,6 +1,6 @@
 {
   "video_id": "positive-thinking",
-  "updated_at": "2026-12-07T22:40:00+00:00",
+  "updated_at": "2026-12-07T23:30:00+00:00",
   "sources": [
     {
       "id": "S1",
@@ -30,14 +30,14 @@
     },
     {
       "id": "S3",
-      "claim": "Duckworth, Grant, Loew, Oettingen & Gollwitzer: 66 high-school students (about 16, a selective school in the northeastern US) preparing for the PSAT were randomly assigned to a 30-minute written exercise or a placebo writing exercise. The exercise (mental contrasting with implementation intentions): imagine the positive outcome vividly, then the obstacle that stands in the way; then write if-then plans in the form 'If [obstacle], then I will [solution]', plus when and where they would practise. Students who did the exercise completed more than 60% more practice questions (about 140 vs about 84) over the summer.",
+      "claim": "Duckworth, Grant, Loew, Oettingen & Gollwitzer: 66 high-school students (about 16, a selective school in the northeastern US) preparing for the PSAT were randomly assigned to a 30-minute written exercise or a placebo writing exercise. The exercise (mental contrasting with implementation intentions): imagine the positive outcome vividly, then the obstacle that stands in the way; then write if-then plans in the form 'If [obstacle], then I will [solution]', plus when and where they would practise. Students who did the exercise completed more than 60% more practice questions (about 140 vs about 84) over the summer. Background in the paper's introduction (authors' summary of earlier research): mental contrasting elaborates the desired future first and frames present reality as 'standing in the way', which 'emphasises the necessity for action'; if-then plans ('implementation intentions') take the form 'And if situation y occurs, then I will perform the goal-directed behaviour z!' and are described as helping people get started and stay on track; in the critical situation the planned behaviour starts immediately and effortlessly (citing other studies).",
       "source_title": "Self-regulation strategies improve self-discipline in adolescents: benefits of mental contrasting and implementation intentions",
       "url": "https://doi.org/10.1080/01443410.2010.506003",
       "publisher": "Educational Psychology 31(1), 17-26 (2011). Full text read from the PDF supplied by the owner.",
       "authors": "Angela Lee Duckworth, Heidi Grant, Benjamin Loew, Gabriele Oettingen, Peter M. Gollwitzer",
       "year": 2011,
       "evidence_level": "emerging",
-      "notes": "Small (66), one school, teenagers, one outcome (practice questions). The study didn't separate the two parts (contrasting vs if-then plans). Say 'a small study'. Don't use the name 'WOOP' (not in the papers read).",
+      "notes": "Small (66), one school, teenagers, one outcome (practice questions). The study didn't separate the two parts (contrasting vs if-then plans). Say 'a small study'. Don't use the name 'WOOP' (not in the papers read). Script paraphrases the intro: the obstacle says 'not yet', the if-then plan is decided ahead of time so you don't have to decide in the moment; framed as 'the researchers describe'.",
       "verified": true,
       "verified_by": "Claude (full-text read, Dec 7 2026)"
     }

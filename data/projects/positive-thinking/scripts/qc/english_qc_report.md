@@ -2,8 +2,8 @@
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-07T22:25:26+00:00
-- Words: 846 · Estimated narration: 6.3 min
+- Checked: 2026-12-07T22:34:34+00:00
+- Words: 1011 · Estimated narration: 7.5 min
 - Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
@@ -21,11 +21,11 @@
 
 ## Statistics
 
-- Paragraphs: 30
-- Sentences: 102
-- Avg sentence words: 8.3
+- Paragraphs: 34
+- Sentences: 125
+- Avg sentence words: 8.1
 - Longest sentence words: 23
-- Flesch reading ease: 86.0
+- Flesch reading ease: 87.2
 - Sections: ['HOOK', 'QUESTION', 'SITUATION', 'STORY', 'INSIGHT', 'SHIFT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)

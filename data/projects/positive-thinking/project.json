@@ -56,6 +56,35 @@
       "stage": "ENGLISH_QC",
       "event": "READY_FOR_HUMAN_APPROVAL",
       "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T22:34:07+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-07T22:34:15+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-07T22:34:23+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-07T22:34:34+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-07T22:34:34+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md"
     }
   ],
   "narration_tempo": 0.95

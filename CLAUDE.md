@@ -93,6 +93,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   viewers watch ~2:10 whatever the length (6:39 → 33%, 8:00 → 25%). Long videos are 5.5–6.8 min (~900 words at 150 wpm, ~2,300
   credits) and the first sentence is the conflict/tension line; the scene is set after. `pipeline retention` checks
   length and `open_scene`. Evaluate on 2027-02-08 (scheduled check-in).
+- **Explain the method, don't just name it** (owner, 2026-12-07, video 9: the if-then part felt rushed): the practical
+  tool of a video gets its own beat: each step one by one, why it works (from the source), and a story scene where the
+  character uses it and it works. Judge this in the editor review; at least ~45 s of airtime for the method.
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
 
 ## Approved production choices
