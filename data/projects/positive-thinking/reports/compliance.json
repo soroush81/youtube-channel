@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-07T22:25:12+00:00",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "major",
+      "area": "violence_mentions",
+      "message": "“blood” … 'ss energized afterward. One even found that their blood pressure, a sign of energy, went down. And studen'",
+      "where": "narration"
+    }
+  ],
+  "checked_places": [
+    "narration"
+  ],
+  "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
+}

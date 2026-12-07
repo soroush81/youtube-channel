@@ -1,0 +1,62 @@
+{
+  "video_id": "positive-thinking",
+  "format": "long",
+  "idea": {
+    "id": "positive-thinking",
+    "working_title": "Why Positive Thinking Doesn't Work (And What Does)",
+    "topic": "positive fantasies vs positive expectations; mental contrasting with implementation intentions (Oettingen)",
+    "target_audience": "adults who daydream about a big change (new job, own business) but don't start",
+    "viewer_problem": "I picture my dream life every night. Why am I still not doing anything?",
+    "emotional_hook": "the warm feeling of the daydream that quietly replaces doing",
+    "main_takeaway": "Dreaming isn't the problem; dreaming alone is. Picture the wish, then the obstacle, then an if-then plan.",
+    "storytelling_angle": "Nora has pictured quitting her job every night for two years; the good feeling is the trap",
+    "thumbnail_concept": "Nora in bed smiling at a dream bubble (her own little shop); text: TWO YEARS.",
+    "format": "long",
+    "estimated_minutes": 6.0,
+    "research_requirements": [
+      "Oettingen & Mayer 2002 (read)",
+      "Kappes & Oettingen 2011 (read)",
+      "Duckworth et al. 2011 MCII (read)"
+    ],
+    "originality_notes": "Science answer to 'law of attraction' content; owner approved pitch 2026-12-08.",
+    "evergreen_score": 9,
+    "status": "in_production",
+    "created_at": "2026-12-08T12:00:00+00:00",
+    "similar_to": [
+      "why-we-stay-up-late"
+    ]
+  },
+  "stage": "ENGLISH_QC",
+  "created_at": "2026-12-07T22:22:59+00:00",
+  "history": [
+    {
+      "ts": "2026-12-07T22:22:59+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-07T22:24:38+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T22:25:11+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T22:25:12+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-07T22:25:26+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v001.md"
+    }
+  ],
+  "narration_tempo": 0.95
+}
