@@ -43,3 +43,11 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   "pretending to be fine" < 750/month; "how to stop hiding your feelings" < 750/month.
 - Proposed new title: "Why You Keep Hiding Your True Feelings" (old: Why We Say "I'm Fine" When We're Not). Thumbnail unchanged.
 - Baseline before the change: 163 impressions, CTR 5.5%, 24 views at ~44 h. Compare impressions/day 7 days after the change.
+
+## Video 2 (the-liking-gap, 6:39) at 6 days (2026-12-08)
+- 710 impressions (stopped growing ~day 3), CTR 3.9%, 149 views, 1.6 h watch time, AVD 2:12 (33.1%).
+- Traffic: browse 92.6%, search 2.7%, channel 2.0%, other 2.0%, direct 1.3%.
+- Retention: ~60% at 0:30 (YouTube: "typical"); biggest loss is the first 30 s (opening: "It's one in the morning. Sam is
+  lying in bed..."); small bump ~0:55–1:05 ("Maybe you know this replay"); then a slow, even decline to ~20% at the end
+  (no cliff in the research blocks).
+- Lesson: viewers watch ~2:00–2:12 on both video 2 (6:39) and video 3 (8 min); the shorter video gets the better % (33% vs ~25%).
