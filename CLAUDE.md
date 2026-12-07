@@ -90,7 +90,7 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   (2026-12-07): compare 'stayed to watch' of S3b (strong open) vs S5/S6 (calm open) before pushing this further.
 - **~6-minute videos that open on the conflict line** (owner, 2026-12-08, from video 9; first Level 1 change of
   `docs/strategy/FORMAT_PLAN.md`): video 2's retention lost ~40% in the first 30 s on a scene-setting opening, and
-  viewers watch ~2:10 whatever the length (6:39 → 33%, 8:00 → 25%). Long videos are 5.5–6.8 min (~900 words at 150 wpm, ~2,300
+  viewers watch ~2:10 whatever the length (6:39 → 33%, 8:00 → 25%). Long videos are 5.5–6.8 min (~850–950 words at ~141 wpm measured, ~2,300–2,800
   credits) and the first sentence is the conflict/tension line; the scene is set after. `pipeline retention` checks
   length and `open_scene`. Evaluate on 2027-02-08 (scheduled check-in).
 - **Explain the method, don't just name it** (owner, 2026-12-07, video 9: the if-then part felt rushed): the practical
