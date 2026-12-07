@@ -14,7 +14,7 @@ from pathlib import Path
 
 from modules.script_format import Script, load_script
 
-WPM = 141.0  # measured on video 9 (Annie K, tempo 0.95, pauses included: 1,011 words = 7:10)
+WPM = 148.0  # Annie K at tempo 1.0, pauses included (video 9: 1,011 words = 6:50); 141 at tempo 0.95
 
 RULES = {
     "hook_max_words": 45,          # HOOK ends by ~18 s
