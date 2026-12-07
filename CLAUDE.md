@@ -77,6 +77,11 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   "after", the same character big on both sides, max ~3 words of Anton across the top with one accent word
   (template: `stories/positive_thinking_thumbnail_v3.py`, like videos 2–4). The image alone tells the story; text is
   short, never a bare number or phrase that needs context, never long. Try another format only if the owner asks.
+  Draw thumbnail characters with `modules/thumb_kit.py` (owner, 2026-12-07, after a ChatGPT reference looked better):
+  big heads that fill the frame, hair with a centre parting, clear expressions (`bored`, `happy`, `worried`...), simple
+  poses (`chin_hand`, `raised_hand`), props with detail (`bread`, `shop`, `market_table`, striped awnings, sparkles).
+  Example `stories/positive_thinking_thumbnail_v4.py`. The props must match the story (no shop if she ends at a market).
+  The owner may also generate a thumbnail elsewhere from a prompt in this style: fine (non-realistic), note it in metadata.
 - **Cheap script fixes after narration:** narration segments are cached by position: never insert or delete a
   paragraph; change or extend existing paragraphs, so only those are re-recorded. Quote cost from
   `modules/narration.estimate()` before asking, not a guess. Re-check ElevenLabs usage a few minutes later (the
