@@ -10,14 +10,33 @@
     "source": "vidIQ keyword research, 2026-12-08 (Amsterdam)"
   },
   "titles": [
-    {"text": "Why Positive Thinking Doesn't Work (And What Does)", "type": "search"},
-    {"text": "She Pictured Her Dream Every Night for 2 Years. Nothing Happened.", "type": "browse"},
-    {"text": "Why Dreaming About Your Goals Can Stop You From Reaching Them", "type": "browse"}
+    {
+      "text": "Why Positive Thinking Doesn't Work (And What Does)",
+      "type": "search"
+    },
+    {
+      "text": "She Pictured Her Dream Every Night for 2 Years. Nothing Happened.",
+      "type": "browse"
+    },
+    {
+      "text": "Why Dreaming About Your Goals Can Stop You From Reaching Them",
+      "type": "browse"
+    }
   ],
   "chosen_title": "Why Positive Thinking Doesn't Work (And What Does)",
   "thumbnails": [
-    {"id": "A", "variant": "safe", "text": "2 YEARS.", "concept": "Nora in bed, smiling at a dream bubble of her own little bakery; her alarm clock on the nightstand. Warm orange background. True: the hook."},
-    {"id": "B", "variant": "bold", "text": "STOP DREAMING?", "concept": "Nora's dream bubble with a sticky note 'IF...' stuck on it. 'STOP' white, 'DREAMING?' in #E0552B. True as a question: the video's answer is 'not stop, dream one step further'."}
+    {
+      "id": "C",
+      "variant": "safe",
+      "text": "FEELS GOOD. GOES NOWHERE.",
+      "concept": "Two panels, same Nora: DREAM (laughing at her bakery) vs REAL LIFE (sad at her desk). True: the hook (two years of dreaming, no change)."
+    },
+    {
+      "id": "D",
+      "variant": "bold",
+      "text": "YOU'RE DREAMING WRONG.",
+      "concept": "Nora close-up, blissful, next to her dream bubble with an 'IF...' note. True: the video contrasts dreaming alone with dream + obstacle + if-then plan (S1-S3)."
+    }
   ],
   "hooks": [
     "For two years, Nora has quit her job every single night. Only in her head. She pictures her own little bakery. It feels wonderful. And every morning, she goes back to the same desk.",
@@ -26,9 +45,24 @@
   ],
   "chosen_hook": 0,
   "opening_scene": [
-    {"t": "0:00-0:08", "visual": "Nora in bed, dream bubble of her bakery", "line": "For two years, Nora has quit her job every single night. Only in her head.", "job": "tension in the first line (format change 1)"},
-    {"t": "0:08-0:18", "visual": "bubble pops, Nora at the office desk", "line": "She pictures her own little bakery... back to the same desk.", "job": "contradiction"},
-    {"t": "0:18-0:40", "visual": "key text 'Why isn't positive thinking working?'", "line": "So why isn't positive thinking working for her? ... that wonderful feeling ... starts with the word 'If.'", "job": "title promise + two open loops (the feeling, the word 'If')"}
+    {
+      "t": "0:00-0:08",
+      "visual": "Nora in bed, dream bubble of her bakery",
+      "line": "For two years, Nora has quit her job every single night. Only in her head.",
+      "job": "tension in the first line (format change 1)"
+    },
+    {
+      "t": "0:08-0:18",
+      "visual": "bubble pops, Nora at the office desk",
+      "line": "She pictures her own little bakery... back to the same desk.",
+      "job": "contradiction"
+    },
+    {
+      "t": "0:18-0:40",
+      "visual": "key text 'Why isn't positive thinking working?'",
+      "line": "So why isn't positive thinking working for her? ... that wonderful feeling ... starts with the word 'If.'",
+      "job": "title promise + two open loops (the feeling, the word 'If')"
+    }
   ],
   "ctas": {
     "soft_subscribe_at": "none spoken (6-min format)",
@@ -44,5 +78,6 @@
     "Don't say optimism or hope is bad: S1 shows expectations based on experience go with more effort (said in the script).",
     "S1 correlational; S2 student lab experiments; S3 small study: limits named in the script.",
     "No 'WOOP' (trademark-like name, not in papers read)."
-  ]
+  ],
+  "thumbnails_rejected": "v1 A '2 YEARS.' and B 'STOP DREAMING?': owner 2026-12-07 'تامبنیلا واقعا ضعیفن... هیچیو نشون نمیده'"
 }
