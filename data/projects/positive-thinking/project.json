@@ -26,7 +26,7 @@
       "why-we-stay-up-late"
     ]
   },
-  "stage": "AUDIO_QC",
+  "stage": "SCRIPT_APPROVED",
   "created_at": "2026-12-07T22:22:59+00:00",
   "history": [
     {
@@ -97,6 +97,24 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 429.909
+    },
+    {
+      "ts": "2026-12-07T22:54:36+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-07T22:54:41+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-07T22:54:41+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (script text approved in chat: \"خوبه\"; v003 only adds image directives, text identical to v002)",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md"
     }
   ],
   "narration_tempo": 1.0

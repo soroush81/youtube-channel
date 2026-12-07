@@ -2,10 +2,10 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (approved in chat: \"خوبه\", script_v002 and narration cost ~2,788 credits)",
-      "at": "2026-12-07T22:36:49+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md",
-      "sha256": "ea4bf7bde9e7da91f18afa31cde8694a8322bd13f0c032b7a4273c33ca4f1fb4",
+      "approved_by": "Channel owner (script text approved in chat: \"خوبه\"; v003 only adds image directives, text identical to v002)",
+      "at": "2026-12-07T22:54:41+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md",
+      "sha256": "56a6a5dc6b99563e63aaaecab206692f0a9956bcb1481e0ba0ca8d038b9d49fd",
       "notes": ""
     }
   },
@@ -16,6 +16,15 @@
       "at": "2026-12-07T22:36:49+00:00",
       "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md",
       "sha256": "ea4bf7bde9e7da91f18afa31cde8694a8322bd13f0c032b7a4273c33ca4f1fb4",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (script text approved in chat: \"خوبه\"; v003 only adds image directives, text identical to v002)",
+      "at": "2026-12-07T22:54:41+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md",
+      "sha256": "56a6a5dc6b99563e63aaaecab206692f0a9956bcb1481e0ba0ca8d038b9d49fd",
       "notes": "",
       "event": "approved"
     }
