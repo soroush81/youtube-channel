@@ -7,7 +7,7 @@ language they use. Keep replies short and practical; the owner reads on a phone.
 - **The Human Side · Psychology Stories** (@TheHumanSidePsych). Psychology + emotional storytelling,
   American English narration, global audience (US-first). Name was checked for trademark risk (Nov 2026): keep it.
 - Each long video: one everyday story with recurring illustrated characters, real peer-reviewed research
-  (verified by reading the source), honest limits, 3 small takeaways, warm ending. 8–9 min.
+  (verified by reading the source), honest limits, 3 small takeaways, warm ending. ~6 min from video 9 (5.5–6.8; was 8–9).
 - Shorts: cut from the approved long video (reuse its narration, zero TTS cost): `modules/short_excerpt.py`,
   examples `stories/never_ask_short.py`, `stories/im_fine_short.py`.
 - Playlist: "The Stories We Tell Ourselves" (long videos only).
@@ -88,6 +88,11 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   watch" ≥ 60%; keep Shorts ≤ ~70 s. `pipeline retention` runs Shorts-specific checks (`check_short`); judge the
   first line yourself too. Owner preferred the original calm openings of S5/S6 over new cold opens
   (2026-12-07): compare 'stayed to watch' of S3b (strong open) vs S5/S6 (calm open) before pushing this further.
+- **~6-minute videos that open on the conflict line** (owner, 2026-12-08, from video 9; first Level 1 change of
+  `docs/strategy/FORMAT_PLAN.md`): video 2's retention lost ~40% in the first 30 s on a scene-setting opening, and
+  viewers watch ~2:10 whatever the length (6:39 → 33%, 8:00 → 25%). Long videos are 5.5–6.8 min (~2,000 words, ~2,300
+  credits) and the first sentence is the conflict/tension line; the scene is set after. `pipeline retention` checks
+  length and `open_scene`. Evaluate on 2027-02-08 (scheduled check-in).
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
 
 ## Approved production choices

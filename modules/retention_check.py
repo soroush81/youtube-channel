@@ -21,8 +21,8 @@ RULES = {
     "promise_by_seconds": 40,      # the viewer knows the question the video answers by ~0:40
     "research_run_max_words": 150, # ~60 s of research at most before we return to a character
     "rehook_every_seconds": 100,   # an open question or turn at least every ~100 s
-    "min_minutes": 7.5,
-    "max_minutes": 9.5,
+    "min_minutes": 5.5,            # owner, 2026-12-08 (from video 9): ~6 min; viewers watch ~2:10 whatever the length
+    "max_minutes": 6.8,
     "no_cta_before_seconds": 60,   # no "subscribe/like" before the viewer got value
     "max_seconds_per_image": 12,   # a new illustration at least every ~12 s (when images are placed)
     "plant_by_seconds": 40,        # owner rule (2026-12-05): promise something specific early...
@@ -116,6 +116,15 @@ def check_script(script: Script) -> dict:
         issues.append({"severity": "warning", "rule": "hook_length",
                        "message": f"HOOK is {hook_words} words (~{_secs(hook_words):.0f} s). Keep it under "
                                   f"{RULES['hook_max_words']} words: one specific moment, one tension."})
+
+    # 1b. Opening line (owner, 2026-12-08): start on the conflict line, not scene-setting (video 2 lost ~40% in 30 s)
+    if script.paragraphs:
+        first = script.paragraphs[0].text.strip()
+        fm = re.match(r'(.+?[.?!]["”]?)(?:\s|$)', first)
+        fs = fm.group(1) if fm else first
+        if SCENE_SETTING_RE.match(fs):
+            issues.append({"severity": "warning", "rule": "open_scene",
+                           "message": f"Opens with scene-setting ('{fs[:50]}'). Start on the conflict line; set the scene after."})
 
     # 2. Promise: when does the viewer learn what question the video answers?
     q_start = next((s for s, p in timeline if p.section.upper() == "QUESTION"), None)
