@@ -34,4 +34,4 @@ Baseline (videos 1–3): AVD ~2:00 on 8-min videos (~25%). Shorts: S3 45% stayed
 | Mon 2027-12-06 | 1-year review | Progress toward 8,000 h / 1,000 subs; plan for year 2 |
 
 ## Log
-- 2026-12-07: plan saved; check-ins scheduled as scheduled tasks into this session (weekly: trig_012dB3iXdGCajXxTPghVtq9p; one-shots for 01-11, 02-08, 03-08, 06-07, 12-06). They wake this cloud session; if it is archived they may not fire, so the dates above are the backup.
+- 2026-12-07: plan saved. Check-ins are scheduled tasks that each start a FRESH session (not tied to any conversation), with a push notification: weekly trig_01Gr4p7Jetip7sXwRQDghuDC; one-shots trig_01U9PS8zVcZG2q9Pm1e6uJ3j (01-11), trig_01QcEMyjv5ZPHbufYvA4RFq7 (02-08), trig_01NhJeaa9dRayKAsS9Nkjb95 (03-08), trig_016uMVUd9eskWagJzEog7SKq (06-07), trig_017K9zvR1k6omRmX7TW2pb3S (12-06). They carry no connectors (not needed: they read the repo and talk to the owner).
