@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md",
       "sha256": "56a6a5dc6b99563e63aaaecab206692f0a9956bcb1481e0ba0ca8d038b9d49fd",
       "notes": ""
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\" after the 720p preview and thumbnail recommendation G main / I test)",
+      "at": "2026-12-07T23:22:22+00:00",
+      "artifact": "data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4",
+      "sha256": "1496ac5507f0ed2bbe1e339c8178f91f050858cee8ba73d0581db2faaf4da5ad",
+      "notes": ""
     }
   },
   "log": [
@@ -25,6 +33,15 @@
       "at": "2026-12-07T22:54:41+00:00",
       "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md",
       "sha256": "56a6a5dc6b99563e63aaaecab206692f0a9956bcb1481e0ba0ca8d038b9d49fd",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\" after the 720p preview and thumbnail recommendation G main / I test)",
+      "at": "2026-12-07T23:22:22+00:00",
+      "artifact": "data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4",
+      "sha256": "1496ac5507f0ed2bbe1e339c8178f91f050858cee8ba73d0581db2faaf4da5ad",
       "notes": "",
       "event": "approved"
     }
