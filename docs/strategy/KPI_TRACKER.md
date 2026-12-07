@@ -34,5 +34,6 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
 - 2026-12-06 video 3 day 1 (owner's Studio numbers): 61 impressions, CTR 6.6%, 8 views (7 engaged), AVD ~2:00.
 - 2026-12-06 video 3 at 24 h: 100 impressions, 14 views; Short S3 live since ~6 h. Advice: no changes for 48 h, keep the Mon/Wed/Fri Shorts schedule.
 - 2026-12-07 video 3 (~48 h): 24 views, impressions stalled at ~160. Advice: no re-upload/delete; check retention graph + traffic sources; Short S3b tonight; possible thumbnail test after 48 h.
+- 2026-12-07 Short S3 (~32 h): 14 views (Shorts feed 9, channel 3, browse 1, search 1), 5 engaged, stayed to watch 45.4% / swiped 54.6%, 0 subs. Shorts feed stopped after a few hours: the opening did not hold. Video 3: related video set correctly; 11 engaged views, 0.4 h watch time; retention graph still processing.
   Read: packaging works (CTR fine); the bottleneck is reach (YouTube barely showed it yet) and keeping viewers past the
   first minutes. Same ~2:00 AVD as videos 1-2. Videos 7-8 have the new plant-and-payoff opening; compare them.
