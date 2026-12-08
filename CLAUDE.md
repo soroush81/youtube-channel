@@ -119,8 +119,8 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
 
 ## Approved production choices
-- Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 1.15 from video 10 (owner, 2026-12-08, after
-  comparing PsychToons' faster pace: chose 1.15 from 1.0/1.1/1.15 clips; video 9 stays at 1.0). Set `narration_tempo` in project.json; changing tempo later is free. Mastered −16 LUFS. ~3,000 credits per 8-min video.
+- Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 1.15 from video 9 (owner, 2026-12-08, after
+  comparing PsychToons' faster pace: chose 1.15 from 1.0/1.1/1.15 clips; video 9 re-tempoed to 1.15 = 5:59, approved "خوبه"). Set `narration_tempo` in project.json; changing tempo later is free. Mastered −16 LUFS. ~3,000 credits per 8-min video.
 - Visuals: original flat illustrations drawn with `modules/illustration_kit.py` (one `stories/<video>.py` per
   video, rendered with headless Chromium). In-video text: Nunito. Thumbnails: Anton, warm orange background,
   heavy dark outline, accent word in #E0552B (see `stories/why_we_say_im_fine_thumbnail.py`). Keep this style

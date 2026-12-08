@@ -4,7 +4,7 @@ Proposed: **Saturday 9 January 2027, 19:00 (NL time)** (the Saturday after video
 You upload manually; nothing is published automatically.
 
 ## Files in this folder
-- `video_1080p.mp4` (1080p, 6:50): **upload this one**. Final QC PASS, approved by you: "خوبه"
+- `video_1080p.mp4` (1080p, 5:59, narration tempo 1.15): **upload this one**. Final QC PASS, approved by you: "خوبه" (2026-12-08, after the 1.15 preview)
 - `thumbnail_MAIN_G.png` → **upload this one** (DON'T JUST DREAM., your ChatGPT version)
 - `thumbnail_TEST_I.png` → for Test & Compare (same idea, drawn with our kit)
 - `subtitles.en.srt` → English subtitles
