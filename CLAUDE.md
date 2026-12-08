@@ -65,6 +65,10 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   "Why Some People...", "Psychology of People Who...", "Why You/We...", still in the viewer's search words and honest
   (never "feels illegal", "smarter than 99%", profanity, "dark psychology"). The story stays inside the video.
   `pipeline packaging` warns (`title_viewer`, shapes in `config/packaging_rules.yaml`).
+- **Broad tags** (owner, 2026-12-09: "تگایی که پیشنهاد میدی خیلی محدوده"): 15–25 tags, ~350–480 of the 500 chars:
+  main keyword + search variants, the method/research terms (and the cited researcher), the viewer's problem words,
+  broad topic (self improvement, psychology), channel. Still only relevant terms; no other creators, no spam.
+  Metadata validation flags fewer (`modules/youtube_metadata.py`, `TAGS_MIN`).
 - **Believable story details:** the problem in the story must feel real, not silly (a "two-line email" sounded absurd;
   a "five-minute email" works). Avoid confusing number pairs; one clear number beats two.
 - **Plain story English:** natural spoken American English, short sentences; casual forms are fine in dialogue.

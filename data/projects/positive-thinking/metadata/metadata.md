@@ -37,7 +37,7 @@ Narration voice generated with ElevenLabs from an original script written for Th
 
 ## Tags
 
-positive thinking, why positive thinking doesn't work, daydreaming, goals, motivation, if then plan, psychology, the human side, psychology stories, everyday psychology
+positive thinking, why positive thinking doesn't work, does positive thinking work, positive thinking psychology, daydreaming, dreaming vs doing, how to achieve your goals, why i can't start, stop procrastinating, motivation, goal setting, mental contrasting, if then plan, implementation intentions, Gabriele Oettingen, visualization, psychology of motivation, self improvement, psychology, psychology stories, animated psychology, everyday psychology, the human side
 
 ## Thumbnail
 
