@@ -25,7 +25,7 @@
       "people-who-never-ask-for-help"
     ]
   },
-  "stage": "FINAL_QC",
+  "stage": "FINAL_APPROVED",
   "created_at": "2026-12-08T08:55:12+00:00",
   "source_video": "why-we-dont-reach-out",
   "history": [
@@ -117,6 +117,11 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-08T18:52:15+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (in chat: \"برای ویدیوی ۴ شورت بذار تگ بیشترم قبلش بده\", after the preview v2; tags expanded to 20 as asked)"
     }
   ]
 }

@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md",
       "sha256": "78e8feb7a14d5117e752a5d320723c812d8fc283c38d53557885da1c566d9217",
       "notes": ""
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (in chat: \"برای ویدیوی ۴ شورت بذار تگ بیشترم قبلش بده\", after the preview v2; tags expanded to 20 as asked)",
+      "at": "2026-12-08T18:52:15+00:00",
+      "artifact": "data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4",
+      "sha256": "f082ebb5914a70b58e05ef63170fafb271389e2b449dee9e026d0ff5ccbed55c",
+      "notes": ""
     }
   },
   "log": [
@@ -16,6 +24,15 @@
       "at": "2026-12-08T08:56:32+00:00",
       "artifact": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md",
       "sha256": "78e8feb7a14d5117e752a5d320723c812d8fc283c38d53557885da1c566d9217",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (in chat: \"برای ویدیوی ۴ شورت بذار تگ بیشترم قبلش بده\", after the preview v2; tags expanded to 20 as asked)",
+      "at": "2026-12-08T18:52:15+00:00",
+      "artifact": "data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4",
+      "sha256": "f082ebb5914a70b58e05ef63170fafb271389e2b449dee9e026d0ff5ccbed55c",
       "notes": "",
       "event": "approved"
     }

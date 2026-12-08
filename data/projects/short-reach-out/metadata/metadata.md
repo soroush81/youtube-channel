@@ -25,7 +25,7 @@ Narration voice generated with ElevenLabs from an original script written for Th
 
 ## Tags
 
-friendship, old friends, reaching out, texting, psychology, the human side, shorts
+reaching out to old friends, texting old friends, should i text my old friend, old friends, reconnecting with old friends, losing touch with friends, reach out first, friendship, friendship psychology, friendship advice, social connection, loneliness, underestimating appreciation, Peggy Liu, psychology facts, psychology, relationships, psychology shorts, the human side, psychology stories
 
 ## Thumbnail
 
