@@ -1,22 +1,50 @@
 # Final QC — PASS
 
 - Video: `/home/user/youtube-channel/data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4` (16:9, final)
-- Duration: 8.12 min · Production cost: $0.65
-- Approval: awaiting human approval
+- Duration: 6.27 min · Production cost: $0.65
+- Approval: FINAL approved
 
 ## Issues
 
-- **minor** [subtitles] cue 134: reading speed 20.2 chars/s
+- **minor** [audio] Pace is 176.1 words/min (expected 120–175).
+- **minor** [subtitles] cue 1: reading speed 22.6 chars/s
+- **minor** [subtitles] cue 5: reading speed 20.2 chars/s
+- **minor** [subtitles] cue 24: reading speed 21.7 chars/s
+- **minor** [subtitles] cue 35: reading speed 22.2 chars/s
+- **minor** [subtitles] cue 39: reading speed 21.0 chars/s
+- **minor** [subtitles] cue 43: reading speed 22.9 chars/s
+- **minor** [subtitles] cue 54: reading speed 20.9 chars/s
+- **minor** [subtitles] cue 56: reading speed 26.3 chars/s
+- **minor** [subtitles] cue 81: reading speed 23.1 chars/s
+- **minor** [subtitles] cue 88: reading speed 24.6 chars/s
+- **minor** [subtitles] cue 90: reading speed 20.4 chars/s
+- **minor** [subtitles] cue 92: reading speed 21.0 chars/s
+- **minor** [subtitles] cue 107: reading speed 22.6 chars/s
+- **minor** [subtitles] cue 110: reading speed 21.9 chars/s
+- **minor** [subtitles] cue 116: reading speed 20.4 chars/s
+- **minor** [subtitles] cue 118: reading speed 22.8 chars/s
+- **minor** [subtitles] cue 120: reading speed 21.4 chars/s
+- **minor** [subtitles] cue 122: reading speed 20.1 chars/s
+- **minor** [subtitles] cue 126: reading speed 20.0 chars/s
+- **minor** [subtitles] cue 129: reading speed 26.0 chars/s
+- **minor** [subtitles] cue 132: reading speed 26.8 chars/s
+- **minor** [subtitles] cue 141: reading speed 22.1 chars/s
+- **minor** [subtitles] cue 145: reading speed 22.5 chars/s
+- **minor** [subtitles] cue 147: reading speed 20.3 chars/s
+- **minor** [subtitles] cue 148: reading speed 22.7 chars/s
+- **minor** [subtitles] cue 149: reading speed 22.9 chars/s
+- **minor** [subtitles] cue 155: reading speed 23.9 chars/s
 - **minor** [metadata] ALL CAPS word in title: 'Why "Just Focus" Doesn\'t Work (ADHD)'
 - **minor** [metadata] ALL CAPS word in title: 'It Was a 5-Minute Email. It Took All Day. (ADHD)'
 - **minor** [metadata] ALL CAPS word in title: 'She\'s Not Lazy: What "Just Focus" Misses About ADHD'
 - **minor** [metadata] ALL CAPS word in title: 'Why "Just Focus" Doesn\'t Work (ADHD)'
+- **minor** [metadata] Only 9 tags / 121 chars: use 15-25 tags, ~350-480 chars (main keyword + variants, method/research terms, problem words, broad topic, channel)
 - **minor** [thumbnail] Low contrast (2.02:1, want ≥ 4.5:1).
 - **major** [compliance:medical_claims] “diagnosis” … 'd changed how they saw themselves. Some hid their diagnosis. Some worked twice as hard just to avoid it.  If '
 - **major** [compliance:medical_claims] “diagnosis” … 'e An early finding small sample, mostly women, no diagnosis needed to take part Ellie ADHD diagnosis two year'
 - **major** [compliance:medical_claims] “diagnosis” … 'l information. It is not medical advice and not a diagnosis. If you recognize yourself in this story, talking'
-- **major** [compliance:people] “Email Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character
 - **major** [compliance:people] “Hi Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character
+- **major** [compliance:people] “Email Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character
 
 ## Human checklist (not automated)
 

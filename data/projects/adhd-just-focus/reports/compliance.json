@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T21:52:58+00:00",
+  "checked_at": "2026-12-08T22:50:11+00:00",
   "result": "PASS",
   "issues": [
     {
@@ -23,13 +23,13 @@
     {
       "severity": "major",
       "area": "people",
-      "message": "“Email Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
+      "message": "“Hi Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
       "where": "narration"
     },
     {
       "severity": "major",
       "area": "people",
-      "message": "“Hi Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
+      "message": "“Email Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
       "where": "narration"
     }
   ],

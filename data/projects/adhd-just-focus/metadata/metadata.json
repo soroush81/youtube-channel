@@ -48,57 +48,52 @@
       "title": "The five-minute email"
     },
     {
-      "time": "0:21",
-      "seconds": 21.5,
+      "time": "0:16",
+      "seconds": 16.83,
       "title": "Why can't she just focus?"
     },
     {
       "time": "0:43",
-      "seconds": 43.23,
-      "title": "Maybe you know an Ellie"
-    },
-    {
-      "time": "0:55",
-      "seconds": 55.88,
+      "seconds": 43.2,
       "title": "9:14 a.m."
     },
     {
-      "time": "2:13",
-      "seconds": 133.32,
+      "time": "1:43",
+      "seconds": 103.01,
       "title": "Time and putting things off"
     },
     {
-      "time": "2:59",
-      "seconds": 179.77,
+      "time": "2:18",
+      "seconds": 138.55,
       "title": "\"If you really cared\""
     },
     {
-      "time": "3:56",
-      "seconds": 236.26,
+      "time": "3:02",
+      "seconds": 182.34,
       "title": "The word"
     },
     {
-      "time": "4:59",
-      "seconds": 299.99,
+      "time": "3:51",
+      "seconds": 231.27,
       "title": "She explains"
     },
     {
-      "time": "6:00",
-      "seconds": 360.52,
+      "time": "4:38",
+      "seconds": 278.3,
       "title": "What understanding changed"
     },
     {
-      "time": "6:50",
-      "seconds": 410.91,
+      "time": "5:16",
+      "seconds": 316.85,
       "title": "Three small things"
     },
     {
-      "time": "7:46",
-      "seconds": 466.81,
+      "time": "5:59",
+      "seconds": 359.98,
       "title": "First line?"
     }
   ],
-  "full_description": "It's a five-minute email. Ellie opened it at 9:14 this morning. It's now 4:40, and it still says \"Hi Mark.\" She hasn't been lazy. She's been trying all day.\n\nEllie has ADHD. In this story we follow one ordinary day, and the evening her boyfriend says the line she's heard her whole life: \"If you really cared, you'd just do it.\" Along the way we look at what research says: a study in which 162 adults with ADHD or strong ADHD traits described the criticism they get from people close to them, a review of research on time perception in adults with ADHD, and a small study on attention and putting things off. We cover the honest limits of this research and three small things that can help more than \"just focus.\"\n\nThis video explains research for general information. It is not medical advice and not a diagnosis. If you recognize yourself in this story, talking to a professional can help you understand what's going on.\n\nSources\n[S1] Beaton, D. M., Sirois, F., & Milne, E. (2022). Experiences of criticism in adults with ADHD: A qualitative study. PLOS ONE, 17(2), e0263366. https://doi.org/10.1371/journal.pone.0263366\n[S2] Mette, C. (2023). Time Perception in Adult ADHD: Findings from a Decade—A Review. International Journal of Environmental Research and Public Health, 20(4), 3098. https://doi.org/10.3390/ijerph20043098\n[S3] Niermann, H. C. M., & Scheres, A. (2014). The relation between procrastination and symptoms of attention-deficit hyperactivity disorder (ADHD) in undergraduate students. International Journal of Methods in Psychiatric Research, 23(4), 411–421. https://doi.org/10.1002/mpr.1440\n\nChapters\n0:00 The five-minute email\n0:21 Why can't she just focus?\n0:43 Maybe you know an Ellie\n0:55 9:14 a.m.\n2:13 Time and putting things off\n2:59 \"If you really cared\"\n3:56 The word\n4:59 She explains\n6:00 What understanding changed\n6:50 Three small things\n7:46 First line?\n\nNarration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.",
+  "full_description": "It's a five-minute email. Ellie opened it at 9:14 this morning. It's now 4:40, and it still says \"Hi Mark.\" She hasn't been lazy. She's been trying all day.\n\nEllie has ADHD. In this story we follow one ordinary day, and the evening her boyfriend says the line she's heard her whole life: \"If you really cared, you'd just do it.\" Along the way we look at what research says: a study in which 162 adults with ADHD or strong ADHD traits described the criticism they get from people close to them, a review of research on time perception in adults with ADHD, and a small study on attention and putting things off. We cover the honest limits of this research and three small things that can help more than \"just focus.\"\n\nThis video explains research for general information. It is not medical advice and not a diagnosis. If you recognize yourself in this story, talking to a professional can help you understand what's going on.\n\nSources\n[S1] Beaton, D. M., Sirois, F., & Milne, E. (2022). Experiences of criticism in adults with ADHD: A qualitative study. PLOS ONE, 17(2), e0263366. https://doi.org/10.1371/journal.pone.0263366\n[S2] Mette, C. (2023). Time Perception in Adult ADHD: Findings from a Decade—A Review. International Journal of Environmental Research and Public Health, 20(4), 3098. https://doi.org/10.3390/ijerph20043098\n[S3] Niermann, H. C. M., & Scheres, A. (2014). The relation between procrastination and symptoms of attention-deficit hyperactivity disorder (ADHD) in undergraduate students. International Journal of Methods in Psychiatric Research, 23(4), 411–421. https://doi.org/10.1002/mpr.1440\n\nChapters\n0:00 The five-minute email\n0:16 Why can't she just focus?\n0:43 9:14 a.m.\n1:43 Time and putting things off\n2:18 \"If you really cared\"\n3:02 The word\n3:51 She explains\n4:38 What understanding changed\n5:16 Three small things\n5:59 First line?\n\nNarration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.",
   "validation": [
     {
       "severity": "minor",
@@ -115,6 +110,10 @@
     {
       "severity": "minor",
       "message": "ALL CAPS word in title: 'Why \"Just Focus\" Doesn\\'t Work (ADHD)'"
+    },
+    {
+      "severity": "minor",
+      "message": "Only 9 tags / 121 chars: use 15-25 tags, ~350-480 chars (main keyword + variants, method/research terms, problem words, broad topic, channel)"
     }
   ],
   "synthetic_content_note": "Review YouTube's 'altered or synthetic content' setting before upload. AI narration of an original script with abstract visuals typically does not depict real people or events realistically, but the decision is yours."

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T21:52:58+00:00",
+  "checked_at": "2026-12-08T22:50:11+00:00",
   "video": "/home/user/youtube-channel/data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4",
   "aspect": "16:9",
   "mode": "final",
@@ -7,8 +7,169 @@
   "issues": [
     {
       "severity": "minor",
-      "cue": 134,
-      "message": "cue 134: reading speed 20.2 chars/s",
+      "area": "audio",
+      "message": "Pace is 176.1 words/min (expected 120–175)."
+    },
+    {
+      "severity": "minor",
+      "cue": 1,
+      "message": "cue 1: reading speed 22.6 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 5,
+      "message": "cue 5: reading speed 20.2 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 24,
+      "message": "cue 24: reading speed 21.7 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 35,
+      "message": "cue 35: reading speed 22.2 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 39,
+      "message": "cue 39: reading speed 21.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 43,
+      "message": "cue 43: reading speed 22.9 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 54,
+      "message": "cue 54: reading speed 20.9 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 56,
+      "message": "cue 56: reading speed 26.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 81,
+      "message": "cue 81: reading speed 23.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 88,
+      "message": "cue 88: reading speed 24.6 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 90,
+      "message": "cue 90: reading speed 20.4 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 92,
+      "message": "cue 92: reading speed 21.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 107,
+      "message": "cue 107: reading speed 22.6 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 110,
+      "message": "cue 110: reading speed 21.9 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 116,
+      "message": "cue 116: reading speed 20.4 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 118,
+      "message": "cue 118: reading speed 22.8 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 120,
+      "message": "cue 120: reading speed 21.4 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 122,
+      "message": "cue 122: reading speed 20.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 126,
+      "message": "cue 126: reading speed 20.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 129,
+      "message": "cue 129: reading speed 26.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 132,
+      "message": "cue 132: reading speed 26.8 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 141,
+      "message": "cue 141: reading speed 22.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 145,
+      "message": "cue 145: reading speed 22.5 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 147,
+      "message": "cue 147: reading speed 20.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 148,
+      "message": "cue 148: reading speed 22.7 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 149,
+      "message": "cue 149: reading speed 22.9 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 155,
+      "message": "cue 155: reading speed 23.9 chars/s",
       "area": "subtitles"
     },
     {
@@ -29,6 +190,11 @@
     {
       "severity": "minor",
       "message": "ALL CAPS word in title: 'Why \"Just Focus\" Doesn\\'t Work (ADHD)'",
+      "area": "metadata"
+    },
+    {
+      "severity": "minor",
+      "message": "Only 9 tags / 121 chars: use 15-25 tags, ~350-480 chars (main keyword + variants, method/research terms, problem words, broad topic, channel)",
       "area": "metadata"
     },
     {
@@ -54,16 +220,16 @@
     {
       "severity": "major",
       "area": "compliance:people",
-      "message": "“Email Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character"
+      "message": "“Hi Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character"
     },
     {
       "severity": "major",
       "area": "compliance:people",
-      "message": "“Hi Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character"
+      "message": "“Email Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character"
     }
   ],
   "video_facts": {
-    "duration": 487.366667,
+    "duration": 376.066667,
     "width": 1920,
     "height": 1080,
     "fps": "30/1",
@@ -72,12 +238,12 @@
     "black_segments": []
   },
   "audio": {
-    "duration": 487.349,
-    "lufs": -15.98,
-    "peak": -1.495589,
+    "duration": 376.044,
+    "lufs": -16.02,
+    "peak": -1.494959,
     "passed": true
   },
-  "estimated_duration_min": 8.12,
+  "estimated_duration_min": 6.27,
   "production_cost_usd": 0.6518,
   "assets": [
     {
@@ -350,5 +516,5 @@
     "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
     "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line."
   ],
-  "approval_status": "awaiting human approval"
+  "approval_status": "FINAL approved"
 }

@@ -21,16 +21,15 @@ Sources
 
 Chapters
 0:00 The five-minute email
-0:21 Why can't she just focus?
-0:43 Maybe you know an Ellie
-0:55 9:14 a.m.
-2:13 Time and putting things off
-2:59 "If you really cared"
-3:56 The word
-4:59 She explains
-6:00 What understanding changed
-6:50 Three small things
-7:46 First line?
+0:16 Why can't she just focus?
+0:43 9:14 a.m.
+1:43 Time and putting things off
+2:18 "If you really cared"
+3:02 The word
+3:51 She explains
+4:38 What understanding changed
+5:16 Three small things
+5:59 First line?
 
 Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
 
@@ -53,3 +52,4 @@ What's one small task that always takes you way longer than it "should"?
 - **minor** ALL CAPS word in title: 'It Was a 5-Minute Email. It Took All Day. (ADHD)'
 - **minor** ALL CAPS word in title: 'She\'s Not Lazy: What "Just Focus" Misses About ADHD'
 - **minor** ALL CAPS word in title: 'Why "Just Focus" Doesn\'t Work (ADHD)'
+- **minor** Only 9 tags / 121 chars: use 15-25 tags, ~350-480 chars (main keyword + variants, method/research terms, problem words, broad topic, channel)
