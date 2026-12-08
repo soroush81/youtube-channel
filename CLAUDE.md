@@ -77,6 +77,11 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   "after", the same character big on both sides, max ~3 words of Anton across the top with one accent word
   (template: `stories/positive_thinking_thumbnail_v3.py`, like videos 2–4). The image alone tells the story; text is
   short, never a bare number or phrase that needs context, never long. Try another format only if the owner asks.
+  **From video 10: always one "metaphor" + one "before_after" thumbnail** (owner, 2026-12-08, "تامبنیلم اوکیم", after
+  comparing PsychToons, whose hits use this): metaphor = one simple character + ONE big symbolic object (e.g. a heavy
+  backpack, a locked door, a glowing brain), lots of empty space, 2–3 Anton words naming the viewer or the promise,
+  one accent word; warm channel colours, not their black/white. Set `"format"` on each thumbnail in packaging.json
+  (`pipeline packaging` warns if one is missing). A/B test them and record which wins.
   Draw thumbnail characters with `modules/thumb_kit.py` (owner, 2026-12-07, after a ChatGPT reference looked better):
   big heads that fill the frame, hair with a centre parting, clear expressions (`bored`, `happy`, `worried`...), simple
   poses (`chin_hand`, `raised_hand`), props with detail (`bread`, `shop`, `market_table`, striped awnings, sparkles).

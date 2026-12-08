@@ -74,6 +74,11 @@ def check_packaging(pkg: dict, narration_text: str | None = None, rules: dict | 
     kinds = {t.get("variant") for t in thumbs}
     if thumbs and not {"safe", "bold"} <= kinds:
         add("info", "thumbnail_variants", "Label one thumbnail variant 'safe' and one 'bold' so the A/B test answers a question.")
+    want = set(r["thumbnail"].get("required_formats", []))
+    have = {t.get("format") for t in thumbs}
+    if thumbs and want and not want <= have:
+        add("warning", "thumbnail_format", "Thumbnails need format " + " + ".join(sorted(want)) +
+            f" (one each, 'format' field; have: {', '.join(sorted(str(h) for h in have))}). Owner rule 2026-12-08.")
     title_words = _content(chosen, stop)
     for t in thumbs:
         txt = t.get("text", "")
