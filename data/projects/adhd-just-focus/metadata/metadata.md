@@ -35,7 +35,7 @@ Narration voice generated with ElevenLabs from an original script written for Th
 
 ## Tags
 
-adhd, adult adhd, adhd not lazy, just focus, procrastination, psychology, the human side, psychology stories, everyday psychology
+adhd, adult adhd, adhd not lazy, why just focus doesn't work, just focus, adhd focus, adhd and procrastination, adhd explained, living with adhd, adhd at work, why can't i focus, not lazy, procrastination, focus, adhd awareness, mental health awareness, psychology, psychology explained, psychology stories, everyday psychology, the human side, adhd story, adhd psychology, how to focus
 
 ## Thumbnail
 
@@ -52,4 +52,3 @@ What's one small task that always takes you way longer than it "should"?
 - **minor** ALL CAPS word in title: 'It Was a 5-Minute Email. It Took All Day. (ADHD)'
 - **minor** ALL CAPS word in title: 'She\'s Not Lazy: What "Just Focus" Misses About ADHD'
 - **minor** ALL CAPS word in title: 'Why "Just Focus" Doesn\'t Work (ADHD)'
-- **minor** Only 9 tags / 121 chars: use 15-25 tags, ~350-480 chars (main keyword + variants, method/research terms, problem words, broad topic, channel)

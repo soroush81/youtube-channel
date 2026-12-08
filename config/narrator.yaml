@@ -12,7 +12,7 @@ voice_settings:
   similarity_boost: 0.75
 # v3 ignores the speed setting (tested), so pacing is applied after generation with
 # FFmpeg atempo, which slows speech without changing pitch.
-post_tempo: 1.15          # owner, 2026-12-08: chose 1.15 from 1.0/1.1/1.15 clips (closer to PsychToons pace); ≈ 170 wpm with pauses
+post_tempo: 1.2           # owner, 2026-12-09: "از دفه دیگه ۱.۲۰ کافیه" (after video 8 at 1.25); ≈ 176 wpm with pauses
 # v3 audio tags shape delivery. They go ONLY into the text sent to ElevenLabs,
 # never into subtitles or on-screen text. Use sparingly: one per paragraph at most.
 emotion_cues:

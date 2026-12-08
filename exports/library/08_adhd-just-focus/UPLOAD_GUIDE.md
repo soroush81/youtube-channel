@@ -4,7 +4,7 @@ Proposed: **Saturday 2 January 2027, 19:00 (NL time)** (the Saturday after video
 You upload manually; nothing is published automatically.
 
 ## Files in this folder
-- `video_1080p.mp4` (1080p, 8:07): **upload this one**. Final QC PASS, approved by you: "خوبه"
+- `video_1080p.mp4` (1080p, 6:16, narration tempo 1.25): **upload this one**. Final QC PASS, approved by you: "خوبه" (2026-12-09, after the 1.25 preview)
 - `thumbnail_MAIN_B.png` → **upload this one** (NOT LAZY.)
 - `thumbnail_TEST_A.png` → for Test & Compare (ALL DAY.)
 - `subtitles.en.srt` → English subtitles

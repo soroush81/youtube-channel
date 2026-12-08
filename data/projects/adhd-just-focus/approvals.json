@@ -10,11 +10,11 @@
     },
     "FINAL": {
       "gate": "FINAL",
-      "approved_by": "Channel owner (approved in chat: \"خوبه\")",
-      "at": "2026-12-05T22:02:18+00:00",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\" after the 720p preview of the tempo-1.25 re-render, 6:16; replaces the 8:07 tempo-0.95 version, kept in approved_v1_tempo0.95/)",
+      "at": "2026-12-08T22:57:31+00:00",
       "artifact": "data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4",
-      "sha256": "bd9c92030bbb1870d36902636d5446e2ee3003a401f945cae5773336b6b65bbe",
-      "notes": "Owner watched the 720p preview. Thumbnail: B (NOT LAZY.) main, A (ALL DAY.) test (owner deferred to Claude)."
+      "sha256": "7b6ee266f4527216a2f896b85e7cf88e57959153ce83bbbe4869ee26dfc4dd16",
+      "notes": ""
     }
   },
   "log": [
@@ -61,6 +61,15 @@
       "artifact": "data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4",
       "sha256": "bd9c92030bbb1870d36902636d5446e2ee3003a401f945cae5773336b6b65bbe",
       "notes": "Owner watched the 720p preview. Thumbnail: B (NOT LAZY.) main, A (ALL DAY.) test (owner deferred to Claude).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\" after the 720p preview of the tempo-1.25 re-render, 6:16; replaces the 8:07 tempo-0.95 version, kept in approved_v1_tempo0.95/)",
+      "at": "2026-12-08T22:57:31+00:00",
+      "artifact": "data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4",
+      "sha256": "7b6ee266f4527216a2f896b85e7cf88e57959153ce83bbbe4869ee26dfc4dd16",
+      "notes": "",
       "event": "approved"
     }
   ]

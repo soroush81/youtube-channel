@@ -22,7 +22,7 @@
     "created_at": "2026-11-29T20:13:17+00:00",
     "similar_to": []
   },
-  "stage": "FINAL_QC",
+  "stage": "FINAL_APPROVED",
   "created_at": "2026-12-05T20:29:26+00:00",
   "history": [
     {
@@ -206,6 +206,11 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-08T22:57:37+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"خوبه\" after the 720p preview of the tempo-1.25 re-render, 6:16; replaces the 8:07 tempo-0.95 version, kept in approved_v1_tempo0.95/)"
     }
   ],
   "narration_tempo": 1.25

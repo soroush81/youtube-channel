@@ -18,12 +18,27 @@
     "adhd",
     "adult adhd",
     "adhd not lazy",
+    "why just focus doesn't work",
     "just focus",
+    "adhd focus",
+    "adhd and procrastination",
+    "adhd explained",
+    "living with adhd",
+    "adhd at work",
+    "why can't i focus",
+    "not lazy",
     "procrastination",
+    "focus",
+    "adhd awareness",
+    "mental health awareness",
     "psychology",
-    "the human side",
+    "psychology explained",
     "psychology stories",
-    "everyday psychology"
+    "everyday psychology",
+    "the human side",
+    "adhd story",
+    "adhd psychology",
+    "how to focus"
   ],
   "thumbnail_concept": "Main: B (Ellie among faded words messy/careless/lazy, text NOT LAZY.). Test & Compare: A (Ellie at laptop, 'Hi Mark,', clock 4:40, text ALL DAY.). Owner deferred the choice to Claude's recommendation (Dec 5 2026: 'نمیدونم نظر خودت چیه'). HTML/CSS template.",
   "thumbnail_text": "Not lazy.",
@@ -110,10 +125,6 @@
     {
       "severity": "minor",
       "message": "ALL CAPS word in title: 'Why \"Just Focus\" Doesn\\'t Work (ADHD)'"
-    },
-    {
-      "severity": "minor",
-      "message": "Only 9 tags / 121 chars: use 15-25 tags, ~350-480 chars (main keyword + variants, method/research terms, problem words, broad topic, channel)"
     }
   ],
   "synthetic_content_note": "Review YouTube's 'altered or synthetic content' setting before upload. AI narration of an original script with abstract visuals typically does not depict real people or events realistically, but the decision is yours."
