@@ -65,6 +65,10 @@ def check_packaging(pkg: dict, narration_text: str | None = None, rules: dict | 
         caps = [w for w in re.findall(r"\b[A-Z]{2,}\b", chosen) if w not in {"ADHD", "OK", "AM", "PM", "I"}]
         if len(caps) > r["title"]["max_all_caps_words"]:
             add("warning", "title_caps", f"Too many ALL-CAPS words in the title ({', '.join(caps)}).")
+        vs = r["title"].get("viewer_shapes", [])
+        if vs and not any(re.search(p, chosen.lower()) for p in vs):
+            add("warning", "title_viewer", "Title should name the viewer or people like them ('Why Some People...', "
+                "'Psychology of People Who...', 'Why You...'). Owner rule 2026-12-08.")
         if not any(re.search(p, chosen.lower()) for p in r["title"]["proven_shapes"]):
             add("info", "title_shape", "Title doesn't use a proven shape (fine if intentional; see packaging_rules.yaml).")
 

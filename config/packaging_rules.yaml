@@ -8,6 +8,14 @@ title:
   ideal_max_chars: 50
   max_all_caps_words: 1
   # Proven shapes in our niche (vidIQ outliers 2026-12-01). Not required, just reported.
+  # Owner rule 2026-12-08 (after comparing PsychToons): the chosen title names the viewer / people like them.
+  # Warning if the chosen title matches none of these. Honest only: no "feels illegal", "smarter than 99%".
+  viewer_shapes:
+    - "^(the )?psychology of "
+    - "^why some people "
+    - "^why (you|we) "
+    - "^people who "
+    - "^\\d+ signs (you|of people)"
   proven_shapes:
     - "^the psychology of (people who|why)"
     - "^why (you|we) can'?t stop"

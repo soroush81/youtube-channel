@@ -60,6 +60,11 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   impressions = idea/words): run vidIQ keyword research (5 credits per call) on the topic, put the result in
   `packaging.json` as `search_check` {keyword, monthly_searches, competition, source}, show it in the pitch, and
   write the title in the viewer's search words. `pipeline packaging` warns if it is missing or unused.
+- **Titles name the viewer** (owner, 2026-12-08, "اره هر دو رو انجام بده", after comparing PsychToons, whose hits
+  are "Psychology of People Who Go Quiet When They're Hurt", "Why Some People Are Meant to Walk Alone"): shapes
+  "Why Some People...", "Psychology of People Who...", "Why You/We...", still in the viewer's search words and honest
+  (never "feels illegal", "smarter than 99%", profanity, "dark psychology"). The story stays inside the video.
+  `pipeline packaging` warns (`title_viewer`, shapes in `config/packaging_rules.yaml`).
 - **Believable story details:** the problem in the story must feel real, not silly (a "two-line email" sounded absurd;
   a "five-minute email" works). Avoid confusing number pairs; one clear number beats two.
 - **Plain story English:** natural spoken American English, short sentences; casual forms are fine in dialogue.
