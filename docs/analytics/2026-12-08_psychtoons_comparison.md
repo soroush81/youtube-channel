@@ -36,3 +36,15 @@ viewed (i.ytimg.com blocked by the network policy), so no thumbnail comparison.
    themselves but are kind, walking alone / loners, black sheep child), written our way with real studies.
 3. Keep ~6 min for now (our data: viewers leave ~2:10); test one ~9–10 min video only after videos 9–10 data.
 4. Frequency: they win by volume. Later consider 2 long videos/week (~2,500 TTS credits each) if budget allows.
+
+## Thumbnails (from the owner's screenshot, Popular tab)
+- One simple bald/plain character + ONE big symbolic object (glowing brain in hands, octopus arms holding tools,
+  bullets stopped by a hand), lots of empty space. Black or white background; one grey scene (go quiet when hurt).
+- 2–3 words, heavy black (or white) caps, one red accent word: "DO IT ANYWAY", "LEARN ANYTHING",
+  "TOO MANY INTERESTS?", "FIX ANYTHING". The emotional one uses a yellow label: "PEOPLE WHO GO QUIET WHEN HURT".
+- The text names the viewer or the promise; the image is one metaphor, not a scene.
+- Ours: warm orange before/after with a story scene. Idea to test: one metaphor object + 2–3 words naming the viewer.
+
+## Narration speed
+- Owner: their narrator speaks clearly faster. Local transcription could not be installed (blocked), so wpm
+  was not measured. Sent the owner video 9 samples at tempo 1.0 / 1.1 / 1.15 (re-tempo is free) to choose.
