@@ -1,13 +1,23 @@
 # Final QC — PASS
 
 - Video: `/home/user/youtube-channel/data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4` (16:9, final)
-- Duration: 6.83 min · Production cost: $0.54
-- Approval: awaiting human approval
+- Duration: 5.98 min · Production cost: $0.54
+- Approval: FINAL approved
 
 ## Issues
 
-- **minor** [subtitles] cue 95: reading speed 20.3 chars/s
-- **minor** [thumbnail] No thumbnail report
+- **minor** [subtitles] cue 24: reading speed 20.1 chars/s
+- **minor** [subtitles] cue 34: reading speed 22.9 chars/s
+- **minor** [subtitles] cue 38: reading speed 20.6 chars/s
+- **minor** [subtitles] cue 57: reading speed 22.5 chars/s
+- **minor** [subtitles] cue 73: reading speed 22.8 chars/s
+- **minor** [subtitles] cue 90: reading speed 20.1 chars/s
+- **minor** [subtitles] cue 93: reading speed 21.3 chars/s
+- **minor** [subtitles] cue 95: reading speed 23.0 chars/s
+- **minor** [subtitles] cue 106: reading speed 22.7 chars/s
+- **minor** [subtitles] cue 107: reading speed 21.2 chars/s
+- **minor** [subtitles] cue 134: reading speed 22.7 chars/s
+- **minor** [thumbnail] Low contrast (3.06:1, want ≥ 4.5:1).
 - **major** [compliance:violence_mentions] “blood” … 'ss energized afterward. One even found that their blood pressure, a sign of energy, went down. And studen'
 - **major** [compliance:violence_mentions] “blood” … ' (2011), Educational Psychology A sign of energy (blood pressure) went down Kappes &amp; Oettingen (2011)'
 

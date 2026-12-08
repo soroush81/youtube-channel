@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T23:11:32+00:00",
+  "checked_at": "2026-12-08T17:48:05+00:00",
   "video": "/home/user/youtube-channel/data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4",
   "aspect": "16:9",
   "mode": "final",
@@ -7,14 +7,74 @@
   "issues": [
     {
       "severity": "minor",
+      "cue": 24,
+      "message": "cue 24: reading speed 20.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 34,
+      "message": "cue 34: reading speed 22.9 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 38,
+      "message": "cue 38: reading speed 20.6 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 57,
+      "message": "cue 57: reading speed 22.5 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 73,
+      "message": "cue 73: reading speed 22.8 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 90,
+      "message": "cue 90: reading speed 20.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 93,
+      "message": "cue 93: reading speed 21.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
       "cue": 95,
-      "message": "cue 95: reading speed 20.3 chars/s",
+      "message": "cue 95: reading speed 23.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 106,
+      "message": "cue 106: reading speed 22.7 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 107,
+      "message": "cue 107: reading speed 21.2 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 134,
+      "message": "cue 134: reading speed 22.7 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
       "area": "thumbnail",
-      "message": "No thumbnail report"
+      "message": "Low contrast (3.06:1, want ≥ 4.5:1)."
     },
     {
       "severity": "major",
@@ -28,7 +88,7 @@
     }
   ],
   "video_facts": {
-    "duration": 409.533333,
+    "duration": 358.766667,
     "width": 1920,
     "height": 1080,
     "fps": "30/1",
@@ -37,12 +97,12 @@
     "black_segments": []
   },
   "audio": {
-    "duration": 409.532,
-    "lufs": -15.97,
-    "peak": -1.490552,
+    "duration": 358.745,
+    "lufs": -15.99,
+    "peak": -1.492755,
     "passed": true
   },
-  "estimated_duration_min": 6.83,
+  "estimated_duration_min": 5.98,
   "production_cost_usd": 0.5401,
   "assets": [
     {
@@ -319,5 +379,5 @@
     "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
     "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line."
   ],
-  "approval_status": "awaiting human approval"
+  "approval_status": "FINAL approved"
 }

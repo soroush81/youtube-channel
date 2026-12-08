@@ -1,0 +1,13 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/positive-thinking/thumbnails/thumbnail.jpg",
+  "small_preview": "/home/user/youtube-channel/data/projects/positive-thinking/thumbnails/thumbnail_small.png",
+  "text": "Don't just dream.",
+  "words": 3,
+  "contrast_ratio": 3.06,
+  "bytes": 63997,
+  "text_height_px_at_168w": 20.7,
+  "issues": [
+    "Low contrast (3.06:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
+}
