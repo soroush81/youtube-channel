@@ -100,8 +100,8 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   (2026-12-07): compare 'stayed to watch' of S3b (strong open) vs S5/S6 (calm open) before pushing this further.
 - **~6-minute videos that open on the conflict line** (owner, 2026-12-08, from video 9; first Level 1 change of
   `docs/strategy/FORMAT_PLAN.md`): video 2's retention lost ~40% in the first 30 s on a scene-setting opening, and
-  viewers watch ~2:10 whatever the length (6:39 → 33%, 8:00 → 25%). Long videos are 5.5–6.8 min (~850 words at ~148 wpm with tempo 1.0, ~2,300–2,600
-  credits; owner found video 9's 6:50 a bit long) and the first sentence is the conflict/tension line; the scene is set after. `pipeline retention` checks
+  viewers watch ~2:10 whatever the length (6:39 → 33%, 8:00 → 25%). Long videos are 5.5–6.8 min (~950–1,150 words at ~170 wpm with tempo 1.15, about
+  video 9's credits; owner found video 9's 6:50 a bit long) and the first sentence is the conflict/tension line; the scene is set after. `pipeline retention` checks
   length and `open_scene`. Evaluate on 2027-02-08 (scheduled check-in).
 - **Explain the method, don't just name it** (owner, 2026-12-07, video 9: the if-then part felt rushed): the practical
   tool of a video gets its own beat: each step one by one, why it works (from the source), and a story scene where the
@@ -109,8 +109,8 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
 
 ## Approved production choices
-- Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 1.0 from video 9 (owner, 2026-12-07: 0.95
-  felt slow; compared 0.95/1.0/1.05 clips and chose 1.0). Set `narration_tempo` in project.json; changing tempo later is free. Mastered −16 LUFS. ~3,000 credits per 8-min video.
+- Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 1.15 from video 10 (owner, 2026-12-08, after
+  comparing PsychToons' faster pace: chose 1.15 from 1.0/1.1/1.15 clips; video 9 stays at 1.0). Set `narration_tempo` in project.json; changing tempo later is free. Mastered −16 LUFS. ~3,000 credits per 8-min video.
 - Visuals: original flat illustrations drawn with `modules/illustration_kit.py` (one `stories/<video>.py` per
   video, rendered with headless Chromium). In-video text: Nunito. Thumbnails: Anton, warm orange background,
   heavy dark outline, accent word in #E0552B (see `stories/why_we_say_im_fine_thumbnail.py`). Keep this style
