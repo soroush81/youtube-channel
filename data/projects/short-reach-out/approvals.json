@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, proactively (verbatim excerpt of the owner-approved long-video script v002; owner asked for the video 4 Short and none existed)",
+      "at": "2026-12-08T08:56:32+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md",
+      "sha256": "78e8feb7a14d5117e752a5d320723c812d8fc283c38d53557885da1c566d9217",
+      "notes": ""
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, proactively (verbatim excerpt of the owner-approved long-video script v002; owner asked for the video 4 Short and none existed)",
+      "at": "2026-12-08T08:56:32+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md",
+      "sha256": "78e8feb7a14d5117e752a5d320723c812d8fc283c38d53557885da1c566d9217",
+      "notes": "",
+      "event": "approved"
+    }
+  ]
+}
