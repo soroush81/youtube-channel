@@ -22,7 +22,7 @@ You upload manually; nothing is published automatically.
 9. **Schedule:** Saturday 9 Jan, 19:00 (or the date you choose).
 
 ## On a computer (desktop Studio)
-10. **End screen** (last ~10 s): video element → **"Revenge Bedtime Procrastination: Why We Stay Up Late"** (same pillar; the last line hands over to it) + subscribe.
+10. **End screen** (last ~10 s): video element → **"Psychology of People Who Stay Up Late (Even When Tired)"** (video 5, public from 12 Dec; same pillar; the last line hands over to it) + subscribe.
 11. **Test & Compare:** add `thumbnail_MAIN_G.png` and `thumbnail_TEST_I.png`, goal **Watch time**.
 
 ## After it goes live
