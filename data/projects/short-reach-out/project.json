@@ -1,0 +1,127 @@
+{
+  "video_id": "short-reach-out",
+  "format": "short",
+  "idea": {
+    "id": "short-reach-out",
+    "working_title": "She Almost Texted Her. Her Friend Almost Did Too. (Short)",
+    "topic": "reaching out to lost/weak ties; underestimating how much others appreciate being contacted",
+    "target_audience": "adults who keep meaning to text an old friend but never do",
+    "viewer_problem": "I miss someone, but messaging them after so long feels weird and unwanted.",
+    "emotional_hook": "a message to an old friend typed, deleted, and left unsent for three years",
+    "main_takeaway": "People appreciate being reached out to more than we expect, especially when it is a surprise.",
+    "storytelling_angle": "one unsent message and the friend on the other side",
+    "thumbnail_concept": "character holding a phone with an unsent 'hey, been a while' message",
+    "format": "short",
+    "estimated_minutes": 1.0,
+    "research_requirements": [
+      "Liu, Rim, Min & Min (2023), The surprise of reaching out, JPSP 124(4), 754-771: read full text, verify study designs and numbers"
+    ],
+    "originality_notes": "Cut-down of the long video; reuses its narration.",
+    "evergreen_score": 9,
+    "status": "new",
+    "created_at": "2026-11-29T08:54:59+00:00",
+    "similar_to": [
+      "the-liking-gap",
+      "people-who-never-ask-for-help"
+    ]
+  },
+  "stage": "FINAL_APPROVED",
+  "created_at": "2026-12-08T08:55:12+00:00",
+  "source_video": "why-we-dont-reach-out",
+  "history": [
+    {
+      "ts": "2026-12-08T08:56:12+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-08T08:56:14+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-08T08:56:32+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-08T08:56:32+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Claude, proactively (verbatim excerpt of the owner-approved long-video script v002; owner asked for the video 4 Short and none existed)",
+      "script": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-08T08:56:35+00:00",
+      "stage": "SUBTITLES",
+      "event": "22 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-08T08:56:37+00:00",
+      "stage": "VISUALS",
+      "event": "11 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-reach-out/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-08T08:59:15+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-reach-out_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-08T08:59:21+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-08T08:59:55+00:00",
+      "stage": "SUBTITLES",
+      "event": "22 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-08T08:59:57+00:00",
+      "stage": "VISUALS",
+      "event": "11 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-reach-out/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-08T09:02:36+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-reach-out_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-08T09:02:42+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-08T09:02:51+00:00",
+      "stage": "SUBTITLES",
+      "event": "22 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-08T09:02:53+00:00",
+      "stage": "VISUALS",
+      "event": "11 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-reach-out/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-08T09:05:32+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-reach-out_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-08T09:05:38+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-08T18:52:15+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (in chat: \"برای ویدیوی ۴ شورت بذار تگ بیشترم قبلش بده\", after the preview v2; tags expanded to 20 as asked)"
+    }
+  ]
+}

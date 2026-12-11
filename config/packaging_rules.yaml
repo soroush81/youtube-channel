@@ -1,0 +1,56 @@
+# Packaging rules (title + thumbnail + hook), checked by `python main.py pipeline packaging <id>`.
+# Goal: high click-through WITHOUT breaking the honesty rule (the video must deliver what the package promises).
+# See docs/strategy/GROWTH_PLAN.md section 5 and config/templates/packaging.md.
+
+title:
+  min_options: 3            # write at least 3 titles, pick one
+  max_chars: 60             # longer titles get cut off on phones
+  ideal_max_chars: 50
+  max_all_caps_words: 1
+  # Proven shapes in our niche (vidIQ outliers 2026-12-01). Not required, just reported.
+  # Owner rule 2026-12-08 (after comparing PsychToons): the chosen title names the viewer / people like them.
+  # Warning if the chosen title matches none of these. Honest only: no "feels illegal", "smarter than 99%".
+  viewer_shapes:
+    - "^(the )?psychology of "
+    - "^why some people "
+    - "^why (you|we) "
+    - "^people who "
+    - "^\\d+ signs (you|of people)"
+  proven_shapes:
+    - "^the psychology of (people who|why)"
+    - "^why (you|we) can'?t stop"
+    - "^why (you|we) "
+    - "as much as you think"
+    - "more than you think"
+    - "^nobody "
+
+# Bait we never use (honesty + compliance). Matched case-insensitively in titles and thumbnail text.
+banned_phrases:
+  - dark psychology
+  - rare traits
+  - you won't believe
+  - will shock you
+  - shocking
+  - mind-blowing
+  - destroy
+  - insane
+  - guaranteed
+  - cure
+  - 100%
+  - nobody talks about this
+  - doctors hate
+  - carl jung
+  - narcissist
+
+thumbnail:
+  min_variants: 2           # one "safe", one "bold" (bold but true) for Test & Compare
+  max_words: 4
+  required_formats: [metaphor, before_after]   # owner, 2026-12-08: test PsychToons-style metaphor vs our before/after
+  max_title_overlap_words: 1   # thumbnail text should ADD to the title, not repeat it
+
+hook:
+  min_options: 3
+  title_echo_within_words: 110   # a word from the title's promise appears in the first ~45 s of narration
+
+stopwords: [the, a, an, of, to, you, your, we, our, i, is, are, was, were, it, its, it's, in, on, for, and, or,
+            why, what, how, who, that, this, as, than, more, much, do, does, don't, can't, people, when, think]

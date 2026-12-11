@@ -1,0 +1,137 @@
+{
+  "video_id": "why-we-imagine-fake-scenarios",
+  "format": "long",
+  "idea": {
+    "id": "why-we-imagine-fake-scenarios",
+    "working_title": "Why You Can't Stop Imagining Fake Scenarios",
+    "topic": "imagined conversations and scenarios (rehearsing arguments, replaying, daydreaming); mental simulation and rumination",
+    "target_audience": "adults who rehearse conversations in the shower or before sleep",
+    "viewer_problem": "Why do I keep imagining conversations that will never happen?",
+    "emotional_hook": "winning an argument in the shower with someone who isn't there",
+    "main_takeaway": "Imagined scenarios are the mind rehearsing; useful in small doses, and there are gentle ways to step out of the loop.",
+    "storytelling_angle": "one evening of imagined conversations, and the real one that went differently",
+    "thumbnail_concept": "Character in the shower with three thought-bubble versions of the same conversation. Text: NEVER HAPPENED.",
+    "format": "long",
+    "estimated_minutes": 8.5,
+    "research_requirements": [
+      "Mental simulation / prospective imagery research: find, read full text, verify",
+      "Rumination vs problem-solving research: find and verify; avoid clinical framing"
+    ],
+    "originality_notes": "vidIQ 2026-12-01: two small-channel videos on this topic broke out (about 49× channel average). Our angle: the real conversation vs the imagined one.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": [
+      "the-liking-gap"
+    ]
+  },
+  "stage": "FINAL_APPROVED",
+  "created_at": "2026-12-05T19:04:10+00:00",
+  "history": [
+    {
+      "ts": "2026-12-05T19:04:10+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-05T19:09:54+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 2 critical"
+    },
+    {
+      "ts": "2026-12-05T19:10:11+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-05T19:10:16+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-05T19:10:45+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-05T19:10:45+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-05T19:20:41+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-05T19:22:53+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 470.458
+    },
+    {
+      "ts": "2026-12-05T19:35:43+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-05T19:35:43+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-05T19:38:29+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-05T19:38:35+00:00",
+      "stage": "SUBTITLES",
+      "event": "145 cues, 2 issues"
+    },
+    {
+      "ts": "2026-12-05T19:38:41+00:00",
+      "stage": "VISUALS",
+      "event": "55 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-12-05T19:55:35+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered why-we-imagine-fake-scenarios_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-05T19:55:51+00:00",
+      "stage": "SUBTITLES",
+      "event": "145 cues, 2 issues"
+    },
+    {
+      "ts": "2026-12-05T19:55:58+00:00",
+      "stage": "VISUALS",
+      "event": "55 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-12-05T19:55:58+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered why-we-imagine-fake-scenarios_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-05T19:56:38+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/exports/why-we-imagine-fake-scenarios_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-05T20:00:49+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"خوبه، تأیید، پکیج آپلود رو آماده کن\")"
+    }
+  ],
+  "narration_tempo": 0.95
+}

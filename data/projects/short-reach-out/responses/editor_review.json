@@ -1,0 +1,14 @@
+{
+  "verdict": "pass",
+  "scores": {
+    "grammar": 98,
+    "naturalness": 96,
+    "american": 100,
+    "spoken": 97,
+    "tone": 97
+  },
+  "issues": [],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "Verbatim excerpt of the approved long-video script (v002), cut at sentence boundaries; narration reused. Opens on the strongest moment (she types, then deletes the message), then the two-perspective twist (Maya waiting too), one research line with attribution [S1] and the reply as payoff. 69 s."
+}

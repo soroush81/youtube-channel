@@ -382,6 +382,22 @@
    "type": "name",
    "apply_alias": false,
    "notes": "German city; usual American pronunciation. Verify by listening."
+  },
+  {
+   "term": "Oettingen",
+   "alias": "Ett-ing-en",
+   "ipa": "ˈɛtɪŋən",
+   "type": "name",
+   "apply_alias": true,
+   "notes": "Gabriele Oettingen (NYU); common US pronunciation ET-ing-en. Video 9."
+  },
+  {
+   "term": "Gabriele",
+   "alias": "Gah-bree-ELL-uh",
+   "ipa": "ɡabʁiˈeːlə",
+   "type": "name",
+   "apply_alias": true,
+   "notes": "Gabriele Oettingen; German first name. Video 9."
   }
  ]
 }

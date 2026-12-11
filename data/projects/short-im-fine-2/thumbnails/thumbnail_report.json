@@ -1,0 +1,13 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/short-im-fine-2/thumbnails/thumbnail.jpg",
+  "small_preview": "/home/user/youtube-channel/data/projects/short-im-fine-2/thumbnails/thumbnail_small.png",
+  "text": "Brave / Failure",
+  "words": 3,
+  "contrast_ratio": 4.23,
+  "bytes": 55663,
+  "text_height_px_at_168w": 17.2,
+  "issues": [
+    "Low contrast (4.23:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
+}

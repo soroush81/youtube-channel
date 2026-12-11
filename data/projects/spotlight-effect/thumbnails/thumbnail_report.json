@@ -1,0 +1,13 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/spotlight-effect/thumbnails/thumbnail.jpg",
+  "small_preview": "/home/user/youtube-channel/data/projects/spotlight-effect/thumbnails/thumbnail_small.png",
+  "text": "Everyone saw?",
+  "words": 2,
+  "contrast_ratio": 2.39,
+  "bytes": 61673,
+  "text_height_px_at_168w": 17.2,
+  "issues": [
+    "Low contrast (2.39:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
+}

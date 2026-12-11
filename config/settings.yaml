@@ -70,7 +70,7 @@ audio_qc:
   lufs_tolerance: 3.0
   max_internal_silence_s: 1.8
   silence_threshold_db: -45
-  wpm_range: [120, 175]
+  wpm_range: [160, 185]   # owner liked ~176-177 wpm (videos 5 and 8, 2026-12-11); pick tempo per video to land here
 
 budget:
   max_usd_per_video: 5.00         # hard stop; override with THS_MAX_BUDGET_USD

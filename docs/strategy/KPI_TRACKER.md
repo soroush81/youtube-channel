@@ -1,0 +1,53 @@
+# KPI tracker (fill every Monday; source: YouTube Studio or vidIQ read-only)
+
+Targets (v1, adjust after 5 videos): 30-s retention ≥ 70% · avg % viewed ≥ 35% · browse CTR ≥ 5%.
+YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 4,000 h (full YPP).
+
+## Channel totals
+| Week of | Subs | Long-form watch hours (12 mo) | Views (7 d) | Notes |
+|---|---|---|---|---|
+| 2026-11-30 | 2 | ~1 | 199 (3 days) | First vidIQ read; video 1 AVD 2:08 (24%) |
+| 2026-12-03 | (n/a) | (analytics lag) | snapshot | Public counters: video 2 104 views at ~39 h (video 1: 95 total after 5 days); Short S2 135 views (published 2 Dec 06:30 UTC, ~12 h after video 2). Detailed analytics empty (YouTube API lag); re-check scheduled 5 Dec. |
+
+## Per flagship (7 days after publishing)
+| # | Video | Pillar | Framework v2? | Views | CTR | 30-s retention | AVD | Avg % viewed | Subs gained | Top traffic source |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | people-who-never-ask-for-help | misjudging-others | no | | | ~57% at 0:16 | 2:08 | 24.3% | 1 | Suggested |
+| 2 | the-liking-gap (6:39), days 1-4 | misjudging-others | no | 85 (29 engaged) | (n/a) | ~66% at 0:20 | 2:05 (Browse) | 31.4% (Browse) | | Browse features 74 of 85 |
+| 3 | why-we-say-im-fine, day 1 (~24 h) | what-we-dont-say | no | 8 (7 engaged) | 6.6% (61 impressions) | | ~2:00 | | | |
+| 3 | why-we-say-im-fine, 24 h | what-we-dont-say | yes (S3, day 1) | 14 | (100 impressions) | | | | | |
+
+## Per Short (7 days)
+| # | Short | Parent | Views | Viewed vs swiped | Subs gained |
+|---|---|---|---|---|---|
+| S0 | Lonely at a Full Table | (none) | 76 (5 days, counter) | | |
+| S1 | The Message She Kept Typing and Deleting | video 1 | 45 (4 days, counter) | | |
+| S2 | He Was Sure She Didn't Like Him | video 2 | 135 (~37 h, counter) | | |
+
+## Notes
+- 2026-12-05 video 2 (vidIQ, 10 credits, ~29 viewers in the retention curve; small sample): Browse features 74 views
+  (AVD 2:05, 31%), search 4, channel page 3, other YouTube pages 3 (watched ~100%), external 1. Retention: 100% → 66%
+  by ~0:20 (same early loss as video 1), 41% at ~2:08 (video 1: ~32%), slide from ~3:55 to ~5:15 down to 24%
+  (the long research stretch the retention check flagged: research run from ~2:53, no re-hook 2:53-5:22),
+  17% at the end (video 1: 14%). Relative retention vs similar videos: ~0.3 early, ~0.7 near the end.
+  Whether Short S2 fed it can't be read from these numbers (at most the 3 'other YouTube page' views).
+- 2026-12-06 video 3 day 1 (owner's Studio numbers): 61 impressions, CTR 6.6%, 8 views (7 engaged), AVD ~2:00.
+- 2026-12-06 video 3 at 24 h: 100 impressions, 14 views; Short S3 live since ~6 h. Advice: no changes for 48 h, keep the Mon/Wed/Fri Shorts schedule.
+- 2026-12-07 video 3 (~48 h): 24 views, impressions stalled at ~160. Advice: no re-upload/delete; check retention graph + traffic sources; Short S3b tonight; possible thumbnail test after 48 h.
+- 2026-12-07 Short S3 (~32 h): 14 views (Shorts feed 9, channel 3, browse 1, search 1), 5 engaged, stayed to watch 45.4% / swiped 54.6%, 0 subs. Shorts feed stopped after a few hours: the opening did not hold. Video 3: related video set correctly; 11 engaged views, 0.4 h watch time; retention graph still processing.
+  Read: packaging works (CTR fine); the bottleneck is reach (YouTube barely showed it yet) and keeping viewers past the
+  first minutes. Same ~2:00 AVD as videos 1-2. Videos 7-8 have the new plant-and-payoff opening; compare them.
+
+## Title test: video 3 (2026-12-08)
+- vidIQ keyword research (US/en): "why you keep hiding your true feelings" ≈ 3,388 searches/month, competition 9 (low);
+  "pretending to be fine" < 750/month; "how to stop hiding your feelings" < 750/month.
+- Proposed new title: "Why You Keep Hiding Your True Feelings" (old: Why We Say "I'm Fine" When We're Not). Thumbnail unchanged.
+- Baseline before the change: 163 impressions, CTR 5.5%, 24 views at ~44 h. Compare impressions/day 7 days after the change.
+
+## Video 2 (the-liking-gap, 6:39) at 6 days (2026-12-08)
+- 710 impressions (stopped growing ~day 3), CTR 3.9%, 149 views, 1.6 h watch time, AVD 2:12 (33.1%).
+- Traffic: browse 92.6%, search 2.7%, channel 2.0%, other 2.0%, direct 1.3%.
+- Retention: ~60% at 0:30 (YouTube: "typical"); biggest loss is the first 30 s (opening: "It's one in the morning. Sam is
+  lying in bed..."); small bump ~0:55–1:05 ("Maybe you know this replay"); then a slow, even decline to ~20% at the end
+  (no cliff in the research blocks).
+- Lesson: viewers watch ~2:00–2:12 on both video 2 (6:39) and video 3 (8 min); the shorter video gets the better % (33% vs ~25%).

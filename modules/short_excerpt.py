@@ -18,6 +18,7 @@ from modules.illustration_kit import render_svg
 GAP = 0.45     # same breath between paragraphs as the long videos
 LEAD = 0.12    # audio kept before the first word / after the last word of each clip
 TAIL = 0.30
+END_HOLD = 1.0  # seconds of silence after the last word
 
 
 def _ff(*a: str) -> None:
@@ -25,16 +26,23 @@ def _ff(*a: str) -> None:
 
 
 def build_excerpt_audio(src: Path, dst: Path, clips: list[tuple], title: str) -> list[str]:
-    """clips: (source paragraph index, first word, end word (exclusive) or None, section).
+    """clips: (source paragraph index, first word, end word (exclusive) or None, section[, other source dir]).
+    The optional 5th item takes that clip from another project dir (e.g. a newly recorded cold-open line).
     Returns the spoken text of each clip (for the Short's script)."""
-    m = read_json(src / "audio" / "manifest.json")
-    src_wav = src / "audio" / "narration.wav"
+    cache: dict = {}
+
+    def load(d: Path):
+        if d not in cache:
+            cache[d] = (read_json(d / "audio" / "manifest.json"), d / "audio" / "narration.wav")
+        return cache[d]
     audio = dst / "audio"
     (audio / "parts").mkdir(parents=True, exist_ok=True)
     parts, segs, words, texts, t = [], [], [], [], 0.0
     gap = audio / "parts" / "gap.wav"
     _ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", str(GAP), str(gap))
-    for i, (pi, first, last, section) in enumerate(clips):
+    for i, clip in enumerate(clips):
+        pi, first, last, section = clip[:4]
+        m, src_wav = load(clip[4] if len(clip) > 4 else src)
         allw = [w for w in m["words"] if w["paragraph"] == pi]
         pw = allw[first:last]
         prev_end = max([w["end"] for w in m["words"] if w["end"] <= pw[0]["start"]] or [0.0])
@@ -56,6 +64,9 @@ def build_excerpt_audio(src: Path, dst: Path, clips: list[tuple], title: str) ->
         if i < len(clips) - 1:
             parts.append(gap)
             t += GAP
+    hold = audio / "parts" / "hold.wav"  # short hold on the last image, so the last caption never outlasts the audio
+    _ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", str(END_HOLD), str(hold))
+    parts.append(hold)
     lst = audio / "parts" / "concat.txt"
     lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts), encoding="utf-8")
     _ff("-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(audio / "narration.wav"))

@@ -7,10 +7,13 @@ language they use. Keep replies short and practical; the owner reads on a phone.
 - **The Human Side · Psychology Stories** (@TheHumanSidePsych). Psychology + emotional storytelling,
   American English narration, global audience (US-first). Name was checked for trademark risk (Nov 2026): keep it.
 - Each long video: one everyday story with recurring illustrated characters, real peer-reviewed research
-  (verified by reading the source), honest limits, 3 small takeaways, warm ending. 8–9 min.
+  (verified by reading the source), honest limits, 3 small takeaways, warm ending. ~6 min from video 9 (5.5–6.8; was 8–9).
 - Shorts: cut from the approved long video (reuse its narration, zero TTS cost): `modules/short_excerpt.py`,
   examples `stories/never_ask_short.py`, `stories/im_fine_short.py`.
 - Playlist: "The Stories We Tell Ourselves" (long videos only).
+- **Strategy:** `docs/strategy/GROWTH_PLAN.md` (positioning, 4 content pillars, formats, retention framework,
+  monetization path, weekly schedule). Weekly numbers go in `docs/strategy/KPI_TRACKER.md`. Every idea has a
+  `pillar`; alternate pillars. Flagship Saturday 19:00 NL, Shorts Mon/Wed/Fri 19:30 NL.
 
 ## Non-negotiable rules
 - Never publish or upload anything. The owner uploads manually from `exports/upload_package/`.
@@ -41,9 +44,109 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
   any critical item. Review every "major" item yourself, fix or explain it to the owner. It's a safety net,
   not legal advice: when in doubt, leave it out and tell the owner.
 
+## Owner's story rules (every video)
+- Never boring: the story keeps moving; research blocks short and straight back to the story; a mid-video twist.
+- **Plant and pay off** (owner, 2026-12-05): in the first ~30 s, promise something specific the viewer wants to see
+  later (a moment, a word, a line, a reveal), and pay it off clearly later in the video (name it again when it lands).
+  Ideally one early loop that pays off mid-video and one that pays off near the end.
+  `pipeline retention` checks this (rules `plant` / `payoff` in `modules/retention_check.py`).
+- **Soft loops, never obvious** (owner, 2026-12-11, video 5: two explicit promises felt "تابلو"): ONE quiet loop in
+  the hook, written as part of the story ("She's waiting for something. She just doesn't know what."), not a promise to
+  the viewer. Answer it naturally ~1:30 by echoing the hook's words ("That's what she was waiting for..."), and let the
+  answer open the next soft loop that pays off at the end. Don't give the answer away in the hook. Never "we promised",
+  "as promised", "remember ... from the beginning". `pipeline retention` accepts soft loops and flags `obvious_loop`.
+- **Research is never a lecture** (owner, 2026-12-11, "قسمت تحقیق ... بورینگ نشده باشه"): keep blocks short and put a
+  one-line character beat every ~15–20 s inside them (what Lena does or feels right then). The `research_run` check
+  resets when a cited paragraph mentions a story character (names are detected automatically).
+
+## Rules learned from the owner (keep adding)
+**Meta-rule (owner, 2026-12-05):** every improvement we agree on becomes a rule here for all future videos, the same
+day, plus an automatic check in the pipeline when it can be checked. Tell the owner what was added.
+- **Pitch before work:** before research or scripting, send the owner the angle in a few lines (story, main beats,
+  which studies, title idea) and wait for OK. (Video 8: started without pitching; owner objected.)
+- **Search check before pitching** (owner, 2026-12-08; vidIQ bottleneck test: our first bottleneck is low
+  impressions = idea/words): run vidIQ keyword research (5 credits per call) on the topic, put the result in
+  `packaging.json` as `search_check` {keyword, monthly_searches, competition, source}, show it in the pitch, and
+  write the title in the viewer's search words. `pipeline packaging` warns if it is missing or unused.
+- **Titles name the viewer** (owner, 2026-12-08, "اره هر دو رو انجام بده", after comparing PsychToons, whose hits
+  are "Psychology of People Who Go Quiet When They're Hurt", "Why Some People Are Meant to Walk Alone"): shapes
+  "Why Some People...", "Psychology of People Who...", "Why You/We...", still in the viewer's search words and honest
+  (never "feels illegal", "smarter than 99%", profanity, "dark psychology"). The story stays inside the video.
+  `pipeline packaging` warns (`title_viewer`, shapes in `config/packaging_rules.yaml`).
+- **Broad tags** (owner, 2026-12-09: "تگایی که پیشنهاد میدی خیلی محدوده"): 15–25 tags, ~350–480 of the 500 chars:
+  main keyword + search variants, the method/research terms (and the cited researcher), the viewer's problem words,
+  broad topic (self improvement, psychology), channel. Still only relevant terms; no other creators, no spam.
+  Metadata validation flags fewer (`modules/youtube_metadata.py`, `TAGS_MIN`).
+- **Believable story details:** the problem in the story must feel real, not silly (a "two-line email" sounded absurd;
+  a "five-minute email" works). Avoid confusing number pairs; one clear number beats two.
+- **Plain story English:** natural spoken American English, short sentences; casual forms are fine in dialogue.
+- **Ask for PDFs:** if a source site blocks downloads, give the owner exact citations + DOI and ask for the PDFs;
+  use only what was actually read.
+- **Sensitive health topics** (ADHD etc.): the character has the condition; never diagnose viewers ("that isn't a
+  diagnosis"); no symptom lists, treatment or medication talk; no mocking; professional-help line at the end.
+- **Thumbnails:** warm channel theme only (no off-brand palettes); make sure the character doesn't blend into the
+  orange background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
+  Build them with the HTML/CSS template `modules/thumbnail_html.py` (same brand style + soft text shadow, glow behind
+  the character, subtle grain; example `stories/adhd_just_focus_thumbnail.py`). No neon or glass effects (off-brand).
+  If the owner leaves the choice to Claude, recommend one main + one test and record that in metadata.
+  **Default = the channel's before/after split** (owner, 2026-12-07, video 9, after rejecting a bare "2 YEARS." and a
+  cluttered two-panel design: "مگه ما از این فرمت بیفور افتر نداشتیم"): left grey/desaturated "before", right warm
+  "after", the same character big on both sides, max ~3 words of Anton across the top with one accent word
+  (template: `stories/positive_thinking_thumbnail_v3.py`, like videos 2–4). The image alone tells the story; text is
+  short, never a bare number or phrase that needs context, never long. Try another format only if the owner asks.
+  **From video 10: always one "metaphor" + one "before_after" thumbnail** (owner, 2026-12-08, "تامبنیلم اوکیم", after
+  comparing PsychToons, whose hits use this): metaphor = one simple character + ONE big symbolic object (e.g. a heavy
+  backpack, a locked door, a glowing brain), lots of empty space, 2–3 Anton words naming the viewer or the promise,
+  one accent word; warm channel colours, not their black/white. Set `"format"` on each thumbnail in packaging.json
+  (`pipeline packaging` warns if one is missing). A/B test them and record which wins.
+  Draw thumbnail characters with `modules/thumb_kit.py` (owner, 2026-12-07, after a ChatGPT reference looked better):
+  big heads that fill the frame, hair with a centre parting, clear expressions (`bored`, `happy`, `worried`...), simple
+  poses (`chin_hand`, `raised_hand`), props with detail (`bread`, `shop`, `market_table`, striped awnings, sparkles).
+  Example `stories/positive_thinking_thumbnail_v4.py`. The props must match the story (no shop if she ends at a market).
+  The owner may also generate a thumbnail elsewhere from a prompt in this style: fine (non-realistic), note it in metadata.
+- **Cheap script fixes after narration:** narration segments are cached by position: never insert or delete a
+  paragraph; change or extend existing paragraphs, so only those are re-recorded. Quote cost from
+  `modules/narration.estimate()` before asking, not a guess. Re-check ElevenLabs usage a few minutes later (the
+  counter lags) and correct the owner if the real cost differed.
+- **Video library:** every finished long video also goes to `exports/library/NN_<id>/` (`video_1080p.mp4` < 100 MB,
+  two-pass ~1.1 Mbps, committed; `thumbnail_MAIN_*`, `thumbnail_TEST_*`, srt, metadata, UPLOAD_GUIDE) and a row in
+  `exports/library/README.md`. Earlier videos (1–6) are already uploaded by the owner.
+- **Re-sent files get a new name** (e.g. `exports/previews/<id>_narration_v3.mp3`): the phone app can show the old
+  copy of a file with the same name. For changed lines, also send short clips of just those moments.
+- **Shorts captions** (owner, 2026-12-06, after checking on the phone): burned-in captions sit lower (bottom margin
+  440 px of 1920, set in `modules/video_editor.py`), still clear of the Shorts title and buttons.
+- **Shorts open on the strongest line** (owner, 2026-12-07; S3 opened on calm small talk and only 45% stayed):
+  the first 1–3 s are a confession, a conflict line or a surprising moment, never scene-setting. Target "stayed to
+  watch" ≥ 60%; keep Shorts ≤ ~70 s. `pipeline retention` runs Shorts-specific checks (`check_short`); judge the
+  first line yourself too. Owner preferred the original calm openings of S5/S6 over new cold opens
+  (2026-12-07): compare 'stayed to watch' of S3b (strong open) vs S5/S6 (calm open) before pushing this further.
+- **~6-minute videos that open on the conflict line** (owner, 2026-12-08, from video 9; first Level 1 change of
+  `docs/strategy/FORMAT_PLAN.md`): video 2's retention lost ~40% in the first 30 s on a scene-setting opening, and
+  viewers watch ~2:10 whatever the length (6:39 → 33%, 8:00 → 25%). Long videos are 5.5–6.8 min (~1,000–1,200 words at ~176 wpm with tempo 1.2, about
+  video 9's credits; owner found video 9's 6:50 a bit long) and the first sentence is the conflict/tension line; the scene is set after. `pipeline retention` checks
+  length and `open_scene`. Evaluate on 2027-02-08 (scheduled check-in).
+- **Explain the method, don't just name it** (owner, 2026-12-07, video 9: the if-then part felt rushed): the practical
+  tool of a video gets its own beat: each step one by one, why it works (from the source), and a story scene where the
+  character uses it and it works. Judge this in the editor review; at least ~45 s of airtime for the method.
+- **Related findings, briefly and carefully** (owner, 2026-12-11, phones in video 5: "یه جوری اضافه کن که بگه اینم هست
+  ولی موضوع اصلی ویدیو رو خراب نکنه"): when the viewer will expect a related factor (e.g. phones), add 1–2 sentences
+  from sources read in full, in careful words ("seem to play a part", "in several studies"), never "addiction" unless the
+  source says so, and go straight back to the main angle.
+- **Speed check before recording** (owner, 2026-12-11, video 5 at 1.2 sounded fast; "۱.۱۵ خوب بود"): the target is
+  ~175–178 words per minute *measured*, not a fixed tempo; the same tempo gives different speeds per script and take.
+  Before a full recording, send short clips at 2–3 tempos with their wpm; set `narration_tempo` per video.
+- **Show the full script before recording**, with changed lines marked ★ NEW, so the owner reads it in context.
+- **Refresh before release** (owner, 2026-12-11, video 5, after videos 3–4 got few views): an approved video that isn't
+  public yet can be improved: search check, viewer title, metaphor + before/after thumbnails, broad tags, hook and
+  research review. Keep the old approved version in `approved_v1_*/`, re-approve, and tell the owner to replace the
+  scheduled upload (YouTube can't swap the file).
+- **Missing cached segments** (container replaced): rebuild the unchanged raw segments from the approved audio (cut per
+  segment, undo the tempo with `atempo`, write the alignment from the word timings) so only changed paragraphs cost credits.
+- **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
+
 ## Approved production choices
-- Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 0.95 (set `narration_tempo` in
-  project.json). Mastered −16 LUFS. ~3,000 credits per 8-min video.
+- Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 1.2 from video 10 (owner, 2026-12-09: "از دفه دیگه ۱.۲۰ کافیه"). History: video 9
+  at 1.15 (5:59), video 8 re-tempoed to 1.25 (6:16, approved "خوبه"); 0.95 earlier. Set `narration_tempo` in project.json; changing tempo later is free. Mastered −16 LUFS. ~3,000 credits per 8-min video.
 - Visuals: original flat illustrations drawn with `modules/illustration_kit.py` (one `stories/<video>.py` per
   video, rendered with headless Chromium). In-video text: Nunito. Thumbnails: Anton, warm orange background,
   heavy dark outline, accent word in #E0552B (see `stories/why_we_say_im_fine_thumbnail.py`). Keep this style
@@ -51,12 +154,17 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
 - To save usage: review illustrations as ONE contact sheet, not image by image.
 
 ## Workflow (per video)
-1. Idea → `data/ideas/ideas.json`; `python main.py project new <id>`.
+1. Idea → `data/ideas/ideas.json`; `python main.py project new <id>`. **Packaging first:** write
+   `responses/packaging.json` (3 titles, thumbnails A "safe" + B "bold but true", 3 hooks, opening scene,
+   CTAs, why it works; template `config/templates/packaging.md`) and run `pipeline packaging <id>`.
 2. Research: read sources, write `data/projects/<id>/research/research_report.json` (verified claims only);
    `python main.py pipeline research <id>`.
 3. Script `scripts/script_v001.md` (format: see an existing project), `python main.py pipeline qc <id>`, then
    editor review JSON in `responses/editor_review.json` and `pipeline qc <id> --editor-review ...`.
-   Run `pipeline compliance <id>` and fix issues. Send the script to the owner; wait for approval.
+   Run `pipeline compliance <id>` and fix issues. Run `pipeline retention <id>` (hook ≤ 45 words, question by
+   0:40, research chunks ≤ 60 s, re-hook every ~90 s, no CTA before 1:00, no ending signals, a new image every
+   ≤ 12 s) and `pipeline packaging <id>` again (title promise echoed in the first 45 s); fix or explain warnings. Send the script to the
+   owner; wait for approval.
 4. `pipeline approve-script <id> --by "Channel owner (approved in chat)"`; narrate with
    `ELEVENLABS_API_KEY=proxy-injected python main.py pipeline narrate <id> --approve-cost` (only after the owner
    approved the cost). Send `audio/narration.mp3`; flag names/heteronyms with timestamps.
@@ -65,7 +173,10 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
 6. `responses/metadata.json`, then render: `Project(<id>).produce(aspect="16:9", final=True, thumbnail_image=..., thumbnail_subject=...)`
    in the background (20–40 min). Send a 720p preview (big files don't download on the iPhone app).
 7. Before sending the preview: final QC must PASS (it includes the compliance check); mention any reviewed
-   "major" compliance items to the owner. After owner approval: `pipeline approve-final`, `pipeline package`, write `UPLOAD_GUIDE.md`.
+   "major" compliance items to the owner. After owner approval: `pipeline approve-final`, `pipeline package`, write `UPLOAD_GUIDE.md`
+   (include: end screen → a video that is **already public** by this video's release date, same pillar if one is,
+   else the closest public one, plus a note to switch it later (owner, 2026-12-11: video 5 pointed to the unpublished ADHD video), pinned comment with one specific question, playlist;
+   for Shorts: set the parent long video as "Related video").
 8. Commit and push to the working branch after each step.
 
 ## Status
