@@ -50,6 +50,14 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
   later (a moment, a word, a line, a reveal), and pay it off clearly later in the video (name it again when it lands).
   Ideally one early loop that pays off mid-video and one that pays off near the end.
   `pipeline retention` checks this (rules `plant` / `payoff` in `modules/retention_check.py`).
+- **Soft loops, never obvious** (owner, 2026-12-11, video 5: two explicit promises felt "تابلو"): ONE quiet loop in
+  the hook, written as part of the story ("She's waiting for something. She just doesn't know what."), not a promise to
+  the viewer. Answer it naturally ~1:30 by echoing the hook's words ("That's what she was waiting for..."), and let the
+  answer open the next soft loop that pays off at the end. Don't give the answer away in the hook. Never "we promised",
+  "as promised", "remember ... from the beginning". `pipeline retention` accepts soft loops and flags `obvious_loop`.
+- **Research is never a lecture** (owner, 2026-12-11, "قسمت تحقیق ... بورینگ نشده باشه"): keep blocks short and put a
+  one-line character beat every ~15–20 s inside them (what Lena does or feels right then). The `research_run` check
+  resets when a cited paragraph mentions a story character (names are detected automatically).
 
 ## Rules learned from the owner (keep adding)
 **Meta-rule (owner, 2026-12-05):** every improvement we agree on becomes a rule here for all future videos, the same
@@ -120,6 +128,20 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Explain the method, don't just name it** (owner, 2026-12-07, video 9: the if-then part felt rushed): the practical
   tool of a video gets its own beat: each step one by one, why it works (from the source), and a story scene where the
   character uses it and it works. Judge this in the editor review; at least ~45 s of airtime for the method.
+- **Related findings, briefly and carefully** (owner, 2026-12-11, phones in video 5: "یه جوری اضافه کن که بگه اینم هست
+  ولی موضوع اصلی ویدیو رو خراب نکنه"): when the viewer will expect a related factor (e.g. phones), add 1–2 sentences
+  from sources read in full, in careful words ("seem to play a part", "in several studies"), never "addiction" unless the
+  source says so, and go straight back to the main angle.
+- **Speed check before recording** (owner, 2026-12-11, video 5 at 1.2 sounded fast; "۱.۱۵ خوب بود"): the target is
+  ~175–178 words per minute *measured*, not a fixed tempo; the same tempo gives different speeds per script and take.
+  Before a full recording, send short clips at 2–3 tempos with their wpm; set `narration_tempo` per video.
+- **Show the full script before recording**, with changed lines marked ★ NEW, so the owner reads it in context.
+- **Refresh before release** (owner, 2026-12-11, video 5, after videos 3–4 got few views): an approved video that isn't
+  public yet can be improved: search check, viewer title, metaphor + before/after thumbnails, broad tags, hook and
+  research review. Keep the old approved version in `approved_v1_*/`, re-approve, and tell the owner to replace the
+  scheduled upload (YouTube can't swap the file).
+- **Missing cached segments** (container replaced): rebuild the unchanged raw segments from the approved audio (cut per
+  segment, undo the tempo with `atempo`, write the alignment from the word timings) so only changed paragraphs cost credits.
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
 
 ## Approved production choices

@@ -47,14 +47,36 @@ OPEN_LOOP_RE = re.compile(
 PLANT_RE = re.compile(
     r"\bby the end\b|\bwe'?ll (?:get to|come back to) (?:it|that|this|her|him|them)\b|\bremember (?:that|this)\b|"
     r"\byou'?ll (?:hear|see|find out|learn)\b|\bkeep (?:that|this) in mind\b|\bhold (?:that|onto that) thought\b|"
-    r"\bone (?:word|sentence|line|question|thing) kept\b|\blater (?:in this|tonight|today)\b",
+    r"\bone (?:word|sentence|line|question|thing) kept\b|\blater (?:in this|tonight|today)\b|"
+    # soft open loops (owner, 2026-12-11: explicit promises felt too obvious)
+    r"\bwaiting for something\b|\bjust (?:doesn'?t|don'?t) know (?:what|why|it)\b|\bnot yet\b|\bfor now\b|"
+    r"\b(?:isn'?t|aren'?t|hasn'?t|haven'?t|won'?t)\b[^.]{0,40}\byet\b",
     re.IGNORECASE,
 )
 PAYOFF_RE = re.compile(
     r"\bhere'?s that\b|\bthat'?s the (?:sentence|word|line|moment|question|thing|one)\b|\bremember (?:the|that|when|how)\b|"
-    r"\bback to\b|\bhere it is\b|\bthis is the (?:sentence|word|line|moment)\b|\bthat word\b|\bthe word was\b",
+    r"\bback to\b|\bhere it is\b|\bthis is the (?:sentence|word|line|moment)\b|\bthat word\b|\bthe word was\b|"
+    r"\bthat'?s what (?:she|he|they|we|you) (?:was|were|had been|'?d been) (?:waiting|looking|missing|after)\b",
     re.IGNORECASE,
 )
+
+
+# Signposting the owner found too obvious (2026-12-11): "the backwards part we promised", "remember ... from the beginning".
+OBVIOUS_RE = re.compile(r"\bwe promised\b|\bas promised\b|\bfrom the beginning\?|\bremember (?:the|that) \w+ from the (?:start|beginning)\b",
+                        re.IGNORECASE)
+
+
+def _characters(script: Script) -> set[str]:
+    """Names of story characters: capitalised words used mid-sentence in paragraphs without sources."""
+    counts: dict[str, int] = {}
+    for p in script.paragraphs:
+        if p.sources:
+            continue
+        for m in re.finditer(r"(?<![.!?\"]\s)(?<!^)\b([A-Z][a-z]{2,})\b", p.text):
+            counts[m.group(1)] = counts.get(m.group(1), 0) + 1
+    common = {"The", "And", "But", "She", "Her", "His", "They", "Then", "That", "This", "When", "Maybe", "Monday",
+              "Saturday", "Sunday", "Friday", "Tuesday", "Wednesday", "Thursday", "American", "English"}
+    return {w for w, c in counts.items() if c >= 2 and w not in common}
 
 
 def _secs(words: int) -> float:
@@ -139,8 +161,10 @@ def check_script(script: Script) -> dict:
 
     # 3. Longest research run without returning to the story
     run_words, run_start, worst = 0, 0.0, (0, 0.0)
+    names = _characters(script)
     for s, p in timeline:
-        if p.sources:
+        # a short character beat inside a cited paragraph counts as a return to the story (owner, 2026-12-11)
+        if p.sources and not any(re.search(rf"\b{n}\b", p.text) for n in names):
             if run_words == 0:
                 run_start = s
             run_words += p.word_count
@@ -186,6 +210,12 @@ def check_script(script: Script) -> dict:
         issues.append({"severity": "info", "rule": "payoff",
                        "message": f"All payoffs land before ~{_fmt(total * RULES['late_payoff_fraction'])}. Keep one promise "
                                   f"open into the second half."})
+
+    for st, p in timeline:
+        if OBVIOUS_RE.search(p.text):
+            issues.append({"severity": "info", "rule": "obvious_loop",
+                           "message": f"~{_fmt(st)}: signposting like 'we promised' / 'remember ... from the beginning' felt "
+                                      f"too obvious to the owner. Echo the hook's words instead (soft payoff)."})
 
     # 5. CTAs and ending signals
     for st, p in timeline:

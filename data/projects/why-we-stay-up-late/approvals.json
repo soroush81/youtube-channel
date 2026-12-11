@@ -10,11 +10,11 @@
     },
     "FINAL": {
       "gate": "FINAL",
-      "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-11-30T19:05:18+00:00",
+      "approved_by": "Channel owner (approved in chat: \"خیلی خوب شد\" after the 720p preview of v005, 6:38, tempo 1.15; replaces the earlier 8:07 version before release)",
+      "at": "2026-12-11T17:27:53+00:00",
       "artifact": "data/projects/why-we-stay-up-late/exports/why-we-stay-up-late_final_16x9.mp4",
-      "sha256": "6debf38360abb50789c19ebb10f381d4cd76b1f910d72d365ed03b60ad8be6b4",
-      "notes": "Owner watched the 720p preview and replied 'Perfect' (Nov 30 2026); title 'Revenge Bedtime Procrastination: Why We Stay Up Late'"
+      "sha256": "bfa7972446bd1f93967329819c43654f8331a11e70b9741e74adffec1c1805b4",
+      "notes": ""
     }
   },
   "log": [
@@ -69,6 +69,15 @@
       "at": "2026-12-11T17:01:57+00:00",
       "artifact": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v005.md",
       "sha256": "3c19de17a27c2c807dd6e93698f8c25a1028e0f30693909ccb7c6c536867ad28",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: \"خیلی خوب شد\" after the 720p preview of v005, 6:38, tempo 1.15; replaces the earlier 8:07 version before release)",
+      "at": "2026-12-11T17:27:53+00:00",
+      "artifact": "data/projects/why-we-stay-up-late/exports/why-we-stay-up-late_final_16x9.mp4",
+      "sha256": "bfa7972446bd1f93967329819c43654f8331a11e70b9741e74adffec1c1805b4",
       "notes": "",
       "event": "approved"
     }

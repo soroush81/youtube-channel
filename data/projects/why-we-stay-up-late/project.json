@@ -25,7 +25,7 @@
     "created_at": "2026-11-30T14:47:39+00:00",
     "similar_to": []
   },
-  "stage": "FINAL_QC",
+  "stage": "FINAL_APPROVED",
   "created_at": "2026-11-30T14:47:39+00:00",
   "history": [
     {
@@ -240,6 +240,11 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/exports/why-we-stay-up-late_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-11T17:28:00+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"خیلی خوب شد\" after the 720p preview of v005, 6:38, tempo 1.15; replaces the earlier 8:07 version before release)"
     }
   ],
   "narration_tempo": 1.15
