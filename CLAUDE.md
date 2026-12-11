@@ -174,7 +174,8 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
    in the background (20–40 min). Send a 720p preview (big files don't download on the iPhone app).
 7. Before sending the preview: final QC must PASS (it includes the compliance check); mention any reviewed
    "major" compliance items to the owner. After owner approval: `pipeline approve-final`, `pipeline package`, write `UPLOAD_GUIDE.md`
-   (include: end screen → next video in the same pillar, pinned comment with one specific question, playlist;
+   (include: end screen → a video that is **already public** by this video's release date, same pillar if one is,
+   else the closest public one, plus a note to switch it later (owner, 2026-12-11: video 5 pointed to the unpublished ADHD video), pinned comment with one specific question, playlist;
    for Shorts: set the parent long video as "Related video").
 8. Commit and push to the working branch after each step.
 

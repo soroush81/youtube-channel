@@ -27,8 +27,8 @@ schedule it for Sat 12 Dec 19:00. Do it before it goes public. If the Short S5 w
 9. **Schedule:** Saturday 12 Dec, 19:00.
 
 ## On a computer (desktop Studio)
-10. **End screen** (last ~10 s): video element → **"Why 'Just Focus' Doesn't Work (ADHD)"** once it is public (same pillar,
-    "working against ourselves"); until then "Best for viewer" + subscribe.
+10. **End screen** (last ~10 s): video element → **"Why We Say 'I'm Fine' When We're Not"** (already public) + subscribe.
+    On **Sat 26 Dec**, when "Why You Can't Stop Imagining Fake Scenarios" goes public (same pillar), switch the end screen to it.
 11. **Test & Compare:** `thumbnail_MAIN_D.png` vs `thumbnail_TEST_C.png`, goal **Watch time**. Tell me which wins.
 
 ## After it goes live
