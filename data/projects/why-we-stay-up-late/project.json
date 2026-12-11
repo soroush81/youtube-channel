@@ -25,7 +25,7 @@
     "created_at": "2026-11-30T14:47:39+00:00",
     "similar_to": []
   },
-  "stage": "FINAL_QC",
+  "stage": "VISUALS",
   "created_at": "2026-11-30T14:47:39+00:00",
   "history": [
     {
@@ -155,7 +155,53 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/exports/why-we-stay-up-late_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-11T16:44:57+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-11T16:44:57+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"خوبه\" after reading the full v003 text file, then chose tempo \"۱.۱۵\"; v003 = new soft hook + payoff at ~1:30 + shorter research with Lena beats, 9 paragraphs re-recorded)",
+      "script": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-11T16:46:20+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 386.588
+    },
+    {
+      "ts": "2026-12-11T16:46:27+00:00",
+      "stage": "SUBTITLES",
+      "event": "145 cues, 20 issues"
+    },
+    {
+      "ts": "2026-12-11T16:46:45+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-11T16:46:45+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (v003 text approved in chat: \"خوبه\", tempo \"۱.۱۵\"); v004 only fixes one image cue phrase (Others disagree), narration text unchanged",
+      "script": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-11T16:46:51+00:00",
+      "stage": "SUBTITLES",
+      "event": "145 cues, 20 issues"
+    },
+    {
+      "ts": "2026-12-11T16:46:58+00:00",
+      "stage": "VISUALS",
+      "event": "43 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/visuals/storyboard_16x9.png"
     }
   ],
-  "narration_tempo": 1.2
+  "narration_tempo": 1.15
 }
