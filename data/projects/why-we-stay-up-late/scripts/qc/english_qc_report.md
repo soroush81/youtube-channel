@@ -2,8 +2,8 @@
 
 - **Status:** `AWAITING_EDITOR_REVIEW`
   - Automated checks passed. An editor review (LLM via script_review.py, or a human) is still required before human approval.
-- Checked: 2026-12-11T16:33:20+00:00
-- Words: 1231 · Estimated narration: 9.2 min
+- Checked: 2026-12-11T16:34:38+00:00
+- Words: 1146 · Estimated narration: 8.6 min
 - Editor review: pending
 
 ## Scores (0–100, target ≥ 90)
@@ -22,10 +22,10 @@
 ## Statistics
 
 - Paragraphs: 36
-- Sentences: 124
-- Avg sentence words: 9.9
+- Sentences: 120
+- Avg sentence words: 9.6
 - Longest sentence words: 22
-- Flesch reading ease: 82.7
+- Flesch reading ease: 84.2
 - Sections: ['HOOK', 'SITUATION', 'QUESTION', 'STORY', 'INSIGHT', 'SHIFT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)

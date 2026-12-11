@@ -1,12 +1,15 @@
-# Revenge Bedtime Procrastination: Why We Stay Up Late
+# Psychology of People Who Stay Up Late (Even When Tired)
 
 ## Title options
 
+- Psychology of People Who Stay Up Late (Even When Tired)
 - Revenge Bedtime Procrastination: Why We Stay Up Late
 - Why You Stay Up Late Even When You're Tired
 - Revenge Bedtime Procrastination: What the Research Actually Says
 
 ## Description
+
+Why do some people stay up late, even when they're exhausted?
 
 It's 1:14 a.m. Lena is exhausted, her alarm is set for 6:30, and she swipes to the next video anyway. Just one more.
 
@@ -23,22 +26,22 @@ Commentary on S3: Kroese, F. M., Adriaanse, M. A., Evers, C., Anderson, J., & De
 
 Chapters
 0:00 1:14 a.m.
-0:20 Nothing was stopping her
-1:06 Lena's day
-1:59 Bedtime procrastination
-6:03 The need is real
-6:24 Three small things to try
-7:18 Not perfect. But better.
+0:16 Nothing was stopping her
+0:52 Lena's day
+1:34 Bedtime procrastination
+4:48 The need is real
+5:04 Three small things to try
+5:47 Not perfect. But better.
 
 Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
 
 ## Tags
 
-revenge bedtime procrastination, bedtime procrastination, staying up late, sleep, night owl, procrastination, self-control, me time, psychology, the human side, sleep habits
+psychology of people who stay up late, why do i stay up late, why you stay up late, staying up late, revenge bedtime procrastination, bedtime procrastination, how to stop staying up late, staying up late psychology, stay up late even when tired, night owl, sleep habits, sleep, procrastination, me time, self-control, Floor Kroese, self improvement, psychology, psychology explained, psychology stories, the human side
 
 ## Thumbnail
 
-Concept: Lena in the dark, face lit by her phone, bedside clock 1:14; warm orange background; text JUST ONE MORE.
+Concept: Refresh 2026-12-11 (before release): C metaphor 'JUST ONE MORE.' (Lena + huge glowing phone) and D before/after 'STILL UP?' (grey night with phone | warm evening tea). Owner picks main + test. Old: A (JUST ONE MORE.)
 Text: Just one more.
 
 ## Pinned comment
@@ -47,4 +50,4 @@ What time did you mean to go to bed last night, and what time did you actually g
 
 ## Validation
 
-- OK
+- **major** Expected 3 title options, got 4

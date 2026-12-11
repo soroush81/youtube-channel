@@ -58,15 +58,15 @@ At nine forty, the house is finally quiet. Lena sits down on the couch, and for 
 Online, this has a dramatic name: revenge bedtime procrastination. Researchers usually just call it bedtime procrastination. [S1] In twenty fourteen, psychologists at Utrecht University in the Netherlands gave it a simple definition. [S1] It means failing to go to bed at the time you intended, when nothing outside of you is stopping you. [S1]
 
 <!-- image: illustrations/survey.png -->
-They surveyed one hundred seventy-seven adults. [S1] People who did this more also tended to sleep fewer hours. They were more likely to feel they had slept too little, and to feel tired during the day. [S1] That was a survey, so it shows a link, not cause and effect. Being tired could also make it harder to stop, and the researchers said their study couldn't settle that. [S1]
+They surveyed one hundred seventy-seven adults. People who did this more tended to sleep fewer hours and feel tired during the day. [S1] Like Lena will, at her desk tomorrow. It was a survey, so it shows a link, not cause and effect. [S1]
 
 <!-- text: The hard part isn't going to sleep. It's stopping. -->
 <!-- image: illustrations/stopping.png -->
-But they pointed out something interesting. Going to bed isn't unpleasant. Most of us like sleep. [S1] The hard part is stopping everything else. And that decision comes at the very end of the day, when we have the least energy left to make it. [S1]
+But they pointed out something interesting. Going to bed isn't unpleasant. Most of us like sleep. The hard part is stopping everything else. And that decision comes at the very end of the day, when we have the least energy left to make it. [S1] For Lena, that moment is one a.m., with a phone in her hand.
 
 ## INSIGHT
 <!-- image: illustrations/interviews.png -->
-A few years later, a related team of researchers interviewed seventeen people who did this at least three nights a week. [S4] A student, an administrative assistant, a day care worker, a doctor's assistant. [S4] When they listened to the reasons, three patterns showed up. [S4]
+A few years later, a related team of researchers interviewed seventeen people who did this at least three nights a week. [S4] Three patterns showed up.
 
 <!-- text: 1. "I deserve this." 2. "Where did the time go?" 3. "I can't sleep anyway." -->
 <!-- image: illustrations/three_patterns.png -->
@@ -77,7 +77,7 @@ The first is a choice. You know you should go to bed, and you stay up anyway. [S
 Maybe that's why the dramatic name feels so true. It isn't aimed at anyone. It's a quiet protest against a day that belonged to everyone else.
 
 <!-- image: illustrations/mindless.png -->
-The second pattern is mindless. You don't really decide anything. You just lose track of time. [S4] People wanted to take a quick peek at a show, or just check the news, and suddenly it was hours later. [S4] Most of the people interviewed said this happened to them a lot. [S4]
+The second pattern is mindless. You don't really decide anything. You just lose track of time. People meant to take a quick peek at a show, and suddenly it was hours later. [S4] Lena knows this one too.
 
 <!-- image: illustrations/cant_sleep.png -->
 The third pattern was different. Some people went to bed late on purpose, because they were sure they wouldn't fall asleep any earlier. [S4] The researchers noted that, for some of them, this might point to a real sleep problem, like insomnia, that hadn't been diagnosed. [S4]
@@ -90,12 +90,12 @@ And the patterns mix. You might start with, I deserve this, and end with, Wait, 
 Now think back to Lena's day. All those small moments when she held back.
 
 <!-- image: illustrations/resist_study.png -->
-A study from twenty eighteen asked two hundred eighteen adults about exactly this. [S2] They looked back over the previous day and counted how many desires they had tried to resist. That night, the people who had resisted more were more likely to put off going to bed. [S2] The researchers called it a small to moderate effect. [S2] And they were careful: maybe the people who stayed up late were just more tired, and remembered their day as harder. [S2]
+A study from twenty eighteen asked two hundred eighteen adults to count the desires they had resisted that day. That night, the people who had resisted more were more likely to put off bedtime. [S2] The effect was small to moderate, and maybe tired people just remember a harder day. [S2] For Lena, that's the walk she skipped and the bakery she passed.
 
 <!-- text: Night owls may be fighting the clock, not just themselves. -->
 <!-- image: illustrations/owls.png -->
 <!-- image: illustrations/debate.png | from: Other researchers disagreed -->
-There's one more piece. Another study followed one hundred eight employees through five work days. [S3] Night owls, people whose bodies naturally prefer a later schedule, tended to put off bedtime more, especially early in the week. [S3] Those researchers argued that, for some people, it may be less about willpower. It may be a mismatch between their body clock and their work hours. [S3] Other researchers disagreed and said it shouldn't be reduced to biology. [S3] So scientists are still working this out.
+There's one more piece. Another study followed one hundred eight employees through a work week. Night owls put off bedtime more, especially early in the week. [S3] Those researchers think it may be partly a mismatch with the body clock, not just willpower. Others disagree, so scientists are still working it out. [S3]
 
 [PAUSE 0.6]
 
