@@ -2,10 +2,10 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (v003 text approved in chat: \"خوبه\", tempo \"۱.۱۵\"); v004 only fixes one image cue phrase (Others disagree), narration text unchanged",
-      "at": "2026-12-11T16:46:45+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v004.md",
-      "sha256": "2c916744d18e945c8f683936b853258798f995c24f3fc12bd93a8d30325928ff",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\" for v005 = v004 + one phone line in ¶19 citing S5-S7, cost ~204 credits)",
+      "at": "2026-12-11T17:01:57+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v005.md",
+      "sha256": "3c19de17a27c2c807dd6e93698f8c25a1028e0f30693909ccb7c6c536867ad28",
       "notes": ""
     },
     "FINAL": {
@@ -60,6 +60,15 @@
       "at": "2026-12-11T16:46:45+00:00",
       "artifact": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v004.md",
       "sha256": "2c916744d18e945c8f683936b853258798f995c24f3fc12bd93a8d30325928ff",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\" for v005 = v004 + one phone line in ¶19 citing S5-S7, cost ~204 credits)",
+      "at": "2026-12-11T17:01:57+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v005.md",
+      "sha256": "3c19de17a27c2c807dd6e93698f8c25a1028e0f30693909ccb7c6c536867ad28",
       "notes": "",
       "event": "approved"
     }

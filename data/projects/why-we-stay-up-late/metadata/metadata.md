@@ -26,12 +26,12 @@ Commentary on S3: Kroese, F. M., Adriaanse, M. A., Evers, C., Anderson, J., & De
 
 Chapters
 0:00 1:14 a.m.
-0:16 Nothing was stopping her
+0:19 Nothing was stopping her
 0:52 Lena's day
-1:34 Bedtime procrastination
-4:48 The need is real
-5:04 Three small things to try
-5:47 Not perfect. But better.
+1:48 Bedtime procrastination
+4:43 The need is real
+5:01 Three small things to try
+5:46 Not perfect. But better.
 
 Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
 

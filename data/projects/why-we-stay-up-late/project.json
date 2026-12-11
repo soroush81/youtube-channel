@@ -25,7 +25,7 @@
     "created_at": "2026-11-30T14:47:39+00:00",
     "similar_to": []
   },
-  "stage": "RESEARCH",
+  "stage": "VISUALS",
   "created_at": "2026-11-30T14:47:39+00:00",
   "history": [
     {
@@ -203,15 +203,32 @@
       "storyboard": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/visuals/storyboard_16x9.png"
     },
     {
-      "ts": "2026-12-11T17:00:51+00:00",
-      "stage": "ENGLISH_QC",
-      "event": "READY_FOR_HUMAN_APPROVAL",
+      "ts": "2026-12-11T17:01:33+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered why-we-stay-up-late_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-11T17:01:57+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"خوبه\" for v005 = v004 + one phone line in ¶19 citing S5-S7, cost ~204 credits)",
       "script": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/scripts/script_v005.md"
     },
     {
-      "ts": "2026-12-11T17:01:02+00:00",
-      "stage": "RESEARCH",
-      "event": "validated: 0 critical"
+      "ts": "2026-12-11T17:02:20+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 397.575
+    },
+    {
+      "ts": "2026-12-11T17:02:25+00:00",
+      "stage": "SUBTITLES",
+      "event": "149 cues, 21 issues"
+    },
+    {
+      "ts": "2026-12-11T17:02:31+00:00",
+      "stage": "VISUALS",
+      "event": "43 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/visuals/storyboard_16x9.png"
     }
   ],
   "narration_tempo": 1.15
