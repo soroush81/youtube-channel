@@ -1,45 +1,32 @@
 # Final QC — PASS
 
 - Video: `/home/user/youtube-channel/data/projects/why-we-stay-up-late/exports/why-we-stay-up-late_final_16x9.mp4` (16:9, final)
-- Duration: 6.42 min · Production cost: $0.65
+- Duration: 6.63 min · Production cost: $0.90
 - Approval: FINAL approved
 
 ## Issues
 
-- **major** [language] English QC status is AWAITING_EDITOR_REVIEW
-- **minor** [subtitles] cue 1: reading speed 23.8 chars/s
-- **minor** [subtitles] cue 16: reading speed 22.8 chars/s
-- **minor** [subtitles] cue 26: reading speed 20.8 chars/s
-- **minor** [subtitles] cue 42: reading speed 23.5 chars/s
-- **minor** [subtitles] cue 45: reading speed 20.4 chars/s
-- **minor** [subtitles] cue 48: reading speed 20.5 chars/s
-- **minor** [subtitles] cue 51: reading speed 22.7 chars/s
-- **minor** [subtitles] cue 52: reading speed 22.1 chars/s
-- **minor** [subtitles] cue 55: reading speed 26.0 chars/s
-- **minor** [subtitles] cue 56: reading speed 22.3 chars/s
-- **minor** [subtitles] cue 61: reading speed 20.7 chars/s
-- **minor** [subtitles] cue 62: reading speed 20.2 chars/s
-- **minor** [subtitles] cue 68: reading speed 21.4 chars/s
-- **minor** [subtitles] cue 82: reading speed 21.1 chars/s
-- **minor** [subtitles] cue 83: reading speed 20.3 chars/s
-- **minor** [subtitles] cue 88: reading speed 20.1 chars/s
-- **minor** [subtitles] cue 93: reading speed 20.2 chars/s
-- **minor** [subtitles] cue 99: reading speed 21.4 chars/s
-- **minor** [subtitles] cue 101: reading speed 20.9 chars/s
-- **minor** [subtitles] cue 106: reading speed 20.3 chars/s
-- **minor** [subtitles] cue 109: reading speed 20.8 chars/s
-- **minor** [subtitles] cue 112: reading speed 22.1 chars/s
-- **minor** [subtitles] cue 123: reading speed 22.6 chars/s
-- **minor** [subtitles] cue 130: reading speed 23.6 chars/s
-- **minor** [subtitles] cue 132: reading speed 25.3 chars/s
-- **minor** [subtitles] cue 136: reading speed 23.3 chars/s
-- **minor** [subtitles] cue 138: reading speed 20.3 chars/s
+- **minor** [subtitles] cue 39: reading speed 23.3 chars/s
+- **minor** [subtitles] cue 50: reading speed 23.0 chars/s
+- **minor** [subtitles] cue 54: reading speed 22.1 chars/s
+- **minor** [subtitles] cue 59: reading speed 21.5 chars/s
+- **minor** [subtitles] cue 61: reading speed 21.0 chars/s
+- **minor** [subtitles] cue 65: reading speed 20.5 chars/s
+- **minor** [subtitles] cue 80: reading speed 21.5 chars/s
+- **minor** [subtitles] cue 83: reading speed 20.2 chars/s
+- **minor** [subtitles] cue 94: reading speed 20.6 chars/s
+- **minor** [subtitles] cue 99: reading speed 20.8 chars/s
+- **minor** [subtitles] cue 100: reading speed 20.1 chars/s
+- **minor** [subtitles] cue 108: reading speed 21.1 chars/s
+- **minor** [subtitles] cue 119: reading speed 21.7 chars/s
+- **minor** [subtitles] cue 126: reading speed 22.5 chars/s
+- **minor** [subtitles] cue 128: reading speed 24.4 chars/s
+- **minor** [subtitles] cue 132: reading speed 22.5 chars/s
+- **minor** [subtitles] cue 138: reading speed 20.4 chars/s
+- **minor** [subtitles] cue 141: reading speed 21.2 chars/s
 - **minor** [subtitles] cue 142: reading speed 20.9 chars/s
-- **minor** [subtitles] cue 145: reading speed 22.0 chars/s
-- **minor** [subtitles] cue 146: reading speed 21.8 chars/s
-- **minor** [subtitles] cue 149: reading speed 22.5 chars/s
-- **minor** [subtitles] cue 153: reading speed 22.0 chars/s
-- **major** [metadata] Expected 3 title options, got 4
+- **minor** [subtitles] cue 145: reading speed 21.5 chars/s
+- **minor** [subtitles] cue 149: reading speed 21.2 chars/s
 - **minor** [thumbnail] Low contrast (4.37:1, want ≥ 4.5:1).
 
 ## Human checklist (not automated)
