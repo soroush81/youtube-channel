@@ -1,30 +1,31 @@
-# Upload guide: video 8 "Why "Just Focus" Doesn't Work (ADHD)"
+# Upload guide: video 8 "Why Some People Can't "Just Focus" (Adult ADHD)" (ANIMATED version, 6:28)
 
-Proposed: **Saturday 2 January 2027, 19:00 (NL time)** (the Saturday after video 7; to confirm).
-You upload manually; nothing is published automatically.
+Re-made as a full animation on 2026-12-13 and approved by you ("عالیه، تأیید میکنم، N اصلی باشه"). It **replaces** the
+earlier still-image version (6:16). Nothing is published automatically; you upload manually.
 
-## Files in this folder
-- `video_1080p.mp4` (1080p, 6:16, narration tempo 1.25): **upload this one**. Final QC PASS, approved by you: "خوبه" (2026-12-09, after the 1.25 preview)
-- `thumbnail_MAIN_B.png` → **upload this one** (NOT LAZY.)
-- `thumbnail_TEST_A.png` → for Test & Compare (ALL DAY.)
-- `subtitles.en.srt` → English subtitles
-- `metadata.md` → title, description (with chapters and sources), tags, pinned comment
+**If the old version is already uploaded/scheduled:** YouTube can't swap the file. Delete (or keep private) the old
+upload and upload this one instead. Proposed slot: **Saturday 2 January 2027, 19:00 (NL time)** (after video 7 on Dec 26).
 
-## Steps (phone app or computer)
-1. **Upload** `video_1080p.mp4`. Title: **Why "Just Focus" Doesn't Work (ADHD)**
-2. **Description:** copy the whole "Description" block from `metadata.md` (chapters, sources, the not-a-diagnosis line and the AI-voice line).
-3. **Thumbnail:** `thumbnail_MAIN_B.png`.
-4. **Playlist:** "The Stories We Tell Ourselves".
-5. **Audience:** "No, it's not made for kids".
-6. **Tags:** copy from `metadata.md`. Category: Education. Language: English.
-7. **Altered or synthetic content:** No (the visuals are clearly non-realistic illustrations; the AI voice is disclosed in the description).
-8. **Subtitles:** upload `subtitles.en.srt` (English).
-9. **Schedule:** Saturday 2 Jan, 19:00 (or the date you choose).
+## Files (this folder)
+- `video_1080p.mp4` (two-pass, under 100 MB; same picture and sound as the 136 MB master, final QC PASS): **upload this one**
+- `thumbnail_MAIN_N_bright_metaphor.jpg` → main (NOT LAZY.) · `thumbnail_TEST_O_bright_before_after.jpg` → Test & Compare (IT TOOK ONE LINE.)
+- `subtitles.en.srt` → English subtitles (**new timings**, don't reuse the old file)
+- `metadata.md` → title, description (chapters on the new timings, sources, AI-voice line, professional-help line), 25 tags (new)
+
+## Steps
+1. Upload `video_1080p.mp4`. Title: **Why Some People Can't "Just Focus" (Adult ADHD)** (new, 2026-12-13)
+2. Description: copy the whole "Description" block from `metadata.md` (new chapter times).
+3. Thumbnail: `thumbnail_MAIN_N_bright_metaphor.jpg`. Playlist: "The Stories We Tell Ourselves". Not made for kids.
+4. Tags: copy from `metadata.md`. Category: Education. Language: English.
+5. Altered or synthetic content: **No** (clearly non-realistic animation; the AI voice is disclosed in the description).
+6. Subtitles (optional, recommended): "Upload file" → `subtitles.en.srt` ("With timing").
+7. Schedule: Saturday 2 Jan, 19:00.
 
 ## On a computer (desktop Studio)
-10. **End screen** (last ~10 s): video element → **"Revenge Bedtime Procrastination: Why We Stay Up Late"** (the last line hands over to it) + subscribe.
-11. **Test & Compare:** add `thumbnail_MAIN_B.png` and `thumbnail_TEST_A.png`, goal **Watch time**.
+8. End screen (last ~10 s, the dashed frame is left free for it): video element → **"Psychology of People Who Stay Up
+   Late (Even When Tired)"** (video 5, already public; the last line hands over to Lena's late nights) + subscribe.
+9. Test & Compare: MAIN N + TEST O, goal Watch time.
 
 ## After it goes live
-12. **Pin this comment:** "What's one small task that always takes you way longer than it "should"?"
-13. Reply to comments in the first 48 hours, kindly; this topic is personal for many viewers. Don't change title or thumbnail in the first 48 hours.
+10. Pin: "What's one small task that always takes you way longer than it "should"?"
+11. Reply to comments in the first 48 hours, kindly; don't diagnose anyone in replies. Don't change title or thumbnail in the first 48 hours.

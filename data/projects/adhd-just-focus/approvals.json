@@ -10,11 +10,11 @@
     },
     "FINAL": {
       "gate": "FINAL",
-      "approved_by": "Channel owner (approved in chat: \"خوبه\" after the 720p preview of the tempo-1.25 re-render, 6:16; replaces the 8:07 tempo-0.95 version, kept in approved_v1_tempo0.95/)",
-      "at": "2026-12-08T22:57:31+00:00",
-      "artifact": "data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4",
-      "sha256": "7b6ee266f4527216a2f896b85e7cf88e57959153ce83bbbe4869ee26dfc4dd16",
-      "notes": ""
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T19:49:23+00:00",
+      "artifact": "data/projects/adhd-just-focus/exports/adhd-just-focus_animated_v1_16x9.mp4",
+      "sha256": "442c0e858c5b99a42a946d12188fd89712e16d3b8130ffd9f0bed46326702e60",
+      "notes": "Animated refresh (script v005 with soft CTA, p27 slowed option B, viewer title, bright N/O thumbnails) approved after the 720p preview. Owner: 'عالیه، تأیید میکنم، N اصلی باشه'."
     }
   },
   "log": [
@@ -79,6 +79,15 @@
       "artifact": "data/projects/adhd-just-focus/scripts/script_v005.md",
       "sha256": "6775827efba44c1fb1a546289e0eb532b4aa773d4169e72871c85a31fc199913",
       "notes": "v005 = v004 + one soft channel CTA line at the end of paragraph 27 (animated refresh). Owner: 'اره ضبطش کن، بعد رندر کن' (approved the line and the ~216-credit re-record of that paragraph).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T19:49:23+00:00",
+      "artifact": "data/projects/adhd-just-focus/exports/adhd-just-focus_animated_v1_16x9.mp4",
+      "sha256": "442c0e858c5b99a42a946d12188fd89712e16d3b8130ffd9f0bed46326702e60",
+      "notes": "Animated refresh (script v005 with soft CTA, p27 slowed option B, viewer title, bright N/O thumbnails) approved after the 720p preview. Owner: 'عالیه، تأیید میکنم، N اصلی باشه'.",
       "event": "approved"
     }
   ]
