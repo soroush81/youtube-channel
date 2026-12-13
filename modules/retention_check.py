@@ -69,6 +69,12 @@ OBVIOUS_RE = re.compile(r"\bwe promised\b|\bas promised\b|\bfrom the beginning\?
                         re.IGNORECASE)
 
 
+CREDITS_RE = re.compile(
+    r"\b(?:University of [A-Z]\w+|[A-Z]\w+ University|et al\b|published in|the journal|journal of|"
+    r"Dr\. [A-Z]\w+|Professor [A-Z]\w+|(?:researchers?|psychologists?|scientists?) (?:named |called )?[A-Z]\w+(?: and [A-Z]\w+)?(?= (?:at|from|found|asked|wanted|ran|studied|looked)\b)|"
+    r"a (?:study|paper) (?:called|titled))")
+
+
 def _characters(script: Script) -> set[str]:
     """Names of story characters: capitalised words used mid-sentence in paragraphs without sources."""
     counts: dict[str, int] = {}
@@ -246,6 +252,15 @@ def check_script(script: Script) -> dict:
     if concl and not NEXT_VIDEO_RE.search(concl):
         issues.append({"severity": "info", "rule": "end_cta",
                        "message": "CONCLUSION doesn't point to the next story; end with one line that hands viewers to the end-screen video."})
+
+    # 5b. Research credits stay in the description (owner, 2026-12-13): narration says "researchers", "a 2022 study of
+    # 162 adults"; no researcher names, universities, journals or paper titles (they cost airtime and slow the story).
+    for st, p in timeline:
+        m = CREDITS_RE.search(p.text)
+        if m:
+            issues.append({"severity": "warning", "rule": "research_credits",
+                           "message": f"~{_fmt(st)}: \"{m.group(0)}\" in the narration. Say \"researchers\" / \"a study of ...\" and "
+                                      f"keep names, universities, journals and titles in the description (owner, 2026-12-13)."})
 
     # 6. Visual pacing (only when image directives exist)
     starts = [st for st, p in timeline if p.images for _ in p.images]

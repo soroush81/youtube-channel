@@ -137,6 +137,11 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Explain the method, don't just name it** (owner, 2026-12-07, video 9: the if-then part felt rushed): the practical
   tool of a video gets its own beat: each step one by one, why it works (from the source), and a story scene where the
   character uses it and it works. Judge this in the editor review; at least ~45 s of airtime for the method.
+- **Research credits go in the description, not the narration** (owner, 2026-12-13: "اسم محققا و دانشگاه و تایتلو نگیم
+  فقط بذاریمشون تو دیسکریپشن و تو ویدیو فقط بگیم ریسرچر"): from video 10, the narration says "researchers" /
+  "a 2022 study of 162 adults" (one concrete detail is fine), never researcher names, universities, journals or paper
+  titles; on screen at most a small source tag ("Study, 2022 · [S1]"). Full citations + DOI stay in the description's
+  Sources (accuracy rules unchanged). Keeps research blocks short. `pipeline retention` warns (`research_credits`).
 - **Related findings, briefly and carefully** (owner, 2026-12-11, phones in video 5: "یه جوری اضافه کن که بگه اینم هست
   ولی موضوع اصلی ویدیو رو خراب نکنه"): when the viewer will expect a related factor (e.g. phones), add 1–2 sentences
   from sources read in full, in careful words ("seem to play a part", "in several studies"), never "addiction" unless the

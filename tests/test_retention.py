@@ -29,3 +29,10 @@ def test_mid_cta_missing_and_generic_cta():
             + "\n\n## CONCLUSION\nDon't forget to like and subscribe.\n")
     rules = {i["rule"] for i in check_script(parse_script(HEAD + body))["issues"]}
     assert {"mid_cta", "generic_cta"} <= rules
+
+
+def test_research_credits_in_narration():
+    body = ("## HOOK\n" + _words(30) + "\n\n## INSIGHT\nResearchers at the University of Sheffield asked 162 adults. [S1]\n\n"
+            "A 2022 study asked researchers one question. [S2]\n")
+    hits = [i for i in check_script(parse_script(HEAD + body))["issues"] if i["rule"] == "research_credits"]
+    assert len(hits) == 1 and "University of Sheffield" in hits[0]["message"]
