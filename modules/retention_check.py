@@ -32,6 +32,9 @@ RULES = {
 EARLY_CTA_RE = re.compile(r"\b(subscribe|hit the bell|like this video|smash (?:that|the) like|notification)\b", re.IGNORECASE)
 ENDING_SIGNAL_RE = re.compile(r"\b(in conclusion|to wrap (?:this )?up|to sum (?:it )?up|that'?s (?:all|it) for today|"
                               r"before (?:you|we) go|thanks for watching)\b", re.IGNORECASE)
+# owner, 2026-12-13: one soft, story-linked channel CTA mid-video (after a payoff), never a generic "like and subscribe"
+MID_CTA_RE = re.compile(r"\b(this channel|subscribe|stories like this)\b", re.IGNORECASE)
+GENERIC_CTA_RE = re.compile(r"\b(smash (?:that|the) like|don'?t forget to (?:like|subscribe)|like and subscribe|hit (?:that|the) bell)\b", re.IGNORECASE)
 NEXT_VIDEO_RE = re.compile(r"\b(next (?:story|video)|another story|in the next|this story|the story on your screen|(?:story|video) is (?:right )?(?:here|on your screen))\b", re.IGNORECASE)
 
 # Phrases that open a loop (tell the viewer something is still coming).
@@ -226,6 +229,19 @@ def check_script(script: Script) -> dict:
             issues.append({"severity": "warning", "rule": "ending_signal",
                            "message": f"Ending signal at ~{_fmt(st)} (\"{ENDING_SIGNAL_RE.search(p.text).group(0)}\"): viewers "
                                       f"leave when they hear the video is ending. Just end."})
+    mids = [st for st, p in timeline if MID_CTA_RE.search(p.text) and p.section.upper() != "CONCLUSION"]
+    if not mids:
+        issues.append({"severity": "warning", "rule": "mid_cta",
+                       "message": "No channel CTA mid-video. Add ONE soft line right after a payoff (~50-80% in), linked to the "
+                                  "story: 'If this changes how you'll ..., this channel is full of stories like this one.'"})
+    elif not any(total * 0.4 <= st <= total * 0.85 for st in mids):
+        issues.append({"severity": "info", "rule": "mid_cta",
+                       "message": f"Channel CTA at ~{_fmt(mids[0])}: best right after a payoff, ~50-80% into the video."})
+    for st, p in timeline:
+        if GENERIC_CTA_RE.search(p.text):
+            issues.append({"severity": "warning", "rule": "generic_cta",
+                           "message": f"~{_fmt(st)}: generic ask (\"{GENERIC_CTA_RE.search(p.text).group(0)}\"). Give a reason "
+                                      f"linked to the story instead (owner, 2026-12-13)."})
     concl = " ".join(p.text for p in script.paragraphs if p.section.upper() == "CONCLUSION")
     if concl and not NEXT_VIDEO_RE.search(concl):
         issues.append({"severity": "info", "rule": "end_cta",

@@ -143,6 +143,13 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   scheduled upload (YouTube can't swap the file).
 - **Missing cached segments** (container replaced): rebuild the unchanged raw segments from the approved audio (cut per
   segment, undo the tempo with `atempo`, write the alignment from the word timings) so only changed paragraphs cost credits.
+- **Channel CTA: soft, mid-video, linked to the story** (owner, 2026-12-13, "آره هر دو رو انجام بده"): no CTA before 1:00.
+  ONE short line right after a payoff (~50–80% in) that ties the channel to this story ("If this changes how you'll walk
+  into your next meeting, this channel is full of stories like this one."), never a generic "like and subscribe" /
+  "smash that like". In animated videos, show a small animated Subscribe button in channel colors (our own drawing, no
+  platform logo) while that line plays (example: scene 29 of `stories/spotlight_effect_animated.py`). The ending
+  hands viewers to the next video (end screen), never "thanks for watching". `pipeline retention` checks this
+  (`mid_cta`, `generic_cta`, `early_cta`, `end_cta`).
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
 
 ## Approved production choices

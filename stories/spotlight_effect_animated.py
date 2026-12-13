@@ -671,7 +671,7 @@ def s08_ends(t: float) -> str:
         out.append(say(x0, 300, '"Thanks!"', thanks, 40, (x0, 420)))
     out.append(person(MAYA, 1750, 600, 0.9, t, 14, stain_k=1, worry=0.7, smile=-0.1, gaze=(-1, 0.2)))
     out.append(table_front(780))
-    hud(kinetic(t, T.w(8, 8), 960, 980, "NOBODY MENTIONS THE STAIN.", 66, "#fff", out_t=T.w(8, 12) + 1.2))
+    hud(kinetic(t, T.w(8, 8), 960, 905, "NOBODY MENTIONS THE STAIN.", 66, "#fff", out_t=T.w(8, 12) + 1.2))
     sk = prog(t, T.w(8, 16), T.w(8, 16) + 0.5)
     if sk > 0:
         out.append(g(scribble(1600, 250, 120, t), opacity=sk))
@@ -757,7 +757,7 @@ def s11_study(t: float) -> str:
             if hk > 0:
                 inner.append(f'<rect x="700" y="{405 + i * 70}" width="520" height="62" rx="12" fill="{GOLD}" opacity="{0.35 * hk:.2f}"/>')
         out.append(g("".join(inner), tf))
-        hud(kinetic(t, T.w(11, 10), 960, 900, "PUT TO THE TEST", 70, INK, stroke="#fff"))
+        hud(kinetic(t, T.w(11, 10), 960, 905, "PUT TO THE TEST", 70, INK, stroke="#fff"))
     elif t < st_c:  # the T-shirt lands on the student
         lk = e_out(prog(t, T.w(11, 24), T.w(11, 25) + 0.4))
         emb = prog(t, T.w(11, 39), T.w(11, 39) + 0.4)
@@ -813,8 +813,8 @@ def s13_guess(t: float) -> str:
         p = [PRIYA, DEV, BOSS, OBS[0], OBS[1], OBS[2]][i]
         out.append(person(p, x, 560, 0.55, t, 30 + i, arms=None, smile=0.4, gaze=(0, 0)))
     out.append(table_front(800, "#a86f4a"))
-    hud(kinetic(t, T.w(13, 6), 700, 950, "HALF?", 100, "#fff"))
-    hud(kinetic(t, T.w(13, 7), 1250, 950, "EVERYONE?", 100, GOLD))
+    hud(kinetic(t, T.w(13, 6), 700, 905, "HALF?", 100, "#fff"))
+    hud(kinetic(t, T.w(13, 7), 1250, 905, "EVERYONE?", 100, GOLD))
     return camera("".join(out), t, zoom=1.02, cx=960, cy=540)
 
 
@@ -851,7 +851,7 @@ def s15_coffee(t: float) -> str:
     out.append(mug(x, y + 118 * s, s * 0.85) + steam(t, x, y + 70 * s, s * 0.8))
     out.append(person(DEV, dx, 470 + walk_bob(t, 0 < dk < 1), 1.2, t, 41, smile=0.6, gaze=(-1, 0)))
     hud(kinetic(t, T.s(15), 960, 140, "THE NEXT MORNING", 80, "#fff", out_t=T.w(15, 17)))
-    hud(kinetic(t, T.w(15, 12), 760, 980, "BOTH HANDS THIS TIME", 50, GOLD, font="Nunito", out_t=T.w(15, 17)))
+    hud(kinetic(t, T.w(15, 12), 760, 905, "BOTH HANDS THIS TIME", 50, GOLD, font="Nunito", out_t=T.w(15, 17)))
     return camera("".join(out), t, zoom=1.08, cx=lerp(900, 1050, dk), cy=520)
 
 
@@ -974,8 +974,8 @@ def s21_study3(t: float) -> str:
         w = text_w(lab, 38) + 60
         out.append(g(f'<rect x="{x - w / 2:.0f}" y="120" width="{w:.0f}" height="80" rx="40" fill="{col}" filter="url(#softshadow)"/>' + txt(x, 173, lab, 38, INK),
                      f"translate({x} 160) scale({e_back(k):.3f}) translate({-x} -160)"))
-    hud(kinetic(t, T.w(21, 39), 960, 980, "ON EVERY MEASURE", 70, "#fff", out_t=T.w(21, 49)))
-    hud(kinetic(t, T.w(21, 49), 960, 980, "THEY THOUGHT THEY STOOD OUT MORE", 64, GOLD))
+    hud(kinetic(t, T.w(21, 39), 960, 905, "ON EVERY MEASURE", 70, "#fff", out_t=T.w(21, 49)))
+    hud(kinetic(t, T.w(21, 49), 960, 905, "THEY THOUGHT THEY STOOD OUT MORE", 64, GOLD))
     return camera("".join(out), t, zoom=1.03 + 0.06 * stood, cx=960, cy=520)
 
 
@@ -1187,7 +1187,24 @@ def s29_cta(t: float) -> str:
         out.append(g(f'<svg x="0" y="0" width="{W}" height="{H}"><clipPath id="cc{i}"><rect x="{x - 200}" y="280" width="400" height="380" rx="18"/></clipPath></svg>' + bg
                      + g(f'<rect x="{x - 200}" y="280" width="400" height="380" rx="18" fill="{MOODS[mood]["bottom"]}"/>' + person(p, x, 420, 0.8, t, 120 + i, smile=0.8, arms=None),
                          extra=f' clip-path="url(#cc{i})"'), tf))
-    hud(kinetic(t, T.w(29, 9), 960, 880, "STORIES LIKE THIS ONE", 84, "#fff"))
+    hud(kinetic(t, T.w(29, 9), 860, 905, "STORIES LIKE THIS ONE", 84, "#fff"))
+    # animated subscribe button (channel colors, drawn by us; no platform logo): pops in, cursor clicks, bell rings
+    a = T.w(29, 10)
+    k = prog(t, a, a + 0.4)
+    if k > 0:
+        click = a + 1.3
+        done = t >= click
+        ring = pulse(t, click, 0.8)
+        bx, by = 1560, 880
+        pill = (f'<rect x="-190" y="-48" width="380" height="96" rx="48" fill="{"#5a4f55" if done else ACCENT}" filter="url(#softshadow)"/>'
+                + txt(-30, 14, "SUBSCRIBED" if done else "SUBSCRIBE", 34 if done else 40, "#fff")
+                + g(f'<path d="M0,-26 C-18,-26 -22,-8 -22,6 L-28,18 L28,18 L22,6 C22,-8 18,-26 0,-26 Z" fill="{GOLD}"/><circle cx="0" cy="24" r="7" fill="{GOLD}"/>',
+                    f"translate(140 0) rotate({18 * math.sin(t * 30) * ring:.1f})"))
+        sc = e_back(k) * (1 - 0.08 * pulse(t, click, 0.25))
+        cx_ = lerp(bx + 260, bx + 40, e_io(prog(t, a + 0.5, click)))
+        cy_ = lerp(by + 160, by + 10, e_io(prog(t, a + 0.5, click)))
+        cursor = f'<path d="M0,0 L0,52 L14,40 L24,62 L34,57 L24,36 L42,36 Z" fill="#fff" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+        hud(g(pill, f"translate({bx} {by}) scale({sc:.3f})") + g(cursor, f"translate({cx_:.0f} {cy_:.0f})", opacity=1 - prog(t, click + 0.6, click + 1.0)))
     return camera("".join(out), t, zoom=1.02 + 0.03 * math.sin(t * 0.5), cx=960, cy=540)
 
 
@@ -1235,7 +1252,7 @@ def s31_tip1(t: float) -> str:
         for i, x in enumerate((420, 960, 1500)):
             out.append(f'<path d="M{x + 60},{430} Q{(x + 1760) / 2},{120 - i * 40} {1760},{450}" stroke="{ACCENT}" stroke-width="8" fill="none" stroke-dasharray="{1600 * ak:.0f} 3000" opacity="0.9"/>')
         out.append(f'<circle cx="1760" cy="480" r="{90 + 20 * math.sin(t * 4):.0f}" fill="url(#glow)" opacity="{ak:.2f}"/>')
-        hud(kinetic(t, T.w(31, 30), 1500, 980, "INSIDE YOUR OWN HEAD", 64, GOLD))
+        hud(kinetic(t, T.w(31, 30), 1500, 905, "INSIDE YOUR OWN HEAD", 64, GOLD))
     out.append(tip_banner(t, T.s(31), "1", "Ask who's actually watching"))
     return camera("".join(out), t, zoom=1.0, cx=960, cy=540)
 
@@ -1281,8 +1298,8 @@ def s33_tip3(t: float) -> str:
     if self_k > 0:
         out.append(heart_path(640, 470 + 150 * 1.15 - 30, 0.9 * e_back(self_k), fill="#ff7a8a"))
         out.append(particles(t, 10, 33, (480, 350, 320, 300), col=GOLD, rmax=4, speed=30, opacity=0.8 * self_k))
-    hud(kinetic(t, T.w(33, 8), 960, 960, "SHE NEVER NOTICED HIS HAIRCUT", 60, "#fff", out_t=T.w(33, 22)))
-    hud(kinetic(t, T.w(33, 29), 960, 960, "GIVE IT TO YOURSELF, ON PURPOSE", 62, GOLD))
+    hud(kinetic(t, T.w(33, 8), 960, 905, "SHE NEVER NOTICED HIS HAIRCUT", 60, "#fff", out_t=T.w(33, 22)))
+    hud(kinetic(t, T.w(33, 29), 960, 905, "GIVE IT TO YOURSELF, ON PURPOSE", 62, GOLD))
     out.append(tip_banner(t, T.s(33), "3", "Treat yourself the way you treated Dev"))
     return camera("".join(out), t, zoom=1.02, cx=960, cy=540)
 
