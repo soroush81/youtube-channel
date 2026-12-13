@@ -24,14 +24,14 @@ Sources
 Chapters
 0:00 Two years of quitting (in her head)
 0:15 Why isn't positive thinking working?
-0:44 Every night, the same dream
-1:20 Dreaming vs believing
-2:08 The twist: the good feeling
-2:40 Thinking about it, or planning it?
-3:04 What does work: three steps
-4:14 The note on the fridge
-5:03 Three things to take from Nora
-5:38 The dream ends with "If"
+0:46 Every night, the same dream
+1:23 Dreaming vs believing
+2:11 The twist: the good feeling
+2:41 Thinking about it, or planning it?
+3:06 What does work: three steps
+4:18 The note on the fridge
+5:09 Three things to take from Nora
+5:46 The dream ends with "If"
 
 Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
 
