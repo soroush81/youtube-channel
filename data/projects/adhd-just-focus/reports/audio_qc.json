@@ -1,14 +1,14 @@
 {
   "file": "/home/user/youtube-channel/data/projects/adhd-just-focus/audio/narration.wav",
-  "checked_at": "2026-12-13T19:13:26+00:00",
-  "duration_s": 382.925,
+  "checked_at": "2026-12-13T19:18:47+00:00",
+  "duration_s": 386.382,
   "sample_rate": 44100,
   "channels": 1,
   "peak_dbfs": -1.498108,
-  "rms_dbfs": -16.628064,
-  "integrated_lufs": -16.04,
+  "rms_dbfs": -16.635356,
+  "integrated_lufs": -16.03,
   "true_peak_dbtp": -1.5,
-  "loudness_range_lu": 3.3,
+  "loudness_range_lu": 3.4,
   "leading_silence_s": 0.0,
   "trailing_silence_s": 0.0,
   "internal_silences": [
@@ -598,193 +598,193 @@
       "duration": 0.550612
     },
     {
-      "start": 279.607,
-      "end": 279.975,
-      "duration": 0.367891
+      "start": 279.779,
+      "end": 280.184,
+      "duration": 0.404898
     },
     {
-      "start": 281.84,
-      "end": 282.522,
-      "duration": 0.681882
+      "start": 282.284,
+      "end": 283.329,
+      "duration": 1.04506
     },
     {
-      "start": 285.219,
-      "end": 285.704,
-      "duration": 0.485669
+      "start": 286.358,
+      "end": 286.908,
+      "duration": 0.550159
     },
     {
-      "start": 286.305,
-      "end": 287.029,
-      "duration": 0.724853
+      "start": 287.572,
+      "end": 288.658,
+      "duration": 1.08562
     },
     {
-      "start": 290.778,
-      "end": 291.466,
-      "duration": 0.687982
+      "start": 292.871,
+      "end": 293.937,
+      "duration": 1.06569
     },
     {
-      "start": 295.962,
-      "end": 296.818,
-      "duration": 0.856327
+      "start": 298.955,
+      "end": 300.279,
+      "duration": 1.32381
     },
     {
-      "start": 302.582,
-      "end": 303.051,
+      "start": 306.039,
+      "end": 306.508,
       "duration": 0.468798
     },
     {
-      "start": 304.561,
-      "end": 305.346,
+      "start": 308.018,
+      "end": 308.803,
       "duration": 0.785646
     },
     {
-      "start": 309.341,
-      "end": 309.859,
+      "start": 312.799,
+      "end": 313.316,
       "duration": 0.517755
     },
     {
-      "start": 312.964,
-      "end": 313.661,
+      "start": 316.421,
+      "end": 317.118,
       "duration": 0.697075
     },
     {
-      "start": 317.491,
-      "end": 317.869,
+      "start": 320.948,
+      "end": 321.326,
       "duration": 0.377687
     },
     {
-      "start": 320.157,
-      "end": 320.865,
+      "start": 323.614,
+      "end": 324.322,
       "duration": 0.707868
     },
     {
-      "start": 323.334,
-      "end": 323.795,
+      "start": 326.792,
+      "end": 327.252,
       "duration": 0.46034
     },
     {
-      "start": 325.244,
-      "end": 325.896,
+      "start": 328.701,
+      "end": 329.353,
       "duration": 0.651995
     },
     {
-      "start": 326.924,
-      "end": 327.429,
+      "start": 330.382,
+      "end": 330.886,
       "duration": 0.504853
     },
     {
-      "start": 329.735,
-      "end": 330.42,
+      "start": 333.193,
+      "end": 333.877,
       "duration": 0.684921
     },
     {
-      "start": 331.426,
-      "end": 332.113,
+      "start": 334.883,
+      "end": 335.57,
       "duration": 0.686395
     },
     {
-      "start": 334.327,
-      "end": 334.796,
+      "start": 337.784,
+      "end": 338.253,
       "duration": 0.468594
     },
     {
-      "start": 336.791,
-      "end": 337.374,
+      "start": 340.248,
+      "end": 340.831,
       "duration": 0.582902
     },
     {
-      "start": 338.684,
-      "end": 339.121,
+      "start": 342.141,
+      "end": 342.578,
       "duration": 0.437596
     },
     {
-      "start": 340.532,
-      "end": 341.143,
+      "start": 343.989,
+      "end": 344.6,
       "duration": 0.610635
     },
     {
-      "start": 342.981,
-      "end": 343.486,
+      "start": 346.438,
+      "end": 346.943,
       "duration": 0.505079
     },
     {
-      "start": 344.213,
-      "end": 344.814,
+      "start": 347.67,
+      "end": 348.272,
       "duration": 0.601293
     },
     {
-      "start": 347.822,
-      "end": 348.506,
+      "start": 351.279,
+      "end": 351.963,
       "duration": 0.684671
     },
     {
-      "start": 350.946,
-      "end": 351.418,
+      "start": 354.404,
+      "end": 354.875,
       "duration": 0.471247
     },
     {
-      "start": 354.234,
-      "end": 355.094,
+      "start": 357.691,
+      "end": 358.552,
       "duration": 0.860068
     },
     {
-      "start": 356.335,
-      "end": 356.697,
+      "start": 359.792,
+      "end": 360.154,
       "duration": 0.36161
     },
     {
-      "start": 358.461,
-      "end": 359.0,
+      "start": 361.918,
+      "end": 362.457,
       "duration": 0.539184
     },
     {
-      "start": 361.938,
-      "end": 362.434,
+      "start": 365.395,
+      "end": 365.891,
       "duration": 0.496485
     },
     {
-      "start": 366.415,
-      "end": 366.896,
+      "start": 369.872,
+      "end": 370.353,
       "duration": 0.480794
     },
     {
-      "start": 368.804,
-      "end": 369.26,
+      "start": 372.261,
+      "end": 372.717,
       "duration": 0.456054
     },
     {
-      "start": 370.445,
-      "end": 371.282,
+      "start": 373.902,
+      "end": 374.739,
       "duration": 0.837234
     },
     {
-      "start": 373.563,
-      "end": 374.158,
+      "start": 377.02,
+      "end": 377.615,
       "duration": 0.595147
     },
     {
-      "start": 374.998,
-      "end": 376.274,
+      "start": 378.455,
+      "end": 379.731,
       "duration": 1.2756
     },
     {
-      "start": 377.643,
-      "end": 378.122,
+      "start": 381.1,
+      "end": 381.579,
       "duration": 0.478571
     },
     {
-      "start": 380.29,
-      "end": 380.664,
+      "start": 383.747,
+      "end": 384.121,
       "duration": 0.373651
     },
     {
-      "start": 381.213,
-      "end": 381.738,
+      "start": 384.67,
+      "end": 385.195,
       "duration": 0.524535
     }
   ],
   "words": 1123,
-  "words_per_minute": 176.0,
+  "words_per_minute": 174.4,
   "passed": true,
   "issues": []
 }
