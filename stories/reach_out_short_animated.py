@@ -7,9 +7,9 @@ the research point. Structure: HOOK (the unsent message) -> CURIOSITY (Maya hesi
 (Liu, Rim, Min & Min 2023) -> PAYOFF (she sends it; "being remembered").
 
 Run:
-  python stories/reach_out_short.py audio      -> project + excerpt narration (data/projects/short-reach-out)
-  python stories/reach_out_short.py sheet      -> contact sheet visuals/contact_sheet.png
-  python stories/reach_out_short.py render [--preview]  -> exports/short-reach-out_final_9x16.mp4 (+ 720p preview)
+  python stories/reach_out_short_animated.py audio      -> project + excerpt narration (data/projects/short-reach-out-animated)
+  python stories/reach_out_short_animated.py sheet      -> contact sheet visuals/contact_sheet.png
+  python stories/reach_out_short_animated.py render [--preview]  -> exports/short-reach-out_final_9x16.mp4 (+ 720p preview)
 """
 from __future__ import annotations
 
@@ -29,7 +29,7 @@ from modules.short_excerpt import build_excerpt_audio, new_short_project  # noqa
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "projects" / "why-we-dont-reach-out"
-VID = "short-reach-out"
+VID = "short-reach-out-animated"
 DST = ROOT / "data" / "projects" / VID
 TITLE = "She Typed It, Then Deleted It"
 
@@ -43,7 +43,7 @@ GAP, END_PAD = 0.28, 1.2
 SCRIPT = """---
 title: "{title}"
 format: short
-video_id: short-reach-out
+video_id: short-reach-out-animated
 source: "Excerpt of the approved script of 'Why We Don't Reach Out to Old Friends' (script_v002). Narration reused, no new audio. Animated motion-graphics Short (stories/reach_out_short.py)."
 ---
 

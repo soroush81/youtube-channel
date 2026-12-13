@@ -1,6 +1,6 @@
 # Final QC — PASS
 
-- Video: `/home/user/youtube-channel/data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4` (9:16, final)
+- Video: `/home/user/youtube-channel/data/projects/short-reach-out-animated/exports/short-reach-out-animated_final_9x16.mp4` (9:16, final)
 - Duration: 1.29 min · Production cost: $0.00
 - Approval: awaiting human approval
 

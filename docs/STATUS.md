@@ -12,7 +12,7 @@
 | S3 | short-im-fine | She Said "I'm Fine" Three Times (Short) | Approved; planned Mon 2026-12-07 19:30 NL (after video 3) |
 | 5 | why-we-stay-up-late | Revenge Bedtime Procrastination: Why We Stay Up Late | Approved 2026-11-30 ("Perfect"); upload package ready; proposed Sat 2026-12-12 19:00 NL (to confirm); thumbnail A (JUST ONE MORE.) |
 | S5 | short-stay-up-late | Why She's Still Awake at 1:14 A.M. (Short) | Approved 2026-11-30; upload package ready; proposed Mon 2026-12-14 19:30 NL (after video 5) |
-| S4 | short-reach-out | She Typed It, Then Deleted It (Short) | Approved 2026-12-13 ("عالی بود این بده"); first ANIMATED Short; upload package ready; post after video 4 |
+| S4-anim | short-reach-out-animated | She Typed It, Then Deleted It (animated Short) | Approved 2026-12-13 ("عالی بود این بده"); first ANIMATED Short; upload package ready; post after video 4 |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next

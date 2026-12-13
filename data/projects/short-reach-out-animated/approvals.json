@@ -4,7 +4,7 @@
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
       "at": "2026-12-13T15:47:59+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md",
+      "artifact": "/home/user/youtube-channel/data/projects/short-reach-out-animated/scripts/script_v001.md",
       "sha256": "a14b83ac2b026e8edc7236f4467f1a0d372247c1945e06e32c919d56e7980063",
       "notes": "Owner watched the animated test preview and said: 'عالی بود این بده' (great, give me this one), Dec 13 2026. Verbatim excerpt of the owner-approved long-video script (script_v002), narration reused."
     },
@@ -12,7 +12,7 @@
       "gate": "FINAL",
       "approved_by": "Channel owner (approved in chat)",
       "at": "2026-12-13T15:48:33+00:00",
-      "artifact": "data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4",
+      "artifact": "data/projects/short-reach-out-animated/exports/short-reach-out-animated_final_9x16.mp4",
       "sha256": "abd6854cdbc58e7aeaeb34441fa42aa5710cdc41df3e6cef2cfee886d384c0fd",
       "notes": "Owner watched the 720p preview and said: 'عالی بود این بده', Dec 13 2026"
     }
@@ -22,7 +22,7 @@
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
       "at": "2026-12-13T15:47:59+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md",
+      "artifact": "/home/user/youtube-channel/data/projects/short-reach-out-animated/scripts/script_v001.md",
       "sha256": "a14b83ac2b026e8edc7236f4467f1a0d372247c1945e06e32c919d56e7980063",
       "notes": "Owner watched the animated test preview and said: 'عالی بود این بده' (great, give me this one), Dec 13 2026. Verbatim excerpt of the owner-approved long-video script (script_v002), narration reused.",
       "event": "approved"
@@ -31,7 +31,7 @@
       "gate": "FINAL",
       "approved_by": "Channel owner (approved in chat)",
       "at": "2026-12-13T15:48:33+00:00",
-      "artifact": "data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4",
+      "artifact": "data/projects/short-reach-out-animated/exports/short-reach-out-animated_final_9x16.mp4",
       "sha256": "abd6854cdbc58e7aeaeb34441fa42aa5710cdc41df3e6cef2cfee886d384c0fd",
       "notes": "Owner watched the 720p preview and said: 'عالی بود این بده', Dec 13 2026",
       "event": "approved"

@@ -9,7 +9,7 @@ language they use. Keep replies short and practical; the owner reads on a phone.
 - Each long video: one everyday story with recurring illustrated characters, real peer-reviewed research
   (verified by reading the source), honest limits, 3 small takeaways, warm ending. 8–9 min.
 - Shorts: cut from the approved long video (reuse its narration, zero TTS cost): `modules/short_excerpt.py`
-  for the audio, then ANIMATED with `modules/motion_short.py` (reference: `stories/reach_out_short.py`,
+  for the audio, then ANIMATED with `modules/motion_short.py` (reference: `stories/reach_out_short_animated.py`,
   structure HOOK → CURIOSITY → REVELATION → PAYOFF, hook visual in the first second).
 - Playlist: "The Stories We Tell Ourselves" (long videos only).
 

@@ -1,8 +1,8 @@
 {
-  "video_id": "short-reach-out",
+  "video_id": "short-reach-out-animated",
   "format": "short",
   "idea": {
-    "id": "short-reach-out",
+    "id": "short-reach-out-animated",
     "working_title": "x",
     "topic": "reaching out to lost/weak ties; underestimating how much others appreciate being contacted",
     "target_audience": "adults who keep meaning to text an old friend but never do",
@@ -38,31 +38,31 @@
       "ts": "2026-12-13T15:43:59+00:00",
       "stage": "ENGLISH_QC",
       "event": "AWAITING_EDITOR_REVIEW",
-      "script": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md"
+      "script": "/home/user/youtube-channel/data/projects/short-reach-out-animated/scripts/script_v001.md"
     },
     {
       "ts": "2026-12-13T15:43:59+00:00",
       "stage": "ENGLISH_QC",
       "event": "READY_FOR_HUMAN_APPROVAL",
-      "script": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md"
+      "script": "/home/user/youtube-channel/data/projects/short-reach-out-animated/scripts/script_v001.md"
     },
     {
       "ts": "2026-12-13T15:47:59+00:00",
       "stage": "SCRIPT_APPROVED",
       "event": "approved by Channel owner (approved in chat)",
-      "script": "/home/user/youtube-channel/data/projects/short-reach-out/scripts/script_v001.md"
+      "script": "/home/user/youtube-channel/data/projects/short-reach-out-animated/scripts/script_v001.md"
     },
     {
       "ts": "2026-12-13T15:48:18+00:00",
       "stage": "FINAL_QC",
       "event": "FAIL",
-      "video": "/home/user/youtube-channel/data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4"
+      "video": "/home/user/youtube-channel/data/projects/short-reach-out-animated/exports/short-reach-out-animated_final_9x16.mp4"
     },
     {
       "ts": "2026-12-13T15:48:26+00:00",
       "stage": "FINAL_QC",
       "event": "PASS",
-      "video": "/home/user/youtube-channel/data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4"
+      "video": "/home/user/youtube-channel/data/projects/short-reach-out-animated/exports/short-reach-out-animated_final_9x16.mp4"
     },
     {
       "ts": "2026-12-13T15:48:33+00:00",
