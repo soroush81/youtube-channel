@@ -20,10 +20,4 @@ Updated: 2026-12-01T00:00:00+00:00
 
 ## Validation
 
-- **minor** ¶12: mentions research; confirm it is framed as interpretation — “In 2000, psychologists Thomas Gilovich, Victoria Medvec and Kenneth Savitsky put this exac”
-- **minor** ¶21: mentions research; confirm it is framed as interpretation — “In a second study, students wore a shirt with someone they were proud to wear.”
-- **minor** ¶22: mentions research; confirm it is framed as interpretation — “In a third study, small groups had a twenty-minute discussion.”
-- **minor** ¶24: mentions research; confirm it is framed as interpretation — “The researchers' explanation goes like this.”
-- **minor** ¶25: mentions research; confirm it is framed as interpretation — “One more study backs this up.”
-- **minor** ¶28: mentions research; confirm it is framed as interpretation — “These were small studies with American college students, in a lab, and the shirts were see”
-- **minor** ¶29: mentions research; confirm it is framed as interpretation — “The researchers end their paper with a thought about regret.”
+- **minor** ¶8: mentions research; confirm it is framed as interpretation — “In 2000, psychologists Thomas Gilovich, Victoria Medvec and Kenneth Savitsky put this exac”
