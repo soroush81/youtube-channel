@@ -51,3 +51,6 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   lying in bed..."); small bump ~0:55–1:05 ("Maybe you know this replay"); then a slow, even decline to ~20% at the end
   (no cliff in the research blocks).
 - Lesson: viewers watch ~2:00–2:12 on both video 2 (6:39) and video 3 (8 min); the shorter video gets the better % (33% vs ~25%).
+- 2026-12-13 video 5 (refresh, public 12 Dec 19:00) at ~20 h (owner's Studio numbers): 30 impressions, 11 views, 0.1 h watch time.
+  Most views came from outside the impression count (channel page, notifications, Shorts). Same stall as videos 3-4: YouTube is barely testing the videos.
+  New thumbnail style test E/F/G started. Plan: keep the video (no delete/re-upload), Short S5 on Mon, read traffic sources at 48 h and 7 d.
