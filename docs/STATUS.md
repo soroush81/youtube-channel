@@ -17,7 +17,9 @@
 
 ## Next
 - **New standard (owner, 2026-12-13): all videos animated like S4 and as colorful as possible** (see CLAUDE.md
-  Visuals). Next long video: add a 16:9 mode to `modules/motion_short.py` first. Older Shorts could be re-made animated if the owner wants.
+  Visuals). Studio upgrade plan: `docs/STUDIO_UPGRADE_PLAN.md`. Done: step 1 (16:9 canvas, scene cache, tests),
+  step 2 (color moods + channel grade; S4 avg saturation 0.29 -> 0.49, no very dark frames). Next: steps 3-6.
+  **Pilot long video = video 6 (Spotlight effect)**, owner's choice (not a re-animation of video 4). Older Shorts could be re-made animated if the owner wants.
 - **ADHD idea (`adhd-just-focus`, status "later")**: owner wants it simple and non-clinical. Do NOT start it now; suggest it proactively when choosing video 6 or later (see notes in ideas.json).
 - vidIQ connected (read-only use; 150 credits/month, resets 2026-12-31; ask before spending). First analysis: `docs/analytics/2026-11-30_vidiq.md` (video 1 retention: big drop in first 15 s and at the second research block).
 - Video 6: Spotlight effect (Gilovich, Medvec & Savitsky 2000, JPSP 78(2), 211-222): owner agreed in principle; verify the full text before writing. (Owner chose the trendier bedtime-procrastination topic for video 5.)

@@ -182,6 +182,75 @@ def grade(t: float, warmth: float = 0.0, vignette: float = 1.0, leak: float = 0.
     return "".join(out)
 
 
+# ======================================================================== color system
+# Named moods: every scene picks one, so palettes follow the emotion of the moment. Rich, saturated, warm by
+# default; "night" and "teal" are for short tense beats and always carry a vivid warm accent.
+MOODS = {
+    "golden":  dict(top="#ff8f5a", bottom="#ffd27e", glow="#fff1c4", accent="#E0552B", shadow="#9c3b2c", blob="#ff6f61"),
+    "sunrise": dict(top="#ff6f7d", bottom="#ffc46b", glow="#fff3c4", accent="#E0552B", shadow="#93334a", blob="#ffa04d"),
+    "day":     dict(top="#5fb8ea", bottom="#ffe0a8", glow="#fff8dc", accent="#E0552B", shadow="#3d6a91", blob="#9be3c8"),
+    "dusk":    dict(top="#2d2a78", bottom="#e0627e", glow="#ffb36b", accent="#FFC46B", shadow="#1d1840", blob="#ff8a5c"),
+    "plum":    dict(top="#3a1a63", bottom="#a3376f", glow="#ffb36b", accent="#FFC46B", shadow="#1c0b2e", blob="#ff6f91"),
+    "night":   dict(top="#0d1847", bottom="#3b2a86", glow="#7fb2ff", accent="#FF7A45", shadow="#060a22", blob="#5a4bd6"),
+    "teal":    dict(top="#0b4157", bottom="#1d8a86", glow="#a6f2e2", accent="#FF7A45", shadow="#05232f", blob="#35c3b0"),
+    "paper":   dict(top="#fff3df", bottom="#ffd9b0", glow="#ffffff", accent="#E0552B", shadow="#c98a5a", blob="#ffb48a"),
+}
+# Final channel look, applied when each scene is encoded (ffmpeg, free): a little more color and contrast,
+# cool shadows, warm highlights; skin tones stay natural (small amounts).
+CHANNEL_LOOK = ("eq=saturation=1.10:contrast=1.05:gamma=0.98,"
+                "colorbalance=rs=-0.03:gs=0.0:bs=0.05:rh=0.04:gh=0.01:bh=-0.03")
+
+
+def backdrop(mood: str, t: float, blobs: int = 3, w: float | None = None, h: float | None = None) -> str:
+    """Animated gradient backdrop: a rich two-color gradient plus soft color fields drifting slowly
+    (living light instead of a flat fill)."""
+    m = MOODS[mood]
+    w, h = w or W, h or H
+    gid = f"bd_{mood}"
+    out = [f'<defs><linearGradient id="{gid}" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0" stop-color="{m["top"]}"/>'
+           f'<stop offset="1" stop-color="{m["bottom"]}"/></linearGradient>'
+           f'<radialGradient id="{gid}_b"><stop offset="0" stop-color="{m["blob"]}" stop-opacity="0.55"/><stop offset="1" stop-color="{m["blob"]}" stop-opacity="0"/></radialGradient>'
+           f'<radialGradient id="{gid}_g"><stop offset="0" stop-color="{m["glow"]}" stop-opacity="0.6"/><stop offset="1" stop-color="{m["glow"]}" stop-opacity="0"/></radialGradient></defs>',
+           f'<rect width="{w}" height="{h}" fill="url(#{gid})"/>']
+    for i in range(blobs):
+        bx = w * (0.2 + 0.6 * (0.5 + 0.5 * math.sin(t * 0.13 + i * 2.1)))
+        by = h * (0.15 + 0.7 * (0.5 + 0.5 * math.sin(t * 0.09 + i * 1.3 + 1)))
+        r = max(w, h) * (0.35 + 0.1 * i)
+        out.append(f'<circle cx="{bx:.0f}" cy="{by:.0f}" r="{r:.0f}" fill="url(#{gid}_{"b" if i % 2 == 0 else "g"})"/>')
+    return "".join(out)
+
+
+def backlight(x: float, y: float, s: float, mood: str, k: float = 1.0) -> str:
+    """Soft colored light behind a character's head and shoulders (separates them from the background)."""
+    m = MOODS[mood]
+    return (f'<ellipse cx="{x:.1f}" cy="{y - 60 * s:.1f}" rx="{260 * s:.1f}" ry="{240 * s:.1f}" fill="url(#bd_{mood}_g)" '
+            f'opacity="{0.9 * k:.2f}"/>' if k > 0 else "") + (
+            f'<ellipse cx="{x:.1f}" cy="{y + 335 * s:.1f}" rx="{170 * s:.1f}" ry="{26 * s:.1f}" fill="{m["shadow"]}" opacity="{0.35 * k:.2f}"/>'
+            if k > 0 else "")
+
+
+def mood_overlay(mood: str, k: float) -> str:
+    """Cross-fade the whole frame toward another mood's light (emotional color shifts inside a scene)."""
+    if k <= 0:
+        return ""
+    m = MOODS[mood]
+    return (f'<rect width="{W}" height="{H}" fill="{m["bottom"]}" opacity="{0.35 * k:.2f}" style="mix-blend-mode:soft-light"/>'
+            f'<rect width="{W}" height="{H}" fill="{m["glow"]}" opacity="{0.12 * k:.2f}" style="mix-blend-mode:screen"/>')
+
+
+def color_stats(video: Path, every_s: float = 2.0) -> list[dict]:
+    """Sample frames of a rendered video: mean saturation and brightness (0..1) per sample, for QC."""
+    import tempfile as _tf
+    from PIL import Image
+    with _tf.TemporaryDirectory() as td:
+        subprocess.run(["ffmpeg", "-v", "error", "-i", str(video), "-vf", f"fps=1/{every_s},scale=270:-2", f"{td}/f%04d.png"], check=True)
+        out = []
+        for i, f in enumerate(sorted(Path(td).glob("f*.png"))):
+            a = np.asarray(Image.open(f).convert("HSV"), dtype=np.float32).reshape(-1, 3) / 255
+            out.append({"t": round(i * every_s, 1), "sat": round(float(a[:, 1].mean()), 3), "val": round(float(a[:, 2].mean()), 3)})
+    return out
+
+
 # ======================================================================== characters
 @dataclass
 class Look:
@@ -519,7 +588,7 @@ JS = Path(__file__).with_name("motion_render.js")
 
 
 def _worker(frame_fn: Callable[[float], str], frames: range, fps: int, out: str, fonts_json: str, crf: str) -> None:
-    proc = subprocess.Popen(["node", str(JS), out, str(fps), str(W), str(H), fonts_json, crf],
+    proc = subprocess.Popen(["node", str(JS), out, str(fps), str(W), str(H), fonts_json, crf, CHANNEL_LOOK],
                             stdin=subprocess.PIPE, cwd=str(JS.parent))
     for f in frames:
         proc.stdin.write((json.dumps(frame_fn(f / fps)) + "\n").encode("utf-8"))

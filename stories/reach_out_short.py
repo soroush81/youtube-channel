@@ -23,7 +23,7 @@ from modules.common import atomic_write_text, read_json  # noqa: E402
 from modules.motion_short import (ACCENT, CREAM, GOLD, H, INK, LIGHT, W, Look, Word, actor, blink, camera, caption_groups,  # noqa: E402
                                   captions, clamp, doc, e_back, e_in, e_io, e_out, e_spring, face_light, g, grade,
                                   heart_path, idle, key_pos, kinetic, lerp, master, mix, music_bed, particles,
-                                  phone_in_hands, phone_ui, prog, pulse, read_wav, render_scenes, render_video, scene_key, still, text_w, txt,
+                                  phone_in_hands, phone_ui, prog, backdrop, backlight, mood_overlay, pulse, read_wav, render_scenes, render_video, scene_key, still, text_w, txt,
                                   wob, write_wav)
 from modules.short_excerpt import build_excerpt_audio, new_short_project  # noqa: E402
 
@@ -199,9 +199,8 @@ def notes(t: float, x: float, y: float, n: int = 4, col: str = GOLD, opacity: fl
 
 def aisle(t: float, pan: float) -> str:
     """Grocery aisle with three parallax depths (pan in px moves layers at different speeds)."""
-    cols = ["#d9a441", "#c9736b", "#8aa37b", "#5b6b8c", "#e0a37a", "#a9c3d6"]
-    out = [f'<rect width="{W}" height="{H}" fill="#efe6da"/>',
-           f'<rect y="0" width="{W}" height="220" fill="#e4d9ca"/>']
+    cols = ["#ffb627", "#ef476f", "#06d6a0", "#3a86ff", "#ff7f50", "#8ecae6"]
+    out = [backdrop("day", t), f'<rect y="0" width="{W}" height="220" fill="#ffffff" opacity="0.25"/>']
     for i in range(6):   # ceiling lights
         lx = (i * 260 - pan * 0.2) % (W + 260) - 130
         out.append(f'<rect x="{lx}" y="90" width="180" height="22" rx="11" fill="#fff8e6"/><ellipse cx="{lx + 90}" cy="140" rx="160" ry="60" fill="url(#softglow)" opacity="0.6"/>')
@@ -215,15 +214,15 @@ def aisle(t: float, pan: float) -> str:
                     bx = base + ((c * 70 * sh - pan * sp * side) % (420 * sh)) - 30
                     out.append(f'<rect x="{bx:.1f}" y="{y + (40 + (c % 2) * 14) * sh:.1f}" width="{56 * sh:.1f}" height="{(130 - (c % 2) * 14) * sh:.1f}" '
                                f'rx="6" fill="{cols[(r + c + depth + (side > 0)) % 6]}"/>')
-    out.append(f'<rect y="1500" width="{W}" height="420" fill="#d9cfc2"/>')
+    out.append(f'<rect y="1500" width="{W}" height="420" fill="#f0a868"/><rect y="1500" width="{W}" height="12" fill="#c9733f" opacity="0.6"/>')
     out.append(f'<rect x="390" y="230" width="300" height="56" rx="14" fill="#8a6d58"/>' + txt(540, 272, "AISLE 7", 36, LIGHT))
     return "".join(out)
 
 
 def office(t: float) -> str:
     """Maya's office on her lunch break: window with drifting clouds, desk, plant."""
-    out = [f'<rect width="{W}" height="{H}" fill="url(#wall_day)"/>',
-           '<rect x="140" y="230" width="800" height="620" rx="10" fill="#a9c3d6" stroke="#5a4a40" stroke-width="18"/>']
+    out = [backdrop("golden", t), '<rect x="140" y="230" width="800" height="620" rx="10" fill="#6cc3f0" stroke="#7a4a3a" stroke-width="18"/>',
+           '<rect x="140" y="230" width="800" height="300" fill="#ffffff" opacity="0.18"/>']
     for k in range(3):
         cx = (200 + k * 320 + t * 18 * (k + 1)) % 1000 + 60
         out.append(f'<g opacity="0.9"><ellipse cx="{cx}" cy="{360 + k * 120}" rx="90" ry="30" fill="#fff"/>'
@@ -244,7 +243,7 @@ def s_hook(t: float) -> str:
     T_ = tl()
     hard = T_.w(0, 6)
     send_w = T_.w(0, 8)
-    b = [f'<rect width="{W}" height="{H}" fill="#121826"/>', particles(t, 40, 3, (0, 0, W, H), "#8fb0ff", 5, 12, 0.35)]
+    b = [backdrop("night", t), particles(t, 40, 3, (0, 0, W, H), "#a9c4ff", 5, 12, 0.45)]
     b.append(f'<circle cx="540" cy="1150" r="{700 + 40 * math.sin(t * 3)}" fill="url(#glow)" opacity="0.18"/>')
     # thumb approaches send, freezes just above it, pulls back at "send?"
     sx, sy = 530, 773
@@ -276,6 +275,7 @@ def s_aisle_type(t: float) -> str:
         world = [aisle(t, pan)]
         world.append(notes(t, 540, 760, 4, GOLD, 0.9))
         cs = 2.0
+        world.append(backlight(540, 1080, cs, "day"))
         world.append(actor(CLAIRE, 540, 1080, cs, smile=0.8, **idle(t, 2), gaze=(0.3 * lift, 0.6 * lift)))
         if lift > 0:
             world.append(g(phone_in_hands(CLAIRE, 540, 1080, cs, lit=lift), f"translate(0 {(1 - lift) * 500:.0f})"))
@@ -295,7 +295,7 @@ def s_aisle_type(t: float) -> str:
             k = e_io(prog(t, tprev, tnext))
             thumb = (lerp(kprev[0], kp[0], k), lerp(kprev[1], kp[1], k) - 18 * math.sin(math.pi * k), press)
         key = MESSAGE[n - 1] if n else None
-        ui = [f'<rect width="{W}" height="{H}" fill="#e9dfd2"/>', notes(t, 540, 700, 3, "#d98e5f", 0.35)]
+        ui = [backdrop("sunrise", t), notes(t, 540, 700, 3, "#ffffff", 0.55)]
         ui.append(phone_ui(540, 1140, 1.08, "Maya", [("in", "Happy birthday!! Miss you", 1.0)], draft=typed, cursor=True,
                            send=0.25 if typed else 0, key=key, key_k=press, thumb=thumb, skin=CLAIRE.skin, sleeve=CLAIRE.shirt))
         sc = lerp(1.6, 1.0, e_out(prog(t, hey - 0.35, hey + 0.2)))
@@ -310,7 +310,7 @@ def s_delete(t: float) -> str:
     d0, d1 = T_.w(2, 2), T_.e(2) + 0.1
     n_del = int(len(MESSAGE) * (e_in(prog(t, d0, d1)) * 0.7 + prog(t, d0, d1) * 0.3))
     typed = MESSAGE[: len(MESSAGE) - n_del]
-    b = [f'<rect width="{W}" height="{H}" fill="#151b28"/>',
+    b = [backdrop("night", t),
          f'<circle cx="540" cy="760" r="620" fill="url(#glow)" opacity="{0.22 - 0.12 * prog(t, d0, d1):.2f}"/>']
     # her face above the phone, lit by the screen
     sad = prog(t, d0 - 0.4, d0 + 0.6)
@@ -352,11 +352,11 @@ def s_cant_see(t: float) -> str:
     k = e_io(prog(t, a + 0.2, b_))
     pano = []
     # sky changes from evening (Claire) to midday (Maya)
-    pano.append(f'<rect x="0" y="0" width="{3 * W}" height="{H}" fill="#2b3550"/>'
-                f'<rect x="{W}" y="0" width="{2 * W}" height="{H}" fill="#7fa6c9" opacity="0.65"/>'
-                f'<rect x="{2 * W}" y="0" width="{W}" height="{H}" fill="#a9c3d6"/>')
+    pano.append(f'<defs><linearGradient id="pano_sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2d2a78"/>'
+                f'<stop offset="0.35" stop-color="#e0627e"/><stop offset="0.6" stop-color="#ffb36b"/><stop offset="1" stop-color="#5fb8ea"/></linearGradient></defs>'
+                f'<rect x="0" y="0" width="{3 * W}" height="{H}" fill="url(#pano_sky)"/>')
     pano.append('<circle cx="300" cy="420" r="60" fill="#f4ead8"/><circle cx="2700" cy="380" r="80" fill="#fff4dc"/>')
-    for layer, (yb, col, sp) in enumerate([(1250, "#3b4a63", 0.6), (1400, "#2d3a52", 1.0)]):
+    for layer, (yb, col, sp) in enumerate([(1250, "#5a3f8a", 0.6), (1400, "#2f2560", 1.0)]):
         pts = " ".join(f"{x},{yb - 120 * abs(math.sin(x / (300 + layer * 140)))}" for x in range(0, 3 * W + 60, 60))
         pano.append(f'<polygon points="0,{H} {pts} {3 * W},{H}" fill="{col}" opacity="{0.8 + 0.2 * layer}"/>')
     for cx_ in (420, 2740):   # two little cities
@@ -399,6 +399,7 @@ def s_maya(t: float) -> str:
     b.append(g(kitchen_photo(300, py_ - 180, 480, 330, t), f"rotate({-4 + 3 * math.sin(t * 0.9)} 540 {py_})",
                opacity=ph_k * (1 - 0.55 * doubt)))
     ms = 1.9
+    b.append(backlight(540, 1180, ms, "golden", 1 - doubt))
     b.append(actor(MAYA, 540, 1180, ms, smile=lerp(0.9, -0.45, doubt), worry=doubt, gaze=(lerp(0, -0.5, doubt), lerp(-0.6, 1, doubt)),
                    nod=18 * doubt, **{k: v for k, v in idle(t, 6).items() if k != "tilt"}, tilt=lerp(-4, 3, doubt) + wob(t, 6) * 1.5))
     b.append(phone_in_hands(MAYA, 540, 1180, ms, lit=1.0, thumb=0.5 + 0.5 * math.sin(t * 3) * (1 - doubt)))
@@ -418,7 +419,7 @@ def s_maya(t: float) -> str:
             cx, cy = 540 + 70 * math.cos(ang * 1.4), 560 + i * 96 + 14 * math.sin(ang * 1.4)
             b.append(g(txt(cx, cy, s, 48, "#ffffff", stroke="#2b2f3a", sw=12), opacity=e_out(kk) * (0.75 + 0.25 * math.sin(ang))))
     # shadows creep in from the edges
-    b.append(f'<rect width="{W}" height="{H}" fill="url(#dark_edge)" opacity="{0.85 * doubt:.2f}"/>')
+    b.append(mood_overlay("teal", doubt) + f'<rect width="{W}" height="{H}" fill="url(#dark_edge)" opacity="{0.6 * doubt:.2f}"/>')
     z = lerp(1.0, 1.25, e_io(prog(t, t_then, T_.e(4) + 0.3)))
     return camera("".join(b), t, zoom=z, cx=540, cy=lerp(1100, 950, doubt), shake=2, seed=6)
 
@@ -428,7 +429,7 @@ def s_close(t: float) -> str:
     T_ = tl()
     a = T_.w(5, 1)
     k = prog(t, a, a + 0.45)
-    b = [f'<rect width="{W}" height="{H}" fill="#1a202c"/>']
+    b = [backdrop("plum", t)]
     b.append(f'<circle cx="540" cy="900" r="700" fill="url(#glow)" opacity="{0.3 * (1 - k):.2f}"/>')
     b.append(f'<rect x="200" y="260" width="680" height="1300" rx="90" fill="#0e1015"/>')
     sy = max(0.01, 1 - e_in(k * 1.6))
@@ -449,14 +450,14 @@ def s_split(t: float) -> str:
     T_ = tl()
     t_two, t_mem, t_hes = T_.w(6, 0), T_.w(6, 2), T_.w(6, 4)
     op = e_out(prog(t, t_two - 0.2, t_two + 0.35))
-    top = [f'<rect width="{W}" height="960" fill="#232c40"/><rect x="760" y="120" width="220" height="260" fill="#1b2638" stroke="#5a4a40" stroke-width="10"/>'
+    top = [backdrop("dusk", t, 2, W, 960) + f'<rect width="{W}" height="0" fill="none"/><rect x="760" y="120" width="220" height="260" fill="#1b2638" stroke="#5a4a40" stroke-width="10"/>'
            '<circle cx="920" cy="190" r="22" fill="#f4ead8"/>']
     hes = prog(t, t_hes - 0.1, t_hes + 0.5)
     mem = prog(t, t_mem - 0.1, t_mem + 0.4)
     top.append(actor(CLAIRE, 300, 620, 1.35, smile=lerp(0.4, -0.2, hes), worry=hes, gaze=(0.6 * mem, 0.8), **idle(t, 2)))
     top.append(phone_in_hands(CLAIRE, 300, 620, 1.35, lit=1))
     top.append(face_light(300, 520, 1.35, 0.4))
-    bot = [f'<rect y="960" width="{W}" height="960" fill="#d9c7b0"/><rect x="100" y="1080" width="220" height="260" fill="#a9c3d6" stroke="#5a4a40" stroke-width="10"/>']
+    bot = [f'<g transform="translate(0 960)">{backdrop("golden", t, 2, W, 960)}</g><rect y="960" width="{W}" height="0" fill="none"/><rect x="100" y="1080" width="220" height="260" fill="#a9c3d6" stroke="#5a4a40" stroke-width="10"/>']
     bot.append(actor(MAYA, 780, 1560, 1.35, smile=lerp(0.4, -0.2, hes), worry=hes, gaze=(-0.6 * mem, -0.8), **idle(t, 5)))
     bot.append(phone_in_hands(MAYA, 780, 1560, 1.35, lit=1))
     out = [g("".join(top), f"translate(0 {-(1 - op) * 960:.0f})"), g("".join(bot), f"translate(0 {(1 - op) * 960:.0f})")]
@@ -478,12 +479,12 @@ def s_tested(t: float) -> str:
     """7. 'Psychologists have tested exactly this moment': a research paper slides in, stamped TESTED."""
     T_ = tl()
     t_psy, t_test, t_moment = T_.w(7, 3), T_.w(7, 5), T_.w(7, 6)
-    b = [f'<rect width="{W}" height="{H}" fill="#f1eadf"/>']
+    b = [backdrop("teal", t)]
     gs = (t * 20) % 60
     for i in range(-1, 34):
-        b.append(f'<line x1="0" y1="{i * 60 + gs:.0f}" x2="{W}" y2="{i * 60 + gs:.0f}" stroke="#d9cfc2" stroke-width="2"/>')
+        b.append(f'<line x1="0" y1="{i * 60 + gs:.0f}" x2="{W}" y2="{i * 60 + gs:.0f}" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>')
     for i in range(0, 19):
-        b.append(f'<line x1="{i * 60}" y1="0" x2="{i * 60}" y2="{H}" stroke="#e3dbd0" stroke-width="2"/>')
+        b.append(f'<line x1="{i * 60}" y1="0" x2="{i * 60}" y2="{H}" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2"/>')
     k = e_back(prog(t, t_psy - 0.4, t_psy + 0.2), 1.2)
     paper = [f'<rect x="150" y="330" width="780" height="900" rx="24" fill="#ffffff" filter="url(#softshadow)"/>',
              txt(540, 430, "Journal of Personality and", 40, "#8a6d58", weight=800),
@@ -520,7 +521,7 @@ def s_hearts(t: float) -> str:
     """8. 'The friends appreciated the notes more than the writers expected': the real heart outgrows the dashed one."""
     T_ = tl()
     t_app, t_notes, t_more, t_exp = T_.w(8, 2), T_.w(8, 4), T_.w(8, 5), T_.w(8, 9)
-    b = [f'<rect width="{W}" height="{H}" fill="#2a2234"/>', f'<circle cx="540" cy="760" r="620" fill="url(#glow)" opacity="0.25"/>',
+    b = [backdrop("plum", t), f'<circle cx="540" cy="760" r="620" fill="url(#glow)" opacity="0.25"/>',
          particles(t, 50, 12, (0, 0, W, H), GOLD, 4, 18, 0.5)]
     # writer (left) and friend (right) at the bottom
     b.append(actor(WRITER, 250, 1500, 1.1, smile=lerp(0.2, 0.7, prog(t, t_exp, t_exp + 0.5)), worry=0.5 * (1 - prog(t, t_exp, t_exp + 0.6)),
@@ -557,7 +558,7 @@ def s_drift(t: float) -> str:
     T_ = tl()
     t_drift, t_surp, t_so, t_mis = T_.w(9, 5), T_.w(9, 10), T_.w(9, 11), T_.w(9, 24)
     cx, cy = 540, 820
-    b = [f'<rect width="{W}" height="{H}" fill="#151b2b"/>', particles(t, 70, 21, (0, 0, W, H), "#9fb4ff", 3, 6, 0.5)]
+    b = [backdrop("night", t), particles(t, 70, 21, (0, 0, W, H), "#c9d6ff", 3, 6, 0.6)]
     for r, op in ((230, 0.35), (430, 0.22)):
         b.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r * 0.92}" fill="none" stroke="#5b6b8c" stroke-width="3" stroke-dasharray="8 14" opacity="{op}"/>')
     rot = t * 0.18
@@ -606,9 +607,9 @@ def s_other_side(t: float) -> str:
     T_ = tl()
     t_long, t_weird, t_it, t_still = T_.w(10, 9), T_.w(10, 16), T_.w(10, 17), T_.w(10, 21)
     t_msg = T_.w(10, 5)
-    b = [f'<rect width="{W}" height="{H}" fill="#e9dfd2"/>']
+    b = [backdrop("day", t)]
     warm = prog(t, t_still - 0.3, t_still + 0.8)
-    b.append(f'<rect width="{W}" height="{H}" fill="#ffd9a0" opacity="{0.55 * warm:.2f}"/>')
+    b.append(g(backdrop("golden", t), opacity=warm))
     # the chat: years of silence scrolling past, then a message arrives
     scroll = e_io(prog(t, T_.s(10) + 0.2, t_msg + 0.6))
     chat = [f'<rect x="140" y="250" width="800" height="1250" rx="60" fill="{CREAM}" filter="url(#softshadow)"/>',
@@ -660,9 +661,9 @@ def s_send(t: float) -> str:
     T_ = tl()
     t_send = T_.w(11, 2)
     sent = prog(t, t_send, t_send + 0.45)
-    b = [f'<rect width="{W}" height="{H}" fill="#2a2f45"/>', f'<rect width="{W}" height="900" fill="#e0956a" opacity="0.55"/>',
+    b = [backdrop("dusk", t),
          f'<circle cx="820" cy="640" r="120" fill="#ffd9a0" opacity="0.7"/>',
-         f'<rect y="1250" width="{W}" height="670" fill="#3a3f4f"/>']
+         f'<rect y="1250" width="{W}" height="670" fill="#3b2f6b"/><rect y="1250" width="{W}" height="10" fill="#ffb36b" opacity="0.5"/>']
     for i in range(4):   # parked cars, parallax
         x = (i * 360 - t * 30) % 1500 - 200
         b.append(f'<rect x="{x}" y="1130" width="300" height="130" rx="40" fill="#5b6b8c" opacity="0.8"/><circle cx="{x + 70}" cy="1260" r="34" fill="#1d222c"/><circle cx="{x + 230}" cy="1260" r="34" fill="#1d222c"/>')
@@ -687,10 +688,9 @@ def s_reply(t: float) -> str:
     T_ = tl()
     t_buzz = T_.w(12, 4)
     lapse = prog(t, T_.s(12) - 0.3, t_buzz)
-    b = [f'<rect width="{W}" height="{H}" fill="#2a2f45"/>',
-         f'<rect width="{W}" height="1100" fill="#e0956a" opacity="{0.55 * (1 - 0.6 * lapse):.2f}"/>',
+    b = [backdrop("dusk", t), g(backdrop("sunrise", t), opacity=0.0),
          f'<circle cx="{820 - 200 * lapse:.0f}" cy="{560 + 300 * lapse:.0f}" r="110" fill="#ffd9a0" opacity="{0.7 * (1 - 0.5 * lapse):.2f}"/>',
-         f'<rect y="1350" width="{W}" height="570" fill="#3a3f4f"/>']
+         f'<rect y="1350" width="{W}" height="570" fill="#3b2f6b"/><rect y="1350" width="{W}" height="10" fill="#ffb36b" opacity="0.5"/>']
     # a clock ring sweeping four minutes
     if lapse < 1:
         b.append(g(f'<circle cx="540" cy="380" r="110" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="16"/>'
@@ -700,6 +700,7 @@ def s_reply(t: float) -> str:
     joy = prog(t, t_buzz + 0.3, t_buzz + 1.0)
     vib = 12 * math.sin(t * 95) * (1 if 0 < buzz < 0.8 else 0)
     cs = 1.75
+    b.append(backlight(540, 1350, cs, "sunrise", 0.4 + 0.6 * joy))
     b.append(actor(CLAIRE, 540, 1350, cs, smile=lerp(0.2, 1, joy), mouth_open=0.7 * joy, happy_eyes=joy, gaze=(0, 1 - joy * 1.6),
                    blink_k=blink(t, 2), breath=math.sin(t * 2), tilt=6 * joy + wob(t, 2) * 2))
     b.append(g(phone_in_hands(CLAIRE, 540, 1350, cs, lit=1), f"translate({vib:.1f} 0)"))
@@ -729,7 +730,7 @@ def s_end(t: float) -> str:
     t_you, t_int, t_them, t_rem = T_.w(13, 0), T_.w(13, 6), T_.w(13, 7), T_.w(13, 13)
     them = e_io(prog(t, t_them - 0.3, t_them + 0.5))
     rem = prog(t, t_rem - 0.1, t_rem + 0.6)
-    b = [f'<rect width="{W}" height="{H}" fill="#1f2433"/>', f'<rect width="{W}" height="{H}" fill="#ffcf96" opacity="{0.45 * them:.2f}"/>']
+    b = [backdrop("dusk", t), g(backdrop("golden", t), opacity=them)]
     # Claire (top), Maya (bottom), the message as a small spark between them
     b.append(actor(CLAIRE, 540, 640, 1.15, smile=lerp(0.1, 0.8, them), worry=0.6 * (1 - them), gaze=(0, 1), **idle(t, 2)))
     b.append(phone_in_hands(CLAIRE, 540, 640, 1.15, lit=1))

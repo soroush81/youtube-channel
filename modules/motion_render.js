@@ -1,6 +1,6 @@
 // Frame renderer for animated Shorts (modules/motion_short.py).
 // Reads one JSON-encoded SVG string per line on stdin, screenshots it in headless Chromium and pipes
-// the PNG frames into ffmpeg. Usage: node motion_render.js <out.mp4> <fps> <width> <height> <fonts.json> [crf]
+// the PNG frames into ffmpeg. Usage: node motion_render.js <out.mp4> <fps> <width> <height> <fonts.json> [crf] [ffmpeg -vf grade]
 const { chromium } = require('playwright');
 const { spawn } = require('child_process');
 const fs = require('fs');
@@ -9,7 +9,7 @@ const path = require('path');
 const readline = require('readline');
 
 (async () => {
-  const [out, fps, w, h, fontsJson, crf] = process.argv.slice(2);
+  const [out, fps, w, h, fontsJson, crf, look] = process.argv.slice(2);
   const fonts = JSON.parse(fs.readFileSync(fontsJson, 'utf8'));
   const css = fonts.map(f => `@font-face{font-family:'${f.family}';font-weight:${f.weight};src:url('${f.uri}')}`).join('');
   const probe = fonts.map(f => `<span style="font-family:'${f.family}';font-weight:${f.weight}">Aa</span>`).join('');
@@ -22,7 +22,7 @@ const readline = require('readline');
   await page.goto('file://' + page_file);
   await page.evaluate(async (fs_) => { for (const f of fs_) await document.fonts.load(`${f.weight} 40px '${f.family}'`); await document.fonts.ready; }, fonts);
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', fps, '-c:v', 'png', '-i', '-',
-    '-c:v', 'libx264', '-preset', 'medium', '-crf', crf || '16', '-pix_fmt', 'yuv420p', '-r', fps, out],
+    ...(look ? ['-vf', look] : []), '-c:v', 'libx264', '-preset', 'medium', '-crf', crf || '16', '-pix_fmt', 'yuv420p', '-r', fps, out],
     { stdio: ['pipe', 'inherit', 'inherit'] });
   const rl = readline.createInterface({ input: process.stdin, crlfDelay: Infinity });
   for await (const line of rl) {

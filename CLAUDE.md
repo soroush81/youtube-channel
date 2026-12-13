@@ -51,9 +51,10 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
   illustration kit with live faces (blinks, gaze, expressions, breathing), actions synced to word timings
   (typing, sending, buzzing), camera moves, motion transitions, visual metaphors for each idea, kinetic
   typography, word-synced burned-in captions (keywords orange) inside the safe zone, original generated music
-  bed + sound effects. Colors: bright, saturated and warm (rich gradients, glows, light leaks); avoid
-  grey/muddy scenes; dark scenes only for brief emotional beats, with a vivid accent. Long videos need a 16:9
-  mode in `motion_short.py` (W/H are 1080x1920 now): add it when starting the next long video. In-video text: Nunito. Thumbnails: Anton, warm orange background,
+  bed + sound effects. Colors: every scene uses a named mood from `MOODS` in `motion_short.py`
+  (`backdrop`, `backlight`, `mood_overlay`; channel grade `CHANNEL_LOOK` applied at encode) — bright, saturated and warm (rich gradients, glows, light leaks); avoid
+  grey/muddy scenes; dark scenes only for brief emotional beats, with a vivid accent. Long videos: `set_canvas("16:9")`.
+  Render with `render_scenes` (per-scene cache: only changed scenes re-render). Plan: `docs/STUDIO_UPGRADE_PLAN.md`. In-video text: Nunito. Thumbnails: Anton, warm orange background,
   heavy dark outline, accent word in #E0552B (see `stories/why_we_say_im_fine_thumbnail.py`). Keep this style
   consistent across videos.
 - To save usage: review frames as ONE contact sheet (`python stories/<video>.py sheet`), not image by image.
