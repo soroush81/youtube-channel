@@ -29,13 +29,37 @@
       "id": "E",
       "variant": "safe",
       "text": "DON'T JUST DREAM.",
-      "concept": "Before/after split: grey Nora, sad, with only a dream bubble of her bakery | warm Nora laughing with her own bread. True: the story and message."
+      "concept": "Before/after split: grey Nora, sad, with only a dream bubble of her bakery | warm Nora laughing with her own bread. True: the story and message.",
+      "format": "metaphor",
+      "role": "legacy (pre-bright)"
     },
     {
       "id": "F",
       "variant": "bold",
       "text": "THINK POSITIVE?",
-      "concept": "Same split; pairs with the title: the grey side shows positive thinking alone didn't work; the video answers what does."
+      "concept": "Same split; pairs with the title: the grey side shows positive thinking alone didn't work; the video answers what does.",
+      "format": "before_after",
+      "role": "legacy (pre-bright)"
+    },
+    {
+      "id": "P",
+      "variant": "bold",
+      "format": "metaphor",
+      "style": "bright (amber; sticker Nora under one huge glowing thought cloud holding her bakery; red ring + arrow)",
+      "text": "STUCK IN THE DREAM",
+      "file": "thumbnails/thumbnail_P_bright_metaphor.jpg",
+      "role": "candidate",
+      "concept": "Two years of picturing the bakery, no step. True: the hook and the research."
+    },
+    {
+      "id": "Q",
+      "variant": "safe",
+      "format": "before_after",
+      "style": "bright (cold blue vs amber diagonal; Nora asleep dreaming vs at her market table with the 'If...' note)",
+      "text": "IT STARTED WITH IF.",
+      "file": "thumbnails/thumbnail_Q_bright_before_after.jpg",
+      "role": "candidate",
+      "concept": "True: the if-then note got her baking; she ends at a Saturday market table."
     }
   ],
   "hooks": [
@@ -79,5 +103,6 @@
     "S1 correlational; S2 student lab experiments; S3 small study: limits named in the script.",
     "No 'WOOP' (trademark-like name, not in papers read)."
   ],
-  "thumbnails_rejected": "v1 A '2 YEARS.' / B 'STOP DREAMING?' and v2 C 'FEELS GOOD. GOES NOWHERE.' / D 'YOU'RE DREAMING WRONG.': owner 2026-12-07 ('هیچیو نشون نمیده'; 'بدتر شد... طولانی شلوغ')"
+  "thumbnails_rejected": "v1 A '2 YEARS.' / B 'STOP DREAMING?' and v2 C 'FEELS GOOD. GOES NOWHERE.' / D 'YOU'RE DREAMING WRONG.': owner 2026-12-07 ('هیچیو نشون نمیده'; 'بدتر شد... طولانی شلوغ')",
+  "style": "bright (warm amber, video 9)"
 }
