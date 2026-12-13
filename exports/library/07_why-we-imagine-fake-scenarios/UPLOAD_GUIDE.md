@@ -7,7 +7,7 @@ still-image version (approved 2026-12-05). Nothing is published automatically; y
 upload and upload this one instead. Proposed slot: **Saturday 26 December 2026, 19:00 (NL time)** (after video 6 on Dec 19).
 
 ## Files (this folder)
-- `video_1080p.mp4` (phone-friendly, two-pass, ~58 MB): **upload this one**. Same video as the master
+- `video_1080p.mp4` (phone-friendly, two-pass, ~61 MB): **upload this one**. Same video as the master
   `why-we-imagine-fake-scenarios_animated_v1_16x9.mp4` (final QC PASS).
 - `thumbnail_MAIN_L_bright_metaphor.jpg` → main (your swap: "خوبه ولی برعکس بهتر نیست") ·
   `thumbnail_TEST_M_bright_before_after.jpg` → Test & Compare
