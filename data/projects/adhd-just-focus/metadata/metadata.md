@@ -1,10 +1,10 @@
-# Why "Just Focus" Doesn't Work (ADHD)
+# Why Some People Can't "Just Focus" (Adult ADHD)
 
 ## Title options
 
+- Why Some People Can't "Just Focus" (Adult ADHD)
+- Why "Just Focus" Doesn't Work for Adults With ADHD
 - Why "Just Focus" Doesn't Work (ADHD)
-- It Was a 5-Minute Email. It Took All Day. (ADHD)
-- She's Not Lazy: What "Just Focus" Misses About ADHD
 
 ## Description
 
@@ -23,24 +23,24 @@ Chapters
 0:00 The five-minute email
 0:16 Why can't she just focus?
 0:43 9:14 a.m.
-1:43 Time and putting things off
+1:42 Time and putting things off
 2:18 "If you really cared"
 3:02 The word
 3:51 She explains
 4:38 What understanding changed
-5:16 Three small things
-5:59 First line?
+5:27 Three small things
+6:10 First line?
 
 Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
 
 ## Tags
 
-adhd, adult adhd, adhd not lazy, why just focus doesn't work, just focus, adhd focus, adhd and procrastination, adhd explained, living with adhd, adhd at work, why can't i focus, not lazy, procrastination, focus, adhd awareness, mental health awareness, psychology, psychology explained, psychology stories, everyday psychology, the human side, adhd story, adhd psychology, how to focus
+adult adhd, adhd in adults, adhd, just focus, why just focus doesn't work, adhd not lazy, adhd focus, adhd can't focus, adhd and procrastination, adhd starting tasks, adhd time blindness, time perception adhd, adhd criticism, adhd relationships, living with adhd, adhd at work, why can't i focus, not lazy, procrastination, self improvement, psychology, psychology explained, everyday psychology, psychology stories, the human side
 
 ## Thumbnail
 
-Concept: Main: B (Ellie among faded words messy/careless/lazy, text NOT LAZY.). Test & Compare: A (Ellie at laptop, 'Hi Mark,', clock 4:40, text ALL DAY.). Owner deferred the choice to Claude's recommendation (Dec 5 2026: 'نمیدونم نظر خودت چیه'). HTML/CSS template.
-Text: Not lazy.
+Concept: MAIN: N metaphor (bright violet; Ellie in front of a huge brick wall with a tiny Send button; 'NOT LAZY.'). TEST: O before/after ('IT TOOK ONE LINE.'). Claude's recommendation; owner to confirm. Older warm A/B kept as legacy.
+Text: NOT LAZY.
 
 ## Pinned comment
 
@@ -48,7 +48,7 @@ What's one small task that always takes you way longer than it "should"?
 
 ## Validation
 
+- **minor** ALL CAPS word in title: 'Why Some People Can\'t "Just Focus" (Adult ADHD)'
+- **minor** ALL CAPS word in title: 'Why "Just Focus" Doesn\'t Work for Adults With ADHD'
 - **minor** ALL CAPS word in title: 'Why "Just Focus" Doesn\'t Work (ADHD)'
-- **minor** ALL CAPS word in title: 'It Was a 5-Minute Email. It Took All Day. (ADHD)'
-- **minor** ALL CAPS word in title: 'She\'s Not Lazy: What "Just Focus" Misses About ADHD'
-- **minor** ALL CAPS word in title: 'Why "Just Focus" Doesn\'t Work (ADHD)'
+- **minor** ALL CAPS word in title: 'Why Some People Can\'t "Just Focus" (Adult ADHD)'
