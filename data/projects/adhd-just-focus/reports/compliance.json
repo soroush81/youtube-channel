@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T23:03:27+00:00",
+  "checked_at": "2026-12-13T19:07:07+00:00",
   "result": "PASS",
   "issues": [
     {
@@ -11,31 +11,24 @@
     {
       "severity": "major",
       "area": "medical_claims",
-      "message": "“diagnosis” … 'e An early finding small sample, mostly women, no diagnosis needed to take part Ellie ADHD diagnosis two year'",
-      "where": "illustration text"
-    },
-    {
-      "severity": "major",
-      "area": "medical_claims",
       "message": "“diagnosis” … 'l information. It is not medical advice and not a diagnosis. If you recognize yourself in this story, talking'",
       "where": "description"
     },
     {
       "severity": "major",
       "area": "people",
-      "message": "“Email Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
+      "message": "“Hi Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
       "where": "narration"
     },
     {
       "severity": "major",
       "area": "people",
-      "message": "“Hi Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
+      "message": "“Email Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
       "where": "narration"
     }
   ],
   "checked_places": [
     "description",
-    "illustration text",
     "narration",
     "pinned comment",
     "tags",

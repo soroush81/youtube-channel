@@ -2,8 +2,8 @@
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-05T21:11:38+00:00
-- Words: 1109 · Estimated narration: 8.3 min
+- Checked: 2026-12-13T19:07:07+00:00
+- Words: 1128 · Estimated narration: 8.4 min
 - Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
@@ -14,7 +14,7 @@
 | Naturalness (native fluency) | 95.0 | PASS |
 | American English | 99.0 | PASS |
 | Spoken fluency | 97.0 | PASS |
-| Tone | 94.6 | PASS |
+| Tone | 94.7 | PASS |
 | Pronunciation (100 = no risk) | 93.5 | PASS |
 
 **Pronunciation risk score:** 6.5 / 100 (lower is better)
@@ -22,15 +22,15 @@
 ## Statistics
 
 - Paragraphs: 37
-- Sentences: 140
-- Avg sentence words: 7.9
+- Sentences: 141
+- Avg sentence words: 8.0
 - Longest sentence words: 21
-- Flesch reading ease: 86.6
+- Flesch reading ease: 86.8
 - Sections: ['HOOK', 'QUESTION', 'SITUATION', 'STORY', 'INSIGHT', 'SHIFT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
 
-- Rule engine: 59 grammar/fluency patterns, 1472 British spellings, 52 pronunciation entries
+- Rule engine: 59 grammar/fluency patterns, 1472 British spellings, 54 pronunciation entries
 - LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only
 - Editor review (LLM or human): complete
 

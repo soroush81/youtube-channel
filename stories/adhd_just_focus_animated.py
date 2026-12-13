@@ -678,7 +678,15 @@ def s27_understanding(t: float) -> str:
         ck = prog(t, T.w(27, 38), T.w(27, 39) + 0.4)
         out.append(g(cards_row(t, [600, 1320], 440, ["UNDERSTANDING", "SUPPORT"], [T.w(27, 42), T.w(27, 47)], ["#9be3c8", "#ffe66d"], size=54), opacity=ck))
         out.append(f'<path d="M820,440 L1100,440" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity="{ck:.2f}"/><polygon points="1130,440 1090,415 1090,465" fill="#fff" opacity="{ck:.2f}"/>')
-        hud(kinetic(t, T.w(27, 49), 960, 760, "IN PLACE OF BLAME", 80, GOLD))
+        hud(kinetic(t, T.w(27, 49), 960, 760, "IN PLACE OF BLAME", 80, GOLD, out_t=T.w(27, 52)))
+    ck = prog(t, T.w(27, 52), T.w(27, 53) + 0.3)
+    if ck > 0:  # channel CTA (soft, story-linked): Ellie and Ben together + our own animated Subscribe button
+        out.append(g(backdrop("sunrise", t) + backlight(700, 470, 1.15, "sunrise") + backlight(1220, 470, 1.15, "sunrise")
+                     + person(ELLIE, 700, 470, 1.15, t, 27, smile=0.9, happy_eyes=0.5, gaze=(1, 0))
+                     + person(BEN, 1220, 470, 1.15, t, 28, smile=0.9, gaze=(-1, 0)) + heart_path(960, 260, 2.2 * e_back(ck) + 0.01, fill=ACCENT),
+                     opacity=ck))
+        hud(kinetic(t, T.w(27, 62), 760, 905, "STORIES LIKE THIS ONE", 70, GOLD))
+        hud(subscribe_button(t, T.w(27, 62)))
     return camera("".join(out), t, zoom=1.02, cx=960, cy=540)
 
 
@@ -882,7 +890,7 @@ def sound_events() -> list[tuple[float, str, float]]:
           (T.w(16, 13), "hit", 0.7), (T.w(16, 14), "hit", 1.0), (T.w(17, 59), "hit", 0.7), (T.w(17, 60), "hit", 0.7),
           (T.w(17, 62), "hit", 1.0), (T.w(18, 33), "pop", 0.6), (T.w(20, 15), "riser", 0.5), (T.w(21, 12), "sparkle", 0.7),
           (T.w(22, 32), "hit", 0.6), (T.w(24, 9), "pop", 1.0), (T.w(24, 16), "sparkle", 1.0), (T.w(25, 24), "sparkle", 1.0),
-          (T.w(26, 5), "send", 1.0), (T.w(26, 6), "sparkle", 0.9), (T.w(27, 27), "sparkle", 0.8), (T.w(30, 7), "pop", 0.7),
+          (T.w(26, 5), "send", 1.0), (T.w(26, 6), "sparkle", 0.9), (T.w(27, 27), "sparkle", 0.8), (T.w(27, 62), "pop", 0.7), (T.w(27, 62) + 1.3, "tap", 0.8), (T.w(30, 7), "pop", 0.7),
           (T.w(31, 23), "whoosh", 0.6), (T.w(32, 14), "back", 0.8), (T.w(34, 15), "pop", 0.8), (T.w(35, 1), "sparkle", 0.9)]
     for i, (_, trans, *_r) in enumerate(SCENES):
         if i and trans in ("whip", "zoom"):

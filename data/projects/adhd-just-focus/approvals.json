@@ -2,11 +2,11 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (approved in chat: \"آره شنیدم، خوبه، تصویرها رو شروع کن\")",
-      "at": "2026-12-05T21:11:39+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/adhd-just-focus/scripts/script_v004.md",
-      "sha256": "aef85a5cddfcb81d066c5b721e4518ed8614dda7aca8fc81117b867bb32df453",
-      "notes": "v004 = v003 text unchanged + 64 image directives (illustrations requested by owner); contact sheet to be reviewed by owner."
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T19:07:14+00:00",
+      "artifact": "data/projects/adhd-just-focus/scripts/script_v005.md",
+      "sha256": "6775827efba44c1fb1a546289e0eb532b4aa773d4169e72871c85a31fc199913",
+      "notes": "v005 = v004 + one soft channel CTA line at the end of paragraph 27 (animated refresh). Owner: 'اره ضبطش کن، بعد رندر کن' (approved the line and the ~216-credit re-record of that paragraph)."
     },
     "FINAL": {
       "gate": "FINAL",
@@ -70,6 +70,15 @@
       "artifact": "data/projects/adhd-just-focus/exports/adhd-just-focus_final_16x9.mp4",
       "sha256": "7b6ee266f4527216a2f896b85e7cf88e57959153ce83bbbe4869ee26dfc4dd16",
       "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T19:07:14+00:00",
+      "artifact": "data/projects/adhd-just-focus/scripts/script_v005.md",
+      "sha256": "6775827efba44c1fb1a546289e0eb532b4aa773d4169e72871c85a31fc199913",
+      "notes": "v005 = v004 + one soft channel CTA line at the end of paragraph 27 (animated refresh). Owner: 'اره ضبطش کن، بعد رندر کن' (approved the line and the ~216-credit re-record of that paragraph).",
       "event": "approved"
     }
   ]
