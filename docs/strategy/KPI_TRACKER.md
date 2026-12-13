@@ -23,6 +23,7 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
 | S0 | Lonely at a Full Table | (none) | 76 (5 days, counter) | | |
 | S1 | The Message She Kept Typing and Deleting | video 1 | 45 (4 days, counter) | | |
 | S2 | He Was Sure She Didn't Like Him | video 2 | 135 (~37 h, counter) | | |
+| S4-anim | She Typed It, Then Deleted It (first ANIMATED Short) | video 1 | 700 views, 23 likes at ~2 h (owner, 2026-12-13); vs best still Short S2: 135 views at ~37 h | | |
 
 ## Notes
 - 2026-12-05 video 2 (vidIQ, 10 credits, ~29 viewers in the retention curve; small sample): Browse features 74 views
@@ -61,3 +62,4 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   Read: YouTube *does* test every video on the home feed (Browse ~80% of views; so no "made for kids" block). It shows a
   video to ~200 people, then judges CTR + watch time. Video 4 failed the test on CTR (3.2%); video 3 passed weakly (~6%) and
   keeps trickling. Search ~0 and suggested <10%: no other videos of ours to be suggested next to yet.
+- 2026-12-13 Short S4-anim (first animated Short), ~2 h after upload: 700 views, 23 likes (owner). ~5x the best still-image Short (S2, 135 views at ~37 h) in a fraction of the time: early sign the animation rule (2026-12-13) works. Next: read 'stayed to watch' % and subs gained at 24 h and 7 d; compare with S3 (45.4%).
