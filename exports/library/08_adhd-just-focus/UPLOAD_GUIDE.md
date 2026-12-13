@@ -15,7 +15,7 @@ upload and upload this one instead. Proposed slot: **Saturday 2 January 2027, 19
 ## Steps
 1. Upload `video_1080p.mp4`. Title: **Why Some People Can't "Just Focus" (Adult ADHD)** (new, 2026-12-13)
 2. Description: copy the whole "Description" block from `metadata.md` (new chapter times).
-3. Thumbnail: `thumbnail_MAIN_N_bright_metaphor.jpg`. Playlist: "The Stories We Tell Ourselves". Not made for kids.
+3. Thumbnail: `thumbnail_MAIN_N_bright_metaphor.jpg`. Playlist: "The Stories We Tell Ourselves". Not made for kids. **Age restriction: No** ("No, don't restrict my video to viewers over 18 only"; 18+ kills reach and ads).
 4. Tags: copy from `metadata.md`. Category: Education. Language: English.
 5. Altered or synthetic content: **No** (clearly non-realistic animation; the AI voice is disclosed in the description).
 6. Subtitles (optional, recommended): "Upload file" → `subtitles.en.srt` ("With timing").

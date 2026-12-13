@@ -204,6 +204,8 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
    (include: end screen → a video that is **already public** by this video's release date, same pillar if one is,
    else the closest public one, plus a note to switch it later (owner, 2026-12-11: video 5 pointed to the unpublished ADHD video), pinned comment with one specific question, playlist;
    for Shorts: set the parent long video as "Related video").
+   Every UPLOAD_GUIDE says **Age restriction: No** (owner had "Yes, restrict to over 18" selected, 2026-12-13; 18+ hides
+   the video from recommendations and ads; our content never needs it).
 8. Commit and push to the working branch after each step.
 
 ## Status
