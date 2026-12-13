@@ -8,8 +8,9 @@ language they use. Keep replies short and practical; the owner reads on a phone.
   American English narration, global audience (US-first). Name was checked for trademark risk (Nov 2026): keep it.
 - Each long video: one everyday story with recurring illustrated characters, real peer-reviewed research
   (verified by reading the source), honest limits, 3 small takeaways, warm ending. 8–9 min.
-- Shorts: cut from the approved long video (reuse its narration, zero TTS cost): `modules/short_excerpt.py`,
-  examples `stories/never_ask_short.py`, `stories/im_fine_short.py`.
+- Shorts: cut from the approved long video (reuse its narration, zero TTS cost): `modules/short_excerpt.py`
+  for the audio, then ANIMATED with `modules/motion_short.py` (reference: `stories/reach_out_short.py`,
+  structure HOOK → CURIOSITY → REVELATION → PAYOFF, hook visual in the first second).
 - Playlist: "The Stories We Tell Ourselves" (long videos only).
 
 ## Non-negotiable rules
@@ -44,11 +45,18 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
 ## Approved production choices
 - Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 0.95 (set `narration_tempo` in
   project.json). Mastered −16 LUFS. ~3,000 credits per 8-min video.
-- Visuals: original flat illustrations drawn with `modules/illustration_kit.py` (one `stories/<video>.py` per
-  video, rendered with headless Chromium). In-video text: Nunito. Thumbnails: Anton, warm orange background,
+- **Visuals = animation, never a slideshow (owner, Dec 13 2026: "از این به بعد میخوام ویدیو هامم همینجوری
+  انیمیشن باشه هر چقد رنگ و لعابش خوش رنگ تر بهتر").** Applies to Shorts AND long videos. Every frame is drawn
+  from time t with `modules/motion_short.py` (SVG → headless Chromium → ffmpeg): characters from the
+  illustration kit with live faces (blinks, gaze, expressions, breathing), actions synced to word timings
+  (typing, sending, buzzing), camera moves, motion transitions, visual metaphors for each idea, kinetic
+  typography, word-synced burned-in captions (keywords orange) inside the safe zone, original generated music
+  bed + sound effects. Colors: bright, saturated and warm (rich gradients, glows, light leaks); avoid
+  grey/muddy scenes; dark scenes only for brief emotional beats, with a vivid accent. Long videos need a 16:9
+  mode in `motion_short.py` (W/H are 1080x1920 now): add it when starting the next long video. In-video text: Nunito. Thumbnails: Anton, warm orange background,
   heavy dark outline, accent word in #E0552B (see `stories/why_we_say_im_fine_thumbnail.py`). Keep this style
   consistent across videos.
-- To save usage: review illustrations as ONE contact sheet, not image by image.
+- To save usage: review frames as ONE contact sheet (`python stories/<video>.py sheet`), not image by image.
 
 ## Workflow (per video)
 1. Idea → `data/ideas/ideas.json`; `python main.py project new <id>`.

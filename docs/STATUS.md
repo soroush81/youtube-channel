@@ -1,4 +1,4 @@
-# Channel status (updated 2026-11-30)
+# Channel status (updated 2026-12-13)
 
 ## Videos
 | # | Project | Title | State |
@@ -12,14 +12,16 @@
 | S3 | short-im-fine | She Said "I'm Fine" Three Times (Short) | Approved; planned Mon 2026-12-07 19:30 NL (after video 3) |
 | 5 | why-we-stay-up-late | Revenge Bedtime Procrastination: Why We Stay Up Late | Approved 2026-11-30 ("Perfect"); upload package ready; proposed Sat 2026-12-12 19:00 NL (to confirm); thumbnail A (JUST ONE MORE.) |
 | S5 | short-stay-up-late | Why She's Still Awake at 1:14 A.M. (Short) | Approved 2026-11-30; upload package ready; proposed Mon 2026-12-14 19:30 NL (after video 5) |
+| S4 | short-reach-out | She Typed It, Then Deleted It (Short) | Approved 2026-12-13 ("عالی بود این بده"); first ANIMATED Short; upload package ready; post after video 4 |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next
+- **New standard (owner, 2026-12-13): all videos animated like S4 and as colorful as possible** (see CLAUDE.md
+  Visuals). Next long video: add a 16:9 mode to `modules/motion_short.py` first. Older Shorts could be re-made animated if the owner wants.
 - **ADHD idea (`adhd-just-focus`, status "later")**: owner wants it simple and non-clinical. Do NOT start it now; suggest it proactively when choosing video 6 or later (see notes in ideas.json).
 - vidIQ connected (read-only use; 150 credits/month, resets 2026-12-31; ask before spending). First analysis: `docs/analytics/2026-11-30_vidiq.md` (video 1 retention: big drop in first 15 s and at the second research block).
 - Video 6: Spotlight effect (Gilovich, Medvec & Savitsky 2000, JPSP 78(2), 211-222): owner agreed in principle; verify the full text before writing. (Owner chose the trendier bedtime-procrastination topic for video 5.)
 - Video 5 source note: Nauts et al. 2019 full text was pasted by the owner (T&F not reachable).
-- Short from video 4 (e.g. the unsent message / reply scene), zero TTS cost.
 - Video 4 source note: the APA site blocks automated access; the owner supplied the PDF.
 - Optional later: Persian sister channel (reuse research/illustrations; test ElevenLabs Persian first);
   dashboard (Phase 5).

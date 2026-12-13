@@ -862,6 +862,41 @@ def sheet_times() -> list[float]:
     return out
 
 
+def finalize() -> dict:
+    """Subtitles (SRT/VTT for upload), metadata, asset registry, final QC (pipeline gates unchanged)."""
+    from modules.common import now_iso, write_json
+    from modules.final_quality_control import run_final_qc
+    from modules.llm import extract_json
+    from modules.script_format import load_script
+    from modules.subtitle_generator import Word as SWord, build_cues, write_subtitles
+    from modules.youtube_metadata import write_metadata
+    from workflow.production_pipeline import Project
+    p = Project(VID)
+    m = read_json(DST / "audio" / "manifest.json")
+    cues = build_cues([SWord(**w) for w in m["words"]])
+    write_subtitles(cues, DST / "subtitles")
+    (DST / "metadata").mkdir(exist_ok=True)
+    write_metadata(extract_json((DST / "responses" / "metadata.json").read_text(encoding="utf-8")), m,
+                   load_script(p.approved_script()), DST / "metadata")
+    lic = "Original work of The Human Side, generated in code; no third-party material."
+    st = starts() + [m["duration"]]
+    assets = [{"id": f"motion_{i:02d}_{fn.__name__}", "file": "stories/reach_out_short.py", "scene": i,
+               "source": f"animated scene {fn.__name__} (modules/motion_short.py, illustration-kit characters)",
+               "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+               "duration": round(st[i + 1] - st[i], 3), "aspect_ratio": "9:16", "created_at": now_iso()}
+              for i, (fn, *_r) in enumerate(SCENES)]
+    assets += [{"id": "music_bed", "file": "modules/motion_short.py#music_bed", "source": "procedurally generated piano/pad bed",
+                "license": lic, "created_at": now_iso()},
+               {"id": "sound_effects", "file": "modules/motion_short.py#sfx", "source": "synthesized sound effects",
+                "license": lic, "created_at": now_iso()},
+               {"id": "fonts", "file": "assets/fonts", "source": "Nunito, Anton", "license": "OFL (SIL Open Font License)", "created_at": now_iso()}]
+    write_json(DST / "visuals" / "assets.json", assets)
+    write_json(DST / "thumbnails" / "thumbnail_report.json", {"text": "n/a (Short: frame chosen in the app)", "issues": [], "passed": True})
+    rep = run_final_qc(DST, DST / "exports" / f"{VID}_final_9x16.mp4", "9:16", final=True)
+    p.checkpoint("FINAL_QC", rep["result"], video=str(DST / "exports" / f"{VID}_final_9x16.mp4"))
+    return rep
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "all"
     if cmd in ("audio", "all"):
@@ -869,6 +904,9 @@ if __name__ == "__main__":
     if cmd in ("sheet", "all"):
         (DST / "visuals").mkdir(parents=True, exist_ok=True)
         print(still(frame, sheet_times(), DST / "visuals" / "contact_sheet.png", cols=7, scale=0.2))
+    if cmd in ("finalize", "all"):
+        r = finalize()
+        print("Final QC:", r["result"], [i for i in r["issues"] if i["severity"] != "minor"])
     if cmd in ("frame",):
         tt = [float(x) for x in sys.argv[2:]]
         print(still(frame, tt, DST / "visuals" / "frames.png", cols=min(4, len(tt)), scale=0.4))
