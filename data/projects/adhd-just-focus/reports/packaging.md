@@ -1,4 +1,4 @@
-# Packaging check: Why "Just Focus" Doesn't Work (ADHD)
+# Packaging check: Why Some People Can't "Just Focus" (Adult ADHD)
 
 Result: **OK**
 
