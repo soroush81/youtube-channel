@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from modules.illustration_kit import _esc, render_svg  # noqa: E402
 from modules.thumb_kit import big_head, raised_hand  # noqa: E402
 from stories.why_we_stay_up_late import LENA  # noqa: E402
-from stories.why_we_stay_up_late_thumbnail_v2 import moon, phone  # noqa: E402
+from stories.why_we_stay_up_late_thumbnail_v2 import moon, phone, tea  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent / "data" / "projects" / "why-we-stay-up-late" / "thumbnails"
 W, H, INK = 1280, 720, "#111111"
@@ -116,7 +116,8 @@ def hot_split() -> str:
     glow = f'<ellipse cx="420" cy="470" rx="200" ry="230" fill="{CYAN}" opacity="0.55" filter="url(#glow)"/>'
     left = ('<g filter="url(#stk)">' + big_head(270, 470, 150, LENA, "bored") + "</g>"
             + '<g filter="url(#stk)">' + phone(420, 380, 180, 320, rot=10, clock="1:14") + "</g>")
-    right = '<g filter="url(#stk)">' + big_head(1010, 470, 150, LENA, "happy") + "</g>"
+    right = ('<g filter="url(#stk)">' + big_head(1000, 470, 150, LENA, "happy") + "</g>"
+             + '<g filter="url(#stk)">' + tea(1190, 600, 0.9) + "</g>")
     title = text(640, 150, "STILL UP?", 150, YELLOW, anchor="middle", sw=22)
     return doc(bg + glow + left + right + title)
 
@@ -145,5 +146,7 @@ if __name__ == "__main__":
         p = OUT / f"thumbnail_{name}.png"
         render_svg(fn(), p, W, H)
         made.append(p)
+        from PIL import Image
+        Image.open(p).convert("RGB").save(p.with_suffix(".jpg"), quality=92)
     feed_preview([OUT / "thumbnail_D_before_after.png", *made], OUT / "style_test_feed_preview.png")
     print("ok")

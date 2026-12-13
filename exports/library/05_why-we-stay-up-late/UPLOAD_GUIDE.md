@@ -35,3 +35,8 @@ schedule it for Sat 12 Dec 19:00. Do it before it goes public. If the Short S5 w
 12. **Pin this comment:** "What time did you mean to go to bed last night, and what time did you actually go? No judgment here. Tomorrow, try giving yourself twenty minutes earlier in the evening and see what changes."
 13. Reply to comments in the first 48 hours. Don't change title or thumbnail in the first 48 hours.
 14. After 7 days send me impressions, CTR and the retention graph: we compare with videos 3–4 (old packaging) to see if the refresh worked.
+
+## New thumbnail style test (2026-12-13, owner: "الان بسازشون میخوام بذارمشون")
+Bright new looks: `thumbnail_NEW_E_pop_night.jpg` (1 AM AGAIN?), `thumbnail_NEW_F_yellow_punch.jpg` (TIRED BUT AWAKE),
+`thumbnail_NEW_G_hot_split.jpg` (STILL UP?). Studio → the video → Thumbnail → **Test & Compare**: add E, F, G (max 3),
+goal **Watch time**. Let it run until YouTube picks a winner (up to ~2 weeks), then tell me: the winner becomes the new channel style.
