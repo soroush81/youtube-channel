@@ -1,677 +1,677 @@
 1
-00:00:00,209 --> 00:00:03,581
+00:00:00,175 --> 00:00:02,978
 Thirty seconds before her
 first big presentation,
 
 2
-00:00:03,621 --> 00:00:06,145
+00:00:03,018 --> 00:00:05,162
 Maya spills coffee down her shirt.
 
 3
-00:00:06,316 --> 00:00:09,261
+00:00:05,263 --> 00:00:07,759
 A brown stain, right in the middle.
 
 4
-00:00:09,449 --> 00:00:10,925
+00:00:07,874 --> 00:00:09,097
 She walks in anyway.
 
 5
-00:00:10,965 --> 00:00:15,830
+00:00:09,137 --> 00:00:13,185
 And for the next ten minutes, she's sure
 that stain is the only thing anyone can
 
 6
-00:00:15,870 --> 00:00:16,870
+00:00:13,225 --> 00:00:14,225
 see.
 
 7
-00:00:17,714 --> 00:00:19,459
+00:00:14,762 --> 00:00:16,209
 So, did they notice?
 
 8
-00:00:19,499 --> 00:00:24,684
+00:00:16,249 --> 00:00:20,564
 When we're sure everyone saw our mistake,
 how many people actually did?
 
 9
-00:00:24,724 --> 00:00:26,537
+00:00:20,604 --> 00:00:22,108
 Researchers measured it.
 
 10
-00:00:26,577 --> 00:00:30,090
+00:00:22,148 --> 00:00:25,117
 And the answer is a lot kinder
 than the voice in Maya's head.
 
 11
-00:00:30,280 --> 00:00:31,739
+00:00:25,233 --> 00:00:26,442
 Maybe you know this feeling.
 
 12
-00:00:31,779 --> 00:00:34,661
+00:00:26,482 --> 00:00:28,878
 Your voice cracks halfway
 through a sentence.
 
 13
-00:00:34,701 --> 00:00:38,303
+00:00:28,918 --> 00:00:31,913
 You wave at someone who was
 waving at the person behind you.
 
 14
-00:00:38,343 --> 00:00:42,067
+00:00:31,953 --> 00:00:35,097
 You send a message with a
 typo to the whole group.
 
 15
-00:00:42,250 --> 00:00:45,199
+00:00:35,208 --> 00:00:37,659
 And it feels like a
 spotlight just switched on,
 
 16
-00:00:45,239 --> 00:00:46,795
+00:00:37,699 --> 00:00:39,037
 pointed right at you.
 
 17
-00:00:46,992 --> 00:00:49,479
+00:00:39,160 --> 00:00:41,226
 Maya's presentation is
 about the new schedule.
 
 18
-00:00:49,519 --> 00:00:50,889
+00:00:41,266 --> 00:00:42,401
 She knows it well.
 
 19
-00:00:50,929 --> 00:00:53,416
+00:00:42,441 --> 00:00:44,506
 She practiced it twice last night.
 
 20
-00:00:53,456 --> 00:00:58,868
+00:00:44,546 --> 00:00:49,050
 But every time she gestures, she sees
 her own hand pass in front of the stain,
 
 21
-00:00:58,908 --> 00:01:00,127
+00:00:49,090 --> 00:00:50,147
 and she lowers it.
 
 22
-00:01:00,306 --> 00:01:04,190
+00:00:50,255 --> 00:00:53,485
 On slide four, her voice
 cracks on the word "Thursday."
 
 23
-00:01:04,230 --> 00:01:06,466
+00:00:53,525 --> 00:00:55,382
 Just a little.
 
 24
-00:01:06,506 --> 00:01:09,482
+00:00:55,422 --> 00:00:57,944
 She clears her throat and keeps going.
 
 25
-00:01:09,666 --> 00:01:11,079
+00:00:58,055 --> 00:00:59,226
 She looks around the table.
 
 26
-00:01:11,119 --> 00:01:13,300
+00:00:59,266 --> 00:01:01,077
 Priya is writing something down.
 
 27
-00:01:13,340 --> 00:01:15,138
+00:01:01,117 --> 00:01:02,612
 Writing what?
 
 28
-00:01:15,182 --> 00:01:18,918
+00:01:02,652 --> 00:01:05,758
 Dev, three seats away,
 is looking at his laptop.
 
 29
-00:01:18,958 --> 00:01:21,369
+00:01:05,798 --> 00:01:07,822
 Is he texting someone about her?
 
 30
-00:01:21,435 --> 00:01:23,858
+00:01:07,862 --> 00:01:09,875
 Her manager smiles.
 
 31
-00:01:23,898 --> 00:01:25,327
+00:01:09,915 --> 00:01:11,147
 A polite smile.
 
 32
-00:01:25,540 --> 00:01:28,106
+00:01:11,283 --> 00:01:13,463
 A sorry-for-you smile?
 
 33
-00:01:29,103 --> 00:01:29,990
+00:01:14,253 --> 00:01:14,985
 The meeting ends.
 
 34
-00:01:30,030 --> 00:01:32,131
+00:01:15,025 --> 00:01:16,769
 People say "thanks" and leave.
 
 35
-00:01:32,171 --> 00:01:34,948
+00:01:16,809 --> 00:01:19,116
 Nobody mentions the stain.
 
 36
-00:01:34,988 --> 00:01:39,038
+00:01:19,156 --> 00:01:22,573
 But that doesn't help, because of
 course they wouldn't say it to her face.
 
 37
-00:01:39,229 --> 00:01:41,294
+00:01:22,691 --> 00:01:24,405
 At lunch, she eats at her desk.
 
 38
-00:01:41,334 --> 00:01:45,825
+00:01:24,445 --> 00:01:28,181
 At three o'clock, she's
 still replaying slide four.
 
 39
-00:01:45,865 --> 00:01:51,420
+00:01:28,221 --> 00:01:32,844
 That evening she texts her friend Jess:
 "I think I embarrassed myself in front of
 
 40
-00:01:51,460 --> 00:01:52,700
+00:01:32,884 --> 00:01:33,958
 the whole team."
 
 41
-00:01:52,893 --> 00:01:56,764
+00:01:34,077 --> 00:01:37,312
 And here's what Maya can't see
 from inside that spotlight.
 
 42
-00:01:56,822 --> 00:01:59,880
+00:01:37,352 --> 00:01:39,942
 We'll come back to Dev's
 laptop in a minute.
 
 43
-00:02:00,064 --> 00:02:05,855
+00:01:40,053 --> 00:01:45,164
 In 2000, psychologists Thomas Gilovich,
-Victoria Medvec and Kenneth Savitsky
+Victoria Medvec and Kenneth Savitsky put
 
 44
-00:02:05,895 --> 00:02:08,361
-put this exact feeling to the test.
+00:01:45,204 --> 00:01:46,960
+this exact feeling to the test.
 
 45
-00:02:08,401 --> 00:02:13,127
+00:01:47,000 --> 00:01:50,932
 They asked college students to put on a
 T-shirt with a big picture of a singer.
 
 46
-00:02:13,167 --> 00:02:16,411
+00:01:50,972 --> 00:01:53,669
 Most of them would have been
 embarrassed to be seen in it.
 
 47
-00:02:16,451 --> 00:02:21,041
+00:01:53,709 --> 00:01:57,527
 Each student walked into a room where
 a few other students were sitting,
 
 48
-00:02:21,081 --> 00:02:23,387
+00:01:57,567 --> 00:01:59,531
 stayed only a moment, and left.
 
 49
-00:02:23,575 --> 00:02:25,398
+00:01:59,646 --> 00:02:01,158
 Then came the question.
 
 50
-00:02:25,438 --> 00:02:29,635
+00:02:01,198 --> 00:02:04,738
 How many people in that room could
 tell us who was on your shirt?
 
 51
-00:02:29,822 --> 00:02:31,669
+00:02:04,852 --> 00:02:06,384
 Take a guess for Maya's room.
 
 52
-00:02:31,709 --> 00:02:34,957
+00:02:06,424 --> 00:02:09,172
 Half? Everyone?
 
 53
-00:02:36,142 --> 00:02:37,983
+00:02:10,118 --> 00:02:11,646
 The students guessed about half.
 
 54
-00:02:38,023 --> 00:02:40,789
+00:02:11,686 --> 00:02:13,984
 In reality, about a quarter could.
 
 55
-00:02:40,829 --> 00:02:43,971
+00:02:14,024 --> 00:02:16,684
 Their guesses were twice
 as high as the truth.
 
 56
-00:02:44,153 --> 00:02:47,187
+00:02:16,794 --> 00:02:19,315
 The next morning, Maya
 is at the coffee machine,
 
 57
-00:02:47,227 --> 00:02:49,671
+00:02:19,355 --> 00:02:21,386
 holding her cup with both hands this time.
 
 58
-00:02:49,711 --> 00:02:51,308
+00:02:21,426 --> 00:02:22,798
 Dev comes in.
 
 59
-00:02:51,494 --> 00:02:53,176
+00:02:22,912 --> 00:02:24,355
 She decides to just say it.
 
 60
-00:02:54,484 --> 00:02:56,717
+00:02:25,403 --> 00:02:27,258
 "Sorry about yesterday.
 
 61
-00:02:56,757 --> 00:02:58,545
+00:02:27,298 --> 00:02:28,781
 The coffee stain.
 
 62
-00:02:58,585 --> 00:03:00,671
+00:02:28,821 --> 00:02:30,601
 Very professional."
 
 63
-00:03:00,866 --> 00:03:02,631
+00:02:30,721 --> 00:02:32,190
 Dev looks at her, confused.
 
 64
-00:03:02,676 --> 00:03:03,979
+00:02:32,230 --> 00:02:33,357
 "What stain?"
 
 65
-00:03:05,372 --> 00:03:08,082
+00:02:34,477 --> 00:02:36,729
 Then he laughs, a little
 embarrassed himself.
 
 66
-00:03:08,122 --> 00:03:10,321
+00:02:36,769 --> 00:02:38,594
 He got a haircut on Monday.
 
 67
-00:03:10,361 --> 00:03:12,350
+00:02:38,634 --> 00:02:40,285
 Way too short, he says.
 
 68
-00:03:12,390 --> 00:03:15,985
+00:02:40,325 --> 00:02:43,314
 He spent that whole meeting
 sure everyone was staring at it.
 
 69
-00:03:16,025 --> 00:03:19,437
+00:02:43,354 --> 00:02:46,191
 "And I was going over
 my own slides," he adds.
 
 70
-00:03:19,477 --> 00:03:21,032
+00:02:46,231 --> 00:02:47,569
 "I was next."
 
 71
-00:03:21,214 --> 00:03:23,485
+00:02:47,679 --> 00:02:49,613
 Maya hadn't noticed his haircut at all.
 
 72
-00:03:23,670 --> 00:03:26,241
+00:02:49,725 --> 00:02:51,861
 And it isn't only about
 embarrassing moments.
 
 73
-00:03:26,281 --> 00:03:31,125
+00:02:51,901 --> 00:02:55,931
 In a second study, students wore a shirt
 with someone they were proud to wear.
 
 74
-00:03:31,165 --> 00:03:34,278
+00:02:55,971 --> 00:02:58,562
 They guessed that almost
 half the room would notice.
 
 75
-00:03:34,323 --> 00:03:37,225
+00:02:58,602 --> 00:03:01,063
 Fewer than one in ten did.
 
 76
-00:03:37,407 --> 00:03:41,199
+00:03:01,173 --> 00:03:04,326
 In a third study, small groups
 had a twenty-minute discussion.
 
 77
-00:03:41,239 --> 00:03:45,199
+00:03:04,366 --> 00:03:07,659
 Afterward, each person guessed
 how the group saw them.
 
 78
-00:03:45,239 --> 00:03:47,441
+00:03:07,699 --> 00:03:09,527
 How many speech errors they made.
 
 79
-00:03:47,481 --> 00:03:50,462
+00:03:09,567 --> 00:03:12,045
 Whether they said something
 that might offend.
 
 80
-00:03:50,502 --> 00:03:53,826
+00:03:12,085 --> 00:03:14,896
 How much they moved the
 conversation forward.
 
 81
-00:03:53,941 --> 00:03:58,300
+00:03:14,951 --> 00:03:18,577
 On every measure, the good
 ones and the bad ones,
 
 82
-00:03:58,340 --> 00:04:01,573
+00:03:18,617 --> 00:03:21,353
 people thought they stood out
 more than they really did.
 
 83
-00:04:01,759 --> 00:04:06,182
+00:03:21,466 --> 00:03:25,145
 Think about Maya at three o'clock,
 still replaying slide four.
 
 84
-00:04:06,222 --> 00:04:09,691
+00:03:25,185 --> 00:03:28,069
 Nobody else in that room was replaying it.
 
 85
-00:04:09,731 --> 00:04:14,725
+00:03:28,109 --> 00:03:32,312
 So why did it feel so loud to her,
 and so quiet to everyone else?
 
 86
-00:04:14,911 --> 00:04:17,678
+00:03:32,426 --> 00:03:34,725
 The researchers'
 explanation goes like this.
 
 87
-00:04:17,718 --> 00:04:20,323
+00:03:34,765 --> 00:03:36,930
 We start from our own experience.
 
 88
-00:04:20,363 --> 00:04:24,576
+00:03:36,970 --> 00:03:40,473
 And for Maya, that experience
 is huge: the stain,
 
 89
-00:04:24,616 --> 00:04:27,519
+00:03:40,513 --> 00:03:42,926
 the crack in her voice,
 the heat in her face.
 
 90
-00:04:27,559 --> 00:04:32,499
+00:03:42,966 --> 00:03:47,076
 Then we adjust for the fact that other
 people aren't living inside our heads.
 
 91
-00:04:32,539 --> 00:04:33,902
+00:03:47,116 --> 00:03:48,245
 We do adjust.
 
 92
-00:04:33,942 --> 00:04:35,792
+00:03:48,285 --> 00:03:49,869
 Just not enough.
 
 93
-00:04:35,975 --> 00:04:37,666
+00:03:49,979 --> 00:03:51,382
 One more study backs this up.
 
 94
-00:04:37,706 --> 00:04:42,567
+00:03:51,422 --> 00:03:55,466
 Students who walked into the room right
 after putting on the embarrassing shirt
 
 95
-00:04:42,607 --> 00:04:44,927
+00:03:55,506 --> 00:03:57,432
 guessed about half the room would notice.
 
 96
-00:04:44,967 --> 00:04:48,598
+00:03:57,472 --> 00:04:00,492
 Students who first sat
 alone for fifteen minutes,
 
 97
-00:04:48,638 --> 00:04:51,801
+00:04:00,532 --> 00:04:03,160
 getting used to it,
 guessed closer to a third.
 
 98
-00:04:51,841 --> 00:04:53,732
+00:04:03,200 --> 00:04:04,770
 Same T-shirt.
 
 99
-00:04:53,772 --> 00:04:55,257
+00:04:04,810 --> 00:04:06,089
 Smaller spotlight.
 
 100
-00:04:55,444 --> 00:04:57,033
+00:04:06,203 --> 00:04:07,520
 So the spotlight is real.
 
 101
-00:04:57,073 --> 00:05:00,036
+00:04:07,560 --> 00:04:10,023
 It's just not where Maya thought it was.
 
 102
-00:05:00,076 --> 00:05:03,443
+00:04:10,063 --> 00:04:12,910
 It's on the inside,
 and everyone carries their own.
 
 103
-00:05:03,805 --> 00:05:05,297
+00:04:13,171 --> 00:04:14,408
 Here's the surprising part.
 
 104
-00:05:05,337 --> 00:05:09,617
+00:04:14,448 --> 00:04:18,008
 That same room, the one
 that felt like an audience,
 
 105
-00:05:09,657 --> 00:05:13,049
+00:04:18,048 --> 00:04:20,867
 was full of people sitting
 in their own spotlights.
 
 106
-00:05:13,089 --> 00:05:15,007
+00:04:20,907 --> 00:04:22,499
 Dev with his haircut.
 
 107
-00:05:15,047 --> 00:05:18,518
+00:04:22,539 --> 00:04:25,425
 Priya, maybe, with something
 we'll never know about.
 
 108
-00:05:18,558 --> 00:05:22,328
+00:04:25,465 --> 00:04:28,649
 Each one sure they were
 the one being watched.
 
 109
-00:05:22,521 --> 00:05:24,460
+00:04:28,767 --> 00:04:30,376
 Now, a few honest limits.
 
 110
-00:05:24,500 --> 00:05:28,178
+00:04:30,416 --> 00:04:33,475
 These were small studies with
 American college students,
 
 111
-00:05:28,218 --> 00:05:31,744
+00:04:33,515 --> 00:04:36,446
 in a lab, and the shirts
 were seen for only a moment.
 
 112
-00:05:31,784 --> 00:05:33,989
+00:04:36,486 --> 00:04:38,317
 And some people did notice.
 
 113
-00:05:34,029 --> 00:05:38,523
+00:04:38,357 --> 00:04:42,096
 About a quarter of the room
 really did spot that first shirt,
 
 114
-00:05:38,563 --> 00:05:42,139
+00:04:42,136 --> 00:04:45,157
 and the students' guesses still
 went up and down with reality.
 
 115
-00:05:42,282 --> 00:05:46,200
+00:04:45,235 --> 00:04:48,493
 So the finding isn't
 that nobody ever notices.
 
 116
-00:05:46,240 --> 00:05:50,981
+00:04:48,533 --> 00:04:52,526
 It's that we think far more
 people notice than actually do.
 
 117
-00:05:51,171 --> 00:05:54,612
+00:04:52,643 --> 00:04:55,504
 The researchers end their paper
 with a thought about regret.
 
 118
-00:05:54,652 --> 00:05:58,363
+00:04:55,544 --> 00:04:58,629
 So many of the things
 we never try, singing,
 
 119
-00:05:58,403 --> 00:06:03,211
+00:04:58,669 --> 00:05:02,717
 dancing, speaking up, we skip because
 we're afraid of how we'll look.
 
 120
-00:06:03,326 --> 00:06:08,512
+00:05:02,772 --> 00:05:07,087
 If the spotlight is dimmer than we think,
 some of those fears may be smaller than
 
 121
-00:06:08,552 --> 00:06:09,509
+00:05:07,127 --> 00:05:07,917
 they feel.
 
 122
-00:06:09,549 --> 00:06:12,759
+00:05:07,957 --> 00:05:10,626
 If this changes how you'll
 walk into your next meeting,
 
 123
-00:06:12,799 --> 00:06:16,199
+00:05:10,666 --> 00:05:13,541
 this channel is full of
 stories like this one.
 
 124
-00:06:16,385 --> 00:06:18,184
+00:05:13,654 --> 00:05:15,147
 So what can Maya do with this?
 
 125
-00:06:18,224 --> 00:06:20,425
+00:05:15,187 --> 00:05:17,062
 Three small things.
 
 126
-00:06:20,607 --> 00:06:23,402
+00:05:17,172 --> 00:05:19,495
 First, ask who's actually watching.
 
 127
-00:06:23,442 --> 00:06:26,251
+00:05:19,535 --> 00:05:21,869
 Everyone in that room is
 busy with their own day,
 
 128
-00:06:26,291 --> 00:06:28,870
+00:05:21,909 --> 00:05:24,052
 their own slides, their own haircut.
 
 129
-00:06:28,910 --> 00:06:33,067
+00:05:24,092 --> 00:05:27,598
 Most of the attention you feel is
 coming from inside your own head.
 
 130
-00:06:33,256 --> 00:06:35,910
+00:05:27,713 --> 00:05:29,919
 Second, try the tomorrow test.
 
 131
-00:06:35,950 --> 00:06:38,437
+00:05:29,959 --> 00:05:32,024
 Will anyone mention this tomorrow?
 
 132
-00:06:38,477 --> 00:06:43,405
+00:05:32,064 --> 00:05:36,164
 Next week? If the honest
 answer is probably not,
 
 133
-00:06:43,445 --> 00:06:46,222
+00:05:36,204 --> 00:05:38,560
 you can let tonight's replay be shorter.
 
 134
-00:06:46,414 --> 00:06:50,567
+00:05:38,678 --> 00:05:42,133
 Third, treat yourself
 the way you treated Dev.
 
 135
-00:06:50,607 --> 00:06:54,584
+00:05:42,173 --> 00:05:45,480
 Maya never noticed his
 haircut, and if she had,
 
 136
-00:06:54,624 --> 00:06:56,395
+00:05:45,520 --> 00:05:46,989
 she wouldn't have thought twice.
 
 137
-00:06:56,435 --> 00:07:00,408
+00:05:47,029 --> 00:05:50,334
 The kindness we give
 others without trying,
 
 138
-00:07:00,448 --> 00:07:02,916
+00:05:50,374 --> 00:05:52,472
 we can give ourselves on purpose.
 
 139
-00:07:03,105 --> 00:07:07,311
+00:05:52,587 --> 00:05:56,086
 Sometimes that feeling of being watched
 follows you everywhere and keeps you from
 
 140
-00:07:07,351 --> 00:07:08,656
+00:05:56,126 --> 00:05:57,207
 things you want to do.
 
 141
-00:07:08,696 --> 00:07:11,486
+00:05:57,247 --> 00:05:59,565
 Then it's worth talking
 about with a professional.
 
 142
-00:07:11,526 --> 00:07:13,797
+00:05:59,605 --> 00:06:01,539
 You don't have to carry it alone.
 
 143
-00:07:13,979 --> 00:07:17,681
+00:06:01,649 --> 00:06:04,743
 A week later, Maya spills
 a little coffee again.
 
 144
-00:07:17,740 --> 00:07:19,871
+00:06:04,783 --> 00:06:06,601
 On her sleeve this time.
 
 145
-00:07:20,057 --> 00:07:23,676
+00:06:06,714 --> 00:06:09,771
 She looks at it, shrugs,
 and walks into the meeting.
 
 146
-00:07:25,011 --> 00:07:26,092
+00:06:10,843 --> 00:06:11,758
 Nobody noticed.
 
 147
-00:07:26,158 --> 00:07:29,966
+00:06:11,798 --> 00:06:15,013
 And this time, neither did she.
 
 148
-00:07:30,152 --> 00:07:33,620
+00:06:15,127 --> 00:06:18,010
 Sometimes the person you're
 worried about is worried about you,
 
 149
-00:07:33,660 --> 00:07:34,849
+00:06:18,050 --> 00:06:19,034
 in a good way.
 
 150
-00:07:34,889 --> 00:07:38,336
+00:06:19,074 --> 00:06:21,940
 Sam and Jess found that
 out after one conversation.
 
 151
-00:07:38,376 --> 00:07:40,507
+00:06:21,980 --> 00:06:23,798
 Their story is right here.

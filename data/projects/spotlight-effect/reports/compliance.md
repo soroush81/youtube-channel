@@ -1,6 +1,6 @@
 # Compliance check: PASS
 
-Checked: description, illustration text, narration, pinned comment, tags, thumbnail text, title
+Checked: description, narration, pinned comment, tags, thumbnail text, title
 
 - No issues found.
 

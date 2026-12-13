@@ -19,21 +19,21 @@ Sources
 
 Chapters
 0:00 The coffee stain
-0:17 Did anyone notice?
-0:30 The spotlight feeling
-0:46 Maya's meeting
-2:00 The T-shirt study
-2:44 What stain?
-3:23 Why the spotlight feels so bright
-5:03 Everyone has a spotlight
-6:16 Three small things
-7:13 A week later
+0:14 Did anyone notice?
+0:25 The spotlight feeling
+0:39 Maya's meeting
+1:40 The T-shirt study
+2:16 What stain?
+2:49 Why the spotlight feels so bright
+4:13 Everyone has a spotlight
+5:13 Three small things
+6:01 A week later
 
 Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
 
 ## Tags
 
-spotlight effect, psychology, embarrassment, overthinking, self-consciousness, social psychology, the human side, psychology stories, everyday psychology
+spotlight effect, spotlight effect psychology, why do i think everyone is watching me, everyone noticed my mistake, embarrassing moments, overthinking, replaying embarrassing moments, self-consciousness, fear of judgment, feeling judged, Gilovich spotlight effect, Thomas Gilovich, social psychology, psychology, psychology stories, self improvement, confidence, awkward moments, everyday psychology, the human side
 
 ## Thumbnail
 

@@ -1,32 +1,34 @@
-# Upload guide: video 6 "Nobody Noticed As Much As You Think"
+# Upload guide: video 6 "Nobody Noticed As Much As You Think" (ANIMATED version, 6:25)
 
-Planned: **Saturday 19 December 2026, 19:00 (NL time)**. You upload manually; nothing is published automatically.
+Re-made as a full animation on 2026-12-13 and approved by you ("خیلی خوب شده"). It **replaces** the old
+still-image version (7:40). Nothing is published automatically; you upload manually.
 
-## Files in this folder
-- `spotlight-effect_1080p_small.mp4` (47 MB, 1080p): **upload this one** (same video as the master, re-encoded smaller so it downloads on the phone)
-- `spotlight-effect_final_16x9.mp4` (225 MB master, 7:40, final QC PASS, approved by you: "کوود")
-- `thumbnail_A.png` → upload this one (EVERYONE SAW?)
-- `thumbnail_B.png` → for Test & Compare later (MOST DIDN'T NOTICE.)
-- `subtitles.en.srt` → English subtitles
-- `metadata.md` → title, description (with chapters and sources), tags, pinned comment
-- (`thumbnail.jpg` is the automatic one: don't use it)
+**If the old version is already uploaded/scheduled:** YouTube can't swap the file. Delete (or keep private) the old
+scheduled upload and upload this one instead, same slot: **Saturday 19 December 2026, 19:00 (NL time)**.
 
-## Steps (phone app or computer)
-1. **Upload** `spotlight-effect_1080p_small.mp4`. Title: **Nobody Noticed As Much As You Think**
-2. **Description:** copy the whole "Description" block from `metadata.md` (it includes chapters, sources and the AI-voice line).
-3. **Thumbnail:** `thumbnail_A.png`.
-4. **Playlist:** "The Stories We Tell Ourselves".
-5. **Audience:** "No, it's not made for kids".
-6. **Tags:** copy from `metadata.md`. Category: Education. Language: English.
-7. **Altered or synthetic content:** No (the visuals are clearly non-realistic illustrations; the AI voice is disclosed in the description).
-8. **Subtitles:** upload `subtitles.en.srt` (English).
-9. **Schedule:** Saturday 19 Dec, 19:00.
+## Files
+- `video_1080p.mp4` in `exports/library/06_spotlight-effect/` (~55 MB, phone-friendly): **upload this one**
+  (same video as the master `spotlight-effect_animated_v1_16x9.mp4`, 157 MB, final QC PASS)
+- `thumbnail_A.png` → main (EVERYONE SAW?) · `thumbnail_B.png` → Test & Compare (MOST DIDN'T NOTICE.)
+- `subtitles.en.srt` → English subtitles (**new timings**, don't reuse the old file)
+- `metadata.md` → title, description (chapters on the **new timings**, sources, AI-voice line), **20 tags** (new)
+
+## Steps
+1. Upload `video_1080p.mp4`. Title: **Nobody Noticed As Much As You Think**
+2. Description: copy the whole "Description" block from `metadata.md` (new chapter times).
+3. Thumbnail: `thumbnail_A.png`. Playlist: "The Stories We Tell Ourselves". Not made for kids.
+4. Tags: copy from `metadata.md`. Category: Education. Language: English.
+5. Altered or synthetic content: **No** (clearly non-realistic animation; the AI voice is disclosed in the description).
+6. Subtitles: upload `subtitles.en.srt`.
+7. Schedule: Saturday 19 Dec, 19:00.
 
 ## On a computer (desktop Studio)
-10. **End screen** (last ~10 s): video element → **"They Probably Liked You More Than You Think"** (the last line hands over to Sam and Jess) + "Best for viewer" + subscribe.
-11. **Test & Compare:** add `thumbnail_A.png` and `thumbnail_B.png`, goal **Watch time**.
+8. End screen (last ~10 s, the dashed frame on the right is left free for it): video element → **"They Probably Liked
+   You More Than You Think"** (already public; the last line hands over to Sam and Jess) + subscribe.
+9. Test & Compare: `thumbnail_A.png` + `thumbnail_B.png`, goal Watch time.
 
 ## After it goes live
-12. **Pin this comment:** "When was the last time you were sure everyone noticed something, and nobody said a word? Tell me below. Odds are, the people around you were busy with their own spotlight."
-13. Reply to comments in the first 48 hours. Don't change title or thumbnail in the first 48 hours.
-14. Shorts from this video go out Mon/Wed/Fri 19:30, each with this video set as **Related video**.
+10. Pin: "When was the last time you were sure everyone noticed something, and nobody said a word? Tell me below.
+    Odds are, the people around you were busy with their own spotlight."
+11. Reply to comments in the first 48 hours. Don't change title or thumbnail in the first 48 hours.
+12. Short S6 (Mon 21 Dec 19:30): set this video as **Related video** (pick the NEW upload).

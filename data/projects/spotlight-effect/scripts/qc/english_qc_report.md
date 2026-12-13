@@ -2,7 +2,7 @@
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-01T22:32:29+00:00
+- Checked: 2026-12-13T17:25:55+00:00
 - Words: 1128 · Estimated narration: 8.4 min
 - Editor review: complete
 
@@ -30,7 +30,7 @@
 
 ## Coverage (what was actually checked)
 
-- Rule engine: 59 grammar/fluency patterns, 1472 British spellings, 52 pronunciation entries
+- Rule engine: 59 grammar/fluency patterns, 1472 British spellings, 54 pronunciation entries
 - LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only
 - Editor review (LLM or human): complete
 

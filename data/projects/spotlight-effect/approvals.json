@@ -11,10 +11,10 @@
     "FINAL": {
       "gate": "FINAL",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-01T23:04:53+00:00",
-      "artifact": "data/projects/spotlight-effect/exports/spotlight-effect_final_16x9.mp4",
-      "sha256": "4b5c766e74e88549aa4801e0adc7c1294b83a83d6f89d1c3c40bc1b8d4bc873c",
-      "notes": "Owner replied 'کوود' (read as 'Good') after the 720p preview, final QC PASS. Keeps the current ending line (decided to judge it in the preview)."
+      "at": "2026-12-13T17:26:55+00:00",
+      "artifact": "data/projects/spotlight-effect/exports/spotlight-effect_animated_v1_16x9.mp4",
+      "sha256": "317dc4457775de2e164090f66789bfe297e0c44ac3dbf5078d128870470b2de8",
+      "notes": "Animated re-make (v2 of video 6). Owner replied 'خیلی خوب شده' after the 720p preview (2026-12-13). Final QC PASS (one reviewed major: 1.2 s intentional end hold). Narration = approved narration x1.2 (owner OK 'خوبه'). Script v003 unchanged. v1 (stills) kept in approved_v1_stills/."
     }
   },
   "log": [
@@ -43,6 +43,15 @@
       "artifact": "data/projects/spotlight-effect/exports/spotlight-effect_final_16x9.mp4",
       "sha256": "4b5c766e74e88549aa4801e0adc7c1294b83a83d6f89d1c3c40bc1b8d4bc873c",
       "notes": "Owner replied 'کوود' (read as 'Good') after the 720p preview, final QC PASS. Keeps the current ending line (decided to judge it in the preview).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T17:26:55+00:00",
+      "artifact": "data/projects/spotlight-effect/exports/spotlight-effect_animated_v1_16x9.mp4",
+      "sha256": "317dc4457775de2e164090f66789bfe297e0c44ac3dbf5078d128870470b2de8",
+      "notes": "Animated re-make (v2 of video 6). Owner replied 'خیلی خوب شده' after the 720p preview (2026-12-13). Final QC PASS (one reviewed major: 1.2 s intentional end hold). Narration = approved narration x1.2 (owner OK 'خوبه'). Script v003 unchanged. v1 (stills) kept in approved_v1_stills/.",
       "event": "approved"
     }
   ]

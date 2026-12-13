@@ -119,6 +119,23 @@
       "ts": "2026-12-01T23:05:00+00:00",
       "stage": "FINAL_APPROVED",
       "event": "approved by Channel owner (approved in chat)"
+    },
+    {
+      "ts": "2026-12-13T17:25:46+00:00",
+      "stage": "FINAL_QC",
+      "event": "FAIL",
+      "video": "data/projects/spotlight-effect/exports/spotlight-effect_animated_v1_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-13T17:26:43+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "data/projects/spotlight-effect/exports/spotlight-effect_animated_v1_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-13T17:26:55+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat)"
     }
   ],
   "narration_tempo": 0.95
