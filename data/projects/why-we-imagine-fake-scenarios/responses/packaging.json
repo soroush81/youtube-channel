@@ -70,5 +70,25 @@
   "risks": [
     "Keep non-clinical (no maladaptive daydreaming). S3 is a clinical sample: framed with limits and care line.",
     "Don't claim rehearsal makes conversations go better (not tested in the sources read)."
+  ],
+  "search_check": {
+    "keyword": "imagining fake scenarios",
+    "monthly_searches": 38813,
+    "competition": 46,
+    "source": "vidIQ keyword research 2026-12-13",
+    "related": {
+      "fake scenarios": 184690,
+      "psychology of fake scenarios": {
+        "monthly_searches": 114618,
+        "competition": 30
+      },
+      "fake scenarios before sleep": 85488,
+      "overthinking psychology": 196950
+    }
+  },
+  "refresh_title_options": [
+    "Why You Can't Stop Imagining Fake Scenarios (Psychology)",
+    "The Psychology of Fake Scenarios in Your Head",
+    "Why You Keep Arguing With People in Your Head"
   ]
 }
