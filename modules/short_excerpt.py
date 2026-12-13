@@ -24,7 +24,8 @@ def _ff(*a: str) -> None:
     subprocess.run(["ffmpeg", "-v", "error", "-y", *a], check=True)
 
 
-def build_excerpt_audio(src: Path, dst: Path, clips: list[tuple], title: str) -> list[str]:
+def build_excerpt_audio(src: Path, dst: Path, clips: list[tuple], title: str, gap: float = GAP,
+                        end_pad: float = 0.0) -> list[str]:
     """clips: (source paragraph index, first word, end word (exclusive) or None, section).
     Returns the spoken text of each clip (for the Short's script)."""
     m = read_json(src / "audio" / "manifest.json")
@@ -32,8 +33,8 @@ def build_excerpt_audio(src: Path, dst: Path, clips: list[tuple], title: str) ->
     audio = dst / "audio"
     (audio / "parts").mkdir(parents=True, exist_ok=True)
     parts, segs, words, texts, t = [], [], [], [], 0.0
-    gap = audio / "parts" / "gap.wav"
-    _ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", str(GAP), str(gap))
+    gap_wav = audio / "parts" / "gap.wav"
+    _ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", str(gap), str(gap_wav))
     for i, (pi, first, last, section) in enumerate(clips):
         allw = [w for w in m["words"] if w["paragraph"] == pi]
         pw = allw[first:last]
@@ -54,10 +55,14 @@ def build_excerpt_audio(src: Path, dst: Path, clips: list[tuple], title: str) ->
                      "tts_text": text, "key": f"excerpt:{pi}:{first}:{last}"})
         t += b - a
         if i < len(clips) - 1:
-            parts.append(gap)
-            t += GAP
+            parts.append(gap_wav)
+            t += gap
     lst = audio / "parts" / "concat.txt"
     lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts), encoding="utf-8")
+    if end_pad:  # silent hold after the last word (room for an ending shot)
+        pad = audio / "parts" / "end_pad.wav"
+        _ff("-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", str(end_pad), str(pad))
+        lst.write_text(lst.read_text(encoding="utf-8") + f"file '{pad.resolve()}'\n", encoding="utf-8")
     _ff("-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(audio / "narration.wav"))
     _ff("-i", str(audio / "narration.wav"), "-c:a", "libmp3lame", "-b:a", "192k", str(audio / "narration.mp3"))
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",

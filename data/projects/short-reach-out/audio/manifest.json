@@ -1,0 +1,1225 @@
+{
+  "created_at": "2026-12-13T15:39:52+00:00",
+  "script_title": "She Typed It, Then Deleted It",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 0.95,
+    "source": "excerpt of why-we-dont-reach-out/audio/narration.wav"
+  },
+  "duration": 77.346,
+  "audio": "/home/user/youtube-channel/data/projects/short-reach-out/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.042,
+      "end": 2.905,
+      "pause_after": 0.0,
+      "display_text": "why is a two-line message so hard to send?",
+      "tts_text": "why is a two-line message so hard to send?",
+      "key": "excerpt:6:1:10"
+    },
+    {
+      "index": 1,
+      "section": "HOOK",
+      "start": 3.421,
+      "end": 8.811,
+      "pause_after": 0.0,
+      "display_text": "She takes out her phone and types, \"Hey! This song just came on and I thought of you.\"",
+      "tts_text": "She takes out her phone and types, \"Hey! This song just came on and I thought of you.\"",
+      "key": "excerpt:1:0:18"
+    },
+    {
+      "index": 2,
+      "section": "HOOK",
+      "start": 9.278,
+      "end": 12.505,
+      "pause_after": 0.0,
+      "display_text": "Then she deletes it, one letter at a time.",
+      "tts_text": "Then she deletes it, one letter at a time.",
+      "key": "excerpt:2:0:None"
+    },
+    {
+      "index": 3,
+      "section": "CURIOSITY",
+      "start": 13.205,
+      "end": 15.437,
+      "pause_after": 0.0,
+      "display_text": "Here's what Claire can't see.",
+      "tts_text": "Here's what Claire can't see.",
+      "key": "excerpt:7:0:5"
+    },
+    {
+      "index": 4,
+      "section": "CURIOSITY",
+      "start": 15.84,
+      "end": 25.777,
+      "pause_after": 0.0,
+      "display_text": "She thinks, I should text Claire. And then she thinks, It's been so long. She probably doesn't even think about me anymore.",
+      "tts_text": "She thinks, I should text Claire. And then she thinks, It's been so long. She probably doesn't even think about me anymore.",
+      "key": "excerpt:7:30:None"
+    },
+    {
+      "index": 5,
+      "section": "CURIOSITY",
+      "start": 26.398,
+      "end": 27.493,
+      "pause_after": 0.0,
+      "display_text": "She closes the app.",
+      "tts_text": "She closes the app.",
+      "key": "excerpt:8:0:None"
+    },
+    {
+      "index": 6,
+      "section": "CURIOSITY",
+      "start": 28.193,
+      "end": 31.982,
+      "pause_after": 0.0,
+      "display_text": "Two people. Same memory. Same hesitation.",
+      "tts_text": "Two people. Same memory. Same hesitation.",
+      "key": "excerpt:9:0:6"
+    },
+    {
+      "index": 7,
+      "section": "REVELATION",
+      "start": 32.475,
+      "end": 36.697,
+      "pause_after": 0.0,
+      "display_text": "It turns out psychologists have tested exactly this moment.",
+      "tts_text": "It turns out psychologists have tested exactly this moment.",
+      "key": "excerpt:10:0:9"
+    },
+    {
+      "index": 8,
+      "section": "REVELATION [S1]",
+      "start": 37.293,
+      "end": 40.578,
+      "pause_after": 0.0,
+      "display_text": "The friends appreciated the notes more than the writers expected.",
+      "tts_text": "The friends appreciated the notes more than the writers expected.",
+      "key": "excerpt:13:0:10"
+    },
+    {
+      "index": 9,
+      "section": "REVELATION [S1]",
+      "start": 41.093,
+      "end": 52.167,
+      "pause_after": 0.0,
+      "display_text": "A message from someone you drifted away from is a surprise. So the exact people we feel most awkward texting may be the ones where we misjudge it the most.",
+      "tts_text": "A message from someone you drifted away from is a surprise. So the exact people we feel most awkward texting may be the ones where we misjudge it the most.",
+      "key": "excerpt:18:29:None"
+    },
+    {
+      "index": 10,
+      "section": "PAYOFF",
+      "start": 52.867,
+      "end": 62.804,
+      "pause_after": 0.0,
+      "display_text": "But from the other side, a message after a long silence doesn't usually come across as weird. It comes across as, You still matter to me.",
+      "tts_text": "But from the other side, a message after a long silence doesn't usually come across as weird. It comes across as, You still matter to me.",
+      "key": "excerpt:22:0:None"
+    },
+    {
+      "index": 11,
+      "section": "PAYOFF",
+      "start": 63.421,
+      "end": 66.032,
+      "pause_after": 0.0,
+      "display_text": "She presses send before she can change her mind.",
+      "tts_text": "She presses send before she can change her mind.",
+      "key": "excerpt:28:0:None"
+    },
+    {
+      "index": 12,
+      "section": "PAYOFF",
+      "start": 66.652,
+      "end": 69.01,
+      "pause_after": 0.0,
+      "display_text": "Four minutes later, her phone buzzes.",
+      "tts_text": "Four minutes later, her phone buzzes.",
+      "key": "excerpt:29:0:6"
+    },
+    {
+      "index": 13,
+      "section": "PAYOFF",
+      "start": 69.705,
+      "end": 76.161,
+      "pause_after": 0.0,
+      "display_text": "To you, it might feel like interrupting. To them, it might feel like being remembered.",
+      "tts_text": "To you, it might feel like interrupting. To them, it might feel like being remembered.",
+      "key": "excerpt:30:15:None"
+    }
+  ],
+  "words": [
+    {
+      "text": "why",
+      "start": 0.042,
+      "end": 0.295,
+      "paragraph": 0
+    },
+    {
+      "text": "is",
+      "start": 0.379,
+      "end": 0.547,
+      "paragraph": 0
+    },
+    {
+      "text": "a",
+      "start": 0.589,
+      "end": 0.632,
+      "paragraph": 0
+    },
+    {
+      "text": "two-line",
+      "start": 0.674,
+      "end": 1.053,
+      "paragraph": 0
+    },
+    {
+      "text": "message",
+      "start": 1.126,
+      "end": 1.642,
+      "paragraph": 0
+    },
+    {
+      "text": "so",
+      "start": 1.726,
+      "end": 1.895,
+      "paragraph": 0
+    },
+    {
+      "text": "hard",
+      "start": 1.945,
+      "end": 2.147,
+      "paragraph": 0
+    },
+    {
+      "text": "to",
+      "start": 2.203,
+      "end": 2.316,
+      "paragraph": 0
+    },
+    {
+      "text": "send?",
+      "start": 2.4,
+      "end": 2.905,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 3.421,
+      "end": 3.589,
+      "paragraph": 1
+    },
+    {
+      "text": "takes",
+      "start": 3.618,
+      "end": 3.758,
+      "paragraph": 1
+    },
+    {
+      "text": "out",
+      "start": 3.8,
+      "end": 3.926,
+      "paragraph": 1
+    },
+    {
+      "text": "her",
+      "start": 3.947,
+      "end": 4.011,
+      "paragraph": 1
+    },
+    {
+      "text": "phone",
+      "start": 4.066,
+      "end": 4.347,
+      "paragraph": 1
+    },
+    {
+      "text": "and",
+      "start": 4.368,
+      "end": 4.432,
+      "paragraph": 1
+    },
+    {
+      "text": "types,",
+      "start": 4.516,
+      "end": 5.526,
+      "paragraph": 1
+    },
+    {
+      "text": "\"Hey!",
+      "start": 5.821,
+      "end": 6.789,
+      "paragraph": 1
+    },
+    {
+      "text": "This",
+      "start": 6.806,
+      "end": 6.874,
+      "paragraph": 1
+    },
+    {
+      "text": "song",
+      "start": 6.941,
+      "end": 7.211,
+      "paragraph": 1
+    },
+    {
+      "text": "just",
+      "start": 7.261,
+      "end": 7.463,
+      "paragraph": 1
+    },
+    {
+      "text": "came",
+      "start": 7.497,
+      "end": 7.632,
+      "paragraph": 1
+    },
+    {
+      "text": "on",
+      "start": 7.687,
+      "end": 7.8,
+      "paragraph": 1
+    },
+    {
+      "text": "and",
+      "start": 7.842,
+      "end": 7.968,
+      "paragraph": 1
+    },
+    {
+      "text": "I",
+      "start": 8.011,
+      "end": 8.053,
+      "paragraph": 1
+    },
+    {
+      "text": "thought",
+      "start": 8.084,
+      "end": 8.305,
+      "paragraph": 1
+    },
+    {
+      "text": "of",
+      "start": 8.361,
+      "end": 8.474,
+      "paragraph": 1
+    },
+    {
+      "text": "you.\"",
+      "start": 8.537,
+      "end": 8.811,
+      "paragraph": 1
+    },
+    {
+      "text": "Then",
+      "start": 9.278,
+      "end": 9.305,
+      "paragraph": 2
+    },
+    {
+      "text": "she",
+      "start": 9.389,
+      "end": 9.642,
+      "paragraph": 2
+    },
+    {
+      "text": "deletes",
+      "start": 9.705,
+      "end": 10.147,
+      "paragraph": 2
+    },
+    {
+      "text": "it,",
+      "start": 10.232,
+      "end": 11.158,
+      "paragraph": 2
+    },
+    {
+      "text": "one",
+      "start": 11.221,
+      "end": 11.411,
+      "paragraph": 2
+    },
+    {
+      "text": "letter",
+      "start": 11.459,
+      "end": 11.747,
+      "paragraph": 2
+    },
+    {
+      "text": "at",
+      "start": 11.803,
+      "end": 11.916,
+      "paragraph": 2
+    },
+    {
+      "text": "a",
+      "start": 11.958,
+      "end": 12.0,
+      "paragraph": 2
+    },
+    {
+      "text": "time.",
+      "start": 12.084,
+      "end": 12.505,
+      "paragraph": 2
+    },
+    {
+      "text": "Here's",
+      "start": 13.205,
+      "end": 13.542,
+      "paragraph": 3
+    },
+    {
+      "text": "what",
+      "start": 13.576,
+      "end": 13.711,
+      "paragraph": 3
+    },
+    {
+      "text": "Claire",
+      "start": 13.771,
+      "end": 14.132,
+      "paragraph": 3
+    },
+    {
+      "text": "can't",
+      "start": 14.195,
+      "end": 14.468,
+      "paragraph": 3
+    },
+    {
+      "text": "see.",
+      "start": 14.574,
+      "end": 15.437,
+      "paragraph": 3
+    },
+    {
+      "text": "She",
+      "start": 15.84,
+      "end": 16.345,
+      "paragraph": 4
+    },
+    {
+      "text": "thinks,",
+      "start": 16.405,
+      "end": 16.851,
+      "paragraph": 4
+    },
+    {
+      "text": "I",
+      "start": 17.272,
+      "end": 17.693,
+      "paragraph": 4
+    },
+    {
+      "text": "should",
+      "start": 17.717,
+      "end": 17.861,
+      "paragraph": 4
+    },
+    {
+      "text": "text",
+      "start": 17.928,
+      "end": 18.198,
+      "paragraph": 4
+    },
+    {
+      "text": "Claire.",
+      "start": 18.258,
+      "end": 18.703,
+      "paragraph": 4
+    },
+    {
+      "text": "And",
+      "start": 18.956,
+      "end": 19.714,
+      "paragraph": 4
+    },
+    {
+      "text": "then",
+      "start": 19.764,
+      "end": 19.966,
+      "paragraph": 4
+    },
+    {
+      "text": "she",
+      "start": 20.008,
+      "end": 20.135,
+      "paragraph": 4
+    },
+    {
+      "text": "thinks,",
+      "start": 20.195,
+      "end": 20.935,
+      "paragraph": 4
+    },
+    {
+      "text": "It's",
+      "start": 21.061,
+      "end": 21.398,
+      "paragraph": 4
+    },
+    {
+      "text": "been",
+      "start": 21.448,
+      "end": 21.651,
+      "paragraph": 4
+    },
+    {
+      "text": "so",
+      "start": 21.763,
+      "end": 21.987,
+      "paragraph": 4
+    },
+    {
+      "text": "long.",
+      "start": 22.105,
+      "end": 22.745,
+      "paragraph": 4
+    },
+    {
+      "text": "She",
+      "start": 22.935,
+      "end": 23.503,
+      "paragraph": 4
+    },
+    {
+      "text": "probably",
+      "start": 23.549,
+      "end": 23.924,
+      "paragraph": 4
+    },
+    {
+      "text": "doesn't",
+      "start": 23.953,
+      "end": 24.177,
+      "paragraph": 4
+    },
+    {
+      "text": "even",
+      "start": 24.227,
+      "end": 24.429,
+      "paragraph": 4
+    },
+    {
+      "text": "think",
+      "start": 24.472,
+      "end": 24.682,
+      "paragraph": 4
+    },
+    {
+      "text": "about",
+      "start": 24.724,
+      "end": 24.935,
+      "paragraph": 4
+    },
+    {
+      "text": "me",
+      "start": 24.991,
+      "end": 25.103,
+      "paragraph": 4
+    },
+    {
+      "text": "anymore.",
+      "start": 25.177,
+      "end": 25.777,
+      "paragraph": 4
+    },
+    {
+      "text": "She",
+      "start": 26.398,
+      "end": 26.567,
+      "paragraph": 5
+    },
+    {
+      "text": "closes",
+      "start": 26.627,
+      "end": 26.988,
+      "paragraph": 5
+    },
+    {
+      "text": "the",
+      "start": 27.009,
+      "end": 27.072,
+      "paragraph": 5
+    },
+    {
+      "text": "app.",
+      "start": 27.156,
+      "end": 27.493,
+      "paragraph": 5
+    },
+    {
+      "text": "Two",
+      "start": 28.193,
+      "end": 28.361,
+      "paragraph": 6
+    },
+    {
+      "text": "people.",
+      "start": 28.434,
+      "end": 29.288,
+      "paragraph": 6
+    },
+    {
+      "text": "Same",
+      "start": 29.372,
+      "end": 29.709,
+      "paragraph": 6
+    },
+    {
+      "text": "memory.",
+      "start": 29.781,
+      "end": 30.677,
+      "paragraph": 6
+    },
+    {
+      "text": "Same",
+      "start": 30.77,
+      "end": 31.14,
+      "paragraph": 6
+    },
+    {
+      "text": "hesitation.",
+      "start": 31.201,
+      "end": 31.982,
+      "paragraph": 6
+    },
+    {
+      "text": "It",
+      "start": 32.475,
+      "end": 32.487,
+      "paragraph": 7
+    },
+    {
+      "text": "turns",
+      "start": 32.542,
+      "end": 32.823,
+      "paragraph": 7
+    },
+    {
+      "text": "out",
+      "start": 32.908,
+      "end": 33.16,
+      "paragraph": 7
+    },
+    {
+      "text": "psychologists",
+      "start": 33.251,
+      "end": 34.423,
+      "paragraph": 7
+    },
+    {
+      "text": "have",
+      "start": 34.457,
+      "end": 34.592,
+      "paragraph": 7
+    },
+    {
+      "text": "tested",
+      "start": 34.664,
+      "end": 35.097,
+      "paragraph": 7
+    },
+    {
+      "text": "exactly",
+      "start": 35.192,
+      "end": 35.855,
+      "paragraph": 7
+    },
+    {
+      "text": "this",
+      "start": 35.905,
+      "end": 36.108,
+      "paragraph": 7
+    },
+    {
+      "text": "moment.",
+      "start": 36.18,
+      "end": 36.697,
+      "paragraph": 7
+    },
+    {
+      "text": "The",
+      "start": 37.293,
+      "end": 37.462,
+      "paragraph": 8
+    },
+    {
+      "text": "friends",
+      "start": 37.504,
+      "end": 37.799,
+      "paragraph": 8
+    },
+    {
+      "text": "appreciated",
+      "start": 37.848,
+      "end": 38.388,
+      "paragraph": 8
+    },
+    {
+      "text": "the",
+      "start": 38.43,
+      "end": 38.557,
+      "paragraph": 8
+    },
+    {
+      "text": "notes",
+      "start": 38.612,
+      "end": 38.893,
+      "paragraph": 8
+    },
+    {
+      "text": "more",
+      "start": 38.944,
+      "end": 39.146,
+      "paragraph": 8
+    },
+    {
+      "text": "than",
+      "start": 39.18,
+      "end": 39.314,
+      "paragraph": 8
+    },
+    {
+      "text": "the",
+      "start": 39.335,
+      "end": 39.399,
+      "paragraph": 8
+    },
+    {
+      "text": "writers",
+      "start": 39.451,
+      "end": 39.82,
+      "paragraph": 8
+    },
+    {
+      "text": "expected.",
+      "start": 39.885,
+      "end": 40.578,
+      "paragraph": 8
+    },
+    {
+      "text": "A",
+      "start": 41.093,
+      "end": 41.557,
+      "paragraph": 9
+    },
+    {
+      "text": "message",
+      "start": 41.599,
+      "end": 41.893,
+      "paragraph": 9
+    },
+    {
+      "text": "from",
+      "start": 41.927,
+      "end": 42.062,
+      "paragraph": 9
+    },
+    {
+      "text": "someone",
+      "start": 42.104,
+      "end": 42.399,
+      "paragraph": 9
+    },
+    {
+      "text": "you",
+      "start": 42.441,
+      "end": 42.567,
+      "paragraph": 9
+    },
+    {
+      "text": "drifted",
+      "start": 42.62,
+      "end": 42.988,
+      "paragraph": 9
+    },
+    {
+      "text": "away",
+      "start": 43.039,
+      "end": 43.241,
+      "paragraph": 9
+    },
+    {
+      "text": "from",
+      "start": 43.308,
+      "end": 43.578,
+      "paragraph": 9
+    },
+    {
+      "text": "is",
+      "start": 43.718,
+      "end": 43.999,
+      "paragraph": 9
+    },
+    {
+      "text": "a",
+      "start": 44.041,
+      "end": 44.083,
+      "paragraph": 9
+    },
+    {
+      "text": "surprise.",
+      "start": 44.167,
+      "end": 44.925,
+      "paragraph": 9
+    },
+    {
+      "text": "So",
+      "start": 45.374,
+      "end": 46.272,
+      "paragraph": 9
+    },
+    {
+      "text": "the",
+      "start": 46.293,
+      "end": 46.357,
+      "paragraph": 9
+    },
+    {
+      "text": "exact",
+      "start": 46.441,
+      "end": 46.862,
+      "paragraph": 9
+    },
+    {
+      "text": "people",
+      "start": 46.922,
+      "end": 47.283,
+      "paragraph": 9
+    },
+    {
+      "text": "we",
+      "start": 47.339,
+      "end": 47.451,
+      "paragraph": 9
+    },
+    {
+      "text": "feel",
+      "start": 47.485,
+      "end": 47.62,
+      "paragraph": 9
+    },
+    {
+      "text": "most",
+      "start": 47.704,
+      "end": 48.041,
+      "paragraph": 9
+    },
+    {
+      "text": "awkward",
+      "start": 48.093,
+      "end": 48.462,
+      "paragraph": 9
+    },
+    {
+      "text": "texting",
+      "start": 48.546,
+      "end": 49.135,
+      "paragraph": 9
+    },
+    {
+      "text": "may",
+      "start": 49.283,
+      "end": 49.725,
+      "paragraph": 9
+    },
+    {
+      "text": "be",
+      "start": 49.781,
+      "end": 49.893,
+      "paragraph": 9
+    },
+    {
+      "text": "the",
+      "start": 49.935,
+      "end": 50.062,
+      "paragraph": 9
+    },
+    {
+      "text": "ones",
+      "start": 50.112,
+      "end": 50.314,
+      "paragraph": 9
+    },
+    {
+      "text": "where",
+      "start": 50.343,
+      "end": 50.483,
+      "paragraph": 9
+    },
+    {
+      "text": "we",
+      "start": 50.539,
+      "end": 50.651,
+      "paragraph": 9
+    },
+    {
+      "text": "misjudge",
+      "start": 50.735,
+      "end": 51.157,
+      "paragraph": 9
+    },
+    {
+      "text": "it",
+      "start": 51.212,
+      "end": 51.325,
+      "paragraph": 9
+    },
+    {
+      "text": "the",
+      "start": 51.346,
+      "end": 51.409,
+      "paragraph": 9
+    },
+    {
+      "text": "most.",
+      "start": 51.527,
+      "end": 52.167,
+      "paragraph": 9
+    },
+    {
+      "text": "But",
+      "start": 52.867,
+      "end": 53.035,
+      "paragraph": 10
+    },
+    {
+      "text": "from",
+      "start": 53.086,
+      "end": 53.288,
+      "paragraph": 10
+    },
+    {
+      "text": "the",
+      "start": 53.309,
+      "end": 53.372,
+      "paragraph": 10
+    },
+    {
+      "text": "other",
+      "start": 53.428,
+      "end": 53.709,
+      "paragraph": 10
+    },
+    {
+      "text": "side,",
+      "start": 53.793,
+      "end": 54.214,
+      "paragraph": 10
+    },
+    {
+      "text": "a",
+      "start": 54.509,
+      "end": 54.804,
+      "paragraph": 10
+    },
+    {
+      "text": "message",
+      "start": 54.857,
+      "end": 55.225,
+      "paragraph": 10
+    },
+    {
+      "text": "after",
+      "start": 55.295,
+      "end": 55.646,
+      "paragraph": 10
+    },
+    {
+      "text": "a",
+      "start": 55.688,
+      "end": 55.73,
+      "paragraph": 10
+    },
+    {
+      "text": "long",
+      "start": 55.814,
+      "end": 56.151,
+      "paragraph": 10
+    },
+    {
+      "text": "silence",
+      "start": 56.225,
+      "end": 56.741,
+      "paragraph": 10
+    },
+    {
+      "text": "doesn't",
+      "start": 56.811,
+      "end": 57.246,
+      "paragraph": 10
+    },
+    {
+      "text": "usually",
+      "start": 57.299,
+      "end": 57.667,
+      "paragraph": 10
+    },
+    {
+      "text": "come",
+      "start": 57.701,
+      "end": 57.835,
+      "paragraph": 10
+    },
+    {
+      "text": "across",
+      "start": 57.895,
+      "end": 58.257,
+      "paragraph": 10
+    },
+    {
+      "text": "as",
+      "start": 58.312,
+      "end": 58.425,
+      "paragraph": 10
+    },
+    {
+      "text": "weird.",
+      "start": 58.495,
+      "end": 59.099,
+      "paragraph": 10
+    },
+    {
+      "text": "It",
+      "start": 59.211,
+      "end": 59.435,
+      "paragraph": 10
+    },
+    {
+      "text": "comes",
+      "start": 59.478,
+      "end": 59.688,
+      "paragraph": 10
+    },
+    {
+      "text": "across",
+      "start": 59.761,
+      "end": 60.193,
+      "paragraph": 10
+    },
+    {
+      "text": "as,",
+      "start": 60.306,
+      "end": 60.909,
+      "paragraph": 10
+    },
+    {
+      "text": "You",
+      "start": 61.004,
+      "end": 61.288,
+      "paragraph": 10
+    },
+    {
+      "text": "still",
+      "start": 61.344,
+      "end": 61.625,
+      "paragraph": 10
+    },
+    {
+      "text": "matter",
+      "start": 61.685,
+      "end": 62.046,
+      "paragraph": 10
+    },
+    {
+      "text": "to",
+      "start": 62.102,
+      "end": 62.214,
+      "paragraph": 10
+    },
+    {
+      "text": "me.",
+      "start": 62.299,
+      "end": 62.804,
+      "paragraph": 10
+    },
+    {
+      "text": "She",
+      "start": 63.421,
+      "end": 63.59,
+      "paragraph": 11
+    },
+    {
+      "text": "presses",
+      "start": 63.642,
+      "end": 64.011,
+      "paragraph": 11
+    },
+    {
+      "text": "send",
+      "start": 64.095,
+      "end": 64.432,
+      "paragraph": 11
+    },
+    {
+      "text": "before",
+      "start": 64.48,
+      "end": 64.769,
+      "paragraph": 11
+    },
+    {
+      "text": "she",
+      "start": 64.832,
+      "end": 65.021,
+      "paragraph": 11
+    },
+    {
+      "text": "can",
+      "start": 65.063,
+      "end": 65.19,
+      "paragraph": 11
+    },
+    {
+      "text": "change",
+      "start": 65.226,
+      "end": 65.442,
+      "paragraph": 11
+    },
+    {
+      "text": "her",
+      "start": 65.463,
+      "end": 65.527,
+      "paragraph": 11
+    },
+    {
+      "text": "mind.",
+      "start": 65.611,
+      "end": 66.032,
+      "paragraph": 11
+    },
+    {
+      "text": "Four",
+      "start": 66.652,
+      "end": 66.821,
+      "paragraph": 12
+    },
+    {
+      "text": "minutes",
+      "start": 66.863,
+      "end": 67.157,
+      "paragraph": 12
+    },
+    {
+      "text": "later,",
+      "start": 67.228,
+      "end": 67.915,
+      "paragraph": 12
+    },
+    {
+      "text": "her",
+      "start": 67.936,
+      "end": 68.0,
+      "paragraph": 12
+    },
+    {
+      "text": "phone",
+      "start": 68.07,
+      "end": 68.421,
+      "paragraph": 12
+    },
+    {
+      "text": "buzzes.",
+      "start": 68.471,
+      "end": 69.01,
+      "paragraph": 12
+    },
+    {
+      "text": "To",
+      "start": 69.705,
+      "end": 70.434,
+      "paragraph": 13
+    },
+    {
+      "text": "you,",
+      "start": 70.497,
+      "end": 70.771,
+      "paragraph": 13
+    },
+    {
+      "text": "it",
+      "start": 70.827,
+      "end": 70.94,
+      "paragraph": 13
+    },
+    {
+      "text": "might",
+      "start": 70.968,
+      "end": 71.108,
+      "paragraph": 13
+    },
+    {
+      "text": "feel",
+      "start": 71.175,
+      "end": 71.445,
+      "paragraph": 13
+    },
+    {
+      "text": "like",
+      "start": 71.479,
+      "end": 71.613,
+      "paragraph": 13
+    },
+    {
+      "text": "interrupting.",
+      "start": 71.664,
+      "end": 72.708,
+      "paragraph": 13
+    },
+    {
+      "text": "To",
+      "start": 72.905,
+      "end": 73.297,
+      "paragraph": 13
+    },
+    {
+      "text": "them,",
+      "start": 73.382,
+      "end": 74.224,
+      "paragraph": 13
+    },
+    {
+      "text": "it",
+      "start": 74.28,
+      "end": 74.392,
+      "paragraph": 13
+    },
+    {
+      "text": "might",
+      "start": 74.421,
+      "end": 74.561,
+      "paragraph": 13
+    },
+    {
+      "text": "feel",
+      "start": 74.628,
+      "end": 74.897,
+      "paragraph": 13
+    },
+    {
+      "text": "like",
+      "start": 74.931,
+      "end": 75.066,
+      "paragraph": 13
+    },
+    {
+      "text": "being",
+      "start": 75.108,
+      "end": 75.319,
+      "paragraph": 13
+    },
+    {
+      "text": "remembered.",
+      "start": 75.38,
+      "end": 76.161,
+      "paragraph": 13
+    }
+  ]
+}
