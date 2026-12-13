@@ -2,11 +2,11 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (script text approved in chat: \"خوبه\"; v003 only adds image directives, text identical to v002)",
-      "at": "2026-12-07T22:54:41+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md",
-      "sha256": "56a6a5dc6b99563e63aaaecab206692f0a9956bcb1481e0ba0ca8d038b9d49fd",
-      "notes": ""
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T22:03:23+00:00",
+      "artifact": "data/projects/positive-thinking/scripts/script_v004.md",
+      "sha256": "0086b982f69f8c40d113469d751b6339f1e556482f0f926f9f2a27483c51b418",
+      "notes": "v004 = v003 without researcher names in narration (credits stay in the description). Owner: '۱.۱۰ خوبه، ضبط کن و انیمیشنیش کن' (approved the ~362-credit re-record of 3 paragraphs, tempo 1.10, animated re-make)."
     },
     "FINAL": {
       "gate": "FINAL",
@@ -52,6 +52,15 @@
       "artifact": "data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4",
       "sha256": "450b113c3a074772d34667bd7b2ecc53cdf74d79c1251e05e9019727e6c07fdb",
       "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T22:03:23+00:00",
+      "artifact": "data/projects/positive-thinking/scripts/script_v004.md",
+      "sha256": "0086b982f69f8c40d113469d751b6339f1e556482f0f926f9f2a27483c51b418",
+      "notes": "v004 = v003 without researcher names in narration (credits stay in the description). Owner: '۱.۱۰ خوبه، ضبط کن و انیمیشنیش کن' (approved the ~362-credit re-record of 3 paragraphs, tempo 1.10, animated re-make).",
       "event": "approved"
     }
   ]
