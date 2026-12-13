@@ -11,6 +11,11 @@ Owner, 2026-12-13: "از بعد ویدیوی دوم دیگه این سه تای 
 - "Many channels get good views in month one" is survivorship: most new channels sit at 10–100 views per video for months.
   What separates the ones that grow is volume of tries, one clear audience, and Shorts that build the first subscribers.
 
+## Update 2026-12-13 (owner's Studio screenshots, see KPI_TRACKER)
+YouTube does test each video on the home feed (~200 impressions, Browse ~80% of views), then stops when CTR is low:
+video 4 had 3.2% and stalled; video 3 ~6% keeps trickling; video 5 15% on 33 impressions (small sample). So CTR is the
+first gate (bright thumbnails, lever 4, move up to first), watch time the second. The "made for kids" block is unlikely.
+
 ## Step 0: technical check (owner, today, ~15 min in Studio)
 1. Settings → Channel → Advanced: audience = **"No, set this channel as not made for kids"**. Cartoon-style channels are
    sometimes flagged; "made for kids" switches off most recommendations. Check videos 3–5 one by one too.

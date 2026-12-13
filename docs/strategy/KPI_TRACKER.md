@@ -54,3 +54,10 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
 - 2026-12-13 video 5 (refresh, public 12 Dec 19:00) at ~20 h (owner's Studio numbers): 30 impressions, 11 views, 0.1 h watch time.
   Most views came from outside the impression count (channel page, notifications, Shorts). Same stall as videos 3-4: YouTube is barely testing the videos.
   New thumbnail style test E/F/G started. Plan: keep the video (no delete/re-upload), Short S5 on Mon, read traffic sources at 48 h and 7 d.
+- 2026-12-13 16:08 (owner's Studio screenshots, Reach tab):
+  - Video 5 (title shown still "Revenge Bedtime Procrastination...", thumbnail E now): 33 impressions in 21 h, CTR 15.2%; Browse 83%, channel 8%, search 8%.
+  - Video 4 (now "Psychology of People Who Never..."): 249 impressions in 4 days, CTR 3.2%; jumped to ~180 at once, then flat. Browse 81.5%, other YT 11%, suggested 7%.
+  - Video 3 (now "Why you keep hiding your true fe..."): ~300 impressions in 7 days, still rising slowly; CTR peaked ~7%, then falling. Browse 77%, channel 10%, suggested 10%, search 3%.
+  Read: YouTube *does* test every video on the home feed (Browse ~80% of views; so no "made for kids" block). It shows a
+  video to ~200 people, then judges CTR + watch time. Video 4 failed the test on CTR (3.2%); video 3 passed weakly (~6%) and
+  keeps trickling. Search ~0 and suggested <10%: no other videos of ours to be suggested next to yet.
