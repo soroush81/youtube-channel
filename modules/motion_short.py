@@ -884,7 +884,9 @@ def sfx(kind: str, seed: int = 0) -> np.ndarray:
         t = np.arange(n) / SR
         f = 1800 - 1500 * (t / t[-1])
         x = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.08 * np.sin(np.pi * t / t[-1])
-        return (x + sfx("whoosh", seed)[:n] * 0.7).astype(np.float32)
+        w = sfx("whoosh", seed)[:n]
+        x[: len(w)] += w * 0.7
+        return x.astype(np.float32)
     raise ValueError(kind)
 
 

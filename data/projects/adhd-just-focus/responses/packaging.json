@@ -71,5 +71,21 @@
     "Never diagnose viewers; no symptom lists; no treatment/medication talk (owner rule).",
     "Research partly read (S2, S3): only abstract/result-level claims used, framed as early and mixed.",
     "Pillar: framed as misjudging others (Ben's reading of her) so it doesn't repeat video 7's pillar."
+  ],
+  "search_check": {
+    "keyword": "adult adhd",
+    "monthly_searches": 80163,
+    "competition": 52,
+    "source": "vidIQ keyword research 2026-12-13",
+    "related": {
+      "adhd in adults": 45379,
+      "adhd can't focus": "<750",
+      "how to adhd": 381107
+    }
+  },
+  "refresh_title_options": [
+    "Why \"Just Focus\" Doesn't Work for Adults With ADHD",
+    "Why \"Just Focus\" Doesn't Work (Adult ADHD)",
+    "Why People With ADHD Get Called Lazy"
   ]
 }

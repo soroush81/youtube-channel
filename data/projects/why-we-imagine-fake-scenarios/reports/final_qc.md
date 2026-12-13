@@ -1,13 +1,28 @@
 # Final QC — PASS
 
-- Video: `/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/exports/why-we-imagine-fake-scenarios_final_16x9.mp4` (16:9, final)
-- Duration: 7.84 min · Production cost: $0.62
-- Approval: awaiting human approval
+- Video: `/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/exports/why-we-imagine-fake-scenarios_animated_v1_16x9.mp4` (16:9, final)
+- Duration: 6.53 min · Production cost: $0.62
+- Approval: FINAL approved
 
 ## Issues
 
-- **minor** [subtitles] cue 92: reading speed 20.9 chars/s
-- **minor** [subtitles] cue 138: reading speed 20.7 chars/s
+- **major** [sync] Video 393.27s vs narration 392.06s
+- **minor** [subtitles] cue 14: reading speed 23.3 chars/s
+- **minor** [subtitles] cue 18: reading speed 21.5 chars/s
+- **minor** [subtitles] cue 25: reading speed 20.3 chars/s
+- **minor** [subtitles] cue 45: reading speed 23.3 chars/s
+- **minor** [subtitles] cue 51: reading speed 20.5 chars/s
+- **minor** [subtitles] cue 61: reading speed 20.1 chars/s
+- **minor** [subtitles] cue 68: reading speed 20.6 chars/s
+- **minor** [subtitles] cue 78: reading speed 20.5 chars/s
+- **minor** [subtitles] cue 92: reading speed 24.4 chars/s
+- **minor** [subtitles] cue 93: reading speed 21.0 chars/s
+- **minor** [subtitles] cue 115: reading speed 23.9 chars/s
+- **minor** [subtitles] cue 117: reading speed 21.1 chars/s
+- **minor** [subtitles] cue 118: reading speed 20.4 chars/s
+- **minor** [subtitles] cue 123: reading speed 23.0 chars/s
+- **minor** [subtitles] cue 137: reading speed 23.4 chars/s
+- **minor** [subtitles] cue 138: reading speed 25.0 chars/s
 - **minor** [metadata] Thumbnail text should be 2–4 words (has 5)
 - **minor** [thumbnail] Use 2–4 words.
 - **minor** [thumbnail] Low contrast (2.06:1, want ≥ 4.5:1).
@@ -28,58 +43,43 @@
 
 ## Assets
 
-- bg_16x9_000_illus_shower_win: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_001_illus_ghost_speechless: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_002_illus_never_happened: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_003_illus_why_bubbles: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_004_illus_diary_peek: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_005_illus_viewer_bed: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_006_illus_viewer_car: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_007_illus_dramatic: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_008_illus_invite: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_009_illus_two_jobs: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_010_illus_train_rehearse: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_011_illus_train_furious: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_012_illus_bed_1am: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_013_illus_spring_meeting: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_014_illus_replay_win: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_015_illus_countdown: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_016_illus_ii_title: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_017_illus_diaries_study: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_018_illus_rehearsal_bar: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_019_illus_before_after: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_020_illus_versions: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_021_illus_roommate: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_022_illus_email_draft: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_023_illus_email_deleted: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_024_illus_probe_study: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_025_illus_mind_future: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_026_illus_inner_speech: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_027_illus_planning: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_028_illus_mind_getting_ready: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_029_illus_twenty_lines: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_030_illus_me_them: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_031_illus_conflict_link: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_032_illus_replay_loop: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_033_illus_rehearse_vs_replay: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_034_illus_friday_door: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_035_illus_lauren_first: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_036_illus_lines_fall: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_037_illus_lauren_notes: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_038_illus_truth: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_039_illus_easy_talk: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_040_illus_worry_journal: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_041_illus_guess_worry: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_042_illus_nine_in_ten: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_043_illus_better_than: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_044_illus_channel_cta: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_045_illus_limits: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_046_illus_not_tested: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_047_illus_three_things: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_048_illus_tip_rehearse: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_049_illus_tip_lines: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_050_illus_tip_sticky: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_051_illus_professional: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_052_illus_shower_saturday: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_053_illus_let_go: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_16x9_054_illus_end_card: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- motion_00_s00_shower: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_01_s01_never: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_02_s02_why: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_03_s03_you: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_04_s04_dramatic: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_05_s05_invite: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_06_s06_two: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_07_s07_train: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_08_s08_night: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_09_s09_away: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_10_s10_name: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_11_s11_rehearsal: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_12_s12_versions: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_13_s13_roommate: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_14_s14_email: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_15_s15_belgium: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_16_s16_planning: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_17_s17_lines: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_18_s18_talking: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_19_s19_loop: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_20_s20_friday: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_21_s21_first: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_22_s22_nonefit: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_23_s23_truth: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_24_s24_talk: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_25_s25_worries: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_26_s26_nine: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_27_s27_cta: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_28_s28_limits: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_29_s29_three: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_30_s30_tip1: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_31_s31_tip2: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_32_s32_tip3: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_33_s33_pro: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_34_s34_saturday: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_35_s35_kinder: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_36_s36_end: Original animated illustration drawn for The Human Side; no third-party material.
+- music_bed: Original work of The Human Side, generated in code; no third-party material.
+- sound_effects: Original work of The Human Side, generated in code; no third-party material.
+- fonts: OFL (SIL Open Font License)
