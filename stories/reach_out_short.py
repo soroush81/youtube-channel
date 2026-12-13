@@ -23,7 +23,7 @@ from modules.common import atomic_write_text, read_json  # noqa: E402
 from modules.motion_short import (ACCENT, CREAM, GOLD, H, INK, LIGHT, W, Look, Word, actor, blink, camera, caption_groups,  # noqa: E402
                                   captions, clamp, doc, e_back, e_in, e_io, e_out, e_spring, face_light, g, grade,
                                   heart_path, idle, key_pos, kinetic, lerp, master, mix, music_bed, particles,
-                                  phone_in_hands, phone_ui, prog, pulse, read_wav, render_video, still, text_w, txt,
+                                  phone_in_hands, phone_ui, prog, pulse, read_wav, render_scenes, render_video, scene_key, still, text_w, txt,
                                   wob, write_wav)
 from modules.short_excerpt import build_excerpt_audio, new_short_project  # noqa: E402
 
@@ -862,6 +862,32 @@ def sheet_times() -> list[float]:
     return out
 
 
+def scene_cuts() -> list[tuple[float, str]]:
+    """(start, cache key) per scene. A scene's pixels depend on its own code, the previous scene's code
+    (transition), the frame compositor, timings and the narration timing data."""
+    import inspect
+    st = starts()
+    common = (inspect.getsource(frame), repr(TRANS), sorted(KEYWORDS), (DST / "audio" / "manifest.json").read_bytes(), END_PAD)
+    shared = Path(__file__).read_text(encoding="utf-8").split("# ======================================================================== scenes")[0]
+    cuts = []
+    for i, row in enumerate(SCENES):
+        prev = inspect.getsource(SCENES[i - 1][0]) if i else ""
+        cuts.append((st[i], scene_key(shared, common, inspect.getsource(row[0]), repr(row[1:]), prev, st[i:i + 2])))
+    return cuts
+
+
+def next_version(ex: Path) -> Path:
+    """The final export path; once a FINAL approval exists, renders go to a new versioned file."""
+    approved = (read_json(DST / "approvals.json", {}) or {}).get("approvals", {}).get("FINAL")
+    base = ex / f"{VID}_final_9x16.mp4"
+    if not approved:
+        return base
+    k = 2
+    while (ex / f"{VID}_v{k}_9x16.mp4").exists():
+        k += 1
+    return ex / f"{VID}_v{k}_9x16.mp4"
+
+
 def finalize() -> dict:
     """Subtitles (SRT/VTT for upload), metadata, asset registry, final QC (pipeline gates unchanged)."""
     from modules.common import now_iso, write_json
@@ -911,13 +937,15 @@ if __name__ == "__main__":
         tt = [float(x) for x in sys.argv[2:]]
         print(still(frame, tt, DST / "visuals" / "frames.png", cols=min(4, len(tt)), scale=0.4))
     if cmd in ("render", "all"):
+        import subprocess
         ex = DST / "exports"
         ex.mkdir(parents=True, exist_ok=True)
         dur = tl().duration
-        silent = render_video(frame, dur, ex / "_silent_9x16.mp4", workers=3)
+        silent, stats = render_scenes(frame, scene_cuts(), dur, ex / "_silent_9x16.mp4", ex / "_cache_9x16", workers=3)
+        print("scenes:", stats)
         mixed = build_audio(ex / "_mix.wav")
-        final = master(silent, mixed, ex / f"{VID}_final_9x16.mp4")
-        import subprocess
+        final = master(silent, mixed, next_version(ex))   # never overwrites an approved export
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(final), "-vf", "scale=720:1280", "-c:v", "libx264", "-crf", "24",
-                        "-preset", "medium", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(ex / f"{VID}_preview_720p.mp4")], check=True)
+                        "-preset", "medium", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart",
+                        str(final.with_name(final.stem.replace("_9x16", "") + "_preview_720p.mp4"))], check=True)
         print(final)

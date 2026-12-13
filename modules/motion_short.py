@@ -30,7 +30,17 @@ import numpy as np
 
 from modules.illustration_kit import DEFS, FONTS, _esc, _wrap
 
-W, H, FPS = 1080, 1920, 30
+W, H, FPS = 1080, 1920, 30          # current canvas; switch with set_canvas("16:9") for long videos
+CANVAS = {"9:16": (1080, 1920), "16:9": (1920, 1080)}
+
+
+def set_canvas(aspect: str) -> tuple[int, int]:
+    """Choose the frame size for everything drawn and rendered after this call (module-wide).
+    Story files should read ``motion_short.W/H`` at call time (or import after set_canvas)."""
+    global W, H
+    W, H = CANVAS[aspect]
+    return W, H
+
 INK = "#14161A"
 CREAM = "#f6f1ea"
 LIGHT = "#f2e6d8"
@@ -548,6 +558,60 @@ def render_video(frame_fn: Callable[[float], str], duration: float, out: Path, f
     fonts_json.unlink()
     tmp.rmdir()
     return out
+
+
+def scene_key(*parts) -> str:
+    """Cache key for a rendered scene: anything that changes its pixels must be in ``parts``
+    (scene code, neighbor code for transitions, timings, canvas, engine version)."""
+    import hashlib
+    h = hashlib.sha256()
+    for x in (*parts, W, H, Path(__file__).read_bytes(), JS.read_bytes()):
+        h.update(x if isinstance(x, bytes) else repr(x).encode("utf-8"))
+    return h.hexdigest()[:20]
+
+
+def _scene_job(job) -> str:
+    frame_fn, f0, f1, fps, out, crf = job
+    out = Path(out)
+    tmp = out.with_name(out.stem + ".partial.mp4")
+    fonts = [{"family": f, "weight": w, "uri": (FONTS / fn).resolve().as_uri()} for f, w, fn in FONT_FACES if (FONTS / fn).exists()]
+    fj = out.with_name(out.stem + ".fonts.json")
+    fj.write_text(json.dumps(fonts), encoding="utf-8")
+    _worker(frame_fn, range(f0, f1), fps, str(tmp), str(fj), str(crf))
+    fj.unlink()
+    tmp.replace(out)   # only complete clips get the cached name
+    return str(out)
+
+
+def render_scenes(frame_fn: Callable[[float], str], cuts: list[tuple[float, str]], duration: float, out: Path,
+                  cache_dir: Path, fps: int = FPS, workers: int = 3, crf: int = 16) -> tuple[Path, dict]:
+    """Render scene by scene with a cache: ``cuts`` = [(start time, cache key)], one per scene.
+    Unchanged scenes are reused from ``cache_dir``; only changed ones are rendered (in parallel).
+    Returns the joined silent video and {"rendered": n, "cached": n}."""
+    out, cache_dir = Path(out), Path(cache_dir)
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    n_frames = int(math.ceil(duration * fps))
+    bounds = [int(round(t * fps)) for t, _ in cuts] + [n_frames]
+    clips, jobs = [], []
+    for i, (_, key) in enumerate(cuts):
+        f0, f1 = bounds[i], bounds[i + 1]
+        clip = cache_dir / f"scene{i:02d}_{f0}_{f1}_{key}.mp4"
+        clips.append(clip)
+        if f1 > f0 and not clip.exists():
+            jobs.append((frame_fn, f0, f1, fps, str(clip), crf))
+    ctx = mp.get_context("fork")
+    if jobs:
+        with ctx.Pool(min(workers, len(jobs))) as pool:
+            pool.map(_scene_job, sorted(jobs, key=lambda j: j[1] - j[2]), chunksize=1)  # longest first
+    lst = cache_dir / "concat.txt"
+    lst.write_text("".join(f"file '{c.resolve()}'\n" for c, a, b in zip(clips, bounds, bounds[1:]) if b > a), encoding="utf-8")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)], check=True)
+    keep = {c.name for c in clips}
+    for old in cache_dir.glob("scene*.mp4"):   # drop stale versions of scenes
+        if old.name not in keep:
+            old.unlink()
+    return out, {"rendered": len(jobs), "cached": len(cuts) - len(jobs)}
 
 
 def still(frame_fn: Callable[[float], str], times: list[float], out: Path, cols: int = 4, scale: float = 0.33) -> Path:
