@@ -144,6 +144,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Speed check before recording** (owner, 2026-12-11, video 5 at 1.2 sounded fast; "۱.۱۵ خوب بود"): the target is
   ~175–178 words per minute *measured*, not a fixed tempo; the same tempo gives different speeds per script and take.
   Before a full recording, send short clips at 2–3 tempos with their wpm; set `narration_tempo` per video.
+  **Re-recorded lines too** (owner, 2026-12-13, video 8: the new CTA line came out at 224 wpm vs ~180, "یه کم زیاد تند
+  نیست؟"): after any partial re-record, measure the wpm of each new sentence against its neighbours; if it is > ~10% faster,
+  slow just that part of the raw segment (atempo on the cut + scale its alignment), free, before sending the clip.
 - **Show the full script before recording**, with changed lines marked ★ NEW, so the owner reads it in context.
 - **Refresh before release** (owner, 2026-12-11, video 5, after videos 3–4 got few views): an approved video that isn't
   public yet can be improved: search check, viewer title, metaphor + before/after thumbnails, broad tags, hook and
