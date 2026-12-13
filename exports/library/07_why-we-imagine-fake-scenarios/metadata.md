@@ -1,16 +1,16 @@
-# Why You Can't Stop Imagining Fake Scenarios
+# Why You Can't Stop Imagining Fake Scenarios (Psychology)
 
 ## Title options
 
-- Why You Can't Stop Imagining Fake Scenarios
-- Why Do I Imagine Conversations in My Head?
-- You Won the Argument. It Never Happened.
+- Why You Can't Stop Imagining Fake Scenarios (Psychology)
+- The Psychology of Fake Scenarios in Your Head
+- Why You Keep Arguing With People in Your Head
 
 ## Description
 
 Noah is in the shower, winning an argument with his manager. It never happened. And it's the fourth time today he's had it.
 
-Why do we rehearse conversations that haven't happened and replay ones that are already over? Researchers call these imagined interactions. In this video we follow Noah through one week before a Friday meeting, and look at what the research says: a diary study of everyday imagined conversations, a study of where the wandering mind goes, and a small study that checked how many worries actually came true. We also cover the honest limits of this research and three small things to try the next time your mind starts a fake argument.
+Why do we rehearse conversations that haven't happened and replay ones that are already over? Researchers call these imagined interactions. Psychology of fake scenarios: in this video we follow Noah through one week before a Friday meeting, and look at what the research says: a diary study of everyday imagined conversations, a study of where the wandering mind goes, and a small study that checked how many worries actually came true. We also cover the honest limits of this research and three small things to try the next time your mind starts a fake argument.
 
 This video explains research for general information. It is not medical advice. If these thought loops keep you up at night or make daily life hard, consider talking to a professional.
 
@@ -21,28 +21,28 @@ Sources
 
 Chapters
 0:00 The shower argument
-0:17 Why do we do this?
-0:33 Your fake scenarios
-0:52 Friday, four o'clock
-2:00 Imagined interactions
-2:31 A version for everything
-3:09 Where the mind goes
-3:44 Twenty lines vs two
-3:59 Rehearsing vs replaying
-4:34 The real meeting
-6:29 Three small things
-7:27 Saturday morning
+0:14 Why do we do this?
+0:28 Your fake scenarios
+0:43 Friday, four o'clock
+1:40 Imagined interactions
+2:06 A version for everything
+2:38 Where the mind goes
+3:06 Twenty lines vs two
+3:19 Rehearsing vs replaying
+3:49 The real meeting
+5:24 Three small things
+6:13 Saturday morning
 
 Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
 
 ## Tags
 
-fake scenarios, imagined conversations, overthinking, daydreaming, rehearsing conversations, psychology, the human side, psychology stories, everyday psychology
+fake scenarios, psychology of fake scenarios, imagining fake scenarios, why do I imagine fake scenarios, fake scenarios before sleep, imagined conversations, imagined interactions, arguing in your head, rehearsing conversations, replaying conversations, overthinking, overthinking psychology, mind wandering, worry, Honeycutt, daydreaming, psychology, psychology facts, human behavior psychology, self improvement, everyday psychology, the human side, psychology stories
 
 ## Thumbnail
 
-Concept: Main: B2 (Noah, fist raised, warm background, text I WON. (IN MY HEAD)). A/B test: A (Noah in the shower with a faded imagined manager, text ROUND 47.). Chosen by the owner Dec 5 2026.
-Text: I won. (in my head)
+Concept: Bright style (2026-12-13 refresh). MAIN: L metaphor (trophy in a thought cloud, 'I WON. (IN MY HEAD)'); TEST: M before_after ('IT WENT FINE.'). Swapped by the owner: 'خوبه ولی برعکس بهتر نیست'. Older B2/A kept in approved_v1_stills.
+Text: I WON. (IN MY HEAD)
 
 ## Pinned comment
 

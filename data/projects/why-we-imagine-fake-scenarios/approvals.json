@@ -10,11 +10,11 @@
     },
     "FINAL": {
       "gate": "FINAL",
-      "approved_by": "Channel owner (approved in chat: \"خوبه، تأیید، پکیج آپلود رو آماده کن\")",
-      "at": "2026-12-05T20:00:49+00:00",
-      "artifact": "data/projects/why-we-imagine-fake-scenarios/exports/why-we-imagine-fake-scenarios_final_16x9.mp4",
-      "sha256": "3ff0f3be8e842e2a703c06198fea76d58ae3243f4269aed7fe67e02483870b94",
-      "notes": "Owner watched the 720p preview. Thumbnail: B2 main, A for Test & Compare."
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T19:16:14+00:00",
+      "artifact": "data/projects/why-we-imagine-fake-scenarios/exports/why-we-imagine-fake-scenarios_animated_v1_16x9.mp4",
+      "sha256": "b78b0d20a400bf158cf17bad514b0c92c0dc08e987f904dc3ab78452a4485ced",
+      "notes": "Animated refresh (tempo 1.2, viewer title, bright L/M thumbnails) approved after the 720p preview. Owner: 'ویدیوی هفت اوکیه'."
     }
   },
   "log": [
@@ -43,6 +43,15 @@
       "artifact": "data/projects/why-we-imagine-fake-scenarios/exports/why-we-imagine-fake-scenarios_final_16x9.mp4",
       "sha256": "3ff0f3be8e842e2a703c06198fea76d58ae3243f4269aed7fe67e02483870b94",
       "notes": "Owner watched the 720p preview. Thumbnail: B2 main, A for Test & Compare.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T19:16:14+00:00",
+      "artifact": "data/projects/why-we-imagine-fake-scenarios/exports/why-we-imagine-fake-scenarios_animated_v1_16x9.mp4",
+      "sha256": "b78b0d20a400bf158cf17bad514b0c92c0dc08e987f904dc3ab78452a4485ced",
+      "notes": "Animated refresh (tempo 1.2, viewer title, bright L/M thumbnails) approved after the 720p preview. Owner: 'ویدیوی هفت اوکیه'.",
       "event": "approved"
     }
   ]
