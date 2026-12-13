@@ -16,19 +16,43 @@
       "type": "browse"
     }
   ],
-  "chosen_title": "Why You Can't Stop Imagining Fake Scenarios",
+  "chosen_title": "Why You Can't Stop Imagining Fake Scenarios (Psychology)",
   "thumbnails": [
     {
       "id": "A",
       "variant": "safe",
       "text": "ROUND 47.",
-      "concept": "Noah in the shower, steam, three thought bubbles with three versions of the same argument with a ghost-outline manager. Warm orange background."
+      "concept": "Noah in the shower, steam, three thought bubbles with three versions of the same argument with a ghost-outline manager. Warm orange background.",
+      "format": "legacy",
+      "style": "warm (pre-2026-12-13)"
     },
     {
       "id": "B",
       "variant": "bold",
       "text": "IT NEVER HAPPENED.",
-      "concept": "Noah's face in the bathroom mirror, fist raised in triumph, alone. 'IT NEVER' white, 'HAPPENED.' in #E0552B. True in the video: the hook's argument never happened."
+      "concept": "Noah's face in the bathroom mirror, fist raised in triumph, alone. 'IT NEVER' white, 'HAPPENED.' in #E0552B. True in the video: the hook's argument never happened.",
+      "format": "legacy",
+      "style": "warm (pre-2026-12-13)"
+    },
+    {
+      "id": "L",
+      "variant": "bold",
+      "format": "metaphor",
+      "style": "bright (electric lime; sticker Noah; trophy in a thought cloud; red ring + arrow)",
+      "text": "I WON. (IN MY HEAD)",
+      "file": "thumbnails/thumbnail_L_bright_metaphor.jpg",
+      "role": "test",
+      "concept": "Noah under one huge thought cloud holding a gold trophy: he won the argument, only in his head. True: the hook's argument never happened."
+    },
+    {
+      "id": "M",
+      "variant": "safe",
+      "format": "before_after",
+      "style": "bright (electric lime vs cold blue diagonal split; sticker characters; ring on the storm + arrow)",
+      "text": "IT WENT FINE.",
+      "file": "thumbnails/thumbnail_M_bright_before_after.jpg",
+      "role": "main (recommended)",
+      "concept": "Left: the imagined fight (storm cloud, Noah worried). Right: the real talk, Noah and Lauren smiling. True: the real conversation was 'the easiest hard conversation he's ever had'."
     }
   ],
   "hooks": [
@@ -90,5 +114,7 @@
     "Why You Can't Stop Imagining Fake Scenarios (Psychology)",
     "The Psychology of Fake Scenarios in Your Head",
     "Why You Keep Arguing With People in Your Head"
-  ]
+  ],
+  "title_note": "Refresh 2026-12-13 (owner: 'باشه، برو جلو'): old title + the searched word 'Psychology' (vidIQ: 'psychology of fake scenarios' ~115K/month, competition 30).",
+  "style": "bright (electric lime, video 7)"
 }
