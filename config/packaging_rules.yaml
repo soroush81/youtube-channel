@@ -46,6 +46,7 @@ thumbnail:
   min_variants: 2           # one "safe", one "bold" (bold but true) for Test & Compare
   max_words: 4
   required_formats: [metaphor, before_after]   # owner, 2026-12-08: test PsychToons-style metaphor vs our before/after
+  require_bright: true       # owner, 2026-12-13: bright, saturated thumbnails (videos 3-6), not the old warm cream/orange
   max_title_overlap_words: 1   # thumbnail text should ADD to the title, not repeat it
 
 hook:

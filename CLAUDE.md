@@ -85,8 +85,16 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   use only what was actually read.
 - **Sensitive health topics** (ADHD etc.): the character has the condition; never diagnose viewers ("that isn't a
   diagnosis"); no symptom lists, treatment or medication talk; no mocking; professional-help line at the end.
-- **Thumbnails:** warm channel theme only (no off-brand palettes); make sure the character doesn't blend into the
-  orange background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
+- **Thumbnails: BRIGHT style from 2026-12-13** (owner: "میخوام فرمت تامبنیل رو کامل عوض کنم ... رنگای هیجان انگیز و فرمت
+  جذابتر"; video 4 stalled at CTR 3.2% with the old cream/grey style; again for video 6: "قرار بود رنگا شاد باشه"). Every
+  thumbnail: saturated background in the video's OWN colour (3 teal, 4 magenta, 5 cobalt, 6 hot red-orange; pick a new one
+  so the channel page isn't one colour), the character as a white-outlined "sticker" (`stk` filter), a glow behind the
+  key object, a red ring + arrow on it, yellow/white tilted Anton with a heavy dark outline. Helpers and examples:
+  `stories/why_we_stay_up_late_thumbnail_v3.py`, `stories/bright_thumbnails_v3_v4.py`, `stories/spotlight_effect_thumbnail_v3.py`.
+  The rules below (metaphor + before/after, thumb_kit characters, short honest text) still apply, drawn in this style;
+  set `"style": "bright (...)"` in packaging.json (`pipeline packaging` warns: `thumbnail_style`). Older notes that say
+  "warm channel theme only" / "warm orange background" describe the pre-2026-12-13 style.
+- **Thumbnails (earlier rules, still valid):** make sure the character doesn't blend into the background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
   Build them with the HTML/CSS template `modules/thumbnail_html.py` (same brand style + soft text shadow, glow behind
   the character, subtle grain; example `stories/adhd_just_focus_thumbnail.py`). No neon or glass effects (off-brand).
   If the owner leaves the choice to Claude, recommend one main + one test and record that in metadata.

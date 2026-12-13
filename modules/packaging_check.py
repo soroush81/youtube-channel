@@ -83,6 +83,10 @@ def check_packaging(pkg: dict, narration_text: str | None = None, rules: dict | 
     if thumbs and want and not want <= have:
         add("warning", "thumbnail_format", "Thumbnails need format " + " + ".join(sorted(want)) +
             f" (one each, 'format' field; have: {', '.join(sorted(str(h) for h in have))}). Owner rule 2026-12-08.")
+    if thumbs and r["thumbnail"].get("require_bright") and not any(str(t.get("style", "")).startswith("bright") for t in thumbs):
+        add("warning", "thumbnail_style", "No thumbnail in the bright style (saturated background in the video's own colour, "
+            "white-outlined sticker character, red ring + arrow, yellow tilted Anton; set \"style\": \"bright (...)\"). "
+            "Owner rule 2026-12-13.")
     title_words = _content(chosen, stop)
     for t in thumbs:
         txt = t.get("text", "")
