@@ -72,7 +72,8 @@ OBVIOUS_RE = re.compile(r"\bwe promised\b|\bas promised\b|\bfrom the beginning\?
 CREDITS_RE = re.compile(
     r"\b(?:University of [A-Z]\w+|[A-Z]\w+ University|et al\b|published in|the journal|journal of|"
     r"Dr\. [A-Z]\w+|Professor [A-Z]\w+|(?:researchers?|psychologists?|scientists?) (?:named |called )?[A-Z]\w+(?: and [A-Z]\w+)?(?= (?:at|from|found|asked|wanted|ran|studied|looked)\b)|"
-    r"a (?:study|paper) (?:called|titled))")
+    r"a (?:study|paper) (?:called|titled)|"
+    r"(?:psychologists?|researchers?|scientists?|by) [A-Z][a-z]+ [A-Z][a-z]+)")
 
 
 def _characters(script: Script) -> set[str]:
