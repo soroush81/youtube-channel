@@ -1,0 +1,43 @@
+{
+  "video_id": "short-reach-out",
+  "updated_at": "2026-11-29T00:00:00+00:00",
+  "sources": [
+    {
+      "id": "S1",
+      "claim": "Across 13 preregistered studies (9 main + 4 supplemental), people who reach out ('initiators') underestimated how much the other person ('responder') appreciated being reached out to. A reach-out is defined minimally: a gesture to check in and show you're thinking of someone (a short message such as 'hi', 'I'm thinking of you', 'I hope you are well', or a small gift); no compliment, thanks or favor needed. Exp 1 (N=200 US adults, Prolific, recall of the last time they reached out / were reached out to 'just because' or 'just to catch up' after a prolonged period of not interacting; 70% by text): initiators M=5.50 vs responders M=5.87 on 1-7 appreciation; recalled events did not differ in time since, mode or current closeness. Exp 2 (US college campus field experiment, 54 real dyads): students wrote a short note to 'check in and say hello' to a fellow student they were friendly with but hadn't interacted with in a while; researchers emailed the note; initiators predicted M=5.57, friends reported M=6.17 (1-7). Exp 3 (67 dyads): note plus a voucher for a bag of candy/snacks; predicted 4.25 vs actual 4.72 (1-5). Exp 4a (N=201 US adults, weak tie, brief message) and 4b (N=196 US students, small gift: bag of cookies, box of tea bags, bag of coffee or mini plant): underestimation in both. Exp 5a (85 field dyads) and 5b (N=402): responders focused more on their pleasant surprise than initiators did, and this difference partly explained (mediated) the gap. Exp 6 (N=1,576 US adults): gap present when the note + bag of cookies came unexpectedly; eliminated when the reach-out was expected (both paired in a program where reaching out was expected), and expected reach-outs were still appreciated (3.86 on 1-5, between 'moderately' and 'very'). Exp 7 (N=1,602 US and UK adults; small gift): gap larger for weak ties (5.24 vs 5.92) than strong ties (6.35 vs 6.65), but present for both; pretest confirmed weak-tie reach-outs feel more surprising. Footnote 1: nearly all participants in both roles rated appreciation above the scale midpoint (people know reach-outs are appreciated, just not how much). General Discussion: 'this effect persisted across both brief message and small gift reach-outs, weak tie and strong tie relationships, and across both undergraduate and online adult samples.' Final remarks: 'an encouraging green light to go ahead and surprise someone by reaching out. Such reach-outs are likely to be appreciated more than one thinks.' Implications: 'we hope that our findings will encourage people to reach out to their social contacts more often, \"just because.\"'",
+      "source_title": "The Surprise of Reaching Out: Appreciated More Than We Think",
+      "url": "https://doi.org/10.1037/pspi0000402",
+      "publisher": "Journal of Personality and Social Psychology 124(4), 754-771 (online July 2022)",
+      "authors": "Peggy J. Liu, SoYon Rim, Lauren Min, Kate E. Min",
+      "year": 2023,
+      "evidence_level": "established",
+      "notes": "Read in full (publisher PDF, supplied by the channel owner, Nov 29 2026). Preregistered, open data/materials at researchbox.org/289. Samples: US adults and US college students; Exp 7 US+UK. Effect sizes small to medium (d about .3-.65); ratings are averages, so a tendency, not a rule. Mechanism evidence is mediation/moderation ('compatible with', 'one reason'), not proof. Limitations stated by the authors: only positive reach-outs to people with mostly positive past interactions were studied; after a falling-out or with an inappropriate gesture the result may differ (initiators 'might even overestimate appreciation'); they did not measure whether closeness changes; other barriers exist (not thinking of it, procrastinating, forgetting, overestimating costs). Supplemental Study S4: simply telling people about these findings did NOT significantly increase their interest in reaching out or actual reach-outs in a brief window; S3 (correlational): initiators who expected more appreciation were more interested in reaching out.",
+      "verified": true,
+      "verified_by": "Claude (full-text read, Nov 2026)"
+    },
+    {
+      "id": "S2",
+      "claim": "Co-author Lauren Min (University of Kansas): 'Despite wanting to reconnect with people from our social circles who we've lost touch with, a lot of people hesitate to take that initiative.' 'We kept finding that people underestimated how much their reach out would be appreciated, whether the gesture was as simple as checking in with a brief text message or involved sending a small gift, like a bag of cookies, coffee or a small plant.' 'If you are considering getting in touch with a friend but hesitating because you're unsure about how it might be received, think about this research and take it as a green light to go ahead and reach out.' The idea came from the pandemic, when casual contacts like 'watercooler conversations' stopped happening.",
+      "source_title": "People underestimate the surprising impact of reaching out, study finds",
+      "url": "https://news.ku.edu/news/article/2022/07/15/people-underestimate-surprising-impact-reaching-out-study-finds",
+      "publisher": "KU News Service, University of Kansas (July 15, 2022)",
+      "authors": "Jon Niccum",
+      "year": 2022,
+      "evidence_level": "established",
+      "notes": "Read in full. Use only for author quotes; numbers come from S1. The release calls the outlet the 'Interpersonal Relations and Group Processes' section, which matches the PDF header.",
+      "verified": true,
+      "verified_by": "Claude (full-text read, Nov 2026)"
+    }
+  ],
+  "removed_or_qualified": [
+    "No percentages: the paper reports rating-scale means, not 'X% more'. Say 'more than they expected' rather than a percent.",
+    "Participant count: the KU release says 'nearly 6,000'; the paper's sample sizes add up to about 5,950 across 13 studies. Use 'nearly 6,000 people'.",
+    "Do not claim reaching out improves health or closeness: the paper did not measure that.",
+    "Do not say 'just knowing this will make you reach out': their intervention (S4) did not significantly work. The script's takeaways must be concrete actions instead.",
+    "Exclude reconnecting after a fight/falling-out: outside what was tested; say so in the limits section."
+  ],
+  "open_questions": [
+    "Generalizability outside the US/UK is not established.",
+    "Field studies were college students writing to fellow students; scenario studies used imagined reach-outs."
+  ]
+}

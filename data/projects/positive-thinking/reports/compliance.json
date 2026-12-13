@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-08T18:47:00+00:00",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "major",
+      "area": "violence_mentions",
+      "message": "“blood” … 'ss energized afterward. One even found that their blood pressure, a sign of energy, went down. And studen'",
+      "where": "narration"
+    },
+    {
+      "severity": "major",
+      "area": "violence_mentions",
+      "message": "“blood” … ' (2011), Educational Psychology A sign of energy (blood pressure) went down Kappes &amp; Oettingen (2011)'",
+      "where": "illustration text"
+    }
+  ],
+  "checked_places": [
+    "description",
+    "illustration text",
+    "narration",
+    "pinned comment",
+    "tags",
+    "thumbnail text",
+    "title"
+  ],
+  "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
+}

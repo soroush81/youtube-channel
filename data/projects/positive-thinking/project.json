@@ -1,0 +1,181 @@
+{
+  "video_id": "positive-thinking",
+  "format": "long",
+  "idea": {
+    "id": "positive-thinking",
+    "working_title": "Why Positive Thinking Doesn't Work (And What Does)",
+    "topic": "positive fantasies vs positive expectations; mental contrasting with implementation intentions (Oettingen)",
+    "target_audience": "adults who daydream about a big change (new job, own business) but don't start",
+    "viewer_problem": "I picture my dream life every night. Why am I still not doing anything?",
+    "emotional_hook": "the warm feeling of the daydream that quietly replaces doing",
+    "main_takeaway": "Dreaming isn't the problem; dreaming alone is. Picture the wish, then the obstacle, then an if-then plan.",
+    "storytelling_angle": "Nora has pictured quitting her job every night for two years; the good feeling is the trap",
+    "thumbnail_concept": "Nora in bed smiling at a dream bubble (her own little shop); text: TWO YEARS.",
+    "format": "long",
+    "estimated_minutes": 6.0,
+    "research_requirements": [
+      "Oettingen & Mayer 2002 (read)",
+      "Kappes & Oettingen 2011 (read)",
+      "Duckworth et al. 2011 MCII (read)"
+    ],
+    "originality_notes": "Science answer to 'law of attraction' content; owner approved pitch 2026-12-08.",
+    "evergreen_score": 9,
+    "status": "in_production",
+    "created_at": "2026-12-08T12:00:00+00:00",
+    "similar_to": [
+      "why-we-stay-up-late"
+    ]
+  },
+  "stage": "FINAL_APPROVED",
+  "created_at": "2026-12-07T22:22:59+00:00",
+  "history": [
+    {
+      "ts": "2026-12-07T22:22:59+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-07T22:24:38+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T22:25:11+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T22:25:12+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-07T22:25:26+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T22:34:07+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-07T22:34:15+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-07T22:34:23+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-07T22:34:34+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-07T22:34:34+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-07T22:36:49+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"خوبه\", script_v002 and narration cost ~2,788 credits)",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-07T22:38:45+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 429.909
+    },
+    {
+      "ts": "2026-12-07T22:54:36+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-07T22:54:41+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-07T22:54:41+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (script text approved in chat: \"خوبه\"; v003 only adds image directives, text identical to v002)",
+      "script": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-07T22:55:38+00:00",
+      "stage": "SUBTITLES",
+      "event": "137 cues, 1 issues"
+    },
+    {
+      "ts": "2026-12-07T22:55:47+00:00",
+      "stage": "VISUALS",
+      "event": "65 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/positive-thinking/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-12-07T23:10:47+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered positive-thinking_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-07T23:11:32+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-07T23:22:22+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"خوبه\" after the 720p preview and thumbnail recommendation G main / I test)"
+    },
+    {
+      "ts": "2026-12-08T17:33:09+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 358.745
+    },
+    {
+      "ts": "2026-12-08T17:33:13+00:00",
+      "stage": "SUBTITLES",
+      "event": "137 cues, 11 issues"
+    },
+    {
+      "ts": "2026-12-08T17:33:22+00:00",
+      "stage": "VISUALS",
+      "event": "65 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/positive-thinking/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-12-08T17:47:29+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered positive-thinking_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-08T17:48:05+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-08T18:18:27+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat: \"خوبه\" after the 720p preview of the tempo-1.15 re-render, 5:59; replaces the 6:50 tempo-1.0 version, kept in approved_v1_tempo1.0/)"
+    }
+  ],
+  "narration_tempo": 1.15
+}

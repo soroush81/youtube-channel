@@ -3,9 +3,11 @@
   "small_preview": "/home/user/youtube-channel/data/projects/why-we-stay-up-late/thumbnails/thumbnail_small.png",
   "text": "Just one more.",
   "words": 3,
-  "contrast_ratio": 5.75,
-  "bytes": 43954,
+  "contrast_ratio": 4.37,
+  "bytes": 64020,
   "text_height_px_at_168w": 13.4,
-  "issues": [],
-  "passed": true
+  "issues": [
+    "Low contrast (4.37:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
 }

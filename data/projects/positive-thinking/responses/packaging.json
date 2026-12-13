@@ -1,0 +1,83 @@
+{
+  "concept": "Nora has pictured quitting her job to open a bakery every night for two years and never started; research shows positive fantasies about hard goals go with less effort and can sap energy, and what helps is picturing the wish, then the obstacle, then an if-then plan.",
+  "pillar": "working-against-ourselves",
+  "viewer_promise": "Understand why picturing your dream can keep you from starting it, and a simple, researched way to dream that leads to doing.",
+  "search_check": {
+    "keyword": "why positive thinking doesn't work",
+    "monthly_searches": 8730,
+    "competition": 57,
+    "trend": "+91.5%",
+    "source": "vidIQ keyword research, 2026-12-08 (Amsterdam)"
+  },
+  "titles": [
+    {
+      "text": "Why Positive Thinking Doesn't Work (And What Does)",
+      "type": "search"
+    },
+    {
+      "text": "She Pictured Her Dream Every Night for 2 Years. Nothing Happened.",
+      "type": "browse"
+    },
+    {
+      "text": "Why Dreaming About Your Goals Can Stop You From Reaching Them",
+      "type": "browse"
+    }
+  ],
+  "chosen_title": "Why Positive Thinking Doesn't Work (And What Does)",
+  "thumbnails": [
+    {
+      "id": "E",
+      "variant": "safe",
+      "text": "DON'T JUST DREAM.",
+      "concept": "Before/after split: grey Nora, sad, with only a dream bubble of her bakery | warm Nora laughing with her own bread. True: the story and message."
+    },
+    {
+      "id": "F",
+      "variant": "bold",
+      "text": "THINK POSITIVE?",
+      "concept": "Same split; pairs with the title: the grey side shows positive thinking alone didn't work; the video answers what does."
+    }
+  ],
+  "hooks": [
+    "For two years, Nora has quit her job every single night. Only in her head. She pictures her own little bakery. It feels wonderful. And every morning, she goes back to the same desk.",
+    "Every night, Nora opens her dream bakery. Every morning, she goes back to her old job.",
+    "The more she pictured her dream, the further away it got."
+  ],
+  "chosen_hook": 0,
+  "opening_scene": [
+    {
+      "t": "0:00-0:08",
+      "visual": "Nora in bed, dream bubble of her bakery",
+      "line": "For two years, Nora has quit her job every single night. Only in her head.",
+      "job": "tension in the first line (format change 1)"
+    },
+    {
+      "t": "0:08-0:18",
+      "visual": "bubble pops, Nora at the office desk",
+      "line": "She pictures her own little bakery... back to the same desk.",
+      "job": "contradiction"
+    },
+    {
+      "t": "0:18-0:40",
+      "visual": "key text 'Why isn't positive thinking working?'",
+      "line": "So why isn't positive thinking working for her? ... that wonderful feeling ... starts with the word 'If.'",
+      "job": "title promise + two open loops (the feeling, the word 'If')"
+    }
+  ],
+  "ctas": {
+    "soft_subscribe_at": "none spoken (6-min format)",
+    "pinned_comment": "What's one dream you've pictured for a long time? What's the real obstacle, the one inside you?",
+    "end_screen": "Revenge Bedtime Procrastination: Why We Stay Up Late"
+  },
+  "why_it_works": {
+    "click": "Searchers already ask exactly this ('why positive thinking doesn't work', ~8.7k/month, rising); the title uses their words and promises an answer ('and what does').",
+    "watch": "Conflict first line, two loops (the feeling, the word 'If'), twist at ~3:00 (the good feeling is the problem), story turn (the shop is taken), practical payoff (the if-then note).",
+    "evidence": "Science counterpoint to the large 'manifesting' content wave, without naming or mocking it."
+  },
+  "risks": [
+    "Don't say optimism or hope is bad: S1 shows expectations based on experience go with more effort (said in the script).",
+    "S1 correlational; S2 student lab experiments; S3 small study: limits named in the script.",
+    "No 'WOOP' (trademark-like name, not in papers read)."
+  ],
+  "thumbnails_rejected": "v1 A '2 YEARS.' / B 'STOP DREAMING?' and v2 C 'FEELS GOOD. GOES NOWHERE.' / D 'YOU'RE DREAMING WRONG.': owner 2026-12-07 ('هیچیو نشون نمیده'; 'بدتر شد... طولانی شلوغ')"
+}

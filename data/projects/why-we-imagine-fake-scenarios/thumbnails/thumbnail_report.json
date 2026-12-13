@@ -1,0 +1,14 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/thumbnails/thumbnail.jpg",
+  "small_preview": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/thumbnails/thumbnail_small.png",
+  "text": "I won. (in my head)",
+  "words": 5,
+  "contrast_ratio": 2.06,
+  "bytes": 66093,
+  "text_height_px_at_168w": 15.1,
+  "issues": [
+    "Use 2–4 words.",
+    "Low contrast (2.06:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
+}

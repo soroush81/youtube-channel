@@ -1,0 +1,74 @@
+{
+  "concept": "All week Noah rehearses a Friday conversation with his manager in the shower, on the train and at 1 a.m., always winning or losing dramatically; the real one goes nothing like any version, because he never imagined her side.",
+  "pillar": "working-against-ourselves",
+  "viewer_promise": "Understand why your mind keeps playing fake conversations, what researchers found these imagined interactions are for, and how to tell helpful rehearsing from replaying.",
+  "titles": [
+    {
+      "text": "Why You Can't Stop Imagining Fake Scenarios",
+      "type": "browse"
+    },
+    {
+      "text": "Why Do I Imagine Conversations in My Head?",
+      "type": "search"
+    },
+    {
+      "text": "You Won the Argument. It Never Happened.",
+      "type": "browse"
+    }
+  ],
+  "chosen_title": "Why You Can't Stop Imagining Fake Scenarios",
+  "thumbnails": [
+    {
+      "id": "A",
+      "variant": "safe",
+      "text": "ROUND 47.",
+      "concept": "Noah in the shower, steam, three thought bubbles with three versions of the same argument with a ghost-outline manager. Warm orange background."
+    },
+    {
+      "id": "B",
+      "variant": "bold",
+      "text": "IT NEVER HAPPENED.",
+      "concept": "Noah's face in the bathroom mirror, fist raised in triumph, alone. 'IT NEVER' white, 'HAPPENED.' in #E0552B. True in the video: the hook's argument never happened."
+    }
+  ],
+  "hooks": [
+    "Noah is in the shower, and he's winning. Every line lands. His manager has no answer. It's the best argument of his life. It never happened. And it's the fourth time today he's had it.",
+    "You've done this. Lying in bed, you rehearse what you'll say. Then what they'll say. Then your perfect comeback. Tonight, let's find out why.",
+    "Noah has argued with his manager eleven times this week. His manager has no idea."
+  ],
+  "chosen_hook": 0,
+  "opening_scene": [
+    {
+      "t": "0:00-0:05",
+      "visual": "Steamy shower, Noah gesturing at a ghost-outline manager",
+      "line": "Noah is in the shower, and he's winning.",
+      "job": "stop the scroll: a funny, instantly familiar moment"
+    },
+    {
+      "t": "0:05-0:12",
+      "visual": "The ghost manager speechless; then the ghost fades",
+      "line": "It's the best argument of his life. It never happened.",
+      "job": "contradiction"
+    },
+    {
+      "t": "0:12-0:30",
+      "visual": "Key text 'Why do we do this?'",
+      "line": "So why do we do this? ... Researchers have actually looked inside these fake scenarios.",
+      "job": "promise + surprising answer"
+    }
+  ],
+  "ctas": {
+    "soft_subscribe_at": "right after the 91% reveal, ~5:30",
+    "pinned_comment": "What's the conversation you've rehearsed the most and never actually had?",
+    "end_screen": "Nobody Noticed As Much As You Think (both about the movie in our head)"
+  },
+  "why_it_works": {
+    "click": "'fake scenarios' is the viewer's own slang; proven 'Why You Can't Stop [X]' shape",
+    "watch": "open loop (the Friday meeting) from 1:30 to ~5:00, two-heads twist (Lauren was nervous too), prediction prompt before the 91% reveal",
+    "evidence": "vidIQ 2026-12-01: two small channels broke out about 49x on this topic; story structure untested on our channel"
+  },
+  "risks": [
+    "Keep non-clinical (no maladaptive daydreaming). S3 is a clinical sample: framed with limits and care line.",
+    "Don't claim rehearsal makes conversations go better (not tested in the sources read)."
+  ]
+}
