@@ -20,7 +20,7 @@
       "type": "browse"
     }
   ],
-  "chosen_title": "Nobody Noticed As Much As You Think",
+  "chosen_title": "Why You Think Everyone Saw Your Mistake (Spotlight Effect)",
   "thumbnails": [
     {
       "id": "A",
@@ -56,7 +56,7 @@
       "format": "metaphor",
       "style": "bright (hot red-orange)",
       "text": "EVERYONE SAW?",
-      "concept": "Bright style (like videos 3-5): Maya as a white-outlined sticker, worried, under ONE huge stage spotlight with a yellow beam on a hot red-orange background; red ring + arrow on the coffee stain; yellow tilted Anton. thumbnails/thumbnail_J_bright_metaphor.png. Recommended MAIN."
+      "concept": "Bright style (like videos 3-5): Maya as a white-outlined sticker, worried, under ONE huge stage spotlight with a yellow beam on a hot red-orange background; red ring + arrow on the coffee stain; yellow tilted Anton. thumbnails/thumbnail_J_bright_metaphor.png. Test & Compare (title already says 'everyone saw')."
     },
     {
       "id": "K",
@@ -64,7 +64,7 @@
       "format": "before_after",
       "style": "bright (cold blue vs hot orange split)",
       "text": "MOST DIDN'T NOTICE.",
-      "concept": "Bright diagonal split: cold blue, Maya worried with the stain while big eyes stare vs hot orange, Maya happy. Verified: Study 1, ~3 in 4 observers could not say what was on the shirt. thumbnails/thumbnail_K_bright_before_after.png. Test & Compare."
+      "concept": "Bright diagonal split: cold blue, Maya worried with the stain while big eyes stare vs hot orange, Maya happy. Verified: Study 1, ~3 in 4 observers could not say what was on the shirt. thumbnails/thumbnail_K_bright_before_after.png. Recommended MAIN: answers the title's question."
     }
   ],
   "hooks": [
@@ -124,5 +124,6 @@
     "Why You Feel Like Everyone Noticed (The Spotlight Effect)",
     "Why You Think Everyone Is Watching You (The Spotlight Effect)",
     "Psychology of People Who Replay Every Embarrassing Moment"
-  ]
+  ],
+  "title_note": "Refresh 2026-12-13: owner 'اگه عنوان جذاب تری داری آره' -> viewer title with the searched keyword (vidIQ: spotlight effect ~328k/mo). Old title 'Nobody Noticed As Much As You Think'."
 }

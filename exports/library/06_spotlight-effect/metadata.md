@@ -1,10 +1,10 @@
-# Nobody Noticed As Much As You Think
+# Why You Think Everyone Saw Your Mistake (Spotlight Effect)
 
 ## Title options
 
+- Why You Think Everyone Saw Your Mistake (Spotlight Effect)
 - Nobody Noticed As Much As You Think
 - Why You Think Everyone Noticed (The Spotlight Effect)
-- The Psychology of People Who Replay Every Mistake
 
 ## Description
 

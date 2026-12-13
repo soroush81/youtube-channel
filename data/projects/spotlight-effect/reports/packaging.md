@@ -1,6 +1,8 @@
-# Packaging check: Nobody Noticed As Much As You Think
+# Packaging check: Why You Think Everyone Saw Your Mistake (Spotlight Effect)
 
-Result: **2 warning(s)**
+Result: **OK**
 
-- warning [search_words] Chosen title shares no words with the searched keyword 'spotlight effect'.
-- warning [title_viewer] Title should name the viewer or people like them ('Why Some People...', 'Psychology of People Who...', 'Why You...'). Owner rule 2026-12-08.
+- info [title_length] Title is 58 characters; ≤ 50 reads best.
+- info [thumbnail_repeat] Thumbnail A repeats the title (everyon, saw); let it add something.
+- info [thumbnail_repeat] Thumbnail C repeats the title (everyon, saw); let it add something.
+- info [thumbnail_repeat] Thumbnail J repeats the title (everyon, saw); let it add something.
