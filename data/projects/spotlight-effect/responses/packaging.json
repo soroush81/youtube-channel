@@ -26,13 +26,29 @@
       "id": "A",
       "variant": "safe",
       "text": "EVERYONE SAW?",
-      "concept": "Maya at the front of a meeting under a huge stage spotlight, coffee stain on her shirt; the colleagues around the table look at their own phones and notes. Warm orange background."
+      "concept": "Maya at the front of a meeting under a huge stage spotlight, coffee stain on her shirt; the colleagues around the table look at their own phones and notes. Warm orange background.",
+      "format": "legacy (v1, before the metaphor/before_after rule)"
     },
     {
       "id": "B",
       "variant": "bold",
       "text": "MOST DIDN'T NOTICE.",
-      "concept": "One big close-up: Maya's face frozen in embarrassment, hand over the coffee stain, spotlight beam from above. 'MOST DIDN'T' in white, 'NOTICE.' in #E0552B. Verified: in Study 1 about three in four observers could not say what was on the shirt (S1). Changed from 'NOBODY SAW.' (overclaim: about a quarter did notice)."
+      "concept": "One big close-up: Maya's face frozen in embarrassment, hand over the coffee stain, spotlight beam from above. 'MOST DIDN'T' in white, 'NOTICE.' in #E0552B. Verified: in Study 1 about three in four observers could not say what was on the shirt (S1). Changed from 'NOBODY SAW.' (overclaim: about a quarter did notice).",
+      "format": "legacy (v1, before the metaphor/before_after rule)"
+    },
+    {
+      "id": "C",
+      "variant": "bold",
+      "format": "metaphor",
+      "text": "EVERYONE SAW?",
+      "concept": "Refresh 2026-12-13 (thumb_kit): Maya, worried, caught in ONE huge stage spotlight, coffee stain on her sweater; lots of warm empty space; 'SAW?' in #E0552B. File thumbnails/thumbnail_C_metaphor.png (stories/spotlight_effect_thumbnail_v2.py)."
+    },
+    {
+      "id": "D",
+      "variant": "safe",
+      "format": "before_after",
+      "text": "MOST DIDN'T NOTICE.",
+      "concept": "Refresh 2026-12-13 (thumb_kit): left grey, Maya worried with the stain while big eyes stare (how it felt); right warm, Maya relaxed, only a tiny stain (the ending). Verified: Study 1, about three in four observers could not say what was on the shirt. File thumbnails/thumbnail_D_before_after.png. Recommended MAIN; C = Test & Compare."
     }
   ],
   "hooks": [
@@ -81,5 +97,16 @@
     "Research verified 2026-12-01 (full text). Never present 'nobody notices' as the finding; 'Nobody' appears only in Maya's story and in the title as 'nobody noticed AS MUCH AS you think'.",
     "Don't overclaim: the finding is that people overestimate how much others notice, not that nobody ever notices.",
     "Avoid making it about social anxiety disorder (no diagnosis); add a gentle line about professional help only if the script touches on persistent fear."
+  ],
+  "search_check": {
+    "keyword": "spotlight effect",
+    "monthly_searches": 328243,
+    "competition": 58,
+    "source": "vidIQ keyword research 2026-12-13 (related: 'spotlight effect psychology' 19,320/mo +51%; 'fear of judgment' 43,968/mo)"
+  },
+  "refresh_title_options": [
+    "Why You Feel Like Everyone Noticed (The Spotlight Effect)",
+    "Why You Think Everyone Is Watching You (The Spotlight Effect)",
+    "Psychology of People Who Replay Every Embarrassing Moment"
   ]
 }
