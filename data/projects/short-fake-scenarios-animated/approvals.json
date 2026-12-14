@@ -1,0 +1,40 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-14T17:13:28+00:00",
+      "artifact": "data/projects/short-fake-scenarios-animated/scripts/script_v001.md",
+      "sha256": "1b25fe5de668c0af64d36de79a2ea0b3ec9e938418cfb28eec1e3dd94ed5378c",
+      "notes": "Owner watched the animated 720p preview and said: 'اوکیه' (okay), Dec 14 2026. Verbatim excerpt of the owner-approved video 7 script (script_v002), narration reused at the approved x1.2 tempo."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-14T17:13:38+00:00",
+      "artifact": "data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_final_9x16.mp4",
+      "sha256": "9294772e490ea73835ec0e1d1e5ace1dfb273b84f7db4748a72bca34ab22014a",
+      "notes": "Owner watched the 720p preview and said: 'اوکیه', Dec 14 2026"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-14T17:13:28+00:00",
+      "artifact": "data/projects/short-fake-scenarios-animated/scripts/script_v001.md",
+      "sha256": "1b25fe5de668c0af64d36de79a2ea0b3ec9e938418cfb28eec1e3dd94ed5378c",
+      "notes": "Owner watched the animated 720p preview and said: 'اوکیه' (okay), Dec 14 2026. Verbatim excerpt of the owner-approved video 7 script (script_v002), narration reused at the approved x1.2 tempo.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-14T17:13:38+00:00",
+      "artifact": "data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_final_9x16.mp4",
+      "sha256": "9294772e490ea73835ec0e1d1e5ace1dfb273b84f7db4748a72bca34ab22014a",
+      "notes": "Owner watched the 720p preview and said: 'اوکیه', Dec 14 2026",
+      "event": "approved"
+    }
+  ]
+}

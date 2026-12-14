@@ -23,7 +23,4 @@ Updated: 2026-12-05T00:00:00+00:00
 
 ## Validation
 
-- **minor** ¶11: mentions research; confirm it is framed as interpretation — “Researchers have a name for this: imagined interactions.”
-- **minor** ¶19: mentions research; confirm it is framed as interpretation — “Researchers describe this too.”
-- **minor** ¶29: mentions research; confirm it is framed as interpretation — “These were small studies, mostly with college students, and they're based on what people w”
-- **minor** ¶29: mentions research; confirm it is framed as interpretation — “The worry study was about people with an anxiety disorder, so we can't say your worries wo”
+- **minor** ¶5: mentions research; confirm it is framed as interpretation — “Researchers describe this too.”
