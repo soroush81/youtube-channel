@@ -10,11 +10,11 @@
     },
     "FINAL": {
       "gate": "FINAL",
-      "approved_by": "Channel owner (approved in chat: \"خوبه\" after the 720p preview of the tempo-1.15 re-render, 5:59; replaces the 6:50 tempo-1.0 version, kept in approved_v1_tempo1.0/)",
-      "at": "2026-12-08T18:18:22+00:00",
-      "artifact": "data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4",
-      "sha256": "450b113c3a074772d34667bd7b2ecc53cdf74d79c1251e05e9019727e6c07fdb",
-      "notes": ""
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-14T07:55:30+00:00",
+      "artifact": "data/projects/positive-thinking/exports/positive-thinking_animated_v1_16x9.mp4",
+      "sha256": "135316f80506e60c7aa30851cdc2f113d7fe9fe6f715f54a15788dd562a3bc91",
+      "notes": "Animated refresh (v004 without researcher names, tempo 1.10, viewer title A, bright P/Q thumbnails) approved after the 720p preview. Owner: 'خوبه' (also accepted Claude's title/thumbnail recommendation)."
     }
   },
   "log": [
@@ -61,6 +61,15 @@
       "artifact": "data/projects/positive-thinking/scripts/script_v004.md",
       "sha256": "0086b982f69f8c40d113469d751b6339f1e556482f0f926f9f2a27483c51b418",
       "notes": "v004 = v003 without researcher names in narration (credits stay in the description). Owner: '۱.۱۰ خوبه، ضبط کن و انیمیشنیش کن' (approved the ~362-credit re-record of 3 paragraphs, tempo 1.10, animated re-make).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-14T07:55:30+00:00",
+      "artifact": "data/projects/positive-thinking/exports/positive-thinking_animated_v1_16x9.mp4",
+      "sha256": "135316f80506e60c7aa30851cdc2f113d7fe9fe6f715f54a15788dd562a3bc91",
+      "notes": "Animated refresh (v004 without researcher names, tempo 1.10, viewer title A, bright P/Q thumbnails) approved after the 720p preview. Owner: 'خوبه' (also accepted Claude's title/thumbnail recommendation).",
       "event": "approved"
     }
   ]

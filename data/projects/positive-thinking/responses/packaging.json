@@ -23,7 +23,7 @@
       "type": "browse"
     }
   ],
-  "chosen_title": "Why Positive Thinking Doesn't Work (And What Does)",
+  "chosen_title": "Why You Keep Dreaming but Never Start (Positive Thinking)",
   "thumbnails": [
     {
       "id": "E",
@@ -48,7 +48,7 @@
       "style": "bright (amber; sticker Nora under one huge glowing thought cloud holding her bakery; red ring + arrow)",
       "text": "STUCK IN THE DREAM",
       "file": "thumbnails/thumbnail_P_bright_metaphor.jpg",
-      "role": "candidate",
+      "role": "main (Claude's recommendation; owner: 'خوبه', 2026-12-14)",
       "concept": "Two years of picturing the bakery, no step. True: the hook and the research."
     },
     {
@@ -58,7 +58,7 @@
       "style": "bright (cold blue vs amber diagonal; Nora asleep dreaming vs at her market table with the 'If...' note)",
       "text": "IT STARTED WITH IF.",
       "file": "thumbnails/thumbnail_Q_bright_before_after.jpg",
-      "role": "candidate",
+      "role": "test",
       "concept": "True: the if-then note got her baking; she ends at a Saturday market table."
     }
   ],
