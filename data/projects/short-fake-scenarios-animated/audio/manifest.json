@@ -1,0 +1,1241 @@
+{
+  "created_at": "2026-12-14T11:53:51+00:00",
+  "script_title": "He Won the Argument. It Never Happened.",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 1.14,
+    "source": "excerpt of why-we-imagine-fake-scenarios/audio/narration_t120.wav (approved narration, atempo 1.2)"
+  },
+  "duration": 71.626,
+  "audio": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.12,
+      "end": 8.597,
+      "pause_after": 0.0,
+      "display_text": "Noah is in the shower, and he's winning. Every line lands. His manager has no answer. It's the best argument of his life.",
+      "tts_text": "Noah is in the shower, and he's winning. Every line lands. His manager has no answer. It's the best argument of his life.",
+      "key": "excerpt:0:0:None"
+    },
+    {
+      "index": 1,
+      "section": "HOOK",
+      "start": 9.297,
+      "end": 13.098,
+      "pause_after": 0.0,
+      "display_text": "It never happened. And it's the fourth time today he's had it.",
+      "tts_text": "It never happened. And it's the fourth time today he's had it.",
+      "key": "excerpt:1:0:None"
+    },
+    {
+      "index": 2,
+      "section": "CURIOSITY",
+      "start": 13.798,
+      "end": 18.5,
+      "pause_after": 0.0,
+      "display_text": "On Monday, Noah gets a calendar invite from his manager, Lauren. Friday, four o'clock.",
+      "tts_text": "On Monday, Noah gets a calendar invite from his manager, Lauren. Friday, four o'clock.",
+      "key": "excerpt:5:0:14"
+    },
+    {
+      "index": 3,
+      "section": "CURIOSITY",
+      "start": 18.967,
+      "end": 28.768,
+      "pause_after": 0.0,
+      "display_text": "In every single one, he's the one doing the talking. He has twenty lines. Lauren has two, and they're always the worst two she could possibly say.",
+      "tts_text": "In every single one, he's the one doing the talking. He has twenty lines. Lauren has two, and they're always the worst two she could possibly say.",
+      "key": "excerpt:17:6:None"
+    },
+    {
+      "index": 4,
+      "section": "REVELATION [S1]",
+      "start": 29.349,
+      "end": 38.612,
+      "pause_after": 0.0,
+      "display_text": "Researchers describe this too. In these imagined conversations, most of the talking tends to come from ourselves, with much less room for what the other person says.",
+      "tts_text": "Researchers describe this too. In these imagined conversations, most of the talking tends to come from ourselves, with much less room for what the other person says.",
+      "key": "excerpt:18:0:27"
+    },
+    {
+      "index": 5,
+      "section": "REVELATION",
+      "start": 39.084,
+      "end": 44.137,
+      "pause_after": 0.0,
+      "display_text": "Friday, four o'clock. Noah walks into the room with his best line ready.",
+      "tts_text": "Friday, four o'clock. Noah walks into the room with his best line ready.",
+      "key": "excerpt:20:4:None"
+    },
+    {
+      "index": 6,
+      "section": "REVELATION",
+      "start": 44.722,
+      "end": 52.659,
+      "pause_after": 0.0,
+      "display_text": "Lauren speaks first. \"Before we start, can I ask you something? How are you doing with the workload? I've been worried I'm giving you too much.\"",
+      "tts_text": "Lauren speaks first. \"Before we start, can I ask you something? How are you doing with the workload? I've been worried I'm giving you too much.\"",
+      "key": "excerpt:21:0:None"
+    },
+    {
+      "index": 7,
+      "section": "REVELATION",
+      "start": 53.359,
+      "end": 66.341,
+      "pause_after": 0.0,
+      "display_text": "None of his twenty lines fit. Not the calm one, not the angry one. Because in every version he'd imagined, Lauren was the problem. He never imagined her walking in nervous too, holding a list she'd rewritten twice.",
+      "tts_text": "None of his twenty lines fit. Not the calm one, not the angry one. Because in every version he'd imagined, Lauren was the problem. He never imagined her walking in nervous too, holding a list she'd rewritten twice.",
+      "key": "excerpt:22:0:None"
+    },
+    {
+      "index": 8,
+      "section": "PAYOFF",
+      "start": 66.922,
+      "end": 70.244,
+      "pause_after": 0.0,
+      "display_text": "He's learned that the real conversation is often kinder.",
+      "tts_text": "He's learned that the real conversation is often kinder.",
+      "key": "excerpt:35:6:None"
+    }
+  ],
+  "words": [
+    {
+      "text": "Noah",
+      "start": 0.12,
+      "end": 0.176,
+      "paragraph": 0
+    },
+    {
+      "text": "is",
+      "start": 0.246,
+      "end": 0.386,
+      "paragraph": 0
+    },
+    {
+      "text": "in",
+      "start": 0.433,
+      "end": 0.527,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 0.544,
+      "end": 0.597,
+      "paragraph": 0
+    },
+    {
+      "text": "shower,",
+      "start": 0.657,
+      "end": 1.018,
+      "paragraph": 0
+    },
+    {
+      "text": "and",
+      "start": 1.141,
+      "end": 1.509,
+      "paragraph": 0
+    },
+    {
+      "text": "he's",
+      "start": 1.556,
+      "end": 1.72,
+      "paragraph": 0
+    },
+    {
+      "text": "winning.",
+      "start": 1.781,
+      "end": 2.632,
+      "paragraph": 0
+    },
+    {
+      "text": "Every",
+      "start": 2.702,
+      "end": 3.053,
+      "paragraph": 0
+    },
+    {
+      "text": "line",
+      "start": 3.137,
+      "end": 3.474,
+      "paragraph": 0
+    },
+    {
+      "text": "lands.",
+      "start": 3.556,
+      "end": 4.036,
+      "paragraph": 0
+    },
+    {
+      "text": "His",
+      "start": 4.141,
+      "end": 4.457,
+      "paragraph": 0
+    },
+    {
+      "text": "manager",
+      "start": 4.5,
+      "end": 4.807,
+      "paragraph": 0
+    },
+    {
+      "text": "has",
+      "start": 4.86,
+      "end": 5.018,
+      "paragraph": 0
+    },
+    {
+      "text": "no",
+      "start": 5.112,
+      "end": 5.299,
+      "paragraph": 0
+    },
+    {
+      "text": "answer.",
+      "start": 5.359,
+      "end": 5.86,
+      "paragraph": 0
+    },
+    {
+      "text": "It's",
+      "start": 5.977,
+      "end": 6.281,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 6.316,
+      "end": 6.421,
+      "paragraph": 0
+    },
+    {
+      "text": "best",
+      "start": 6.492,
+      "end": 6.772,
+      "paragraph": 0
+    },
+    {
+      "text": "argument",
+      "start": 6.835,
+      "end": 7.334,
+      "paragraph": 0
+    },
+    {
+      "text": "of",
+      "start": 7.428,
+      "end": 7.614,
+      "paragraph": 0
+    },
+    {
+      "text": "his",
+      "start": 7.667,
+      "end": 7.825,
+      "paragraph": 0
+    },
+    {
+      "text": "life.",
+      "start": 7.923,
+      "end": 8.597,
+      "paragraph": 0
+    },
+    {
+      "text": "It",
+      "start": 9.297,
+      "end": 9.309,
+      "paragraph": 1
+    },
+    {
+      "text": "never",
+      "start": 9.367,
+      "end": 9.66,
+      "paragraph": 1
+    },
+    {
+      "text": "happened.",
+      "start": 9.706,
+      "end": 10.151,
+      "paragraph": 1
+    },
+    {
+      "text": "And",
+      "start": 10.414,
+      "end": 11.203,
+      "paragraph": 1
+    },
+    {
+      "text": "it's",
+      "start": 11.227,
+      "end": 11.344,
+      "paragraph": 1
+    },
+    {
+      "text": "the",
+      "start": 11.379,
+      "end": 11.484,
+      "paragraph": 1
+    },
+    {
+      "text": "fourth",
+      "start": 11.534,
+      "end": 11.835,
+      "paragraph": 1
+    },
+    {
+      "text": "time",
+      "start": 11.891,
+      "end": 12.116,
+      "paragraph": 1
+    },
+    {
+      "text": "today",
+      "start": 12.175,
+      "end": 12.467,
+      "paragraph": 1
+    },
+    {
+      "text": "he's",
+      "start": 12.513,
+      "end": 12.677,
+      "paragraph": 1
+    },
+    {
+      "text": "had",
+      "start": 12.73,
+      "end": 12.888,
+      "paragraph": 1
+    },
+    {
+      "text": "it.",
+      "start": 12.934,
+      "end": 13.098,
+      "paragraph": 1
+    },
+    {
+      "text": "On",
+      "start": 13.798,
+      "end": 13.938,
+      "paragraph": 2
+    },
+    {
+      "text": "Monday,",
+      "start": 13.988,
+      "end": 14.429,
+      "paragraph": 2
+    },
+    {
+      "text": "Noah",
+      "start": 14.472,
+      "end": 14.64,
+      "paragraph": 2
+    },
+    {
+      "text": "gets",
+      "start": 14.682,
+      "end": 14.851,
+      "paragraph": 2
+    },
+    {
+      "text": "a",
+      "start": 14.886,
+      "end": 14.921,
+      "paragraph": 2
+    },
+    {
+      "text": "calendar",
+      "start": 14.959,
+      "end": 15.272,
+      "paragraph": 2
+    },
+    {
+      "text": "invite",
+      "start": 15.332,
+      "end": 15.693,
+      "paragraph": 2
+    },
+    {
+      "text": "from",
+      "start": 15.721,
+      "end": 15.833,
+      "paragraph": 2
+    },
+    {
+      "text": "his",
+      "start": 15.868,
+      "end": 15.973,
+      "paragraph": 2
+    },
+    {
+      "text": "manager,",
+      "start": 16.017,
+      "end": 16.394,
+      "paragraph": 2
+    },
+    {
+      "text": "Lauren.",
+      "start": 16.444,
+      "end": 16.886,
+      "paragraph": 2
+    },
+    {
+      "text": "Friday,",
+      "start": 16.996,
+      "end": 17.728,
+      "paragraph": 2
+    },
+    {
+      "text": "four",
+      "start": 17.784,
+      "end": 18.008,
+      "paragraph": 2
+    },
+    {
+      "text": "o'clock.",
+      "start": 18.079,
+      "end": 18.5,
+      "paragraph": 2
+    },
+    {
+      "text": "In",
+      "start": 18.967,
+      "end": 19.154,
+      "paragraph": 3
+    },
+    {
+      "text": "every",
+      "start": 19.235,
+      "end": 19.645,
+      "paragraph": 3
+    },
+    {
+      "text": "single",
+      "start": 19.706,
+      "end": 20.066,
+      "paragraph": 3
+    },
+    {
+      "text": "one,",
+      "start": 20.154,
+      "end": 20.978,
+      "paragraph": 3
+    },
+    {
+      "text": "he's",
+      "start": 21.025,
+      "end": 21.259,
+      "paragraph": 3
+    },
+    {
+      "text": "the",
+      "start": 21.294,
+      "end": 21.4,
+      "paragraph": 3
+    },
+    {
+      "text": "one",
+      "start": 21.452,
+      "end": 21.61,
+      "paragraph": 3
+    },
+    {
+      "text": "doing",
+      "start": 21.657,
+      "end": 21.891,
+      "paragraph": 3
+    },
+    {
+      "text": "the",
+      "start": 21.908,
+      "end": 21.961,
+      "paragraph": 3
+    },
+    {
+      "text": "talking.",
+      "start": 22.022,
+      "end": 22.663,
+      "paragraph": 3
+    },
+    {
+      "text": "He",
+      "start": 22.897,
+      "end": 23.364,
+      "paragraph": 3
+    },
+    {
+      "text": "has",
+      "start": 23.417,
+      "end": 23.575,
+      "paragraph": 3
+    },
+    {
+      "text": "twenty",
+      "start": 23.625,
+      "end": 23.926,
+      "paragraph": 3
+    },
+    {
+      "text": "lines.",
+      "start": 24.007,
+      "end": 24.487,
+      "paragraph": 3
+    },
+    {
+      "text": "Lauren",
+      "start": 24.587,
+      "end": 25.189,
+      "paragraph": 3
+    },
+    {
+      "text": "has",
+      "start": 25.242,
+      "end": 25.4,
+      "paragraph": 3
+    },
+    {
+      "text": "two,",
+      "start": 25.487,
+      "end": 26.031,
+      "paragraph": 3
+    },
+    {
+      "text": "and",
+      "start": 26.101,
+      "end": 26.312,
+      "paragraph": 3
+    },
+    {
+      "text": "they're",
+      "start": 26.326,
+      "end": 26.452,
+      "paragraph": 3
+    },
+    {
+      "text": "always",
+      "start": 26.492,
+      "end": 26.733,
+      "paragraph": 3
+    },
+    {
+      "text": "the",
+      "start": 26.768,
+      "end": 26.873,
+      "paragraph": 3
+    },
+    {
+      "text": "worst",
+      "start": 26.932,
+      "end": 27.224,
+      "paragraph": 3
+    },
+    {
+      "text": "two",
+      "start": 27.294,
+      "end": 27.505,
+      "paragraph": 3
+    },
+    {
+      "text": "she",
+      "start": 27.54,
+      "end": 27.645,
+      "paragraph": 3
+    },
+    {
+      "text": "could",
+      "start": 27.669,
+      "end": 27.785,
+      "paragraph": 3
+    },
+    {
+      "text": "possibly",
+      "start": 27.832,
+      "end": 28.207,
+      "paragraph": 3
+    },
+    {
+      "text": "say.",
+      "start": 28.294,
+      "end": 28.768,
+      "paragraph": 3
+    },
+    {
+      "text": "Researchers",
+      "start": 29.349,
+      "end": 29.84,
+      "paragraph": 4
+    },
+    {
+      "text": "describe",
+      "start": 29.878,
+      "end": 30.191,
+      "paragraph": 4
+    },
+    {
+      "text": "this",
+      "start": 30.233,
+      "end": 30.401,
+      "paragraph": 4
+    },
+    {
+      "text": "too.",
+      "start": 30.489,
+      "end": 30.822,
+      "paragraph": 4
+    },
+    {
+      "text": "In",
+      "start": 31.103,
+      "end": 31.664,
+      "paragraph": 4
+    },
+    {
+      "text": "these",
+      "start": 31.699,
+      "end": 31.875,
+      "paragraph": 4
+    },
+    {
+      "text": "imagined",
+      "start": 31.921,
+      "end": 32.296,
+      "paragraph": 4
+    },
+    {
+      "text": "conversations,",
+      "start": 32.351,
+      "end": 33.489,
+      "paragraph": 4
+    },
+    {
+      "text": "most",
+      "start": 33.545,
+      "end": 33.77,
+      "paragraph": 4
+    },
+    {
+      "text": "of",
+      "start": 33.793,
+      "end": 33.84,
+      "paragraph": 4
+    },
+    {
+      "text": "the",
+      "start": 33.857,
+      "end": 33.91,
+      "paragraph": 4
+    },
+    {
+      "text": "talking",
+      "start": 33.971,
+      "end": 34.401,
+      "paragraph": 4
+    },
+    {
+      "text": "tends",
+      "start": 34.471,
+      "end": 34.822,
+      "paragraph": 4
+    },
+    {
+      "text": "to",
+      "start": 34.869,
+      "end": 34.963,
+      "paragraph": 4
+    },
+    {
+      "text": "come",
+      "start": 34.991,
+      "end": 35.103,
+      "paragraph": 4
+    },
+    {
+      "text": "from",
+      "start": 35.131,
+      "end": 35.243,
+      "paragraph": 4
+    },
+    {
+      "text": "ourselves,",
+      "start": 35.307,
+      "end": 36.296,
+      "paragraph": 4
+    },
+    {
+      "text": "with",
+      "start": 36.324,
+      "end": 36.436,
+      "paragraph": 4
+    },
+    {
+      "text": "much",
+      "start": 36.507,
+      "end": 36.787,
+      "paragraph": 4
+    },
+    {
+      "text": "less",
+      "start": 36.829,
+      "end": 36.998,
+      "paragraph": 4
+    },
+    {
+      "text": "room",
+      "start": 37.04,
+      "end": 37.208,
+      "paragraph": 4
+    },
+    {
+      "text": "for",
+      "start": 37.243,
+      "end": 37.349,
+      "paragraph": 4
+    },
+    {
+      "text": "what",
+      "start": 37.377,
+      "end": 37.489,
+      "paragraph": 4
+    },
+    {
+      "text": "the",
+      "start": 37.507,
+      "end": 37.559,
+      "paragraph": 4
+    },
+    {
+      "text": "other",
+      "start": 37.594,
+      "end": 37.77,
+      "paragraph": 4
+    },
+    {
+      "text": "person",
+      "start": 37.81,
+      "end": 38.05,
+      "paragraph": 4
+    },
+    {
+      "text": "says.",
+      "start": 38.135,
+      "end": 38.612,
+      "paragraph": 4
+    },
+    {
+      "text": "Friday,",
+      "start": 39.084,
+      "end": 40.137,
+      "paragraph": 5
+    },
+    {
+      "text": "four",
+      "start": 40.165,
+      "end": 40.277,
+      "paragraph": 5
+    },
+    {
+      "text": "o'clock.",
+      "start": 40.347,
+      "end": 40.839,
+      "paragraph": 5
+    },
+    {
+      "text": "Noah",
+      "start": 41.035,
+      "end": 41.821,
+      "paragraph": 5
+    },
+    {
+      "text": "walks",
+      "start": 41.868,
+      "end": 42.102,
+      "paragraph": 5
+    },
+    {
+      "text": "into",
+      "start": 42.144,
+      "end": 42.312,
+      "paragraph": 5
+    },
+    {
+      "text": "the",
+      "start": 42.33,
+      "end": 42.383,
+      "paragraph": 5
+    },
+    {
+      "text": "room",
+      "start": 42.425,
+      "end": 42.593,
+      "paragraph": 5
+    },
+    {
+      "text": "with",
+      "start": 42.621,
+      "end": 42.733,
+      "paragraph": 5
+    },
+    {
+      "text": "his",
+      "start": 42.769,
+      "end": 42.874,
+      "paragraph": 5
+    },
+    {
+      "text": "best",
+      "start": 42.958,
+      "end": 43.295,
+      "paragraph": 5
+    },
+    {
+      "text": "line",
+      "start": 43.379,
+      "end": 43.716,
+      "paragraph": 5
+    },
+    {
+      "text": "ready.",
+      "start": 43.762,
+      "end": 44.137,
+      "paragraph": 5
+    },
+    {
+      "text": "Lauren",
+      "start": 44.722,
+      "end": 45.003,
+      "paragraph": 6
+    },
+    {
+      "text": "speaks",
+      "start": 45.043,
+      "end": 45.283,
+      "paragraph": 6
+    },
+    {
+      "text": "first.",
+      "start": 45.354,
+      "end": 45.775,
+      "paragraph": 6
+    },
+    {
+      "text": "\"Before",
+      "start": 46.834,
+      "end": 47.045,
+      "paragraph": 6
+    },
+    {
+      "text": "we",
+      "start": 47.069,
+      "end": 47.115,
+      "paragraph": 6
+    },
+    {
+      "text": "start,",
+      "start": 47.185,
+      "end": 47.747,
+      "paragraph": 6
+    },
+    {
+      "text": "can",
+      "start": 47.782,
+      "end": 47.887,
+      "paragraph": 6
+    },
+    {
+      "text": "I",
+      "start": 47.957,
+      "end": 48.027,
+      "paragraph": 6
+    },
+    {
+      "text": "ask",
+      "start": 48.08,
+      "end": 48.238,
+      "paragraph": 6
+    },
+    {
+      "text": "you",
+      "start": 48.255,
+      "end": 48.308,
+      "paragraph": 6
+    },
+    {
+      "text": "something?",
+      "start": 48.343,
+      "end": 48.799,
+      "paragraph": 6
+    },
+    {
+      "text": "How",
+      "start": 48.975,
+      "end": 49.501,
+      "paragraph": 6
+    },
+    {
+      "text": "are",
+      "start": 49.519,
+      "end": 49.571,
+      "paragraph": 6
+    },
+    {
+      "text": "you",
+      "start": 49.606,
+      "end": 49.712,
+      "paragraph": 6
+    },
+    {
+      "text": "doing",
+      "start": 49.747,
+      "end": 49.922,
+      "paragraph": 6
+    },
+    {
+      "text": "with",
+      "start": 49.95,
+      "end": 50.062,
+      "paragraph": 6
+    },
+    {
+      "text": "the",
+      "start": 50.08,
+      "end": 50.133,
+      "paragraph": 6
+    },
+    {
+      "text": "workload?",
+      "start": 50.187,
+      "end": 51.115,
+      "paragraph": 6
+    },
+    {
+      "text": "I've",
+      "start": 51.15,
+      "end": 51.255,
+      "paragraph": 6
+    },
+    {
+      "text": "been",
+      "start": 51.283,
+      "end": 51.396,
+      "paragraph": 6
+    },
+    {
+      "text": "worried",
+      "start": 51.422,
+      "end": 51.606,
+      "paragraph": 6
+    },
+    {
+      "text": "I'm",
+      "start": 51.641,
+      "end": 51.747,
+      "paragraph": 6
+    },
+    {
+      "text": "giving",
+      "start": 51.776,
+      "end": 51.957,
+      "paragraph": 6
+    },
+    {
+      "text": "you",
+      "start": 51.992,
+      "end": 52.098,
+      "paragraph": 6
+    },
+    {
+      "text": "too",
+      "start": 52.133,
+      "end": 52.238,
+      "paragraph": 6
+    },
+    {
+      "text": "much.\"",
+      "start": 52.308,
+      "end": 52.659,
+      "paragraph": 6
+    },
+    {
+      "text": "None",
+      "start": 53.359,
+      "end": 53.499,
+      "paragraph": 7
+    },
+    {
+      "text": "of",
+      "start": 53.523,
+      "end": 53.569,
+      "paragraph": 7
+    },
+    {
+      "text": "his",
+      "start": 53.604,
+      "end": 53.71,
+      "paragraph": 7
+    },
+    {
+      "text": "twenty",
+      "start": 53.74,
+      "end": 53.92,
+      "paragraph": 7
+    },
+    {
+      "text": "lines",
+      "start": 53.979,
+      "end": 54.271,
+      "paragraph": 7
+    },
+    {
+      "text": "fit.",
+      "start": 54.341,
+      "end": 54.622,
+      "paragraph": 7
+    },
+    {
+      "text": "Not",
+      "start": 54.78,
+      "end": 55.254,
+      "paragraph": 7
+    },
+    {
+      "text": "the",
+      "start": 55.271,
+      "end": 55.324,
+      "paragraph": 7
+    },
+    {
+      "text": "calm",
+      "start": 55.394,
+      "end": 55.675,
+      "paragraph": 7
+    },
+    {
+      "text": "one,",
+      "start": 55.745,
+      "end": 56.306,
+      "paragraph": 7
+    },
+    {
+      "text": "not",
+      "start": 56.341,
+      "end": 56.447,
+      "paragraph": 7
+    },
+    {
+      "text": "the",
+      "start": 56.464,
+      "end": 56.517,
+      "paragraph": 7
+    },
+    {
+      "text": "angry",
+      "start": 56.587,
+      "end": 56.938,
+      "paragraph": 7
+    },
+    {
+      "text": "one.",
+      "start": 57.025,
+      "end": 57.359,
+      "paragraph": 7
+    },
+    {
+      "text": "Because",
+      "start": 57.447,
+      "end": 58.061,
+      "paragraph": 7
+    },
+    {
+      "text": "in",
+      "start": 58.107,
+      "end": 58.201,
+      "paragraph": 7
+    },
+    {
+      "text": "every",
+      "start": 58.247,
+      "end": 58.482,
+      "paragraph": 7
+    },
+    {
+      "text": "version",
+      "start": 58.525,
+      "end": 58.832,
+      "paragraph": 7
+    },
+    {
+      "text": "he'd",
+      "start": 58.856,
+      "end": 58.973,
+      "paragraph": 7
+    },
+    {
+      "text": "imagined,",
+      "start": 59.035,
+      "end": 59.815,
+      "paragraph": 7
+    },
+    {
+      "text": "Lauren",
+      "start": 59.885,
+      "end": 60.306,
+      "paragraph": 7
+    },
+    {
+      "text": "was",
+      "start": 60.359,
+      "end": 60.517,
+      "paragraph": 7
+    },
+    {
+      "text": "the",
+      "start": 60.534,
+      "end": 60.587,
+      "paragraph": 7
+    },
+    {
+      "text": "problem.",
+      "start": 60.648,
+      "end": 61.148,
+      "paragraph": 7
+    },
+    {
+      "text": "He",
+      "start": 61.405,
+      "end": 61.92,
+      "paragraph": 7
+    },
+    {
+      "text": "never",
+      "start": 61.955,
+      "end": 62.131,
+      "paragraph": 7
+    },
+    {
+      "text": "imagined",
+      "start": 62.177,
+      "end": 62.552,
+      "paragraph": 7
+    },
+    {
+      "text": "her",
+      "start": 62.622,
+      "end": 62.832,
+      "paragraph": 7
+    },
+    {
+      "text": "walking",
+      "start": 62.876,
+      "end": 63.183,
+      "paragraph": 7
+    },
+    {
+      "text": "in",
+      "start": 63.23,
+      "end": 63.324,
+      "paragraph": 7
+    },
+    {
+      "text": "nervous",
+      "start": 63.368,
+      "end": 63.675,
+      "paragraph": 7
+    },
+    {
+      "text": "too,",
+      "start": 63.762,
+      "end": 64.447,
+      "paragraph": 7
+    },
+    {
+      "text": "holding",
+      "start": 64.482,
+      "end": 64.727,
+      "paragraph": 7
+    },
+    {
+      "text": "a",
+      "start": 64.815,
+      "end": 64.903,
+      "paragraph": 7
+    },
+    {
+      "text": "list",
+      "start": 64.938,
+      "end": 65.078,
+      "paragraph": 7
+    },
+    {
+      "text": "she'd",
+      "start": 65.113,
+      "end": 65.359,
+      "paragraph": 7
+    },
+    {
+      "text": "rewritten",
+      "start": 65.401,
+      "end": 65.78,
+      "paragraph": 7
+    },
+    {
+      "text": "twice.",
+      "start": 65.861,
+      "end": 66.341,
+      "paragraph": 7
+    },
+    {
+      "text": "He's",
+      "start": 66.922,
+      "end": 67.507,
+      "paragraph": 8
+    },
+    {
+      "text": "learned",
+      "start": 67.543,
+      "end": 67.788,
+      "paragraph": 8
+    },
+    {
+      "text": "that",
+      "start": 67.816,
+      "end": 67.928,
+      "paragraph": 8
+    },
+    {
+      "text": "the",
+      "start": 67.964,
+      "end": 68.069,
+      "paragraph": 8
+    },
+    {
+      "text": "real",
+      "start": 68.125,
+      "end": 68.35,
+      "paragraph": 8
+    },
+    {
+      "text": "conversation",
+      "start": 68.409,
+      "end": 69.121,
+      "paragraph": 8
+    },
+    {
+      "text": "is",
+      "start": 69.238,
+      "end": 69.472,
+      "paragraph": 8
+    },
+    {
+      "text": "often",
+      "start": 69.519,
+      "end": 69.753,
+      "paragraph": 8
+    },
+    {
+      "text": "kinder.",
+      "start": 69.809,
+      "end": 70.244,
+      "paragraph": 8
+    }
+  ]
+}
