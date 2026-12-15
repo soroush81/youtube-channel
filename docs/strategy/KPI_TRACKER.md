@@ -65,3 +65,7 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   Video 6 long: only ~1 view from the Short, 22 thumbnail impressions. Shorts viewers rarely click through; the bridge is
   subscribers (they get the long videos in Browse/notifications). Next: read subs gained + "stayed to watch" of S6;
   daily Shorts now backed by data; end-card "full story" on new Shorts.
+  S6 follow-up (owner): stayed to watch 61% (target ≥60% met), ~40 likes, 0 subscribers from ~1,200 views.
+  Read: the content holds people; nothing gives them a reason to follow (no series promise, no follow line, no channel
+  identity on screen). Fix: end card "Follow for a new psychology story every day" + "Full story ↑"; daily Shorts in one
+  recognizable look so the series itself is the reason to subscribe.
