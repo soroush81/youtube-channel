@@ -84,7 +84,14 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   use only what was actually read.
 - **Sensitive health topics** (ADHD etc.): the character has the condition; never diagnose viewers ("that isn't a
   diagnosis"); no symptom lists, treatment or medication talk; no mocking; professional-help line at the end.
-- **Thumbnails:** warm channel theme only (no off-brand palettes); make sure the character doesn't blend into the
+- **Thumbnails: bright style + creative-director process** (owner, 2026-12-13/15: old warm/grey thumbnails got CTR 3.2%
+  on video 4; "میخوام فرمت تامبنیل رو کامل عوض کنم ... رنگای هیجان انگیز"; brief in `docs/strategy/THUMBNAIL_BRIEF.md`).
+  This REPLACES the warm-only palette, "no neon" and the grey/warm before/after default below. For every video, without
+  being asked: insight → 3 concepts → draw the best (main) + runner-up (test) → QC at phone-feed size → send both.
+  Saturated background (a different colour per video), white-outlined sticker character with a clear emotion, ONE
+  metaphor/key detail with a red ring + arrow, 2–4 Anton words (white + yellow). Honest wording (a "?" keeps it true).
+  Examples: `stories/why_we_stay_up_late_thumbnail_v3.py` (E), `stories/spotlight_effect_thumbnail_v2.py` (J/L).
+- **Thumbnails (old, superseded 2026-12-13; kept for history):** warm channel theme only (no off-brand palettes); make sure the character doesn't blend into the
   orange background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
   Build them with the HTML/CSS template `modules/thumbnail_html.py` (same brand style + soft text shadow, glow behind
   the character, subtle grain; example `stories/adhd_just_focus_thumbnail.py`). No neon or glass effects (off-brand).
