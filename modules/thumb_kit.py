@@ -236,7 +236,7 @@ def big_head2(cx, cy, r, p: dict, face="calm", rim: str | None = None, sweat=Fal
          f'A{r * 1.0},{r * 1.25} 0 0 0 {cx - r * 1.0},{cy + r * 0.35} Z" fill="{hair}"/>',
          # hair highlight (key light, upper left)
          f'<path d="M{cx - r * 0.78},{cy - r * 0.35} Q{cx - r * 0.55},{cy - r * 0.85} {cx - r * 0.12},{cy - r * 0.9}" '
-         f'stroke="{_mix(hair, 0.45, "#ffffff")}" stroke-width="{r * 0.07}" fill="none" stroke-linecap="round" opacity="0.75"/>']
+         f'stroke="{_mix(hair, 0.45, "#ffffff")}" stroke-width="{r * 0.07}" fill="none" stroke-linecap="round" opacity="0.4"/>']
     if rim:
         b.append(f'<path d="M{cx + r * 0.55},{cy - r * 0.98} A{r * 1.08},{r * 1.12} 0 0 1 {cx + r * 1.08},{cy - r * 0.05} '
                  f'L{cx + r * 1.08},{cy + r * 1.15}" stroke="{rim}" stroke-width="{r * 0.06}" fill="none" '
