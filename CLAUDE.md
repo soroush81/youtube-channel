@@ -91,6 +91,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   Saturated background (a different colour per video), white-outlined sticker character with a clear emotion, ONE
   metaphor/key detail with a red ring + arrow, 2–4 Anton words (white + yellow). Honest wording (a "?" keeps it true).
   Examples: `stories/why_we_stay_up_late_thumbnail_v3.py` (E), `stories/spotlight_effect_thumbnail_v2.py` (J/L).
+  Draw faces with `thumb_kit.big_head2` (owner, 2026-12-15, "ابزارو ارتقا بده": brows, big eyes with highlights,
+  shading, hair highlight, rim light, sweat drop; faces worried/sad/happy/shocked/tired/calm/angry/hopeful); example
+  `stories/spotlight_effect_thumbnail_v3.py` (M). The old `big_head` stays for re-rendering older thumbnails.
 - **Thumbnails (old, superseded 2026-12-13; kept for history):** warm channel theme only (no off-brand palettes); make sure the character doesn't blend into the
   orange background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
   Build them with the HTML/CSS template `modules/thumbnail_html.py` (same brand style + soft text shadow, glow behind

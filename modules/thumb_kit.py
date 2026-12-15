@@ -150,3 +150,108 @@ def thought_cloud(cx, cy, w, h, inner="", tail=None) -> str:
             b.append(f'<circle cx="{cx + (tx - cx) * f}" cy="{cy + h * 0.45 + (ty - cy - h * 0.45) * f}" r="{rr}" fill="#f6ecdf"/>')
     b.append(inner)
     return "".join(b)
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# v2 faces (owner, 2026-12-15: "ابزارو ارتقا بده"; brief: expressive characters, cinematic light).
+# Eyebrows (the strongest emotion signal), big eyes with highlights, soft shading from a key light on the left,
+# a hair highlight and an optional coloured rim light on the right. big_head() above stays as it was, so older
+# thumbnails render the same.
+
+def _mix(c: str, k: float, to: str = "#000000") -> str:
+    a = [int(c.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4)]
+    b = [int(to.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4)]
+    return "#" + "".join(f"{round(x + (y - x) * k):02x}" for x, y in zip(a, b))
+
+
+FACES2 = {  # name: (eyes, brows, mouth)
+    "worried": ("big", "worried", "grimace"), "sad": ("down", "sad", "sad"), "happy": ("happy", "up", "open"),
+    "shocked": ("small_pupil", "high", "o"), "tired": ("half", "flat", "flat"), "calm": ("big", "flat", "smile"),
+    "angry": ("big", "angry", "grimace"), "hopeful": ("big", "up", "smile"),
+}
+
+
+def _eye2(ex, ey, r, kind, side) -> str:
+    rx, ry = r * 0.16, r * 0.19
+    if kind == "happy":
+        return (f'<path d="M{ex - rx},{ey + ry * 0.2} Q{ex},{ey - ry * 1.1} {ex + rx},{ey + ry * 0.2}" stroke="{DARK}" '
+                f'stroke-width="{r * 0.055}" fill="none" stroke-linecap="round"/>')
+    look_y = ry * 0.25 if kind == "down" else 0
+    pr = r * (0.06 if kind == "small_pupil" else 0.105)
+    out = [f'<ellipse cx="{ex}" cy="{ey}" rx="{rx}" ry="{ry}" fill="#ffffff" stroke="{DARK}" stroke-width="{r * 0.025}"/>',
+           f'<circle cx="{ex + side * r * 0.015}" cy="{ey + look_y}" r="{pr}" fill="#3a2a22"/>',
+           f'<circle cx="{ex + side * r * 0.015}" cy="{ey + look_y}" r="{pr * 0.55}" fill="{DARK}"/>',
+           f'<circle cx="{ex - pr * 0.35}" cy="{ey + look_y - pr * 0.4}" r="{pr * 0.32}" fill="#ffffff"/>',
+           f'<circle cx="{ex + pr * 0.4}" cy="{ey + look_y + pr * 0.35}" r="{pr * 0.14}" fill="#ffffff"/>']
+    if kind == "half":   # heavy upper lid
+        out.append(f'<path d="M{ex - rx * 1.05},{ey} A{rx * 1.05},{ry * 1.05} 0 0 1 {ex + rx * 1.05},{ey} Z" fill="{DARK}" opacity="0.85"/>')
+    return "".join(out)
+
+
+def _brow(ex, by, r, kind, side, color) -> str:
+    """side = -1 for the viewer's left eye, +1 for the right; 'inner' is the end nearer the nose."""
+    w = r * 0.15
+    inner, outer = ex - side * w, ex + side * w
+    dy = {"worried": (-0.12, 0.03), "sad": (-0.1, 0.06), "up": (-0.06, -0.03), "high": (-0.13, -0.1),
+          "flat": (0, 0), "angry": (0.08, -0.06)}[kind]
+    yi, yo = by + dy[0] * r, by + dy[1] * r
+    return (f'<path d="M{inner},{yi} Q{(inner + outer) / 2},{min(yi, yo) - r * 0.05} {outer},{yo}" stroke="{color}" '
+            f'stroke-width="{r * 0.075}" fill="none" stroke-linecap="round"/>')
+
+
+def _mouth2(cx, my, r, kind) -> str:
+    if kind == "grimace":   # tense, slightly open, wavy
+        return (f'<path d="M{cx - r * 0.17},{my + r * 0.07} Q{cx - r * 0.08},{my - r * 0.02} {cx},{my + r * 0.05} '
+                f'Q{cx + r * 0.08},{my + r * 0.12} {cx + r * 0.17},{my + r * 0.03}" stroke="{DARK}" stroke-width="{r * 0.045}" '
+                f'fill="none" stroke-linecap="round"/>')
+    if kind == "o":
+        return f'<ellipse cx="{cx}" cy="{my + r * 0.08}" rx="{r * 0.08}" ry="{r * 0.11}" fill="{DARK}"/>'
+    return _mouth(cx, my, r, kind)
+
+
+def big_head2(cx, cy, r, p: dict, face="calm", rim: str | None = None, sweat=False) -> str:
+    """Like big_head(), with brows, big eyes, shading, hair highlight and an optional rim light colour."""
+    skin, hair, shirt = p["skin"], p["hair"], p["shirt"]
+    eyes, brows, mouth = FACES2[face]
+    uid = f"h{int(cx)}_{int(cy)}_{int(r)}"
+    fx, fy, frx, fry = cx, cy + r * 0.12, r * 0.84, r * 0.92
+    b = [f'<defs><clipPath id="{uid}f"><ellipse cx="{fx}" cy="{fy}" rx="{frx}" ry="{fry}"/></clipPath>'
+         f'<clipPath id="{uid}s"><ellipse cx="{cx}" cy="{cy + r * 2.45}" rx="{r * 1.75}" ry="{r * 1.2}"/></clipPath></defs>',
+         # hair behind
+         f'<path d="M{cx - r * 1.08},{cy + r * 1.25} L{cx - r * 1.08},{cy - r * 0.05} A{r * 1.08},{r * 1.12} 0 0 1 {cx + r * 1.08},{cy - r * 0.05} '
+         f'L{cx + r * 1.08},{cy + r * 1.25} Q{cx},{cy + r * 1.45} {cx - r * 1.08},{cy + r * 1.25} Z" fill="{hair}"/>',
+         # shirt with shading on the right
+         f'<ellipse cx="{cx}" cy="{cy + r * 2.45}" rx="{r * 1.75}" ry="{r * 1.2}" fill="{shirt}"/>',
+         f'<g clip-path="url(#{uid}s)"><ellipse cx="{cx + r * 1.2}" cy="{cy + r * 2.6}" rx="{r * 1.1}" ry="{r * 1.3}" '
+         f'fill="{_mix(shirt, 0.22)}" opacity="0.5"/></g>',
+         f'<rect x="{cx - r * 0.22}" y="{cy + r * 0.8}" width="{r * 0.44}" height="{r * 0.6}" fill="{skin}"/>',
+         f'<path d="M{cx - r * 0.34},{cy + r * 1.3} Q{cx},{cy + r * 1.62} {cx + r * 0.34},{cy + r * 1.3}" fill="{skin}"/>',
+         f'<ellipse cx="{cx}" cy="{cy + r * 0.98}" rx="{r * 0.26}" ry="{r * 0.12}" fill="{_mix(skin, 0.3)}" opacity="0.7"/>',
+         # face: shaded base, lit part offset to the key light (left)
+         f'<ellipse cx="{fx}" cy="{fy}" rx="{frx}" ry="{fry}" fill="{_mix(skin, 0.18)}"/>',
+         f'<g clip-path="url(#{uid}f)"><ellipse cx="{fx - r * 0.1}" cy="{fy - r * 0.04}" rx="{frx * 0.97}" ry="{fry}" fill="{skin}"/></g>',
+         # fringe with a centre parting
+         f'<path d="M{cx - r * 1.0},{cy + r * 0.35} L{cx - r * 0.84},{cy + r * 0.35} Q{cx - r * 0.8},{cy - r * 0.62} {cx},{cy - r * 0.42} '
+         f'Q{cx + r * 0.8},{cy - r * 0.62} {cx + r * 0.84},{cy + r * 0.35} L{cx + r * 1.0},{cy + r * 0.35} '
+         f'A{r * 1.0},{r * 1.25} 0 0 0 {cx - r * 1.0},{cy + r * 0.35} Z" fill="{hair}"/>',
+         # hair highlight (key light, upper left)
+         f'<path d="M{cx - r * 0.78},{cy - r * 0.35} Q{cx - r * 0.55},{cy - r * 0.85} {cx - r * 0.12},{cy - r * 0.9}" '
+         f'stroke="{_mix(hair, 0.45, "#ffffff")}" stroke-width="{r * 0.07}" fill="none" stroke-linecap="round" opacity="0.75"/>']
+    if rim:
+        b.append(f'<path d="M{cx + r * 0.55},{cy - r * 0.98} A{r * 1.08},{r * 1.12} 0 0 1 {cx + r * 1.08},{cy - r * 0.05} '
+                 f'L{cx + r * 1.08},{cy + r * 1.15}" stroke="{rim}" stroke-width="{r * 0.06}" fill="none" '
+                 f'stroke-linecap="round" opacity="0.9"/>')
+    ey = cy + r * 0.2
+    brow_c = _mix(hair, 0.25)
+    for side, ex in ((-1, cx - r * 0.34), (1, cx + r * 0.34)):
+        b.append(_eye2(ex, ey, r, eyes, side))
+        b.append(_brow(ex, ey - r * 0.3, r, brows, side, brow_c))
+    b += [f'<circle cx="{cx + d * r * 0.55}" cy="{cy + r * 0.52}" r="{r * 0.12}" fill="{CHEEK}" opacity="0.65"/>' for d in (-1, 1)]
+    b.append(f'<path d="M{cx + r * 0.02},{cy + r * 0.32} q{r * 0.05},{r * 0.1} {-r * 0.03},{r * 0.13}" stroke="{_mix(skin, 0.35)}" '
+             f'stroke-width="{r * 0.03}" fill="none" stroke-linecap="round"/>')   # small nose
+    b.append(_mouth2(cx, cy + r * 0.6, r, mouth))
+    if sweat:
+        sx, sy = cx + r * 0.88, cy - r * 0.1
+        b.append(f'<path d="M{sx},{sy - r * 0.3} Q{sx + r * 0.2},{sy + r * 0.04} {sx},{sy + r * 0.14} '
+                 f'Q{sx - r * 0.2},{sy + r * 0.04} {sx},{sy - r * 0.3} Z" fill="#8fd3ff" stroke="{DARK}" stroke-width="{r * 0.03}"/>')
+    return "".join(b)
