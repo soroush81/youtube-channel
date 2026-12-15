@@ -61,3 +61,7 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   Read: YouTube *does* test every video on the home feed (Browse ~80% of views; so no "made for kids" block). It shows a
   video to ~200 people, then judges CTR + watch time. Video 4 failed the test on CTR (3.2%); video 3 passed weakly (~6%) and
   keeps trickling. Search ~0 and suggested <10%: no other videos of ours to be suggested next to yet.
+- 2026-12-15/16 Short S6 (spotlight, Related video = video 6): ~1,200 views and still rising (best Short so far; S2 had 135).
+  Video 6 long: only ~1 view from the Short, 22 thumbnail impressions. Shorts viewers rarely click through; the bridge is
+  subscribers (they get the long videos in Browse/notifications). Next: read subs gained + "stayed to watch" of S6;
+  daily Shorts now backed by data; end-card "full story" on new Shorts.
