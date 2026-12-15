@@ -1,3 +1,5 @@
+> **Withdrawn 2026-12-16:** the owner prefers the original full-screen style of S5/S6. Do not upload these bright versions.
+
 # Daily Shorts, bright style (started 2026-12-16; owner: "آره شروع کن")
 
 One Short a day at 19:30 NL. Same approved narration and story as before (no new audio); new look: colour background,

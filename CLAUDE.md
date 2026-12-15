@@ -125,6 +125,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   copy of a file with the same name. For changed lines, also send short clips of just those moments.
 - **Shorts captions** (owner, 2026-12-06, after checking on the phone): burned-in captions sit lower (bottom margin
   440 px of 1920, set in `modules/video_editor.py`), still clear of the Shorts title and buttons.
+- **Shorts keep the original full-screen look** (owner, 2026-12-16, after the bright "framed card" test,
+  `modules/short_style_v2.py`: "این قاب داره رو خوشم نمیاد ... همین فرمت ویدیوی متحرک ... S5 و S6 که خوب ویو خورد"):
+  full-screen moving illustrations as in S5/S6 (normal `produce(aspect="9:16")`). Don't use the framed style.
 - **Shorts open on the strongest line** (owner, 2026-12-07; S3 opened on calm small talk and only 45% stayed):
   the first 1–3 s are a confession, a conflict line or a surprising moment, never scene-setting. Target "stayed to
   watch" ≥ 60%; keep Shorts ≤ ~70 s. `pipeline retention` runs Shorts-specific checks (`check_short`); judge the
