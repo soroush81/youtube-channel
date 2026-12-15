@@ -1,0 +1,8 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 95, "american": 99, "spoken": 97, "tone": 96},
+  "issues": [],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "Editor pass by Claude with the owner's no-boring rule: every research block is under ~45 s and followed by a story beat; one open loop (the Friday meeting, planted 1:20, paid off ~5:00) plus a callback ('Sure, no problem.') closed in the meeting; prediction prompt before the S3 number; mid-video two-heads twist (Lauren was nervous too). Fixed: heteronym 'tears up' -> 'gets teary'; softened 'usually kinder' -> 'often kinder' and 'at least as likely' (unsupported) -> 'might be closer to the truth'. Claims checked against research_report.json: 'nearly half' = 47.0% rehearsal (S1 Study 1); 'most before the real one' = proactivity in over 58% of entries (S1); self-dominance described as a theory attribute ('researchers describe'); conflict-linkage rumination framed as the researchers' suspicion; S2 forward = most common direction (42% future vs 26% past), planning most-cited function; S3 framed as a small clinical sample with limits, 91.4% -> 'about nine in ten', 30.1% -> 'almost a third'."
+}
