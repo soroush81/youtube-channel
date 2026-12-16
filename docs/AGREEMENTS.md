@@ -3,10 +3,12 @@
 Open items first. When one is done, move it to "Done" with the date.
 
 ## Open
+- **New follow-worthy Short** (owner 2026-12-16: "یه شورت جذاب مناسب کانال بسازیم با یه موضوع جذاب فالوئر بگیر"):
+  pitched 3 story ideas + a series format; waiting for the owner's pick. Pure story, animated, visual follow card.
 - **Animation** (agreed 2026-12-15, reminded 2026-12-16 "مگه قرار نشد انیمیشن بشه"): Shorts (and then long videos)
   get real animation, not still images with a camera move. In progress: Short "You too" (`stories/you_too_short.py`,
   engine `modules/svg_anim.py`).
-- **Short "You too"**: spoken follow line removed (owner: "خیلی تابلو و بد"); visual card only; research paragraph
+- **Short "You too"** (ON HOLD, owner 2026-12-16: "الان این موضوعو ول کن"): spoken follow line removed (owner: "خیلی تابلو و بد"); visual card only; research paragraph
   replaced by the sister saying the insight (script v006, ~66 credits, waiting for owner OK). Deliver animated.
 - **Daily Shorts** (`docs/strategy/RESET_PLAN_2026-12.md`): new Shorts from videos 3–6.
 - **Unresolved facts:** which Short got the 1,200 views (S5 sleep or S6 spotlight)? Which of S3b/S4/S5 are already
