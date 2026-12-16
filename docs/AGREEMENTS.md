@@ -24,6 +24,10 @@ Open items first. When one is done, move it to "Done" with the date.
 - Recurring cast (Emma, Leo, Noah, Maya...) so viewers recognise the channel.
 
 ## Standing style decisions
+- Shorts characters (owner 2026-12-16, after Short k v1: "شخصیتا بیش از حد بزرگن ... محیطم نشون داده بشه ... چشما معمولی ...
+  در حد شورت ۶ و ۷"): the S5/S6 illustration-kit look: normal-size characters (illustration_kit figure()/up(), dot
+  eyes) inside a full environment; no giant big_head2 busts in Shorts (big_head2 stays for thumbnails). Eyes a bit
+  more open than S5/S6 (owner: "چشا بسته اس یه کم بازتر"): small open eyes with a highlight, normal size.
 - Shorts: pure story, no research/studies/numbers/charts; the insight is said inside the story (2026-12-16).
 - Shorts: full-screen moving illustrations (S5/S6 look), never the framed card style.
 - Shorts end: visual FOLLOW card only, never a spoken CTA.

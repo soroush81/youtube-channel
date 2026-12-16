@@ -136,7 +136,8 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   Never add a spoken follow/subscribe line.
 - **Shorts are animated, not still pictures** (owner, 2026-12-16, "مگه قرار نشد انیمیشن بشه"): characters blink, talk
   when they speak, move; objects move (water, road, bars grow). Engine `modules/svg_anim.py` (frame(t) -> SVG, piped to
-  ffmpeg; `video_editor` uses `<scene>.anim.mp4` instead of a camera move).
+  ffmpeg; `video_editor` uses `<scene>.anim.mp4` instead of a camera move). Characters stay normal size in a full
+  environment, S5/S6 illustration-kit look with dot eyes (owner, 2026-12-16: big `big_head2` busts were "بیش از حد بزرگ").
 - **Keep agreements** (owner, 2026-12-16: "بعضی چیزا رو فراموش میکنی"): every agreement goes into
   `docs/AGREEMENTS.md` the same day; read it at the start of every session and before building anything.
 - **Shorts are pure story, no research block** (owner, 2026-12-16: "قرار دادن تحقیق تو شورت خیلی بورینگش میکنه ...
