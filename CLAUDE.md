@@ -137,9 +137,11 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   ffmpeg; `video_editor` uses `<scene>.anim.mp4` instead of a camera move).
 - **Keep agreements** (owner, 2026-12-16: "بعضی چیزا رو فراموش میکنی"): every agreement goes into
   `docs/AGREEMENTS.md` the same day; read it at the start of every session and before building anything.
-- **Shorts can be original stories** (owner, 2026-12-16, "یه شورت متفاوت ... با یه خط داستانی متفاوت"): besides excerpts,
-  a Short may tell a new standalone story about a video's research (~50–60 s, new narration, cost approved first),
-  e.g. `stories/you_too_short.py`. On-screen citation is fine; the narration may say just "researchers" (owner's choice).
+- **Shorts are pure story, no research block** (owner, 2026-12-16: "قرار دادن تحقیق تو شورت خیلی بورینگش میکنه ...
+  کلا داستانی و نکته تو داستان گفته بشه"): no studies, numbers, researchers or charts in a Short. The insight is said
+  inside the story, ideally by a character ("Everyone's too busy replaying their own."), and a twist proves it. The
+  source can stay in the description. Shorts may be new standalone stories (~45–60 s, new narration, cost approved
+  first), e.g. `stories/you_too_short.py`. Excerpts from long videos skip their research paragraphs.
 - **Shorts open on the strongest line** (owner, 2026-12-07; S3 opened on calm small talk and only 45% stayed):
   the first 1–3 s are a confession, a conflict line or a surprising moment, never scene-setting. Target "stayed to
   watch" ≥ 60%; keep Shorts ≤ ~70 s. `pipeline retention` runs Shorts-specific checks (`check_short`); judge the
