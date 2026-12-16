@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-16T10:40:59+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v002.md",
-      "sha256": "68339ca5413dbddd330a092e0819b1e8555c2c56859bd3c2dcd9a52d4f1de045",
-      "notes": "v002 adds a spoken follow line at the end. Owner: 'Sorry but follow part is not in the voice', then 'yes' to the line 'Follow for more stories about why we do what we do.' at ~26 credits (2026-12-16)."
+      "at": "2026-12-16T15:29:44+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v004.md",
+      "sha256": "97762b961edf82c8ba3268261a166347d88a4bb2d1a7536bac995fbb56cb9503",
+      "notes": "v004 = v003 + one key line ('Nobody did.') so automatic key lines don't cover the speech bubbles; spoken text unchanged."
     }
   },
   "log": [
@@ -26,6 +26,24 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v002.md",
       "sha256": "68339ca5413dbddd330a092e0819b1e8555c2c56859bd3c2dcd9a52d4f1de045",
       "notes": "v002 adds a spoken follow line at the end. Owner: 'Sorry but follow part is not in the voice', then 'yes' to the line 'Follow for more stories about why we do what we do.' at ~26 credits (2026-12-16).",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T15:23:46+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v003.md",
+      "sha256": "09cbdfae86a1a6fe2c3d67e11789137d0050f0a373381326c489e68dfc037cbd",
+      "notes": "v003 = v002 text unchanged + image directives. Owner: 'Okay good create short for it' (2026-12-16).",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T15:29:44+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v004.md",
+      "sha256": "97762b961edf82c8ba3268261a166347d88a4bb2d1a7536bac995fbb56cb9503",
+      "notes": "v004 = v003 + one key line ('Nobody did.') so automatic key lines don't cover the speech bubbles; spoken text unchanged.",
       "event": "approved"
     }
   ]

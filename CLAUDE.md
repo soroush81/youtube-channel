@@ -128,6 +128,13 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Shorts keep the original full-screen look** (owner, 2026-12-16, after the bright "framed card" test,
   `modules/short_style_v2.py`: "این قاب داره رو خوشم نمیاد ... همین فرمت ویدیوی متحرک ... S5 و S6 که خوب ویو خورد"):
   full-screen moving illustrations as in S5/S6 (normal `produce(aspect="9:16")`). Don't use the framed style.
+- **Shorts end on a FOLLOW card, spoken too** (owner, 2026-12-16: a Short got 1,200 views, 61% stayed, 0 subscribers;
+  "follow part is not in the voice"): after the final render run `python -m modules.short_endcard <id>` (card: follow +
+  subscribe + arrow to the Related-video link; upload `<id>_final_9x16_follow.mp4`). New-narration Shorts end with the
+  spoken line "Follow for more stories about why we do what we do." (its own last paragraph; the card shows as it starts).
+- **Shorts can be original stories** (owner, 2026-12-16, "یه شورت متفاوت ... با یه خط داستانی متفاوت"): besides excerpts,
+  a Short may tell a new standalone story about a video's research (~50–60 s, new narration, cost approved first),
+  e.g. `stories/you_too_short.py`. On-screen citation is fine; the narration may say just "researchers" (owner's choice).
 - **Shorts open on the strongest line** (owner, 2026-12-07; S3 opened on calm small talk and only 45% stayed):
   the first 1–3 s are a confession, a conflict line or a surprising moment, never scene-setting. Target "stayed to
   watch" ≥ 60%; keep Shorts ≤ ~70 s. `pipeline retention` runs Shorts-specific checks (`check_short`); judge the

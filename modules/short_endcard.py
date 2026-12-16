@@ -33,6 +33,7 @@ def end_card(out: Path) -> None:
         d.text((W / 2, 780 + i * 100), line, font=mid, fill="#111111", anchor="mm")
     d.rounded_rectangle([W / 2 - 240, 960, W / 2 + 240, 1080], radius=60, fill="#FF2E3F")
     d.text((W / 2, 1020), "SUBSCRIBE", font=mid, fill="#ffffff", anchor="mm")
+    d.rectangle([0, 1170, W, 1760], fill=(14, 14, 24, 255))   # hides the burned-in caption under the card text
     d.text((W / 2, 1300), "FULL STORY: TAP THE LINK", font=mid, fill="#FFD60A", anchor="mm",
            stroke_width=8, stroke_fill="#111111")
     ax, ay = 300, 1390                                    # arrow down-left, toward the Related-video link
@@ -46,20 +47,28 @@ def _dur(p: Path) -> float:
                                           "default=nw=1:nk=1", str(p)], text=True))
 
 
-def add_follow_card(src: Path, out: Path) -> Path:
+def add_follow_card(src: Path, out: Path, start: float | None = None, hold: float = END) -> Path:
+    """start = when the card appears (e.g. the spoken follow line); default: the end of the narration."""
     dur = _dur(src)
+    start = dur if start is None else start
     with tempfile.TemporaryDirectory() as t:
         card = Path(t) / "card.png"
         end_card(card)
-        fc = (f"[0:v]tpad=stop_mode=clone:stop_duration={END}[b];"
-              f"[b][1:v]overlay=0:0:enable='gte(t,{dur:.3f})',format=yuv420p[v];[0:a]apad=pad_dur={END}[a]")
+        fc = (f"[0:v]tpad=stop_mode=clone:stop_duration={hold}[b];"
+              f"[b][1:v]overlay=0:0:enable='gte(t,{start:.3f})',format=yuv420p[v];[0:a]apad=pad_dur={hold}[a]")
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-loop", "1", "-i", str(card), "-filter_complex", fc,
-                        "-map", "[v]", "-map", "[a]", "-t", f"{dur + END:.3f}", "-c:v", "libx264", "-crf", "18",
+                        "-map", "[v]", "-map", "[a]", "-t", f"{dur + hold:.3f}", "-c:v", "libx264", "-crf", "18",
                         "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], check=True)
     return out
 
 
 if __name__ == "__main__":
+    import json
     vid = sys.argv[1]
-    exp = ROOT / "data" / "projects" / vid / "exports"
-    print(add_follow_card(exp / f"{vid}_final_9x16.mp4", exp / f"{vid}_final_9x16_follow.mp4"))
+    prj = ROOT / "data" / "projects" / vid
+    segs = json.loads((prj / "audio" / "manifest.json").read_text())["segments"]
+    last = segs[-1]                                       # a spoken "Follow for more..." line shows the card as it starts
+    spoken = last["display_text"].lower().startswith("follow")
+    exp = prj / "exports"
+    print(add_follow_card(exp / f"{vid}_final_9x16.mp4", exp / f"{vid}_final_9x16_follow.mp4",
+                          start=last["start"] if spoken else None, hold=1.5 if spoken else END))
