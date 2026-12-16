@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T20:21:05+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v004.md",
+      "sha256": "d14ed311ce3699d06ad00375a4dbc09dc48574c2a06f920f38dca08b83a13a7c",
+      "notes": "Owner: 'اوکیه، ضبطش کن' after reading script v004 and the ~372-credit estimate (2026-12-16)."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T20:21:05+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v004.md",
+      "sha256": "d14ed311ce3699d06ad00375a4dbc09dc48574c2a06f920f38dca08b83a13a7c",
+      "notes": "Owner: 'اوکیه، ضبطش کن' after reading script v004 and the ~372-credit estimate (2026-12-16).",
+      "event": "approved"
+    }
+  ]
+}
