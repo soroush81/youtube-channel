@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v007.md",
       "sha256": "2244bea1f682d83febdad0cf5f2228ee06d59dcf61c0982d8401d9b4b5ae153e",
       "notes": "v007 = v006 + spoken last line, owner chose option 2: 'آره دو خوبه'; replaces the visual follow card (owner: 'اون فالو رو اخرش بردار')"
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T22:30:56+00:00",
+      "artifact": "data/projects/short-k/exports/short-k_final_9x16_upload.mp4",
+      "sha256": "ab5a38560d8430938cbd79286e8136f3ccbddb80b6627521cb027318c17f7964",
+      "notes": "owner: 'خوبه' on preview v3 (spoken follow line, no card, 1.2 s tail)"
     }
   },
   "log": [
@@ -44,6 +52,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v007.md",
       "sha256": "2244bea1f682d83febdad0cf5f2228ee06d59dcf61c0982d8401d9b4b5ae153e",
       "notes": "v007 = v006 + spoken last line, owner chose option 2: 'آره دو خوبه'; replaces the visual follow card (owner: 'اون فالو رو اخرش بردار')",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T22:30:56+00:00",
+      "artifact": "data/projects/short-k/exports/short-k_final_9x16_upload.mp4",
+      "sha256": "ab5a38560d8430938cbd79286e8136f3ccbddb80b6627521cb027318c17f7964",
+      "notes": "owner: 'خوبه' on preview v3 (spoken follow line, no card, 1.2 s tail)",
       "event": "approved"
     }
   ]

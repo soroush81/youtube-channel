@@ -21,6 +21,7 @@ Owner (2026-12-05): all videos before video 7 are already uploaded/scheduled ("�
 | 7 | why-we-imagine-fake-scenarios | Why You Can't Stop Imagining Fake Scenarios | Approved 2026-12-05 ("خوبه، تأیید، پکیج آپلود رو آماده کن"); upload package ready; proposed Sat 2026-12-26 19:00 NL (to confirm); thumbnail B2 (I WON. / (IN MY HEAD)) main, A (ROUND 47.) for Test & Compare |
 | 8 | adhd-just-focus | Why "Just Focus" Doesn't Work (ADHD) | Approved 2026-12-05 ("خوبه"), re-approved 2026-12-09 at tempo 1.25 (6:16, "خوبه"); 24 tags; library folder exports/library/08_adhd-just-focus; proposed Sat 2027-01-02 19:00 NL (to confirm); thumbnail B (NOT LAZY.) main, A (ALL DAY.) test |
 | 9 | positive-thinking | Why Positive Thinking Doesn't Work (And What Does) | Approved 2026-12-07 ("خوبه"), re-approved 2026-12-08 at tempo 1.15 ("خوبه"): 5:59; library exports/library/09_positive-thinking; proposed Sat 2027-01-09 19:00 NL (to confirm); thumbnail G (ChatGPT, DON'T JUST DREAM.) main, I test |
+| Sk | short-k | When He Replies "k" (Short) | Final approved 2026-12-16 ("خوبه"); first animated story Short (new channel model); upload package ready; proposed Fri 2026-12-18 19:30 NL; Related video: video 2 now, video 7 once public |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next

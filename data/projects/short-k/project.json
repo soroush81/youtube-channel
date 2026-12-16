@@ -20,7 +20,7 @@
     "created_at": "2026-12-16T20:13:09+00:00",
     "similar_to": []
   },
-  "stage": "FINAL_QC",
+  "stage": "FINAL_APPROVED",
   "created_at": "2026-12-16T20:13:09+00:00",
   "source_video": null,
   "history": [
@@ -191,6 +191,11 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-k/exports/short-k_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-16T22:30:58+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat)"
     }
   ],
   "narration_tempo": 1.2
