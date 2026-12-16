@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-16T09:27:25+00:00",
+  "created_at": "2026-12-16T10:41:06+00:00",
   "script_title": "Why You Replay Awkward Moments All Night",
   "format": "short",
   "narrator": {
@@ -7,7 +7,7 @@
     "model_id": "eleven_v3",
     "tempo": 1.2
   },
-  "duration": 54.467,
+  "duration": 57.724,
   "audio": "/home/user/youtube-channel/data/projects/short-you-too/audio/narration.wav",
   "segments": [
     {
@@ -89,6 +89,16 @@
       "display_text": "He was sure the whole room noticed. Nobody did. Not even Noah.",
       "tts_text": "He was sure the whole room noticed. Nobody did. Not even Noah.",
       "key": "df2b86f9a3086ff0"
+    },
+    {
+      "index": 8,
+      "section": "CONCLUSION",
+      "start": 54.917,
+      "end": 57.724,
+      "pause_after": 0.0,
+      "display_text": "Follow for more stories about why we do what we do.",
+      "tts_text": "Follow for more stories about why we do what we do.",
+      "key": "296368b30a0d9ea7"
     }
   ],
   "words": [
@@ -1075,6 +1085,72 @@
       "start": 54.12149633333334,
       "end": 54.454829666666676,
       "paragraph": 7
+    },
+    {
+      "text": "Follow",
+      "start": 54.91693900000001,
+      "end": 55.116939000000016,
+      "paragraph": 8
+    },
+    {
+      "text": "for",
+      "start": 55.15027233333335,
+      "end": 55.25027233333335,
+      "paragraph": 8
+    },
+    {
+      "text": "more",
+      "start": 55.29027233333335,
+      "end": 55.450272333333345,
+      "paragraph": 8
+    },
+    {
+      "text": "stories",
+      "start": 55.50860566666668,
+      "end": 55.91693900000001,
+      "paragraph": 8
+    },
+    {
+      "text": "about",
+      "start": 55.96110566666668,
+      "end": 56.18360566666668,
+      "paragraph": 8
+    },
+    {
+      "text": "why",
+      "start": 56.25027233333335,
+      "end": 56.450272333333345,
+      "paragraph": 8
+    },
+    {
+      "text": "we",
+      "start": 56.516939000000015,
+      "end": 56.65027233333335,
+      "paragraph": 8
+    },
+    {
+      "text": "do",
+      "start": 56.71693900000001,
+      "end": 56.85027233333334,
+      "paragraph": 8
+    },
+    {
+      "text": "what",
+      "start": 56.93027233333335,
+      "end": 57.25027233333335,
+      "paragraph": 8
+    },
+    {
+      "text": "we",
+      "start": 57.31693900000001,
+      "end": 57.450272333333345,
+      "paragraph": 8
+    },
+    {
+      "text": "do.",
+      "start": 57.494439000000014,
+      "end": 57.71693900000001,
+      "paragraph": 8
     }
   ]
 }

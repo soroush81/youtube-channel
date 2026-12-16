@@ -54,6 +54,29 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 54.467
+    },
+    {
+      "ts": "2026-12-16T10:40:58+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-16T10:40:59+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-16T10:40:59+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-16T10:41:07+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 57.724
     }
   ],
   "narration_tempo": 1.2
