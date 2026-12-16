@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T09:26:54+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v001.md",
+      "sha256": "40d3054cb9935f25493d4e18cdd28ee9b73300212967191d98789416e00742f8",
+      "notes": "Owner: 'Approve and record' after reading the full script and the ~440-credit estimate (2026-12-16). Story approved earlier: 'اوکیه، متنشو بنویس ولی لازم نیست اسم محقق بیاری'."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T09:26:54+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v001.md",
+      "sha256": "40d3054cb9935f25493d4e18cdd28ee9b73300212967191d98789416e00742f8",
+      "notes": "Owner: 'Approve and record' after reading the full script and the ~440-credit estimate (2026-12-16). Story approved earlier: 'اوکیه، متنشو بنویس ولی لازم نیست اسم محقق بیاری'.",
+      "event": "approved"
+    }
+  ]
+}

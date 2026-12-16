@@ -1,0 +1,60 @@
+{
+  "video_id": "short-you-too",
+  "format": "short",
+  "idea": {
+    "id": "short-you-too",
+    "working_title": "Why You Replay Awkward Moments All Night (Short)",
+    "topic": "the spotlight effect: overestimating how much others notice our appearance and mistakes",
+    "target_audience": "adults who replay small embarrassments",
+    "viewer_problem": "I made one mistake and I'm sure everyone saw it.",
+    "emotional_hook": "saying \"You too\" when the waiter says \"Enjoy your meal\"; nobody else remembers it",
+    "main_takeaway": "Others notice us far less than we think; the spotlight is mostly in our own head.",
+    "storytelling_angle": "Noah replays one awkward line all night; twist: the waiter is replaying his own",
+    "thumbnail_concept": "Not needed for Shorts.",
+    "format": "short",
+    "estimated_minutes": 1.0,
+    "research_requirements": [
+      "Gilovich, Medvec & Savitsky (2000), JPSP 78(2), 211-222: read the full text, verify designs and numbers"
+    ],
+    "originality_notes": "Original standalone story (new narration), same research as video 6.",
+    "evergreen_score": 9,
+    "status": "next",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": []
+  },
+  "stage": "AUDIO_QC",
+  "created_at": "2026-12-16T09:26:32+00:00",
+  "source_video": "spotlight-effect",
+  "history": [
+    {
+      "ts": "2026-12-16T09:26:43+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-16T09:26:50+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-16T09:26:51+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-16T09:26:54+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-16T09:27:26+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 54.467
+    }
+  ],
+  "narration_tempo": 1.2
+}
