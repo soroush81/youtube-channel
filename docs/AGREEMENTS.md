@@ -4,7 +4,8 @@ Open items first. When one is done, move it to "Done" with the date.
 
 ## Open
 - **Short "k"** (owner 2026-12-16: "آره قبوله، با شورت k شروع کن"): script v004 approved and recorded; fully animated
-  (`stories/k_short.py`, 13 scenes); preview v1 sent, waiting for owner feedback.
+  (`stories/k_short.py`, 13 scenes); v1 rejected (characters too big). v2 look approved from a 7 s sample (owner:
+  "خوبه"): `stories/k_short_v2.py`; building the rest in this look.
 - **Animation** (agreed 2026-12-15, reminded 2026-12-16 "مگه قرار نشد انیمیشن بشه"): Shorts (and then long videos)
   get real animation, not still images with a camera move. In progress: Short "You too" (`stories/you_too_short.py`,
   engine `modules/svg_anim.py`).
