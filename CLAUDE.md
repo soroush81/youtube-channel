@@ -8,8 +8,10 @@ language they use. Keep replies short and practical; the owner reads on a phone.
   American English narration, global audience (US-first). Name was checked for trademark risk (Nov 2026): keep it.
 - Each long video: one everyday story with recurring illustrated characters, real peer-reviewed research
   (verified by reading the source), honest limits, 3 small takeaways, warm ending. ~6 min from video 9 (5.5–6.8; was 8–9).
-- Shorts: cut from the approved long video (reuse its narration, zero TTS cost): `modules/short_excerpt.py`,
-  examples `stories/never_ask_short.py`, `stories/im_fine_short.py`.
+- **Channel model from 2026-12-16** (owner: "آره قبوله"; details in `docs/AGREEMENTS.md`): Shorts are standalone
+  animated story moments with a twist (~5–7/week, any everyday-psychology topic, no research block); the best Short of
+  the week becomes the next long video, which opens on that moment and goes deeper (research inside the story + tips).
+  Excerpt Shorts from long videos (`modules/short_excerpt.py`) are still possible, without research paragraphs.
 - Playlist: "The Stories We Tell Ourselves" (long videos only).
 - **Strategy:** `docs/strategy/GROWTH_PLAN.md` (positioning, 4 content pillars, formats, retention framework,
   monetization path, weekly schedule). Weekly numbers go in `docs/strategy/KPI_TRACKER.md`. Every idea has a

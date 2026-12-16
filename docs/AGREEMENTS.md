@@ -3,8 +3,8 @@
 Open items first. When one is done, move it to "Done" with the date.
 
 ## Open
-- **New follow-worthy Short** (owner 2026-12-16: "یه شورت جذاب مناسب کانال بسازیم با یه موضوع جذاب فالوئر بگیر"):
-  pitched 3 story ideas + a series format; waiting for the owner's pick. Pure story, animated, visual follow card.
+- **Short "k"** (owner 2026-12-16: "آره قبوله، با شورت k شروع کن"): first Short of the new model. Pure story, animated,
+  visual follow card. Script sent for approval before any recording.
 - **Animation** (agreed 2026-12-15, reminded 2026-12-16 "مگه قرار نشد انیمیشن بشه"): Shorts (and then long videos)
   get real animation, not still images with a camera move. In progress: Short "You too" (`stories/you_too_short.py`,
   engine `modules/svg_anim.py`).
@@ -15,6 +15,13 @@ Open items first. When one is done, move it to "Done" with the date.
   public (avoid duplicates)?
 - **Owner's decisions pending:** video 5 title -> "Psychology of People Who Stay Up Late (Even When Tired)";
   video 3 title -> "Why You Keep Hiding Your True Feelings"; channel banner/About text.
+
+## Channel model (owner 2026-12-16: "آره قبوله")
+- Shorts = one everyday moment, pure story + twist, animated, ~5–7 a week, any psychology topic (not only past videos).
+  They also test ideas: the best Short of the week becomes the next long video.
+- Long videos = the same moment and character, deeper: why it happens (short research inside the story), 2–3 practical
+  tips, warm ending; ~6 min, title in search words. Each Short links to its long video as "Related video".
+- Recurring cast (Emma, Leo, Noah, Maya...) so viewers recognise the channel.
 
 ## Standing style decisions
 - Shorts: pure story, no research/studies/numbers/charts; the insight is said inside the story (2026-12-16).
