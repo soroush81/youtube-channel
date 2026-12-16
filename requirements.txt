@@ -12,3 +12,4 @@ pytest>=8.0
 # Optional — install only if you use these features:
 # anthropic>=1.0          # pay-per-use Claude API provider (NOT included in Claude Pro)
 # language-tool-python    # deeper grammar checks (needs Java + a one-time LanguageTool download)
+playwright  # modules/svg_anim.py (uses the pre-installed Chromium)

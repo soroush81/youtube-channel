@@ -106,7 +106,8 @@ def render_animation(frame: Callable[[float], str], t0: float, t1: float, png: P
     tmp_html.write_text(_page_html(w, h), encoding="utf-8")
     try:
         with sync_playwright() as p:
-            b = p.chromium.launch()
+            from modules.illustration_kit import _chrome
+            b = p.chromium.launch(executable_path=_chrome(), args=["--no-sandbox"])
             page = b.new_page(viewport={"width": w, "height": h})
             page.goto(tmp_html.as_uri())
             page.evaluate("document.fonts.ready")

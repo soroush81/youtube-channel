@@ -209,7 +209,7 @@ def _mouth2(cx, my, r, kind) -> str:
     return _mouth(cx, my, r, kind)
 
 
-def big_head2(cx, cy, r, p: dict, face="calm", rim: str | None = None, sweat=False) -> str:
+def big_head2(cx, cy, r, p: dict, face="calm", rim: str | None = None, sweat=False, short_hair: bool = False) -> str:
     """Like big_head(), with brows, big eyes, shading, hair highlight and an optional rim light colour."""
     skin, hair, shirt = p["skin"], p["hair"], p["shirt"]
     eyes, brows, mouth = FACES2[face]
@@ -217,9 +217,11 @@ def big_head2(cx, cy, r, p: dict, face="calm", rim: str | None = None, sweat=Fal
     fx, fy, frx, fry = cx, cy + r * 0.12, r * 0.84, r * 0.92
     b = [f'<defs><clipPath id="{uid}f"><ellipse cx="{fx}" cy="{fy}" rx="{frx}" ry="{fry}"/></clipPath>'
          f'<clipPath id="{uid}s"><ellipse cx="{cx}" cy="{cy + r * 2.45}" rx="{r * 1.75}" ry="{r * 1.2}"/></clipPath></defs>',
-         # hair behind
-         f'<path d="M{cx - r * 1.08},{cy + r * 1.25} L{cx - r * 1.08},{cy - r * 0.05} A{r * 1.08},{r * 1.12} 0 0 1 {cx + r * 1.08},{cy - r * 0.05} '
-         f'L{cx + r * 1.08},{cy + r * 1.25} Q{cx},{cy + r * 1.45} {cx - r * 1.08},{cy + r * 1.25} Z" fill="{hair}"/>',
+         # hair behind (short hair: only the top of the head)
+         (f'<path d="M{cx - r * 0.98},{cy + r * 0.25} L{cx - r * 1.0},{cy - r * 0.05} A{r * 1.0},{r * 1.08} 0 0 1 {cx + r * 1.0},{cy - r * 0.05} '
+          f'L{cx + r * 0.98},{cy + r * 0.25} Z" fill="{hair}"/>' if short_hair else
+          f'<path d="M{cx - r * 1.08},{cy + r * 1.25} L{cx - r * 1.08},{cy - r * 0.05} A{r * 1.08},{r * 1.12} 0 0 1 {cx + r * 1.08},{cy - r * 0.05} '
+          f'L{cx + r * 1.08},{cy + r * 1.25} Q{cx},{cy + r * 1.45} {cx - r * 1.08},{cy + r * 1.25} Z" fill="{hair}"/>'),
          # shirt with shading on the right
          f'<ellipse cx="{cx}" cy="{cy + r * 2.45}" rx="{r * 1.75}" ry="{r * 1.2}" fill="{shirt}"/>',
          f'<g clip-path="url(#{uid}s)"><ellipse cx="{cx + r * 1.2}" cy="{cy + r * 2.6}" rx="{r * 1.1}" ry="{r * 1.3}" '
@@ -231,9 +233,12 @@ def big_head2(cx, cy, r, p: dict, face="calm", rim: str | None = None, sweat=Fal
          f'<ellipse cx="{fx}" cy="{fy}" rx="{frx}" ry="{fry}" fill="{_mix(skin, 0.18)}"/>',
          f'<g clip-path="url(#{uid}f)"><ellipse cx="{fx - r * 0.1}" cy="{fy - r * 0.04}" rx="{frx * 0.97}" ry="{fry}" fill="{skin}"/></g>',
          # fringe with a centre parting
-         f'<path d="M{cx - r * 1.0},{cy + r * 0.35} L{cx - r * 0.84},{cy + r * 0.35} Q{cx - r * 0.8},{cy - r * 0.62} {cx},{cy - r * 0.42} '
-         f'Q{cx + r * 0.8},{cy - r * 0.62} {cx + r * 0.84},{cy + r * 0.35} L{cx + r * 1.0},{cy + r * 0.35} '
-         f'A{r * 1.0},{r * 1.25} 0 0 0 {cx - r * 1.0},{cy + r * 0.35} Z" fill="{hair}"/>',
+         (f'<path d="M{cx - r * 0.9},{cy + r * 0.05} Q{cx - r * 0.7},{cy - r * 0.5} {cx - r * 0.1},{cy - r * 0.48} '
+          f'Q{cx + r * 0.5},{cy - r * 0.62} {cx + r * 0.88},{cy - r * 0.05} A{r * 0.95},{r * 1.05} 0 0 0 {cx - r * 0.9},{cy + r * 0.05} Z" fill="{hair}"/>'
+          if short_hair else
+          f'<path d="M{cx - r * 1.0},{cy + r * 0.35} L{cx - r * 0.84},{cy + r * 0.35} Q{cx - r * 0.8},{cy - r * 0.62} {cx},{cy - r * 0.42} '
+          f'Q{cx + r * 0.8},{cy - r * 0.62} {cx + r * 0.84},{cy + r * 0.35} L{cx + r * 1.0},{cy + r * 0.35} '
+          f'A{r * 1.0},{r * 1.25} 0 0 0 {cx - r * 1.0},{cy + r * 0.35} Z" fill="{hair}"/>'),
          # hair highlight (key light, upper left)
          f'<path d="M{cx - r * 0.78},{cy - r * 0.35} Q{cx - r * 0.55},{cy - r * 0.85} {cx - r * 0.12},{cy - r * 0.9}" '
          f'stroke="{_mix(hair, 0.45, "#ffffff")}" stroke-width="{r * 0.07}" fill="none" stroke-linecap="round" opacity="0.4"/>']
