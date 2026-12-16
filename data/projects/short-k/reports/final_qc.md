@@ -29,11 +29,9 @@
 ## Assets
 
 - bg_9x16_000_illus_chat: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_9x16_001_illus_zoom_k: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_002_illus_bus: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_003_illus_work: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_004_illus_hoodie: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
-- bg_9x16_005_illus_typing: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_006_illus_facedown: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_007_illus_bakery: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_008_illus_knuckle: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
@@ -41,3 +39,16 @@
 - bg_9x16_010_illus_sorry: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_011_illus_laugh: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_012_illus_ending: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_000_illus_chat2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_001_illus_zoom_k: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_002_illus_bus2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_003_illus_work2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_004_illus_hoodie2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_005_illus_typing: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_006_illus_facedown2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_007_illus_bakery2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_008_illus_knuckle2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_009_illus_door2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_010_illus_sorry2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_011_illus_laugh2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_012_illus_ending2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.

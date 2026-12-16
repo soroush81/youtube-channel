@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T20:37:30+00:00",
+  "checked_at": "2026-12-16T22:05:00+00:00",
   "video": "/home/user/youtube-channel/data/projects/short-k/exports/short-k_final_9x16.mp4",
   "aspect": "9:16",
   "mode": "final",
@@ -56,10 +56,6 @@
       "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
     },
     {
-      "id": "bg_9x16_001_illus_zoom_k",
-      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
-    },
-    {
       "id": "bg_9x16_002_illus_bus",
       "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
     },
@@ -69,10 +65,6 @@
     },
     {
       "id": "bg_9x16_004_illus_hoodie",
-      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
-    },
-    {
-      "id": "bg_9x16_005_illus_typing",
       "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
     },
     {
@@ -101,6 +93,58 @@
     },
     {
       "id": "bg_9x16_012_illus_ending",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_000_illus_chat2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_001_illus_zoom_k",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_002_illus_bus2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_003_illus_work2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_004_illus_hoodie2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_005_illus_typing",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_006_illus_facedown2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_007_illus_bakery2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_008_illus_knuckle2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_009_illus_door2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_010_illus_sorry2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_011_illus_laugh2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_012_illus_ending2",
       "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
     }
   ],

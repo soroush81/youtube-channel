@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-16T20:31:17+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v005.md",
-      "sha256": "8c4106726066c7df50d9c4c8930ffb83506bdcdf3984512c0444e37279afafbb",
-      "notes": "v005 = v004 text unchanged + animated scene directives and one key line. Owner: 'اوکیه انیمیشنو بساز' (2026-12-16)."
+      "at": "2026-12-16T22:02:52+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v006.md",
+      "sha256": "6a723c3482133c1064bfc82b8edee7085d1feb94c54c052f6f75eade141b1c42",
+      "notes": "v006 = approved v004 text unchanged; only v2-style animated scene directives (owner approved the v2 look: 'خوبه')"
     }
   },
   "log": [
@@ -26,6 +26,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v005.md",
       "sha256": "8c4106726066c7df50d9c4c8930ffb83506bdcdf3984512c0444e37279afafbb",
       "notes": "v005 = v004 text unchanged + animated scene directives and one key line. Owner: 'اوکیه انیمیشنو بساز' (2026-12-16).",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T22:02:52+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v006.md",
+      "sha256": "6a723c3482133c1064bfc82b8edee7085d1feb94c54c052f6f75eade141b1c42",
+      "notes": "v006 = approved v004 text unchanged; only v2-style animated scene directives (owner approved the v2 look: 'خوبه')",
       "event": "approved"
     }
   ]

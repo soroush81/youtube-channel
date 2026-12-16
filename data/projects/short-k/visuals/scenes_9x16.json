@@ -5,14 +5,14 @@
     "section": "HOOK",
     "start": 0.0,
     "end": 4.495,
-    "direction": "illustration: illustrations/chat.png",
+    "direction": "illustration: illustrations/chat2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "push_in",
     "key_text": null,
     "key_start": null,
     "key_end": null,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_000_illus_chat.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_000_illus_chat2.png"
   },
   {
     "index": 1,
@@ -35,14 +35,14 @@
     "section": "STORY",
     "start": 8.212,
     "end": 10.126,
-    "direction": "illustration: illustrations/bus.png",
+    "direction": "illustration: illustrations/bus2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "push_out",
     "key_text": null,
     "key_start": null,
     "key_end": null,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_002_illus_bus.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_002_illus_bus2.png"
   },
   {
     "index": 3,
@@ -50,14 +50,14 @@
     "section": "STORY",
     "start": 10.126,
     "end": 12.414,
-    "direction": "illustration: illustrations/work.png",
+    "direction": "illustration: illustrations/work2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "drift_left",
     "key_text": null,
     "key_start": null,
     "key_end": null,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_003_illus_work.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_003_illus_work2.png"
   },
   {
     "index": 4,
@@ -65,14 +65,14 @@
     "section": "STORY",
     "start": 12.414,
     "end": 15.595,
-    "direction": "illustration: illustrations/hoodie.png",
+    "direction": "illustration: illustrations/hoodie2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "push_in",
     "key_text": null,
     "key_start": null,
     "key_end": null,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_004_illus_hoodie.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_004_illus_hoodie2.png"
   },
   {
     "index": 5,
@@ -95,14 +95,14 @@
     "section": "STORY",
     "start": 21.787,
     "end": 24.793,
-    "direction": "illustration: illustrations/facedown.png",
+    "direction": "illustration: illustrations/facedown2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "push_out",
     "key_text": null,
     "key_start": null,
     "key_end": null,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_006_illus_facedown.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_006_illus_facedown2.png"
   },
   {
     "index": 7,
@@ -110,14 +110,14 @@
     "section": "STORY",
     "start": 24.793,
     "end": 31.807,
-    "direction": "illustration: illustrations/bakery.png",
+    "direction": "illustration: illustrations/bakery2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "drift_left",
     "key_text": null,
     "key_start": null,
     "key_end": null,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_007_illus_bakery.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_007_illus_bakery2.png"
   },
   {
     "index": 8,
@@ -125,14 +125,14 @@
     "section": "STORY",
     "start": 31.807,
     "end": 36.506,
-    "direction": "illustration: illustrations/knuckle.png",
+    "direction": "illustration: illustrations/knuckle2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "push_in",
     "key_text": null,
     "key_start": null,
     "key_end": null,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_008_illus_knuckle.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_008_illus_knuckle2.png"
   },
   {
     "index": 9,
@@ -140,14 +140,14 @@
     "section": "STORY",
     "start": 36.506,
     "end": 41.281,
-    "direction": "illustration: illustrations/door.png",
+    "direction": "illustration: illustrations/door2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "drift_right",
     "key_text": null,
     "key_start": null,
     "key_end": null,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_009_illus_door.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_009_illus_door2.png"
   },
   {
     "index": 10,
@@ -155,14 +155,14 @@
     "section": "STORY",
     "start": 41.281,
     "end": 45.687,
-    "direction": "illustration: illustrations/sorry.png",
+    "direction": "illustration: illustrations/sorry2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "push_out",
     "key_text": null,
     "key_start": null,
     "key_end": null,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_010_illus_sorry.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_010_illus_sorry2.png"
   },
   {
     "index": 11,
@@ -170,14 +170,14 @@
     "section": "CONCLUSION",
     "start": 45.687,
     "end": 48.354,
-    "direction": "illustration: illustrations/laugh.png",
+    "direction": "illustration: illustrations/laugh2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "drift_left",
     "key_text": null,
     "key_start": null,
     "key_end": null,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_011_illus_laugh.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_011_illus_laugh2.png"
   },
   {
     "index": 12,
@@ -185,13 +185,13 @@
     "section": "CONCLUSION",
     "start": 48.354,
     "end": 51.512,
-    "direction": "illustration: illustrations/ending.png",
+    "direction": "illustration: illustrations/ending2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "push_in",
     "key_text": "A story he never wrote.",
     "key_start": 50.09576066666668,
     "key_end": 51.512,
-    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_012_illus_ending.png"
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_012_illus_ending2.png"
   }
 ]
