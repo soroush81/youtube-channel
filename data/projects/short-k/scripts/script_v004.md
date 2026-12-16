@@ -17,7 +17,7 @@ She types, "Is everything okay?" Deletes it. Types, "ok." Deletes that too. She 
 
 What she can't see is Leo, across town, in a bakery line. A cake box in one arm. Balloons in the other. Phone pinned under his chin. He typed that "k" with his knuckle.
 
-Seven p.m. The doorbell. Balloons. A cake that says "Happy Birthday, Emma." Leo, out of breath: "Sorry about the 'k.' My hands were full."
+Seven p.m. The doorbell. Balloons. A cake that says "Happy birthday, Emma." Leo, out of breath: "Sorry about the 'k.' My hands were full."
 
 ## CONCLUSION
 She laughs. Then she almost cries.
