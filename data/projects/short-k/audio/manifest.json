@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-16T20:21:27+00:00",
+  "created_at": "2026-12-16T22:21:00+00:00",
   "script_title": "When He Replies \"k\"",
   "format": "short",
   "narrator": {
@@ -7,7 +7,7 @@
     "model_id": "eleven_v3",
     "tempo": 1.2
   },
-  "duration": 51.512,
+  "duration": 56.622,
   "audio": "/home/user/youtube-channel/data/projects/short-k/audio/narration.wav",
   "segments": [
     {
@@ -89,6 +89,16 @@
       "display_text": "She'd spent the whole day reading a story he never wrote.",
       "tts_text": "She'd spent the whole day reading a story he never wrote.",
       "key": "0a4a45700631bacd"
+    },
+    {
+      "index": 8,
+      "section": "CONCLUSION",
+      "start": 51.962,
+      "end": 56.622,
+      "pause_after": 0.0,
+      "display_text": "If you've ever read a whole story into one text, this channel is for you. Follow.",
+      "tts_text": "If you've ever read a whole story into one text, this channel is for you. Follow.",
+      "key": "16cdbe83e7da3e66"
     }
   ],
   "words": [
@@ -925,6 +935,102 @@
       "start": 51.10159400000001,
       "end": 51.51242733333335,
       "paragraph": 7
+    },
+    {
+      "text": "If",
+      "start": 51.961838000000014,
+      "end": 52.028504666666684,
+      "paragraph": 8
+    },
+    {
+      "text": "you've",
+      "start": 52.061838000000016,
+      "end": 52.22850466666668,
+      "paragraph": 8
+    },
+    {
+      "text": "ever",
+      "start": 52.25517133333335,
+      "end": 52.36183800000001,
+      "paragraph": 8
+    },
+    {
+      "text": "read",
+      "start": 52.40183800000001,
+      "end": 52.561838000000016,
+      "paragraph": 8
+    },
+    {
+      "text": "a",
+      "start": 52.62850466666668,
+      "end": 52.69517133333335,
+      "paragraph": 8
+    },
+    {
+      "text": "whole",
+      "start": 52.72850466666668,
+      "end": 52.895171333333344,
+      "paragraph": 8
+    },
+    {
+      "text": "story",
+      "start": 52.961838000000014,
+      "end": 53.29517133333335,
+      "paragraph": 8
+    },
+    {
+      "text": "into",
+      "start": 53.33517133333335,
+      "end": 53.495171333333346,
+      "paragraph": 8
+    },
+    {
+      "text": "one",
+      "start": 53.54517133333335,
+      "end": 53.69517133333335,
+      "paragraph": 8
+    },
+    {
+      "text": "text,",
+      "start": 53.77517133333335,
+      "end": 54.495171333333346,
+      "paragraph": 8
+    },
+    {
+      "text": "this",
+      "start": 54.52183800000002,
+      "end": 54.62850466666668,
+      "paragraph": 8
+    },
+    {
+      "text": "channel",
+      "start": 54.67017133333335,
+      "end": 54.961838000000014,
+      "paragraph": 8
+    },
+    {
+      "text": "is",
+      "start": 55.00600466666668,
+      "end": 55.09517133333335,
+      "paragraph": 8
+    },
+    {
+      "text": "for",
+      "start": 55.12850466666668,
+      "end": 55.22850466666668,
+      "paragraph": 8
+    },
+    {
+      "text": "you.",
+      "start": 55.29517133333335,
+      "end": 55.995171333333346,
+      "paragraph": 8
+    },
+    {
+      "text": "Follow.",
+      "start": 56.06683800000002,
+      "end": 56.62850466666668,
+      "paragraph": 8
     }
   ]
 }

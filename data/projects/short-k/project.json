@@ -146,6 +146,51 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-k/exports/short-k_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-16T22:20:41+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v007.md"
+    },
+    {
+      "ts": "2026-12-16T22:20:53+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-16T22:20:53+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v007.md"
+    },
+    {
+      "ts": "2026-12-16T22:21:01+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 56.622
+    },
+    {
+      "ts": "2026-12-16T22:21:29+00:00",
+      "stage": "SUBTITLES",
+      "event": "25 cues, 2 issues"
+    },
+    {
+      "ts": "2026-12-16T22:21:37+00:00",
+      "stage": "VISUALS",
+      "event": "14 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-k/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-16T22:23:41+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-k_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-16T22:23:46+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-k/exports/short-k_final_9x16.mp4"
     }
   ],
   "narration_tempo": 1.2

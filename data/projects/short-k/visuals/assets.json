@@ -141,7 +141,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:52+00:00"
+    "created_at": "2026-12-16T22:21:30+00:00"
   },
   {
     "id": "bg_9x16_001_illus_zoom_k",
@@ -153,7 +153,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:53+00:00"
+    "created_at": "2026-12-16T22:21:30+00:00"
   },
   {
     "id": "bg_9x16_002_illus_bus2",
@@ -165,7 +165,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:53+00:00"
+    "created_at": "2026-12-16T22:21:31+00:00"
   },
   {
     "id": "bg_9x16_003_illus_work2",
@@ -177,7 +177,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:54+00:00"
+    "created_at": "2026-12-16T22:21:31+00:00"
   },
   {
     "id": "bg_9x16_004_illus_hoodie2",
@@ -189,7 +189,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:54+00:00"
+    "created_at": "2026-12-16T22:21:32+00:00"
   },
   {
     "id": "bg_9x16_005_illus_typing",
@@ -201,7 +201,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:55+00:00"
+    "created_at": "2026-12-16T22:21:32+00:00"
   },
   {
     "id": "bg_9x16_006_illus_facedown2",
@@ -213,7 +213,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:55+00:00"
+    "created_at": "2026-12-16T22:21:32+00:00"
   },
   {
     "id": "bg_9x16_007_illus_bakery2",
@@ -225,7 +225,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:55+00:00"
+    "created_at": "2026-12-16T22:21:33+00:00"
   },
   {
     "id": "bg_9x16_008_illus_knuckle2",
@@ -237,7 +237,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:56+00:00"
+    "created_at": "2026-12-16T22:21:34+00:00"
   },
   {
     "id": "bg_9x16_009_illus_door2",
@@ -249,7 +249,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:56+00:00"
+    "created_at": "2026-12-16T22:21:34+00:00"
   },
   {
     "id": "bg_9x16_010_illus_sorry2",
@@ -261,7 +261,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:56+00:00"
+    "created_at": "2026-12-16T22:21:35+00:00"
   },
   {
     "id": "bg_9x16_011_illus_laugh2",
@@ -273,7 +273,7 @@
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:57+00:00"
+    "created_at": "2026-12-16T22:21:35+00:00"
   },
   {
     "id": "bg_9x16_012_illus_ending2",
@@ -281,10 +281,22 @@
     "source": "illustration ending2.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 12,
-    "duration": 3.158,
+    "duration": 3.383,
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-16T22:02:57+00:00"
+    "created_at": "2026-12-16T22:21:36+00:00"
+  },
+  {
+    "id": "bg_9x16_013_illus_ending2",
+    "file": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_013_illus_ending2.png",
+    "source": "illustration ending2.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 13,
+    "duration": 4.885,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-16T22:21:36+00:00"
   }
 ]

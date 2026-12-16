@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T22:05:00+00:00",
+  "checked_at": "2026-12-16T22:23:46+00:00",
   "video": "/home/user/youtube-channel/data/projects/short-k/exports/short-k_final_9x16.mp4",
   "aspect": "9:16",
   "mode": "final",
@@ -34,7 +34,7 @@
     }
   ],
   "video_facts": {
-    "duration": 51.512,
+    "duration": 56.633333,
     "width": 1080,
     "height": 1920,
     "fps": "30/1",
@@ -43,13 +43,13 @@
     "black_segments": []
   },
   "audio": {
-    "duration": 51.512,
-    "lufs": -16.21,
-    "peak": -1.495904,
+    "duration": 56.622,
+    "lufs": -16.1,
+    "peak": -1.491811,
     "passed": true
   },
-  "estimated_duration_min": 0.86,
-  "production_cost_usd": 0.072,
+  "estimated_duration_min": 0.94,
+  "production_cost_usd": 0.0799,
   "assets": [
     {
       "id": "bg_9x16_000_illus_chat",
@@ -145,6 +145,10 @@
     },
     {
       "id": "bg_9x16_012_illus_ending2",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_013_illus_ending2",
       "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
     }
   ],

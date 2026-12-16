@@ -184,14 +184,29 @@
     "paragraph": 7,
     "section": "CONCLUSION",
     "start": 48.354,
-    "end": 51.512,
+    "end": 51.737,
     "direction": "illustration: illustrations/ending2.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "push_in",
     "key_text": "A story he never wrote.",
     "key_start": 50.09576066666668,
-    "key_end": 51.512,
+    "key_end": 51.737,
     "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_012_illus_ending2.png"
+  },
+  {
+    "index": 13,
+    "paragraph": 8,
+    "section": "CONCLUSION",
+    "start": 51.737,
+    "end": 56.622,
+    "direction": "illustration: illustrations/ending2.png",
+    "motif": "illustration",
+    "seed": 0,
+    "motion": "drift_right",
+    "key_text": null,
+    "key_start": null,
+    "key_end": null,
+    "asset": "/home/user/youtube-channel/data/projects/short-k/visuals/bg_9x16_013_illus_ending2.png"
   }
 ]

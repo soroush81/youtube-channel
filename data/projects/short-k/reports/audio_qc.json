@@ -1,14 +1,14 @@
 {
   "file": "/home/user/youtube-channel/data/projects/short-k/audio/narration.wav",
-  "checked_at": "2026-12-16T20:21:27+00:00",
-  "duration_s": 51.512,
+  "checked_at": "2026-12-16T22:21:01+00:00",
+  "duration_s": 56.622,
   "sample_rate": 44100,
   "channels": 1,
-  "peak_dbfs": -1.495904,
-  "rms_dbfs": -16.857893,
-  "integrated_lufs": -16.21,
+  "peak_dbfs": -1.491811,
+  "rms_dbfs": -16.720923,
+  "integrated_lufs": -16.1,
   "true_peak_dbtp": -1.49,
-  "loudness_range_lu": 3.0,
+  "loudness_range_lu": 3.1,
   "leading_silence_s": 0.0,
   "trailing_silence_s": 0.0,
   "internal_silences": [
@@ -146,10 +146,20 @@
       "start": 48.1212,
       "end": 48.5894,
       "duration": 0.468231
+    },
+    {
+      "start": 51.4807,
+      "end": 51.9985,
+      "duration": 0.517846
+    },
+    {
+      "start": 55.572,
+      "end": 56.2131,
+      "duration": 0.641111
     }
   ],
-  "words": 139,
-  "words_per_minute": 161.9,
+  "words": 155,
+  "words_per_minute": 164.2,
   "passed": true,
   "issues": []
 }

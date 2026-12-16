@@ -130,10 +130,11 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Shorts keep the original full-screen look** (owner, 2026-12-16, after the bright "framed card" test,
   `modules/short_style_v2.py`: "این قاب داره رو خوشم نمیاد ... همین فرمت ویدیوی متحرک ... S5 و S6 که خوب ویو خورد"):
   full-screen moving illustrations as in S5/S6 (normal `produce(aspect="9:16")`). Don't use the framed style.
-- **Shorts end on a FOLLOW card, never a spoken CTA** (owner, 2026-12-16: a Short got 1,200 views, 61% stayed,
-  0 subscribers; then the spoken "Follow for more stories..." line was "خیلی تابلو و بد"): after the final render run
-  `python -m modules.short_endcard <id>` (visual card only, after the last line; upload `<id>_final_9x16_follow.mp4`).
-  Never add a spoken follow/subscribe line.
+- **Shorts end on ONE spoken line tied to the story, no follow card** (owner, 2026-12-16, Short k: "اون فالو رو اخرش بردار
+  یه جمله بگو اگه فلان کانال دنبال کن"; chose "If you've ever read a whole story into one text, this channel is for you.
+  Follow."). The line names the viewer's own experience from the story ("If you've ever..."), never a generic
+  "Follow for more stories" (that was "خیلی تابلو و بد"). Agree the wording with the owner before recording. The visual
+  card (`modules/short_endcard.py`) is no longer added by default.
 - **Shorts are animated, not still pictures** (owner, 2026-12-16, "مگه قرار نشد انیمیشن بشه"): characters blink, talk
   when they speak, move; objects move (water, road, bars grow). Engine `modules/svg_anim.py` (frame(t) -> SVG, piped to
   ffmpeg; `video_editor` uses `<scene>.anim.mp4` instead of a camera move). Characters stay normal size in a full

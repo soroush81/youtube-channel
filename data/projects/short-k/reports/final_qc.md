@@ -1,7 +1,7 @@
 # Final QC — PASS
 
 - Video: `/home/user/youtube-channel/data/projects/short-k/exports/short-k_final_9x16.mp4` (9:16, final)
-- Duration: 0.86 min · Production cost: $0.07
+- Duration: 0.94 min · Production cost: $0.08
 - Approval: awaiting human approval
 
 ## Issues
@@ -52,3 +52,4 @@
 - bg_9x16_010_illus_sorry2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_011_illus_laugh2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_012_illus_ending2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_013_illus_ending2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
