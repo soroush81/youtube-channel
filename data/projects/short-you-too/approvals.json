@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-16T15:29:44+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v004.md",
-      "sha256": "97762b961edf82c8ba3268261a166347d88a4bb2d1a7536bac995fbb56cb9503",
-      "notes": "v004 = v003 + one key line ('Nobody did.') so automatic key lines don't cover the speech bubbles; spoken text unchanged."
+      "at": "2026-12-16T19:31:59+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v005.md",
+      "sha256": "3e65df787b2b5ee5648c2eb5ddb1c69b827de777557954fdf9840fb1eb1a6b30",
+      "notes": "v005 removes the spoken follow line. Owner: 'اون قسمت اخر فالو فور مور استوریش که خیلی تابلو و بد بود' (2026-12-16). 0 credits (cached segments)."
     }
   },
   "log": [
@@ -44,6 +44,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v004.md",
       "sha256": "97762b961edf82c8ba3268261a166347d88a4bb2d1a7536bac995fbb56cb9503",
       "notes": "v004 = v003 + one key line ('Nobody did.') so automatic key lines don't cover the speech bubbles; spoken text unchanged.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T19:31:59+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v005.md",
+      "sha256": "3e65df787b2b5ee5648c2eb5ddb1c69b827de777557954fdf9840fb1eb1a6b30",
+      "notes": "v005 removes the spoken follow line. Owner: 'اون قسمت اخر فالو فور مور استوریش که خیلی تابلو و بد بود' (2026-12-16). 0 credits (cached segments).",
       "event": "approved"
     }
   ]

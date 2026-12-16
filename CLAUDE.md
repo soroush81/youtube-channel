@@ -1,6 +1,6 @@
 # CLAUDE.md: The Human Side (YouTube channel production system)
 
-Read this first in every session. The owner writes in Persian (sometimes English); answer in the
+Read this first in every session, then `docs/AGREEMENTS.md`. The owner writes in Persian (sometimes English); answer in the
 language they use. Keep replies short and practical; the owner reads on a phone.
 
 ## Channel
@@ -128,10 +128,15 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Shorts keep the original full-screen look** (owner, 2026-12-16, after the bright "framed card" test,
   `modules/short_style_v2.py`: "این قاب داره رو خوشم نمیاد ... همین فرمت ویدیوی متحرک ... S5 و S6 که خوب ویو خورد"):
   full-screen moving illustrations as in S5/S6 (normal `produce(aspect="9:16")`). Don't use the framed style.
-- **Shorts end on a FOLLOW card, spoken too** (owner, 2026-12-16: a Short got 1,200 views, 61% stayed, 0 subscribers;
-  "follow part is not in the voice"): after the final render run `python -m modules.short_endcard <id>` (card: follow +
-  subscribe + arrow to the Related-video link; upload `<id>_final_9x16_follow.mp4`). New-narration Shorts end with the
-  spoken line "Follow for more stories about why we do what we do." (its own last paragraph; the card shows as it starts).
+- **Shorts end on a FOLLOW card, never a spoken CTA** (owner, 2026-12-16: a Short got 1,200 views, 61% stayed,
+  0 subscribers; then the spoken "Follow for more stories..." line was "خیلی تابلو و بد"): after the final render run
+  `python -m modules.short_endcard <id>` (visual card only, after the last line; upload `<id>_final_9x16_follow.mp4`).
+  Never add a spoken follow/subscribe line.
+- **Shorts are animated, not still pictures** (owner, 2026-12-16, "مگه قرار نشد انیمیشن بشه"): characters blink, talk
+  when they speak, move; objects move (water, road, bars grow). Engine `modules/svg_anim.py` (frame(t) -> SVG, piped to
+  ffmpeg; `video_editor` uses `<scene>.anim.mp4` instead of a camera move).
+- **Keep agreements** (owner, 2026-12-16: "بعضی چیزا رو فراموش میکنی"): every agreement goes into
+  `docs/AGREEMENTS.md` the same day; read it at the start of every session and before building anything.
 - **Shorts can be original stories** (owner, 2026-12-16, "یه شورت متفاوت ... با یه خط داستانی متفاوت"): besides excerpts,
   a Short may tell a new standalone story about a video's research (~50–60 s, new narration, cost approved first),
   e.g. `stories/you_too_short.py`. On-screen citation is fine; the narration may say just "researchers" (owner's choice).

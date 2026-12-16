@@ -1,14 +1,14 @@
 {
   "file": "/home/user/youtube-channel/data/projects/short-you-too/audio/narration.wav",
-  "checked_at": "2026-12-16T10:41:07+00:00",
-  "duration_s": 57.724,
+  "checked_at": "2026-12-16T19:32:03+00:00",
+  "duration_s": 54.467,
   "sample_rate": 44100,
   "channels": 1,
   "peak_dbfs": -1.498423,
-  "rms_dbfs": -16.951539,
-  "integrated_lufs": -16.26,
+  "rms_dbfs": -17.04977,
+  "integrated_lufs": -16.45,
   "true_peak_dbtp": -1.5,
-  "loudness_range_lu": 3.1,
+  "loudness_range_lu": 2.8,
   "leading_silence_s": 0.0,
   "trailing_silence_s": 0.0,
   "internal_silences": [
@@ -141,15 +141,10 @@
       "start": 53.2229,
       "end": 53.7352,
       "duration": 0.512222
-    },
-    {
-      "start": 54.4587,
-      "end": 54.9177,
-      "duration": 0.45898
     }
   ],
-  "words": 175,
-  "words_per_minute": 181.9,
+  "words": 164,
+  "words_per_minute": 180.7,
   "passed": true,
   "issues": []
 }

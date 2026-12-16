@@ -14,6 +14,7 @@ Shorts burn captions in by default.
 from __future__ import annotations
 
 import hashlib
+import json
 import re
 import subprocess
 from dataclasses import dataclass
@@ -73,6 +74,15 @@ def _motion_filter(motion: str, w: int, h: int, dur: float) -> str:
 
 def render_scene_clip(image: Path, out: Path, motion: str, dur: float, prof: RenderProfile) -> Path:
     """Intermediate clip: fast preset at high quality (the final encode sets delivery quality)."""
+    if motion.startswith("anim:"):  # pre-rendered animation: cut [offset, offset + dur], hold the last frame if short
+        tmp = out.with_name(out.stem + ".partial.mp4")
+        vf = (f"scale={prof.width}:{prof.height},tpad=stop_mode=clone:stop_duration={dur:.3f},"
+              f"noise=alls=6:allf=t+u,vignette=angle=PI/5,format=yuv420p")
+        _run(["-ss", motion[5:], "-i", str(image), "-t", f"{dur:.3f}", "-vf", vf, "-r", str(FPS),
+              "-c:v", "libx264", "-preset", "veryfast", "-crf", str(max(12, prof.crf - 6)), "-pix_fmt", "yuv420p",
+              "-threads", "2", "-an", str(tmp)])
+        tmp.replace(out)
+        return out
     vf = (f"{_motion_filter(motion, prof.width, prof.height, dur)},"
           f"noise=alls=6:allf=t+u,vignette=angle=PI/5,format=yuv420p")
     tmp = out.with_name(out.stem + ".partial.mp4")  # only a complete clip ever gets the cached name
@@ -277,6 +287,14 @@ def render_video(scenes: list, narration_wav: Path, out_path: Path, aspect: str 
         # cache key: same image + motion + length + profile -> reuse the clip (fast re-renders after small fixes)
         key = hashlib.md5(f"{asset.resolve()}|{asset.stat().st_mtime_ns}|{get(sc, 'motion')}|{durations[i] + extra:.3f}|"
                           f"{prof.width}x{prof.height}|{prof.crf}".encode()).hexdigest()[:12]
+        anim = asset.with_suffix(".anim.mp4")       # a real animation (modules/svg_anim.py) replaces the camera move
+        if anim.exists() and asset.with_suffix(".anim.json").exists():
+            t0 = json.loads(asset.with_suffix(".anim.json").read_text())["t0"]
+            offset = max(0.0, get(sc, "start") - (XFADE / 2 if i else 0) - t0)
+            key = hashlib.md5(f"{anim.resolve()}|{anim.stat().st_mtime_ns}|{offset:.3f}|{durations[i] + extra:.3f}|"
+                              f"{prof.width}x{prof.height}|{prof.crf}".encode()).hexdigest()[:12]
+            jobs.append((anim, work / f"anim_{key}.mp4", f"anim:{offset:.3f}", durations[i] + extra))
+            continue
         jobs.append((asset, work / f"scene_{key}.mp4", get(sc, "motion"), durations[i] + extra))
 
     def _clip(job):
