@@ -5,7 +5,7 @@ Open items first. When one is done, move it to "Done" with the date.
 ## Open
 - **Short "k"** (owner 2026-12-16: "آره قبوله، با شورت k شروع کن"): script v004 approved and recorded; fully animated
   (`stories/k_short.py`, 13 scenes); v1 rejected (characters too big). v2 look approved from a 7 s sample (owner:
-  "خوبه"): `stories/k_short_v2.py`; full v2 Short rendered 2026-12-16 (preview `exports/previews/short-k_preview_v2.mp4`, script v006 = v004 text + v2 scenes); waiting for owner approval in this look.
+  "خوبه"): `stories/k_short_v2.py`; full v2 Short rendered 2026-12-16 (preview `exports/previews/short-k_preview_v2.mp4`, script v006 = v004 text + v2 scenes); owner liked it ("خوب بود") but asked (2026-12-16): remove the visual FOLLOW card and end on ONE spoken conditional line ("if ..., follow"), wording to be agreed together first (~35–40 credits, last paragraph only).
 - **Animation** (agreed 2026-12-15, reminded 2026-12-16 "مگه قرار نشد انیمیشن بشه"): Shorts (and then long videos)
   get real animation, not still images with a camera move. In progress: Short "You too" (`stories/you_too_short.py`,
   engine `modules/svg_anim.py`).
