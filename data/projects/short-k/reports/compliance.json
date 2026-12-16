@@ -1,7 +1,14 @@
 {
-  "checked_at": "2026-12-16T20:17:48+00:00",
+  "checked_at": "2026-12-16T20:18:48+00:00",
   "result": "PASS",
-  "issues": [],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "people",
+      "message": "“Happy Birthday” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
+      "where": "narration"
+    }
+  ],
   "checked_places": [
     "narration"
   ],

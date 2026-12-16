@@ -3,9 +3,9 @@
 Result: **OK** (warnings only; timings estimated at 176 wpm)
 
 - Estimated length: 0.8 min
-- Hook: 3 words
+- Hook: 5 words
 - Central question starts at: None
 - Longest research run: 0 words
 
 ## Items
-- info [short_open_review] Human check: is 'He replied: "k."' the most gripping line of this Short? (S3 opened on calm small talk: 45% stayed.) Target 'stayed to watch' ≥ 60%.
+- info [short_open_review] Human check: is 'She writes him three paragraphs.' the most gripping line of this Short? (S3 opened on calm small talk: 45% stayed.) Target 'stayed to watch' ≥ 60%.
