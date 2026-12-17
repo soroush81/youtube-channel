@@ -9,6 +9,10 @@ Open items first. When one is done, move it to "Done" with the date.
 - **Animation** (agreed 2026-12-15, reminded 2026-12-16 "مگه قرار نشد انیمیشن بشه"): Shorts (and then long videos)
   get real animation, not still images with a camera move. In progress: Short "You too" (`stories/you_too_short.py`,
   engine `modules/svg_anim.py`).
+- **Video 9 refresh** (owner 2026-12-17: "بکنش الان ... قسمت تحقیقشو کم کنی ویدیو کوتاهتر شه اسم محققا نیاد فقط یه اشاره جذاب"):
+  animate video 9 (positive-thinking) now; shorter research, NO researcher names in the narration ("researchers found..."),
+  only a catchy hint of the finding. Script v004 drafted (~4.9 min, 11 paragraphs re-recorded ≈ 980 credits), waiting for
+  owner OK on text + cost. Then animation (svg_anim) for the whole video. Old approved version stays in approved_v1_*/.
 - **Short "You too"** (ON HOLD, owner 2026-12-16: "الان این موضوعو ول کن"): spoken follow line removed (owner: "خیلی تابلو و بد"); visual card only; research paragraph
   replaced by the sister saying the insight (script v006, ~66 credits, waiting for owner OK). Deliver animated.
 - **Daily Shorts** (`docs/strategy/RESET_PLAN_2026-12.md`): new Shorts from videos 3–6.
