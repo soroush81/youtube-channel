@@ -198,8 +198,10 @@ def hair_back(hx, hy, s, p) -> str:
                 f'<path d="M{hx - 10 * s},{hy - 88 * s} Q{hx + 6 * s},{hy - 98 * s} {hx + 22 * s},{hy - 86 * s}" '
                 f'stroke="{_shade(hair, 0.18)}" stroke-width="{4 * s}" fill="none" stroke-linecap="round"/>')
     if st == "long":
-        return (f'<path d="M{hx - 66 * s},{hy - 10 * s} Q{hx - 78 * s},{hy + 70 * s} {hx - 70 * s},{hy + 120 * s} '
-                f'L{hx + 70 * s},{hy + 120 * s} Q{hx + 78 * s},{hy + 70 * s} {hx + 66 * s},{hy - 10 * s} Z" fill="{hair}"/>')
+        # two side drapes over the shoulders; the middle stays open so it never reads as a beard
+        return "".join(f'<path d="M{hx + d * 40 * s},{hy - 50 * s} Q{hx + d * 80 * s},{hy - 20 * s} {hx + d * 78 * s},{hy + 60 * s} '
+                       f'Q{hx + d * 80 * s},{hy + 110 * s} {hx + d * 70 * s},{hy + 128 * s} L{hx + d * 38 * s},{hy + 124 * s} '
+                       f'Q{hx + d * 48 * s},{hy + 70 * s} {hx + d * 52 * s},{hy + 20 * s} Z" fill="{hair}"/>' for d in (-1, 1))
     return ""
 
 
@@ -397,24 +399,35 @@ def legs(x, y, s, p, phase=None) -> str:
     out = []
     for d in (-1, 1):
         hipx, hipy = x + d * 44 * s, y + 300 * s
-        if phase is None:
+        if phase == "sit":                                            # seated, seen from the front: thighs toward us, short shins
+            col = pants if d > 0 else _shade(pants, -0.12)
+            kx = hipx + d * 18 * s
+            out.append(f'<rect x="{min(hipx, kx) - 36 * s:.1f}" y="{hipy - 10 * s:.1f}" width="{abs(kx - hipx) + 72 * s:.1f}" '
+                       f'height="{96 * s:.1f}" rx="{34 * s:.1f}" fill="{col}"/>'
+                       f'<ellipse cx="{kx:.1f}" cy="{hipy + 66 * s:.1f}" rx="{30 * s:.1f}" ry="{14 * s:.1f}" fill="#ffffff" opacity="0.10"/>')
+            knee, foot = (kx, hipy + 70 * s), (kx + d * 6 * s, y + 520 * s)
+            out.append(_limb([knee, ((knee[0] + foot[0]) / 2, (knee[1] + foot[1]) / 2), foot], _shade(col, -0.05), 58 * s))
+            out.append(f'<ellipse cx="{foot[0] + d * 4 * s:.1f}" cy="{foot[1] + 12 * s:.1f}" rx="{42 * s}" ry="{18 * s}" fill="{shoes}"/>')
+            continue
+        elif phase is None:
             knee, foot = (hipx + d * 4 * s, y + 530 * s), (hipx + d * 8 * s, y + 742 * s)
         else:
-            a = math.sin(phase + (0 if d < 0 else math.pi))           # -1..1, forward when > 0
+            a = math.sin(phase + (0 if d < 0 else math.pi))  # noqa           # -1..1, forward when > 0
             thigh = math.radians(24 * a)
             bend = math.radians(max(0.0, 34 * math.sin(phase + (0 if d < 0 else math.pi) + 1.2)))
             knee = (hipx + math.sin(thigh) * 230 * s, hipy + math.cos(thigh) * 230 * s)
             foot = (knee[0] + math.sin(thigh - bend) * 222 * s, knee[1] + math.cos(thigh - bend) * 222 * s)
         col = pants if d > 0 else _shade(pants, -0.12)
         out.append(_limb([(hipx, hipy), knee, foot], col, 64 * s))
-        out.append(f'<ellipse cx="{foot[0] + 14 * s:.1f}" cy="{foot[1] + 14 * s:.1f}" rx="{46 * s}" ry="{20 * s}" fill="{shoes}"/>')
+        out.append(f'<ellipse cx="{foot[0] + d * 6 * s:.1f}" cy="{foot[1] + 14 * s:.1f}" rx="{44 * s}" ry="{19 * s}" fill="{shoes}"/>'
+                   f'<ellipse cx="{foot[0] + d * 2 * s:.1f}" cy="{foot[1] + 8 * s:.1f}" rx="{26 * s}" ry="{6 * s}" fill="#ffffff" opacity="0.12"/>')
     return "".join(out)
 
 
 # ----------------------------------------------------------------------------------------------------- public API
 def character(p, x, y, s, t, *, expr="calm", talk=None, words=None, look=0.0, tilt=0.0, pose="down",
               full=False, walk=False, cadence=1.7, breathe=True, seed=None, shadow=True, lean=0.0, gaze_y=0.0,
-              head_dy=0.0, light=0, gesture=0.0, rest="table") -> str:
+              head_dy=0.0, light=0, gesture=0.0, rest="table", sit=False) -> str:
     """One character at time t. expr / look / tilt / pose / lean / gaze_y / head_dy may be keyframe lists
     [(time, value), ...]; every change is eased. full=True draws legs (feet at y + 760 s); walk=True animates a walk
     cycle (move x yourself). lean = degrees the upper body tips (+ = toward screen-right) around the hips.
@@ -431,10 +444,11 @@ def character(p, x, y, s, t, *, expr="calm", talk=None, words=None, look=0.0, ti
     # slow speech envelope (for nods and hand beats): average mouth opening over the last ~0.3 s
     env = sum(mouth_open(t - k * 0.06, talk, words, seed) for k in range(6)) / 6 if talk else 0.0
     out = [f'<g transform="translate(0,{bobv:.2f})">']
-    if shadow and full:
-        out.append(f'<ellipse cx="{x}" cy="{y + 770 * s - bobv}" rx="{150 * s}" ry="{22 * s}" fill="#000" opacity="0.13"/>')
-    if full:
-        out.append(legs(x, y, s, p, ph))
+    if shadow and (full or sit):
+        gy_ = y + (534 if sit else 770) * s - bobv
+        out.append(f'<ellipse cx="{x}" cy="{gy_}" rx="{150 * s}" ry="{22 * s}" fill="#3a2a1e" opacity="0.16"/>')
+    if full or sit:
+        out.append(legs(x, y, s, p, "sit" if sit else ph))
     out.append(f'<g transform="rotate({ln_:.3f} {x} {y + 300 * s})">')
     out.append(torso(x, y, s, p, br, uid=f"{abs(hash(seed)) % 10 ** 6}{int(x)}", light=light))
     sleeve, skin = _shade(p["shirt"], -0.06), p["skin"]

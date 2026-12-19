@@ -101,3 +101,11 @@ Open items first. When one is done, move it to "Done" with the date.
   emotion), 943 Neurons used today incl. tests. Proposed main = metaphor "WHERE DID / 2026 GO?", test = emotion.
   Rule added to CLAUDE.md.
 - 2026-12-19: owner approved main = metaphor, test = emotion ("خوبه"); recorded in packaging.json `thumbnail_choice`.
+
+## 2026-12-19: visual consistency + colour test (pending approval)
+- Owner: "Create a reusable visual style guide and character design system ... Do not modify the entire project until I
+  approve the visual improvements." and a colour test "A. Warm and soft. B. Slightly more vibrant and modern. C. Richer
+  contrast with deeper colors ... Only change the color treatment."
+- Done as a test only: `docs/style/VISUAL_STYLE_GUIDE.md` (draft), before/after of viewers/tip2/fuller
+  (`exports/previews/consistency_test/consistency_before_after_v3.png`), colour test
+  (`exports/previews/color_test/color_test_v2.png`). No existing scene changed. Waiting for the owner's choice.
