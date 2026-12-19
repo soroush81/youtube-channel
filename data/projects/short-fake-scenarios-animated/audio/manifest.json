@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-14T11:53:51+00:00",
+  "created_at": "2026-12-19T19:42:51+00:00",
   "script_title": "He Won the Argument. It Never Happened.",
   "format": "short",
   "narrator": {
@@ -8,7 +8,7 @@
     "tempo": 1.14,
     "source": "excerpt of why-we-imagine-fake-scenarios/audio/narration_t120.wav (approved narration, atempo 1.2)"
   },
-  "duration": 71.626,
+  "duration": 74.601,
   "audio": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/audio/narration.wav",
   "segments": [
     {
@@ -100,6 +100,16 @@
       "display_text": "He's learned that the real conversation is often kinder.",
       "tts_text": "He's learned that the real conversation is often kinder.",
       "key": "excerpt:35:6:None"
+    },
+    {
+      "index": 9,
+      "section": "PAYOFF",
+      "start": 70.767,
+      "end": 73.382,
+      "pause_after": 0.0,
+      "display_text": "If you do this too, follow for more stories like this.",
+      "tts_text": "If you do this too, follow for more stories like this.",
+      "key": "excerpt:0:0:None"
     }
   ],
   "words": [
@@ -1236,6 +1246,72 @@
       "start": 69.809,
       "end": 70.244,
       "paragraph": 8
+    },
+    {
+      "text": "If",
+      "start": 70.767,
+      "end": 70.786,
+      "paragraph": 9
+    },
+    {
+      "text": "you",
+      "start": 70.821,
+      "end": 70.926,
+      "paragraph": 9
+    },
+    {
+      "text": "do",
+      "start": 70.973,
+      "end": 71.067,
+      "paragraph": 9
+    },
+    {
+      "text": "this",
+      "start": 71.095,
+      "end": 71.207,
+      "paragraph": 9
+    },
+    {
+      "text": "too,",
+      "start": 71.277,
+      "end": 71.768,
+      "paragraph": 9
+    },
+    {
+      "text": "follow",
+      "start": 71.809,
+      "end": 72.049,
+      "paragraph": 9
+    },
+    {
+      "text": "for",
+      "start": 72.102,
+      "end": 72.26,
+      "paragraph": 9
+    },
+    {
+      "text": "more",
+      "start": 72.288,
+      "end": 72.4,
+      "paragraph": 9
+    },
+    {
+      "text": "stories",
+      "start": 72.453,
+      "end": 72.821,
+      "paragraph": 9
+    },
+    {
+      "text": "like",
+      "start": 72.849,
+      "end": 72.961,
+      "paragraph": 9
+    },
+    {
+      "text": "this.",
+      "start": 73.031,
+      "end": 73.382,
+      "paragraph": 9
     }
   ]
 }

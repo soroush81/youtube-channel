@@ -51,7 +51,8 @@ SRC_NOTE = "Study, 2015 · [S1]"
 CLIPS = [(0, 0, None, "HOOK"), (1, 0, None, "HOOK"),
          (5, 0, 14, "CURIOSITY"), (17, 6, None, "CURIOSITY"),
          (18, 0, 27, "REVELATION [S1]"), (20, 4, None, "REVELATION"), (21, 0, None, "REVELATION"), (22, 0, None, "REVELATION"),
-         (35, 6, None, "PAYOFF")]
+         (35, 6, None, "PAYOFF"),
+         (0, 0, None, "PAYOFF", DST / "follow_line")]   # v2: follow line (new TTS, owner approved 2026-12-19)
 GAP, END_PAD = 0.28, 1.2
 
 SCRIPT = """---
@@ -82,10 +83,12 @@ source: "Excerpt of the approved script of 'Why You Can't Stop Imagining Fake Sc
 
 ## PAYOFF
 {p8}
+
+{p9}
 """
 
 KEYWORDS = {"shower,", "winning.", "never", "happened.", "fourth", "friday,", "o'clock.", "twenty", "two,", "worst",
-            "ourselves,", "talking", "surprising", "first.", "worried", "none", "nervous", "problem.", "kinder."}
+            "ourselves,", "talking", "surprising", "first.", "worried", "none", "nervous", "problem.", "kinder.", "follow"}
 
 
 # ======================================================================== timeline from the excerpt narration
@@ -325,6 +328,36 @@ def s8_kinder(t: float) -> str:
     return camera("".join(out), t, zoom=1.04, cx=540, cy=900)
 
 
+def follow_button(t: float, a: float, bx: float, by: float) -> str:
+    """Animated follow pill in channel colors (our own drawing, no platform logo): pops in, cursor clicks, turns to FOLLOWING."""
+    k = prog(t, a, a + 0.4)
+    if k <= 0:
+        return ""
+    click = a + 1.1
+    done = t >= click
+    pill = (f'<rect x="-230" y="-62" width="460" height="124" rx="62" fill="{"#5a4f55" if done else ACCENT}" filter="url(#softshadow)"/>'
+            + txt(0, 20, "FOLLOWING" if done else "+ FOLLOW", 56, "#fff"))
+    sc = e_back(k) * (1 - 0.08 * pulse(t, click, 0.25))
+    cx_ = lerp(bx + 300, bx + 60, e_io(prog(t, a + 0.45, click)))
+    cy_ = lerp(by + 220, by + 20, e_io(prog(t, a + 0.45, click)))
+    cursor = f'<path d="M0,0 L0,52 L14,40 L24,62 L34,57 L24,36 L42,36 Z" fill="#fff" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+    return g(pill, f"translate({bx} {by}) scale({sc:.3f})") + g(cursor, f"translate({cx_:.0f} {cy_:.0f}) scale(1.4)", opacity=1 - prog(t, click + 0.5, click + 0.9))
+
+
+def s9_follow(t: float) -> str:
+    """END (v2): Noah, relaxed and smiling, waves; follow line on screen with an animated follow button."""
+    T = tl()
+    a = T.s(9)
+    face = dict(smile=1.0, happy_eyes=0.6, gaze=(0, 0), mouth_open=0.0)
+    wave = math.sin(t * 8) * 25   # friendly wave
+    out = [backdrop("golden", t, w=W, h=H), particles(t, 40, 9, (0, 0, W, H), col="#ffd9a0", rmax=5, speed=12, opacity=0.4),
+           backlight(540, 1180, 1.8, "golden"),
+           person(NOAH, 540, 1180, 1.8, t, 31, arms=(8, 4, 150, 170 + wave), **face)]
+    two_lines(t, a, 260, "FOLLOW FOR MORE", "STORIES LIKE THIS", 88, "#fff", GOLD)
+    hud(follow_button(t, T.w(9, 5), W / 2, 560))
+    return camera("".join(out), t, zoom=1.0 + 0.04 * e_io(prog(t, a, T.duration)), cx=540, cy=960)
+
+
 # ======================================================================== composition
 SCENES = [  # (scene, caption y, transition in, warmth, light leak)
     (s0_shower, 1500, "cut", 0.3, 0.3),
@@ -336,6 +369,7 @@ SCENES = [  # (scene, caption y, transition in, warmth, light leak)
     (s6_first, 1500, "cut", 0.5, 0.3),
     (s7_nonefit, 1500, "cut", 0.4, 0.2),
     (s8_kinder, 1500, "zoom", 0.6, 0.5),
+    (s9_follow, 1500, "flash", 0.6, 0.4),
 ]
 TRANS = {"cut": 0.0, "flash": 0.22, "whip": 0.28, "zoom": 0.3, "fade": 0.4}
 
@@ -393,7 +427,8 @@ def sound_events() -> list[tuple[float, str, float]]:
             (st[5], "riser", 0.6), (T.s(5), "hit", 0.8),
             (T.w(6, 11), "pop", 0.6), (T.w(6, 18), "pop", 0.6),
             (T.w(7, 0), "whoosh", 0.8), (T.w(7, 24), "sparkle", 0.8),
-            (st[8], "whoosh", 0.7), (T.s(8) + 0.3, "pop", 0.9), (T.w(8, 2), "sparkle", 1.0)]
+            (st[8], "whoosh", 0.7), (T.s(8) + 0.3, "pop", 0.9), (T.w(8, 2), "sparkle", 1.0),
+            (T.w(9, 5), "pop", 0.8), (T.w(9, 5) + 1.1, "sparkle", 0.8)]
 
 
 def build_audio(out_wav: Path) -> Path:
@@ -421,7 +456,8 @@ def build_project_audio() -> None:
     m["narrator"]["tempo"] = round(0.95 * 1.2, 3)
     from modules.common import write_json
     write_json(DST / "audio" / "manifest.json", m)
-    atomic_write_text(DST / "scripts" / "script_v001.md", SCRIPT.format(title=TITLE, **{f"p{i}": t for i, t in enumerate(texts)}))
+    # v001 is approved and stays as is; v002 = v001 + the follow line (owner, 2026-12-19)
+    atomic_write_text(DST / "scripts" / "script_v002.md", SCRIPT.format(title=TITLE, **{f"p{i}": t for i, t in enumerate(texts)}))
 
 
 def sheet_times() -> list[float]:
@@ -488,7 +524,8 @@ def finalize() -> dict:
     write_json(DST / "visuals" / "assets.json", assets)
     (DST / "thumbnails").mkdir(exist_ok=True)
     write_json(DST / "thumbnails" / "thumbnail_report.json", {"text": "n/a (Short: frame chosen in the app)", "issues": [], "passed": True})
-    video = DST / "exports" / f"{VID}_final_9x16.mp4"
+    vs = sorted((DST / "exports").glob(f"{VID}_v*_9x16.mp4"), key=lambda f: int(f.stem.split("_v")[-1].split("_")[0]))
+    video = vs[-1] if vs else DST / "exports" / f"{VID}_final_9x16.mp4"   # latest version (v2 = with follow line)
     rep = run_final_qc(DST, video, "9:16", final=True)
     p.checkpoint("FINAL_QC", rep["result"], video=str(video))
     return rep
