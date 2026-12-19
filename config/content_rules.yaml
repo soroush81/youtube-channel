@@ -10,7 +10,7 @@ long_form_structure:
   - CONCLUSION
 short_structure:
   - HOOK
-  - INSIGHT
+  - STORY
   - CONCLUSION
 
 # Phrases that signal an unsourced research claim. Any match needs a citation in the

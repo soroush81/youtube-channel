@@ -64,6 +64,14 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
 ## Rules learned from the owner (keep adding)
 **Meta-rule (owner, 2026-12-05):** every improvement we agree on becomes a rule here for all future videos, the same
 day, plus an automatic check in the pipeline when it can be checked. Tell the owner what was added.
+- **Writing standard for every script** (owner, 2026-12-19, pasted master prompt: "From now on, every script must meet
+  this standard"; after "اسکریپت نویسیت ... خیلی بورینگه"): `config/templates/writing_standard.md` (loaded by
+  `modules/script_writer.py`, referenced by `long_form.md` / `short.md`). Short punchy story lines, a pattern
+  interrupt every 20–40 s, research as one-line surprises inside the story with NO researcher names, a
+  `<!-- visual: -->` per paragraph (animation-first), self-critique before sending, and a `responses/script_brief.md`
+  (3 hooks + pick, visuals, transitions, sound mood, duration, retention analysis, 3 titles). Long videos ~4.5–6 min
+  (owner 2026-12-17: shorter). `pipeline retention` warns: `researcher_named`, `flat_run`, `script_brief`.
+  Example: video 9 v006 (`data/projects/positive-thinking`).
 - **Pitch before work:** before research or scripting, send the owner the angle in a few lines (story, main beats,
   which studies, title idea) and wait for OK. (Video 8: started without pitching; owner objected.)
 - **Search check before pitching** (owner, 2026-12-08; vidIQ bottleneck test: our first bottleneck is low

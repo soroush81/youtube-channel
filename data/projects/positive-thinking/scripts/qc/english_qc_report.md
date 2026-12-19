@@ -2,8 +2,8 @@
 
 - **Status:** `AWAITING_EDITOR_REVIEW`
   - Automated checks passed. An editor review (LLM via script_review.py, or a human) is still required before human approval.
-- Checked: 2026-12-19T09:42:51+00:00
-- Words: 835 · Estimated narration: 6.2 min
+- Checked: 2026-12-19T09:51:19+00:00
+- Words: 845 · Estimated narration: 6.3 min
 - Editor review: pending
 
 ## Scores (0–100, target ≥ 90)
@@ -11,7 +11,7 @@
 | Category | Score | Result |
 |---|---|---|
 | Grammar | 100.0 | PASS |
-| Naturalness (native fluency) | 91.0 | PASS |
+| Naturalness (native fluency) | 91.1 | PASS |
 | American English | 100.0 | PASS |
 | Spoken fluency | 100.0 | PASS |
 | Tone | 100.0 | PASS |
@@ -21,11 +21,11 @@
 
 ## Statistics
 
-- Paragraphs: 36
-- Sentences: 141
-- Avg sentence words: 5.9
+- Paragraphs: 35
+- Sentences: 139
+- Avg sentence words: 6.1
 - Longest sentence words: 17
-- Flesch reading ease: 90.8
+- Flesch reading ease: 91.0
 - Sections: ['HOOK', 'QUESTION', 'SITUATION', 'STORY', 'INSIGHT', 'SHIFT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
@@ -39,7 +39,7 @@
 ### Minor
 
 - [¶1] **Naturalness** — 'night' is used 3 times in a short span. “night” → _Use a synonym or restructure._
-- [¶6] **Naturalness** — Three sentences in a row start with 'She'. “She hears a stranger say, "This is the best thing I've ever ” → _Vary the openings (unless it's deliberate repetition)._
-- [¶7] **Naturalness** — Three sentences in a row start with 'She'. “She falls asleep smiling.” → _Vary the openings (unless it's deliberate repetition)._
-- [¶22] **Naturalness** — Three sentences in a row start with 'The'. “The obstacle says, "Not yet."” → _Vary the openings (unless it's deliberate repetition)._
-- [¶28] **Naturalness** — 'phone' is used 3 times in a short span. “phone” → _Use a synonym or restructure._
+- [¶5] **Naturalness** — Three sentences in a row start with 'She'. “She hears a stranger say, "This is the best thing I've ever ” → _Vary the openings (unless it's deliberate repetition)._
+- [¶6] **Naturalness** — Three sentences in a row start with 'She'. “She falls asleep smiling.” → _Vary the openings (unless it's deliberate repetition)._
+- [¶21] **Naturalness** — Three sentences in a row start with 'The'. “The obstacle says, "Not yet."” → _Vary the openings (unless it's deliberate repetition)._
+- [¶27] **Naturalness** — 'phone' is used 3 times in a short span. “phone” → _Use a synonym or restructure._

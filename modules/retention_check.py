@@ -21,13 +21,17 @@ RULES = {
     "promise_by_seconds": 40,      # the viewer knows the question the video answers by ~0:40
     "research_run_max_words": 150, # ~60 s of research at most before we return to a character
     "rehook_every_seconds": 100,   # an open question or turn at least every ~100 s
-    "min_minutes": 5.5,            # owner, 2026-12-08 (from video 9): ~6 min; viewers watch ~2:10 whatever the length
+    "min_minutes": 4.5,            # owner, 2026-12-17 (video 9 refresh): shorter; was 5.5 from 2026-12-08
     "max_minutes": 6.8,
     "no_cta_before_seconds": 60,   # no "subscribe/like" before the viewer got value
     "max_seconds_per_image": 12,   # a new illustration at least every ~12 s (when images are placed)
     "plant_by_seconds": 40,        # owner rule (2026-12-05): promise something specific early...
     "late_payoff_fraction": 0.5,   # ...and pay at least one promise off in the second half
+    "flat_max_seconds": 40,        # writing standard (owner, 2026-12-19): a pattern interrupt every 20–40 s
 }
+
+# A pattern interrupt: dialogue, a question, a pause, a turn ("then", "but"), a twist line (writing standard).
+INTERRUPT_RE = re.compile(r"[\"“?]|\[PAUSE|\bbut\b|\bthen\b|\bhere'?s the\b|\btwist\b|\bsuddenly\b|\buntil\b", re.IGNORECASE)
 
 EARLY_CTA_RE = re.compile(r"\b(subscribe|hit the bell|like this video|smash (?:that|the) like|notification)\b", re.IGNORECASE)
 ENDING_SIGNAL_RE = re.compile(r"\b(in conclusion|to wrap (?:this )?up|to sum (?:it )?up|that'?s (?:all|it) for today|"
@@ -121,10 +125,22 @@ def check_short(script: Script) -> dict:
             "longest_research_run_words": 0, "issues": issues, "result": "OK" if warnings == 0 else f"{warnings} warning(s)"}
 
 
-def check_script(script: Script) -> dict:
+def check_script(script: Script, researchers: list[str] | None = None, has_brief: bool | None = None) -> dict:
     if script.format == "short":
         return check_short(script)
     issues: list[dict] = []
+    # Writing standard (owner, 2026-12-19): no researcher names in the narration, a script brief per video.
+    for name in researchers or []:
+        for p in script.paragraphs:
+            if re.search(rf"\b{re.escape(name)}\b", p.text):
+                issues.append({"severity": "warning", "rule": "researcher_named",
+                               "message": f"'{name}' named in the narration: say 'researchers...' instead (owner, 2026-12-17); "
+                                          f"the source stays in the description."})
+                break
+    if has_brief is False:
+        issues.append({"severity": "warning", "rule": "script_brief",
+                       "message": "No responses/script_brief.md (3 hooks, visuals, sound mood, retention analysis, titles): "
+                                  "see config/templates/writing_standard.md."})
     t = 0.0
     timeline = []  # (start_seconds, paragraph)
     for p in script.paragraphs:
@@ -177,6 +193,21 @@ def check_script(script: Script) -> dict:
                        "message": f"Research block of {worst[0]} words (~{_secs(worst[0]):.0f} s) from "
                                   f"~{_fmt(worst[1])} with no return to a character. Split it with a story beat "
                                   f"(on video 1 the drop came in the second research block)."})
+
+    # 3b. Flat stretches: no pattern interrupt for more than ~40 s (writing standard)
+    flat_words, flat_start = 0, 0.0
+    for s_, p in timeline:
+        if INTERRUPT_RE.search(p.text) or p.pause_after:
+            flat_words = 0
+            continue
+        if flat_words == 0:
+            flat_start = s_
+        flat_words += p.word_count
+        if _secs(flat_words) > RULES["flat_max_seconds"]:
+            issues.append({"severity": "warning", "rule": "flat_run",
+                           "message": f"~{_fmt(flat_start)}: {_secs(flat_words):.0f} s without a pattern interrupt (dialogue, a "
+                                      f"question, a turn, a pause). Add one every 20–40 s."})
+            flat_words = 0
 
     # 4. Re-hooks after the first two minutes
     last_loop, gaps = 120.0, []
@@ -274,7 +305,19 @@ def check_project(project_dir: Path, script_path: Path | None = None) -> dict:
     if script_path is None:
         from workflow.production_pipeline import Project
         script_path = Project(project_dir.name).latest_script()
-    r = check_script(load_script(script_path))
+    researchers: list[str] = []
+    rep = project_dir / "research" / "research_report.json"
+    if rep.exists():
+        import json
+        data = json.loads(rep.read_text(encoding="utf-8"))
+        items = data.get("claims") or data.get("sources") or []
+        for it in items if isinstance(items, list) else []:
+            for a in re.split(r",|&|\band\b", str(it.get("authors", ""))):
+                last = a.strip().split(" ")[-1] if a.strip() else ""
+                if len(last) > 2 and last[0].isupper() and last not in researchers:
+                    researchers.append(last)
+    sc = load_script(script_path)
+    r = check_script(sc, researchers, (project_dir / "responses" / "script_brief.md").exists() if sc.format != "short" else None)
     r["script"] = str(script_path)
     out = project_dir / "reports" / "retention.md"
     out.parent.mkdir(parents=True, exist_ok=True)

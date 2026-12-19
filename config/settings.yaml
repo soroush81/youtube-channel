@@ -21,8 +21,8 @@ llm:
 
 script:
   words_per_minute: 135          # approved narrator (Annie K, v3) after 0.92 tempo
-  long_form: {min_minutes: 8, max_minutes: 12}
-  short: {min_seconds: 30, max_seconds: 60}
+  long_form: {min_minutes: 4.5, max_minutes: 6.8}  # owner 2026-12-17: shorter videos
+  short: {min_seconds: 30, max_seconds: 70}
 
 english_qc:
   target_score: 90               # every applicable category must reach this
