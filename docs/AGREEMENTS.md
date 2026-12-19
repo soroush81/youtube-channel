@@ -56,3 +56,9 @@ Open items first. When one is done, move it to "Done" with the date.
 - Primary source (Aronson, Willerman & Floyd 1966, doi 10.3758/BF03342263) could not be opened (publisher host blocked);
   the Short makes no research claim, so no source in the description unless it is read.
 - Voices: maria = Arabella (−2 dB), daniel = Chris. Script v001 waiting for owner OK + recording cost (~410 credits).
+
+### 2026-12-19 · Idea standard
+- Owner pasted an idea-research master prompt → `config/templates/idea_standard.md` (adapted: Shorts = story moments,
+  long ~5–6 min, no "dark psychology" titles) + rule in CLAUDE.md. First idea bank: `docs/strategy/IDEA_BANK_2026-12-19.md`
+  (vidIQ 10 credits: "why do i hate my voice" ~12k/mo; "why does time go faster as you get older" ~31k/mo).
+- Still pending: owner OK on Short "Wrong Tab" v002 + recording (~486 credits).
