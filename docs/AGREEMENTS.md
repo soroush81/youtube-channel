@@ -173,3 +173,5 @@ Open items first. When one is done, move it to "Done" with the date.
   tests `exports/previews/caption_test_{16x9,9x16}_v2.mp4` sent. Long videos burning them by default: awaiting OK.
 - 2026-12-19 · Owner: "این که زیرنویس ها با نوشته های قبلی رو هم بیفتن بد نیست؟" → captions that repeat an on-screen key
   line are skipped; key lines avoid the bottom; new scenes keep the bottom ~15% free of drawn text. Test v3 sent.
+- 2026-12-19 · Owner: "الان این ویدبو که فرستادی که همون مسکلو داره؟" (v3 still overlapped an in-animation label) → captions
+  are now skipped while the scene's own writing is in the caption band (checked on the rendered frame). Test v4 sent.

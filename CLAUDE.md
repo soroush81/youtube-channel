@@ -159,7 +159,8 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   bottom centre (test sent; whether long videos burn them by default awaits the owner's OK). The SRT stays as well.
   No overlap (owner, 2026-12-19: "زیرنویس ها با نوشته های قبلی رو هم بیفتن بد نیست؟"): a caption group whose words are
   already on screen as a key line is skipped; key lines move away from the bottom when captions are burned
-  (`avoid_bottom`); new scenes keep the bottom ~15% free of drawn text and labels (caption band).
+  (`avoid_bottom`); when the rendered scene shows its own writing in the caption band at that moment (sampled from
+  the clip, `text_lift`), that caption group is skipped; new scenes keep the bottom ~15% free of drawn text (caption band).
 - **Shorts keep the original full-screen look** (owner, 2026-12-16, after the bright "framed card" test,
   `modules/short_style_v2.py`: "این قاب داره رو خوشم نمیاد ... همین فرمت ویدیوی متحرک ... S5 و S6 که خوب ویو خورد"):
   full-screen moving illustrations as in S5/S6 (normal `produce(aspect="9:16")`). Don't use the framed style.

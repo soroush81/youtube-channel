@@ -197,7 +197,7 @@ def _ass_escape(text: str) -> str:
 
 
 def build_ass(width: int, height: int, key_lines: list[tuple[float, float, str]], captions: list[Cue] | None,
-              vertical: bool) -> str:
+              vertical: bool, lift_at=None) -> str:
     """Key lines: large, light, centered on a soft dark box (legible over any image, incl. white phone screens).
     Captions: readable box at the bottom (or lower third for 9:16)."""
     s = height / 1080 if not vertical else width / 1080
@@ -240,7 +240,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         return re.sub(r"[^a-z0-9]", "", t.lower())
 
     if captions and isinstance(captions[0], dict):          # word timings -> 1-3 word captions
-        ev += word_caption_events(captions, key_lines)
+        ev += word_caption_events(captions, key_lines, lift_at, width, height, word_margin)
         captions = []
     for c in captions or []:
         # a caption that repeats an on-screen key line is redundant: the key line carries it
@@ -276,7 +276,40 @@ def _norm_txt(t: str) -> str:
     return re.sub(r"[^a-z0-9]", "", re.sub(r"\\N|\{[^}]*\}", " ", t).lower())
 
 
-def word_caption_events(words: list[dict], key_lines: list | None = None) -> list[str]:
+def frame_gray(video: Path, t: float, w: int = 480, h: int = 270):
+    """One grayscale frame (downscaled) of a clip at time t, as a float array."""
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0.0, t):.3f}", "-i", str(video), "-frames:v", "1",
+                          "-vf", f"scale={w}:{h}", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+    if len(raw) < w * h:
+        return None
+    return np.frombuffer(raw[:w * h], np.uint8).reshape(h, w).astype(np.float32)
+
+
+def text_lift(gray, cap_px: int, margin: int, height: int) -> int:
+    """Minimal lift (output px) so a caption clears drawn text/labels in the caption band of this frame.
+    Dense edges = writing; sparse outlines (a body, a table edge) are fine under a caption. 0 if the band is clear or
+    clearing it would push the caption too high (then it stays where viewers expect it)."""
+    import numpy as np
+    if gray is None:
+        return 0
+    k = gray.shape[0] / height
+    gy, gx = np.gradient(gray)
+    e = (np.hypot(gx, gy) > 14).astype(np.float32)
+    w = gray.shape[1]
+    bottom = int((height - margin + cap_px * 0.35) * k)
+    top = int((height - margin - cap_px * 1.25) * k)
+    band = e[max(0, top):bottom, int(w * 0.25):int(w * 0.75)]
+    rows = band.mean(axis=1) > 0.06
+    if not rows.any():
+        return 0
+    y_top = (max(0, top) + int(np.argmax(rows))) / k            # highest written row in the band (output px)
+    lift = int(height - margin - y_top + cap_px * 0.25)
+    return lift if lift <= cap_px * 2.4 else 0
+
+
+def word_caption_events(words: list[dict], key_lines: list | None = None, lift_at=None, width: int = 1920,
+                        height: int = 1080, margin: int = 54) -> list[str]:
     """Burned-in captions (owner, 2026-12-19, reference screenshots): what is said at that moment, 1-3 words, bold
     rounded white with a dark outline, the word being spoken in yellow, a tiny pop when a new group starts."""
     ev = []
@@ -286,6 +319,9 @@ def word_caption_events(words: list[dict], key_lines: list | None = None) -> lis
         nxt = groups[gi + 1][0]["start"] if gi + 1 < len(groups) else g[-1]["end"] + 0.6
         g_end = min(nxt, g[-1]["end"] + 0.6)
         gt = _norm_txt(" ".join(x["text"] for x in g))
+        # the scene itself shows writing in the caption band right then (a label, a pill): no caption on top of it
+        if lift_at and lift_at(g[0]["start"]) > 0:
+            continue
         # the same words are already on screen as a key line: don't say them twice (owner, 2026-12-19)
         if gt and any(gt in kt and g[0]["start"] < k1 and g_end > k0 for k0, k1, kt in keys):
             continue
@@ -370,8 +406,21 @@ def render_video(scenes: list, narration_wav: Path, out_path: Path, aspect: str 
         pos = choose_text_position(Path(get(sc, "asset")), prof.width, prof.height, txt, key_px,
                                    avoid_bottom=bool(captions))
         keys.append((get(sc, "key_start"), get(sc, "key_end"), txt, pos))
+    lift_at = None
+    if captions and isinstance(captions[0], dict):          # word captions: lift them over drawn text (sampled frames)
+        sc_ = prof.width / 1080 if vertical else prof.height / 1080
+        cap_px, margin = int((92 if vertical else 66) * sc_), int((440 if vertical else 54) * sc_)
+        spans = [(get(sc, "start"), get(sc, "end"), clip) for sc, clip in zip(scenes, clips)]
+
+        def lift_at(t, spans=spans):
+            for a, b, clip in spans:
+                if a <= t < b:
+                    lifts = [text_lift(frame_gray(clip, t - a + d), cap_px, margin, prof.height) for d in (0.05, 0.4)]
+                    return max(lifts)
+            return 0
     ass = work / "overlay.ass"
-    ass.write_text(build_ass(prof.width, prof.height, keys, captions, vertical=(aspect == "9:16")), encoding="utf-8")
+    ass.write_text(build_ass(prof.width, prof.height, keys, captions, vertical=(aspect == "9:16"), lift_at=lift_at),
+                   encoding="utf-8")
     return _final_pass(clips, durations, Path(narration_wav), out_path, prof, ass, music)
 
 
