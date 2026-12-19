@@ -69,3 +69,7 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   Read: the content holds people; nothing gives them a reason to follow (no series promise, no follow line, no channel
   identity on screen). Fix: end card "Follow for a new psychology story every day" + "Full story ↑"; daily Shorts in one
   recognizable look so the series itself is the reason to subscribe.
+- 2026-12-19, Short k "When He Replies "k"" (owner): ~1,100 views, 3 subscribers (published ~18 Dec). First Short that
+  brought subscribers (S6: 0 from ~1,200). Differences: standalone animated story with a twist, story-tied spoken
+  follow line ("If you've ever read a whole story into one text, this channel is for you. Follow."). Still to get:
+  stayed-to-watch %. Strongest candidate so far for the next long video (channel model).
