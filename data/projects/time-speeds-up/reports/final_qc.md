@@ -20,7 +20,7 @@
 - **minor** [subtitles] cue 93: reading speed 20.5 chars/s
 - **minor** [subtitles] cue 106: reading speed 21.5 chars/s
 - **minor** [subtitles] cue 121: reading speed 20.2 chars/s
-- **minor** [thumbnail] Low contrast (2.17:1, want ≥ 4.5:1).
+- **minor** [thumbnail] Low contrast (2.25:1, want ≥ 4.5:1).
 
 ## Human checklist (not automated)
 

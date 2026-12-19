@@ -142,3 +142,7 @@ Open items first. When one is done, move it to "Done" with the date.
   (fixed full lengths made table arms splay out, so lengths come from the pose and only change smoothly in blends).
   Render: Chromium at 2x (3840x2160) -> one Lanczos downscale to 1920x1080, intermediate 4:4:4 CRF 10, final CRF 16 slow.
 - Waiting: owner approval of `exports/previews/motion_test_v4.mp4` before migrating all scenes.
+- Owner: "Yes" (2026-12-19) to applying the v4 test globally. Applied to time-speeds-up: all 32 scenes now use rig v4
+  through the same char()/walker() calls, lunch/viewers/tip2/fuller use the rebuilt scenes, every frame goes through
+  brand() with a light mood per scene (`MOOD` in `stories/time_speeds_up_anim.py`), 2x supersampled render.
+  Old renders kept in `visuals/illustrations/anim_v1_oldchars/` and `exports/time-speeds-up_final_16x9_v1_oldchars.mp4`.

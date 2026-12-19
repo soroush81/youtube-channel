@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T15:50:31+00:00",
+  "checked_at": "2026-12-19T17:03:07+00:00",
   "video": "/home/user/youtube-channel/data/projects/time-speeds-up/exports/time-speeds-up_final_16x9.mp4",
   "aspect": "16:9",
   "mode": "final",
@@ -92,7 +92,7 @@
     {
       "severity": "minor",
       "area": "thumbnail",
-      "message": "Low contrast (2.17:1, want ≥ 4.5:1)."
+      "message": "Low contrast (2.25:1, want ≥ 4.5:1)."
     }
   ],
   "video_facts": {
