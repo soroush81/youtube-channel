@@ -1,0 +1,38 @@
+{
+ "2026-12-19": {
+  "neurons_estimated": 468.9,
+  "images": 3,
+  "calls": [
+   {
+    "time": "2026-12-19T20:00:24+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/adhd-just-focus/thumbnails/ai/character_art_v1.png",
+    "ok": true,
+    "seconds": 5.9
+   },
+   {
+    "time": "2026-12-19T20:00:32+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/adhd-just-focus/thumbnails/ai/metaphor_art_v1.png",
+    "ok": true,
+    "seconds": 5.5
+   },
+   {
+    "time": "2026-12-19T20:00:38+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/adhd-just-focus/thumbnails/ai/emotion_art_v1.png",
+    "ok": true,
+    "seconds": 4.1
+   }
+  ]
+ }
+}
