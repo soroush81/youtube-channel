@@ -178,6 +178,12 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   never paid without approval, never shown as if it were the animation), reconstruction into animatable SVG parts,
   layered environments, art-directed infographics, colours only from `modules/color_palette.py` / `config/palette.yaml`,
   native 1080p 30 fps H.264 yuv420p. Prototype first; global changes only after the owner approves it.
+- **Cohesion over detail** (owner, 2026-12-19, after the rig v5 prototype: "rig v4 currently looks more visually
+  cohesive, balanced, and polished ... I do NOT want more detail at the expense of overall visual quality"): rig v4 +
+  the current environments stay the standard; rig v5 (`modules/rig5.py`) is NOT approved. Any upgrade must keep one
+  level of detail across characters and environments, the same outline weight and shape language, and calm
+  backgrounds that support the characters; judge every change in a side-by-side with v4 at full size and phone size,
+  and only keep it if the whole frame looks better, not just the part that changed.
 - **Keep agreements** (owner, 2026-12-16: "بعضی چیزا رو فراموش میکنی"): every agreement goes into
   `docs/AGREEMENTS.md` the same day; read it at the start of every session and before building anything.
 - **Shorts are pure story, no research block** (owner, 2026-12-16: "قرار دادن تحقیق تو شورت خیلی بورینگش میکنه ...

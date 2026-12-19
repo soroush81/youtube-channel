@@ -161,3 +161,6 @@ Open items first. When one is done, move it to "Done" with the date.
   (Lena, Jess), layered café, conversation, infographic, emotional scene, 20.5 s 1080p30 sequence, before/after,
   evaluation in `docs/style/PROTOTYPE_EVALUATION.md`. Code: `modules/rig5.py`, `stories/proto_reference.py`,
   `stories/proto_scenes.py`. NOT applied to any video until the owner approves.
+- 2026-12-19 · Owner reviewed the v4 vs v5 before/after: "rig v4 currently looks more visually cohesive, balanced,
+  and polished, even though rig v5 has more detailed environments. I do NOT want more detail at the expense of overall
+  visual quality." → rig v5 NOT approved; rig v4 stays the standard. Rule "Cohesion over detail" added to CLAUDE.md.
