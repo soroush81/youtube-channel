@@ -28,6 +28,43 @@ from stories.positive_thinking_anim import (RED, YELLOW, anton, cam, char, digit
                                             speech, street, table_front, walker)
 from stories.why_we_stay_up_late import (INK, LENA, bedroom, clip_below, desk, held_phone, kitchen, laptop, mug,  # noqa: E402
                                          office, text)
+from modules.character import character as _rig  # noqa: E402
+from modules.style import CAST, brand  # noqa: E402
+
+# ---------------------------------------------------------------------------------------------------------------
+# Art direction migration (owner, 2026-12-19: "Yes" to applying the approved test globally). Every character in this
+# video is drawn with the rig v4 (modules/character.py) in the channel cast colours, through the same char()/walker()
+# calls as before (same geometry: shoulder line y, scale s, feet at y + 760 s). Every frame goes through
+# modules/style.brand() (WARM CINEMATIC MODERN). The four weakest scenes use their rebuilt versions.
+_CAST_OF = {id(LENA): CAST["lena"], id(JESS): CAST["jess"], id(STRANGER): CAST["stranger"]}
+
+
+def char(p, x, y, s, expr, t, *, talk=None, phase=0.0, look=0.0, bob=3.0, tears=0.0, clip=None, cid="c") -> str:
+    g = _rig(_CAST_OF.get(id(p), p), x, y, s, t, expr=expr, talk=talk, words=WORDS, look=look, pose="down", rest="down",
+             gesture=0.6 if talk else 0.0, seed=f"{id(p) % 9973}{phase:.2f}", light=1)
+    return clip_below(g, clip, cid) if clip else g
+
+
+def walker(p, x, ground, s, expr, t, walking=True, look=0.0, phase=0.0) -> str:
+    return _rig(_CAST_OF.get(id(p), p), x, ground - 760 * s, s, t, expr=expr, look=look, full=True, walk=walking,
+                pose="down", rest="down", seed=f"w{id(p) % 9973}{phase:.2f}", light=1)
+
+
+def _new(name):
+    """Rebuilt scenes (stories/consistency_test.py, stories/anim_quality_test.py), imported lazily (they import this file)."""
+    def f(t):
+        if name == "lunch":
+            from stories.anim_quality_test import scene
+            return scene(t)
+        import stories.consistency_test as C
+        return {"viewers": C.s_viewers2, "tip2": C.s_tip2_2, "fuller": C.s_fuller2}[name](t)
+    return f
+
+
+# light emotional colour wash per scene (style guide: chosen by the story, never mechanical; most scenes neutral)
+MOOD = {"blink": "anxiety", "viewers": "anxiety", "lunch": "reflection", "months": "reflection", "snail": "loneliness",
+        "jarfull": "happiness", "ferry": "happiness", "honest": "reflection", "tip2": "relationships",
+        "december": "relationships", "fuller": "happiness"}
 
 ROOT = Path(__file__).resolve().parent.parent
 PRJ = ROOT / "data" / "projects" / "time-speeds-up"
@@ -737,15 +774,15 @@ def s_endcard(t):
 SCENES = [
     ("blink", s_blink, None), ("jar", s_jar, "Out of the whole year"), ("why", s_why, "She just doesn't know why"),
     ("question", s_question, "Why does time speed up"), ("suspect", s_suspect, "Researchers have a surprising suspect"),
-    ("viewers", s_viewers, "Maybe you know this"), ("montage", s_montage, "Here's Lena's year"), ("photos", s_photos, "She opens her photos"),
-    ("lunch", s_lunch, "At lunch, her friend Jess"), ("months", s_months, "She tries May"), ("digits", s_digits, "Researchers tried a tiny version"),
+    ("viewers", _new("viewers"), "Maybe you know this"), ("montage", s_montage, "Here's Lena's year"), ("photos", s_photos, "She opens her photos"),
+    ("lunch", _new("lunch"), "At lunch, her friend Jess"), ("months", s_months, "She tries May"), ("digits", s_digits, "Researchers tried a tiny version"),
     ("shrink", s_shrink, "Afterwards"), ("bus", s_bus, "On the bus home"), ("snail", s_snail, "But wait. That's strange"),
     ("clocks", s_clocks, "Here's the twist"), ("car", s_car, "Which brings us back"), ("days", s_days, "Monday, a ferry"),
     ("jarfull", s_jarfull, "It wasn't a good week"), ("shelf", s_shelf, "That's what the researchers think"),
     ("holiday", s_holiday, "They even asked people"), ("ferry", s_ferry, "Lena thinks about that ferry"), ("fall", s_fall, "And here's a strange one"),
     ("book", s_book, "A psychologist wrote about this"), ("honest", s_honest, "One honest note"), ("tip1", s_tip1, "So in January"),
-    ("tip2", s_tip2, "Second, she breaks one routine"), ("tip3", s_tip3, "Third, she marks the day"), ("march", s_march, "By March"),
-    ("december", s_december, "Next December, Jess tries"), ("fuller", s_fuller, "Her year wasn't longer"),
+    ("tip2", _new("tip2"), "Second, she breaks one routine"), ("tip3", s_tip3, "Third, she marks the day"), ("march", s_march, "By March"),
+    ("december", s_december, "Next December, Jess tries"), ("fuller", _new("fuller"), "Her year wasn't longer"),
     ("follow", s_follow, "If you've ever lost a whole year"), ("endcard", s_endcard, "And if your nights"),
 ]
 FN = {n: f for n, f, _ in SCENES}
@@ -764,7 +801,7 @@ def windows() -> dict[str, tuple[float, float]]:
 def _render(name: str) -> str:
     a, b = windows()[name]
     DST.mkdir(parents=True, exist_ok=True)
-    render_animation(FN[name], a, b, DST / f"{name}.png", w=W, h=H)
+    render_animation(lambda t: brand(FN[name](t), MOOD.get(name)), a, b, DST / f"{name}.png", w=W, h=H)
     return name
 
 
@@ -778,7 +815,7 @@ def stills(names=None) -> Path:
     for n in names:
         a, b = win[n]
         tt = a + 0.9 + (b - a - 2.1) * 0.75
-        render_svg(FN[n](tt), tmp / f"{n}.png", W, H)
+        render_svg(brand(FN[n](tt), MOOD.get(n)), tmp / f"{n}.png", W, H)
         ims.append(Image.open(tmp / f"{n}.png").convert("RGB").resize((384, 216)))
     cols = 6
     sheet = Image.new("RGB", (cols * 392, ((len(ims) + cols - 1) // cols) * 224), "white")
