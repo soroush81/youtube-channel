@@ -74,3 +74,5 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-19 time-speeds-up: owner chose tempo 1.2 ("۱.۲"). Rule (owner): every character gets their own voice
   automatically, never shared between characters (Lena was on Nora's voice → to be re-voiced; Short "Wrong Tab": Maria
   was on Nora's voice and Daniel on the stranger's → new voices before recording). Real narration cost: see KPI/costs.
+- 2026-12-19: Lena voice samples (Sarah / Laura / Danielle, ~120 credits): owner chose "۳" → Lena = Danielle. Lena's 4
+  paragraphs re-recorded (est. 316 credits). Narration 4:49 at tempo 1.2. Next: animation (svg_anim), sample first.

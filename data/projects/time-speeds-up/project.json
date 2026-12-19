@@ -95,6 +95,12 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 291.079
+    },
+    {
+      "ts": "2026-12-19T15:05:31+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 289.25
     }
   ],
   "narration_tempo": 1.2

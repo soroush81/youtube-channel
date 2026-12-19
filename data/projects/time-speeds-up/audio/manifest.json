@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-19T14:57:36+00:00",
+  "created_at": "2026-12-19T15:05:26+00:00",
   "script_title": "Why Time Speeds Up as You Get Older",
   "format": "long",
   "narrator": {
@@ -7,7 +7,7 @@
     "model_id": "eleven_v3",
     "tempo": 1.2
   },
-  "duration": 291.079,
+  "duration": 289.25,
   "audio": "/home/user/youtube-channel/data/projects/time-speeds-up/audio/narration.wav",
   "segments": [
     {
@@ -74,17 +74,17 @@
       "index": 6,
       "section": "STORY",
       "start": 50.611,
-      "end": 57.405,
+      "end": 57.456,
       "pause_after": 0.0,
       "display_text": "At lunch, her friend Jess asks it. \"So what did you do this year?\" Lena thinks. Hard. \"Work?\"",
       "tts_text": "At lunch, her friend Jess asks it. {jess}\"So what did you do this year?\" Lena thinks. Hard. {lena}\"[hesitant] Work?\"",
-      "key": "51e2d700b896e741"
+      "key": "bb55bd8258b13eef"
     },
     {
       "index": 7,
       "section": "STORY",
-      "start": 57.855,
-      "end": 66.927,
+      "start": 57.906,
+      "end": 66.978,
       "pause_after": 0.0,
       "display_text": "She tries May. Nothing. June. Nothing. July is just a hot bus. Twelve months, and they fit in one sentence.",
       "tts_text": "She tries May. Nothing. June. Nothing. July is just a hot bus. Twelve months, and they fit in one sentence.",
@@ -93,8 +93,8 @@
     {
       "index": 8,
       "section": "INSIGHT",
-      "start": 67.377,
-      "end": 80.193,
+      "start": 67.428,
+      "end": 80.244,
       "pause_after": 0.0,
       "display_text": "Researchers tried a tiny version of Lena's year. People spent two minutes counting digits on a page. Half of them hunted for the same digit in every row. The rest, a different one each row. Same task. Same clock.",
       "tts_text": "Researchers tried a tiny version of Lena's year. People spent two minutes counting digits on a page. Half of them hunted for the same digit in every row. The rest, a different one each row. Same task. Same clock.",
@@ -103,8 +103,8 @@
     {
       "index": 9,
       "section": "INSIGHT",
-      "start": 80.643,
-      "end": 91.846,
+      "start": 80.694,
+      "end": 91.897,
       "pause_after": 0.0,
       "display_text": "Afterwards, the \"same digit\" people remembered those two minutes as shorter. Less change. Less time. Lena's bus has nine stops. Her memory has one.",
       "tts_text": "Afterwards, the \"same digit\" people remembered those two minutes as shorter. Less change. Less time. Lena's bus has nine stops. Her memory has one.",
@@ -113,18 +113,18 @@
     {
       "index": 10,
       "section": "INSIGHT",
-      "start": 92.296,
-      "end": 99.21,
+      "start": 92.347,
+      "end": 98.533,
       "pause_after": 0.0,
       "display_text": "On the bus home, she looks up. \"Wait. Did we already pass the bakery?\" They did. Ten minutes ago. She didn't see a thing.",
       "tts_text": "On the bus home, she looks up. {lena}\"Wait. Did we already pass the bakery?\" They did. Ten minutes ago. She didn't see a thing.",
-      "key": "1b58215ddab18c6f"
+      "key": "651012293da2b7b4"
     },
     {
       "index": 11,
       "section": "SHIFT",
-      "start": 99.66,
-      "end": 109.528,
+      "start": 98.983,
+      "end": 108.851,
       "pause_after": 0.0,
       "display_text": "But wait. That's strange. Lena's days don't fly by. Her Tuesday afternoons crawl. So how can the days be slow and the year be fast?",
       "tts_text": "But wait. That's strange. Lena's days don't fly by. Her Tuesday afternoons crawl. So how can the days be slow and the year be fast?",
@@ -133,8 +133,8 @@
     {
       "index": 12,
       "section": "SHIFT",
-      "start": 109.978,
-      "end": 123.784,
+      "start": 109.301,
+      "end": 123.107,
       "pause_after": 0.0,
       "display_text": "Here's the twist. In one study, the routine task felt longer while people were watching the clock. But looking back, it shrank. Slow days. Fast years. Your brain doesn't keep one clock. It keeps two.",
       "tts_text": "Here's the twist. In one study, the routine task felt longer while people were watching the clock. But looking back, it shrank. Slow days. Fast years. Your brain doesn't keep one clock. It keeps two.",
@@ -143,8 +143,8 @@
     {
       "index": 13,
       "section": "STORY",
-      "start": 124.234,
-      "end": 133.039,
+      "start": 123.557,
+      "end": 132.362,
       "pause_after": 0.0,
       "display_text": "Which brings us back to that one week. Last March, her car broke down. For six days, she had to find another way to work. And she hated it.",
       "tts_text": "Which brings us back to that one week. Last March, her car broke down. For six days, she had to find another way to work. And she hated it.",
@@ -153,8 +153,8 @@
     {
       "index": 14,
       "section": "STORY",
-      "start": 133.489,
-      "end": 146.942,
+      "start": 132.812,
+      "end": 146.265,
       "pause_after": 0.0,
       "display_text": "Monday, a ferry, with her hair everywhere. Tuesday, a wrong turn into a flower market. Wednesday, rain, and a stranger held out his umbrella. \"Going my way?\" Thursday, a tiny bakery she'd walked past for six years.",
       "tts_text": "Monday, a ferry, with her hair everywhere. Tuesday, a wrong turn into a flower market. Wednesday, rain, and a stranger held out his umbrella. {stranger}\"Going my way?\" Thursday, a tiny bakery she'd walked past for six years.",
@@ -163,8 +163,8 @@
     {
       "index": 15,
       "section": "STORY",
-      "start": 147.392,
-      "end": 155.205,
+      "start": 146.715,
+      "end": 154.528,
       "pause_after": 0.0,
       "display_text": "It wasn't a good week. It was an annoying week. That's what she'd been missing all year. Not better days. Different ones.",
       "tts_text": "It wasn't a good week. It was an annoying week. That's what she'd been missing all year. Not better days. Different ones.",
@@ -173,8 +173,8 @@
     {
       "index": 16,
       "section": "INSIGHT",
-      "start": 155.655,
-      "end": 165.856,
+      "start": 154.978,
+      "end": 165.179,
       "pause_after": 0.0,
       "display_text": "That's what the researchers think is going on. When you look back, your brain rebuilds time from the changes it saved. A new day leaves a mark. A copy of yesterday leaves almost nothing.",
       "tts_text": "That's what the researchers think is going on. When you look back, your brain rebuilds time from the changes it saved. A new day leaves a mark. A copy of yesterday leaves almost nothing.",
@@ -183,8 +183,8 @@
     {
       "index": 17,
       "section": "INSIGHT",
-      "start": 166.306,
-      "end": 177.65,
+      "start": 165.629,
+      "end": 176.973,
       "pause_after": 0.0,
       "display_text": "They even asked people leaving a short beach holiday. Most said the first part felt longest. The end just flew. Same sun, same pool. But by day three, the holiday had a routine.",
       "tts_text": "They even asked people leaving a short beach holiday. Most said the first part felt longest. The end just flew. Same sun, same pool. But by day three, the holiday had a routine.",
@@ -193,8 +193,8 @@
     {
       "index": 18,
       "section": "INSIGHT",
-      "start": 178.1,
-      "end": 183.381,
+      "start": 177.423,
+      "end": 182.704,
       "pause_after": 0.0,
       "display_text": "Lena thinks about that ferry. Twenty minutes. In her memory, it's a whole afternoon.",
       "tts_text": "Lena thinks about that ferry. Twenty minutes. In her memory, it's a whole afternoon.",
@@ -203,8 +203,8 @@
     {
       "index": 19,
       "section": "INSIGHT",
-      "start": 183.831,
-      "end": 197.178,
+      "start": 183.154,
+      "end": 196.501,
       "pause_after": 0.0,
       "display_text": "And here's a strange one. People who did a scary free fall into a net remembered it as longer than it was. But during the fall, they didn't see anything in slow motion. Time didn't stretch in the moment. It stretched in the memory.",
       "tts_text": "And here's a strange one. People who did a scary free fall into a net remembered it as longer than it was. But during the fall, they didn't see anything in slow motion. Time didn't stretch in the moment. It stretched in the memory.",
@@ -213,8 +213,8 @@
     {
       "index": 20,
       "section": "INSIGHT",
-      "start": 197.628,
-      "end": 209.644,
+      "start": 196.951,
+      "end": 208.967,
       "pause_after": 0.0,
       "display_text": "A psychologist wrote about this back in 1890. When life turns into routine, he said, \"the years grow hollow and collapse.\" Lena reads that line twice. Hollow. That's the word.",
       "tts_text": "A psychologist wrote about this back in 1890. When life turns into routine, he said, \"the years grow hollow and collapse.\" Lena reads that line twice. Hollow. That's the word.",
@@ -223,8 +223,8 @@
     {
       "index": 21,
       "section": "REFLECTION",
-      "start": 210.094,
-      "end": 225.03,
+      "start": 209.417,
+      "end": 224.353,
       "pause_after": 0.0,
       "display_text": "One honest note: these were small studies, with students, holidaymakers and kibbutz workers in Israel, and they measured how time felt looking back. Nobody has proved routine is the only reason the years speed up. But it's one reason we can actually do something about.",
       "tts_text": "One honest note: these were small studies, with students, holidaymakers and kibbutz workers in Israel, and they measured how time felt looking back. Nobody has proved routine is the only reason the years speed up. But it's one reason we can actually do something about.",
@@ -233,8 +233,8 @@
     {
       "index": 22,
       "section": "REFLECTION",
-      "start": 225.48,
-      "end": 239.627,
+      "start": 224.803,
+      "end": 238.95,
       "pause_after": 0.0,
       "display_text": "So in January, Lena tries three things. First, one small first every week. Not a trip around the world. A new street. A new dish. The ferry, just on Fridays, because she secretly liked it.",
       "tts_text": "So in January, Lena tries three things. First, one small first every week. Not a trip around the world. A new street. A new dish. The ferry, just on Fridays, because she secretly liked it.",
@@ -243,18 +243,18 @@
     {
       "index": 23,
       "section": "REFLECTION",
-      "start": 240.077,
-      "end": 253.729,
+      "start": 239.4,
+      "end": 252.244,
       "pause_after": 0.0,
       "display_text": "Second, she breaks one routine on purpose. Tuesday lunch moves from her desk to a park bench. Same sandwich. Different day. And Jess starts showing up with coffee. \"Since when do you eat outside?\" Lena shrugs. \"Since Tuesday.\"",
       "tts_text": "Second, she breaks one routine on purpose. Tuesday lunch moves from her desk to a park bench. Same sandwich. Different day. And Jess starts showing up with coffee. {jess}\"Since when do you eat outside?\" Lena shrugs. {lena}\"Since Tuesday.\"",
-      "key": "411c71cc90c6069a"
+      "key": "7fe1cddff5c866bb"
     },
     {
       "index": 24,
       "section": "REFLECTION",
-      "start": 254.179,
-      "end": 261.721,
+      "start": 252.694,
+      "end": 260.237,
       "pause_after": 0.0,
       "display_text": "Third, she marks the day. One photo, or one line, every night. Not a diary. Just something for her memory to hold on to.",
       "tts_text": "Third, she marks the day. One photo, or one line, every night. Not a diary. Just something for her memory to hold on to.",
@@ -263,8 +263,8 @@
     {
       "index": 25,
       "section": "REFLECTION",
-      "start": 262.171,
-      "end": 267.648,
+      "start": 260.687,
+      "end": 266.163,
       "pause_after": 0.0,
       "display_text": "By March, the notebook has sixty lines. And for the first time in years, March feels like a real month.",
       "tts_text": "By March, the notebook has sixty lines. And for the first time in years, March feels like a real month.",
@@ -273,18 +273,18 @@
     {
       "index": 26,
       "section": "CONCLUSION",
-      "start": 268.098,
-      "end": 275.423,
+      "start": 266.613,
+      "end": 273.594,
       "pause_after": 0.8,
       "display_text": "Next December, Jess tries her question again. \"Okay. What did you actually do this year?\" Lena grins. \"Do you have ten minutes?\"",
       "tts_text": "Next December, Jess tries her question again. {jess}\"Okay. What did you actually do this year?\" Lena grins. {lena}\"[excited] Do you have ten minutes?\"",
-      "key": "11c531a9109d3c10"
+      "key": "52b139089f2fbe74"
     },
     {
       "index": 27,
       "section": "CONCLUSION",
-      "start": 276.673,
-      "end": 282.285,
+      "start": 274.844,
+      "end": 280.456,
       "pause_after": 0.0,
       "display_text": "Her year wasn't longer. It was fuller. And looking back, full is what feels long.",
       "tts_text": "Her year wasn't longer. It was fuller. And looking back, full is what feels long.",
@@ -293,8 +293,8 @@
     {
       "index": 28,
       "section": "CONCLUSION",
-      "start": 282.735,
-      "end": 291.079,
+      "start": 280.906,
+      "end": 289.25,
       "pause_after": 0.0,
       "display_text": "If you've ever lost a whole year in a blur, this channel is for you. Follow. And if your nights are where your time disappears, Lena has another story right here.",
       "tts_text": "If you've ever lost a whole year in a blur, this channel is for you. Follow. And if your nights are where your time disappears, Lena has another story right here.",
@@ -1132,85 +1132,85 @@
     },
     {
       "text": "lunch,",
-      "start": 50.80027766666667,
-      "end": 51.21111100000001,
+      "start": 50.81111100000001,
+      "end": 51.27777766666667,
       "paragraph": 6
     },
     {
       "text": "her",
-      "start": 51.24444433333334,
-      "end": 51.34444433333334,
+      "start": 51.31111100000001,
+      "end": 51.411111000000005,
       "paragraph": 6
     },
     {
       "text": "friend",
-      "start": 51.37277766666668,
-      "end": 51.54444433333334,
+      "start": 51.43944433333334,
+      "end": 51.61111100000001,
       "paragraph": 6
     },
     {
       "text": "Jess",
-      "start": 51.59777766666667,
-      "end": 51.81111100000001,
+      "start": 51.67777766666668,
+      "end": 51.944444333333344,
       "paragraph": 6
     },
     {
       "text": "asks",
-      "start": 51.877777666666674,
-      "end": 52.14444433333334,
+      "start": 52.01111100000001,
+      "end": 52.27777766666667,
       "paragraph": 6
     },
     {
       "text": "it.",
-      "start": 52.18861100000001,
+      "start": 52.32194433333334,
       "end": 52.477777666666675,
       "paragraph": 6
     },
     {
       "text": "\"So",
       "start": 52.602777666666675,
-      "end": 52.93611100000001,
+      "end": 52.80277766666668,
       "paragraph": 6
     },
     {
       "text": "what",
-      "start": 52.962777666666675,
-      "end": 53.069444333333344,
+      "start": 52.82944433333334,
+      "end": 52.93611100000001,
       "paragraph": 6
     },
     {
       "text": "did",
-      "start": 53.102777666666675,
-      "end": 53.20277766666668,
+      "start": 52.96944433333334,
+      "end": 53.069444333333344,
       "paragraph": 6
     },
     {
       "text": "you",
-      "start": 53.21944433333334,
-      "end": 53.26944433333334,
+      "start": 53.08611100000001,
+      "end": 53.13611100000001,
       "paragraph": 6
     },
     {
       "text": "do",
-      "start": 53.31361100000001,
-      "end": 53.40277766666667,
+      "start": 53.180277666666676,
+      "end": 53.26944433333334,
       "paragraph": 6
     },
     {
       "text": "this",
-      "start": 53.44277766666667,
-      "end": 53.602777666666675,
+      "start": 53.30944433333334,
+      "end": 53.46944433333334,
       "paragraph": 6
     },
     {
       "text": "year?\"",
-      "start": 53.642777666666674,
-      "end": 53.93611100000001,
+      "start": 53.52277766666668,
+      "end": 53.86944433333334,
       "paragraph": 6
     },
     {
       "text": "Lena",
-      "start": 54.06111100000001,
+      "start": 53.99444433333334,
       "end": 54.26111100000001,
       "paragraph": 6
     },
@@ -1222,3854 +1222,3854 @@
     },
     {
       "text": "Hard.",
-      "start": 54.90111100000001,
-      "end": 55.727777666666675,
+      "start": 54.94111100000001,
+      "end": 55.86111100000001,
       "paragraph": 6
     },
     {
       "text": "\"Work?\"",
-      "start": 56.06611100000001,
-      "end": 57.38611100000001,
+      "start": 56.41277766666668,
+      "end": 57.45277766666668,
       "paragraph": 6
     },
     {
       "text": "She",
-      "start": 57.85498900000001,
-      "end": 57.92165566666668,
+      "start": 57.90607700000001,
+      "end": 57.97274366666668,
       "paragraph": 7
     },
     {
       "text": "tries",
-      "start": 57.96582233333334,
-      "end": 58.188322333333346,
+      "start": 58.01691033333334,
+      "end": 58.239410333333346,
       "paragraph": 7
     },
     {
       "text": "May.",
-      "start": 58.25498900000001,
-      "end": 58.521655666666675,
+      "start": 58.30607700000001,
+      "end": 58.572743666666675,
       "paragraph": 7
     },
     {
       "text": "Nothing.",
-      "start": 58.62998900000001,
-      "end": 59.45498900000001,
+      "start": 58.68107700000001,
+      "end": 59.50607700000001,
       "paragraph": 7
     },
     {
       "text": "June.",
-      "start": 59.64165566666668,
-      "end": 60.521655666666675,
+      "start": 59.69274366666668,
+      "end": 60.572743666666675,
       "paragraph": 7
     },
     {
       "text": "Nothing.",
-      "start": 60.646655666666675,
-      "end": 61.588322333333345,
+      "start": 60.697743666666675,
+      "end": 61.639410333333345,
       "paragraph": 7
     },
     {
       "text": "July",
-      "start": 61.841655666666675,
-      "end": 62.85498900000001,
+      "start": 61.892743666666675,
+      "end": 62.90607700000001,
       "paragraph": 7
     },
     {
       "text": "is",
-      "start": 62.944155666666674,
-      "end": 63.121655666666676,
+      "start": 62.99524366666668,
+      "end": 63.172743666666676,
       "paragraph": 7
     },
     {
       "text": "just",
-      "start": 63.161655666666675,
-      "end": 63.32165566666668,
+      "start": 63.212743666666675,
+      "end": 63.37274366666668,
       "paragraph": 7
     },
     {
       "text": "a",
-      "start": 63.38832233333334,
-      "end": 63.45498900000001,
+      "start": 63.43941033333334,
+      "end": 63.50607700000001,
       "paragraph": 7
     },
     {
       "text": "hot",
-      "start": 63.50498900000001,
-      "end": 63.65498900000001,
+      "start": 63.55607700000001,
+      "end": 63.70607700000001,
       "paragraph": 7
     },
     {
       "text": "bus.",
-      "start": 63.771655666666675,
-      "end": 64.18832233333335,
+      "start": 63.822743666666675,
+      "end": 64.23941033333334,
       "paragraph": 7
     },
     {
       "text": "Twelve",
-      "start": 64.30248900000001,
-      "end": 64.98832233333334,
+      "start": 64.35357700000002,
+      "end": 65.03941033333335,
       "paragraph": 7
     },
     {
       "text": "months,",
-      "start": 65.054989,
-      "end": 65.45498900000001,
+      "start": 65.10607700000001,
+      "end": 65.506077,
       "paragraph": 7
     },
     {
       "text": "and",
-      "start": 65.48832233333334,
-      "end": 65.58832233333334,
+      "start": 65.53941033333335,
+      "end": 65.63941033333334,
       "paragraph": 7
     },
     {
       "text": "they",
-      "start": 65.60165566666667,
-      "end": 65.65498900000001,
+      "start": 65.65274366666668,
+      "end": 65.70607700000001,
       "paragraph": 7
     },
     {
       "text": "fit",
-      "start": 65.72165566666668,
-      "end": 65.92165566666668,
+      "start": 65.77274366666667,
+      "end": 65.97274366666667,
       "paragraph": 7
     },
     {
       "text": "in",
-      "start": 65.98832233333334,
-      "end": 66.12165566666668,
+      "start": 66.03941033333334,
+      "end": 66.17274366666668,
       "paragraph": 7
     },
     {
       "text": "one",
-      "start": 66.15498900000001,
-      "end": 66.25498900000001,
+      "start": 66.20607700000001,
+      "end": 66.30607700000002,
       "paragraph": 7
     },
     {
       "text": "sentence.",
-      "start": 66.31415566666668,
-      "end": 66.92165566666668,
+      "start": 66.36524366666667,
+      "end": 66.97274366666667,
       "paragraph": 7
     },
     {
       "text": "Researchers",
-      "start": 67.37659900000001,
-      "end": 67.84326566666668,
+      "start": 67.427687,
+      "end": 67.89435366666667,
       "paragraph": 8
     },
     {
       "text": "tried",
-      "start": 67.88743233333335,
-      "end": 68.10993233333335,
+      "start": 67.93852033333334,
+      "end": 68.16102033333334,
       "paragraph": 8
     },
     {
       "text": "a",
-      "start": 68.14326566666668,
-      "end": 68.17659900000001,
+      "start": 68.19435366666667,
+      "end": 68.227687,
       "paragraph": 8
     },
     {
       "text": "tiny",
-      "start": 68.25659900000001,
-      "end": 68.57659900000002,
+      "start": 68.307687,
+      "end": 68.62768700000001,
       "paragraph": 8
     },
     {
       "text": "version",
-      "start": 68.61826566666667,
-      "end": 68.90993233333334,
+      "start": 68.66935366666667,
+      "end": 68.96102033333334,
       "paragraph": 8
     },
     {
       "text": "of",
-      "start": 68.93243233333335,
-      "end": 68.97659900000001,
+      "start": 68.98352033333335,
+      "end": 69.027687,
       "paragraph": 8
     },
     {
       "text": "Lena's",
-      "start": 69.02993233333335,
-      "end": 69.30993233333335,
+      "start": 69.08102033333334,
+      "end": 69.36102033333334,
       "paragraph": 8
     },
     {
       "text": "year.",
-      "start": 69.34993233333334,
-      "end": 69.64326566666668,
+      "start": 69.40102033333334,
+      "end": 69.69435366666667,
       "paragraph": 8
     },
     {
       "text": "People",
-      "start": 69.73826566666668,
-      "end": 70.30993233333335,
+      "start": 69.78935366666667,
+      "end": 70.36102033333334,
       "paragraph": 8
     },
     {
       "text": "spent",
-      "start": 70.36576566666668,
-      "end": 70.64326566666668,
+      "start": 70.41685366666667,
+      "end": 70.69435366666667,
       "paragraph": 8
     },
     {
       "text": "two",
-      "start": 70.69326566666668,
-      "end": 70.84326566666668,
+      "start": 70.74435366666667,
+      "end": 70.89435366666667,
       "paragraph": 8
     },
     {
       "text": "minutes",
-      "start": 70.88493233333335,
-      "end": 71.17659900000001,
+      "start": 70.93602033333335,
+      "end": 71.227687,
       "paragraph": 8
     },
     {
       "text": "counting",
-      "start": 71.21326566666669,
-      "end": 71.50993233333335,
+      "start": 71.26435366666668,
+      "end": 71.56102033333335,
       "paragraph": 8
     },
     {
       "text": "digits",
-      "start": 71.54826566666668,
-      "end": 71.77659900000002,
+      "start": 71.59935366666667,
+      "end": 71.82768700000001,
       "paragraph": 8
     },
     {
       "text": "on",
-      "start": 71.82076566666667,
-      "end": 71.90993233333334,
+      "start": 71.87185366666667,
+      "end": 71.96102033333334,
       "paragraph": 8
     },
     {
       "text": "a",
-      "start": 71.94326566666668,
-      "end": 71.97659900000001,
+      "start": 71.99435366666667,
+      "end": 72.027687,
       "paragraph": 8
     },
     {
       "text": "page.",
-      "start": 72.056599,
-      "end": 72.44326566666668,
+      "start": 72.107687,
+      "end": 72.49435366666667,
       "paragraph": 8
     },
     {
       "text": "Half",
-      "start": 72.58993233333335,
-      "end": 73.17659900000001,
+      "start": 72.64102033333334,
+      "end": 73.227687,
       "paragraph": 8
     },
     {
       "text": "of",
-      "start": 73.19909900000002,
-      "end": 73.24326566666667,
+      "start": 73.25018700000001,
+      "end": 73.29435366666667,
       "paragraph": 8
     },
     {
       "text": "them",
-      "start": 73.29659900000001,
-      "end": 73.50993233333335,
+      "start": 73.34768700000001,
+      "end": 73.56102033333335,
       "paragraph": 8
     },
     {
       "text": "hunted",
-      "start": 73.55743233333335,
-      "end": 73.84326566666668,
+      "start": 73.60852033333335,
+      "end": 73.89435366666667,
       "paragraph": 8
     },
     {
       "text": "for",
-      "start": 73.85993233333335,
-      "end": 73.90993233333334,
+      "start": 73.91102033333334,
+      "end": 73.96102033333334,
       "paragraph": 8
     },
     {
       "text": "the",
-      "start": 73.94326566666668,
-      "end": 74.04326566666668,
+      "start": 73.99435366666667,
+      "end": 74.09435366666668,
       "paragraph": 8
     },
     {
       "text": "same",
-      "start": 74.09659900000001,
-      "end": 74.30993233333335,
+      "start": 74.147687,
+      "end": 74.36102033333334,
       "paragraph": 8
     },
     {
       "text": "digit",
-      "start": 74.36576566666668,
-      "end": 74.64326566666668,
+      "start": 74.41685366666667,
+      "end": 74.69435366666667,
       "paragraph": 8
     },
     {
       "text": "in",
-      "start": 74.68743233333335,
-      "end": 74.77659900000002,
+      "start": 74.73852033333334,
+      "end": 74.82768700000001,
       "paragraph": 8
     },
     {
       "text": "every",
-      "start": 74.83243233333334,
-      "end": 75.10993233333335,
+      "start": 74.88352033333334,
+      "end": 75.16102033333334,
       "paragraph": 8
     },
     {
       "text": "row.",
-      "start": 75.17659900000001,
-      "end": 75.44326566666668,
+      "start": 75.227687,
+      "end": 75.49435366666667,
       "paragraph": 8
     },
     {
       "text": "The",
-      "start": 75.59326566666668,
-      "end": 76.04326566666668,
+      "start": 75.64435366666667,
+      "end": 76.09435366666668,
       "paragraph": 8
     },
     {
       "text": "rest,",
-      "start": 76.12326566666668,
-      "end": 76.64326566666668,
+      "start": 76.17435366666668,
+      "end": 76.69435366666667,
       "paragraph": 8
     },
     {
       "text": "a",
-      "start": 76.67659900000001,
-      "end": 76.70993233333334,
+      "start": 76.727687,
+      "end": 76.76102033333333,
       "paragraph": 8
     },
     {
       "text": "different",
-      "start": 76.73659900000001,
-      "end": 76.97659900000001,
+      "start": 76.787687,
+      "end": 77.027687,
       "paragraph": 8
     },
     {
       "text": "one",
-      "start": 77.02659900000002,
-      "end": 77.17659900000001,
+      "start": 77.07768700000001,
+      "end": 77.227687,
       "paragraph": 8
     },
     {
       "text": "each",
-      "start": 77.22993233333335,
-      "end": 77.44326566666668,
+      "start": 77.28102033333334,
+      "end": 77.49435366666667,
       "paragraph": 8
     },
     {
       "text": "row.",
-      "start": 77.50993233333335,
-      "end": 77.77659900000002,
+      "start": 77.56102033333335,
+      "end": 77.82768700000001,
       "paragraph": 8
     },
     {
       "text": "Same",
-      "start": 77.97659900000002,
-      "end": 78.77659900000002,
+      "start": 78.02768700000001,
+      "end": 78.82768700000001,
       "paragraph": 8
     },
     {
       "text": "task.",
-      "start": 78.86993233333335,
-      "end": 79.47659900000001,
+      "start": 78.92102033333335,
+      "end": 79.527687,
       "paragraph": 8
     },
     {
       "text": "Same",
-      "start": 79.52326566666667,
-      "end": 79.70993233333334,
+      "start": 79.57435366666667,
+      "end": 79.76102033333333,
       "paragraph": 8
     },
     {
       "text": "clock.",
-      "start": 79.77659900000002,
-      "end": 80.17659900000001,
+      "start": 79.82768700000001,
+      "end": 80.227687,
       "paragraph": 8
     },
     {
       "text": "Afterwards,",
-      "start": 80.64333400000001,
-      "end": 81.57666733333335,
+      "start": 80.694422,
+      "end": 81.62775533333334,
       "paragraph": 9
     },
     {
       "text": "the",
-      "start": 81.59333400000001,
-      "end": 81.64333400000001,
+      "start": 81.644422,
+      "end": 81.694422,
       "paragraph": 9
     },
     {
       "text": "\"same",
-      "start": 81.71000066666667,
-      "end": 81.97666733333334,
+      "start": 81.76108866666667,
+      "end": 82.02775533333333,
       "paragraph": 9
     },
     {
       "text": "digit\"",
-      "start": 82.03250066666668,
-      "end": 82.54333400000002,
+      "start": 82.08358866666667,
+      "end": 82.59442200000001,
       "paragraph": 9
     },
     {
       "text": "people",
-      "start": 82.57666733333335,
-      "end": 82.77666733333335,
+      "start": 82.62775533333334,
+      "end": 82.82775533333334,
       "paragraph": 9
     },
     {
       "text": "remembered",
-      "start": 82.83083400000001,
-      "end": 83.37666733333334,
+      "start": 82.881922,
+      "end": 83.42775533333334,
       "paragraph": 9
     },
     {
       "text": "those",
-      "start": 83.41000066666668,
-      "end": 83.57666733333335,
+      "start": 83.46108866666667,
+      "end": 83.62775533333334,
       "paragraph": 9
     },
     {
       "text": "two",
-      "start": 83.62666733333334,
-      "end": 83.77666733333335,
+      "start": 83.67775533333334,
+      "end": 83.82775533333334,
       "paragraph": 9
     },
     {
       "text": "minutes",
-      "start": 83.82666733333335,
-      "end": 84.17666733333334,
+      "start": 83.87775533333334,
+      "end": 84.22775533333333,
       "paragraph": 9
     },
     {
       "text": "as",
-      "start": 84.33250066666668,
-      "end": 84.64333400000001,
+      "start": 84.38358866666667,
+      "end": 84.694422,
       "paragraph": 9
     },
     {
       "text": "shorter.",
-      "start": 84.69333400000001,
-      "end": 85.11000066666668,
+      "start": 84.744422,
+      "end": 85.16108866666667,
       "paragraph": 9
     },
     {
       "text": "Less",
-      "start": 85.29666733333335,
-      "end": 86.04333400000002,
+      "start": 85.34775533333334,
+      "end": 86.09442200000001,
       "paragraph": 9
     },
     {
       "text": "change.",
-      "start": 86.100834,
-      "end": 86.51000066666668,
+      "start": 86.151922,
+      "end": 86.56108866666668,
       "paragraph": 9
     },
     {
       "text": "Less",
-      "start": 86.69666733333334,
-      "end": 87.44333400000001,
+      "start": 86.74775533333333,
+      "end": 87.494422,
       "paragraph": 9
     },
     {
       "text": "time.",
-      "start": 87.523334,
-      "end": 87.91000066666668,
+      "start": 87.574422,
+      "end": 87.96108866666667,
       "paragraph": 9
     },
     {
       "text": "Lena's",
-      "start": 88.11000066666668,
-      "end": 89.04333400000002,
+      "start": 88.16108866666667,
+      "end": 89.09442200000001,
       "paragraph": 9
     },
     {
       "text": "bus",
-      "start": 89.07666733333335,
-      "end": 89.17666733333334,
+      "start": 89.12775533333334,
+      "end": 89.22775533333333,
       "paragraph": 9
     },
     {
       "text": "has",
-      "start": 89.21000066666667,
-      "end": 89.31000066666668,
+      "start": 89.26108866666667,
+      "end": 89.36108866666667,
       "paragraph": 9
     },
     {
       "text": "nine",
-      "start": 89.37666733333334,
-      "end": 89.64333400000001,
+      "start": 89.42775533333334,
+      "end": 89.694422,
       "paragraph": 9
     },
     {
       "text": "stops.",
-      "start": 89.72083400000001,
-      "end": 90.37666733333334,
+      "start": 89.771922,
+      "end": 90.42775533333334,
       "paragraph": 9
     },
     {
       "text": "Her",
-      "start": 90.44333400000001,
-      "end": 90.64333400000001,
+      "start": 90.494422,
+      "end": 90.694422,
       "paragraph": 9
     },
     {
       "text": "memory",
-      "start": 90.70083400000001,
-      "end": 91.04333400000002,
+      "start": 90.75192200000001,
+      "end": 91.09442200000001,
       "paragraph": 9
     },
     {
       "text": "has",
-      "start": 91.12666733333334,
-      "end": 91.37666733333334,
+      "start": 91.17775533333334,
+      "end": 91.42775533333334,
       "paragraph": 9
     },
     {
       "text": "one.",
-      "start": 91.47666733333334,
-      "end": 91.84333400000001,
+      "start": 91.52775533333333,
+      "end": 91.894422,
       "paragraph": 9
     },
     {
       "text": "On",
-      "start": 92.29612300000001,
-      "end": 92.36278966666667,
+      "start": 92.347211,
+      "end": 92.41387766666666,
       "paragraph": 10
     },
     {
       "text": "the",
-      "start": 92.37945633333334,
-      "end": 92.42945633333335,
+      "start": 92.43054433333333,
+      "end": 92.48054433333334,
       "paragraph": 10
     },
     {
       "text": "bus",
-      "start": 92.49612300000001,
-      "end": 92.69612300000001,
+      "start": 92.53054433333334,
+      "end": 92.68054433333333,
       "paragraph": 10
     },
     {
       "text": "home,",
-      "start": 92.74945633333334,
-      "end": 93.22945633333335,
+      "start": 92.73387766666667,
+      "end": 93.147211,
       "paragraph": 10
     },
     {
       "text": "she",
-      "start": 93.26278966666668,
-      "end": 93.36278966666667,
+      "start": 93.18054433333333,
+      "end": 93.28054433333334,
       "paragraph": 10
     },
     {
       "text": "looks",
-      "start": 93.40695633333334,
-      "end": 93.62945633333334,
+      "start": 93.31387766666667,
+      "end": 93.48054433333334,
       "paragraph": 10
     },
     {
       "text": "up.",
-      "start": 93.69612300000001,
-      "end": 93.96278966666668,
+      "start": 93.569711,
+      "end": 93.81387766666667,
       "paragraph": 10
     },
     {
       "text": "\"Wait.",
-      "start": 94.08778966666668,
-      "end": 94.48778966666667,
+      "start": 93.93887766666667,
+      "end": 94.37221100000001,
       "paragraph": 10
     },
     {
       "text": "Did",
-      "start": 94.63778966666668,
-      "end": 95.08778966666668,
+      "start": 94.41387766666666,
+      "end": 94.53887766666666,
       "paragraph": 10
     },
     {
       "text": "we",
-      "start": 95.11028966666667,
-      "end": 95.15445633333334,
+      "start": 94.58304433333333,
+      "end": 94.672211,
       "paragraph": 10
     },
     {
       "text": "already",
-      "start": 95.19612300000001,
-      "end": 95.48778966666667,
+      "start": 94.70554433333334,
+      "end": 94.93887766666667,
       "paragraph": 10
     },
     {
       "text": "pass",
-      "start": 95.54112300000001,
-      "end": 95.75445633333334,
+      "start": 94.992211,
+      "end": 95.20554433333334,
       "paragraph": 10
     },
     {
       "text": "the",
-      "start": 95.78778966666667,
-      "end": 95.88778966666668,
+      "start": 95.222211,
+      "end": 95.272211,
       "paragraph": 10
     },
     {
       "text": "bakery?\"",
-      "start": 95.94528966666668,
-      "end": 96.42112300000001,
+      "start": 95.329711,
+      "end": 95.73887766666667,
       "paragraph": 10
     },
     {
       "text": "They",
-      "start": 96.54612300000001,
-      "end": 96.61278966666667,
+      "start": 95.86387766666667,
+      "end": 96.06387766666667,
       "paragraph": 10
     },
     {
       "text": "did.",
-      "start": 96.69612300000001,
-      "end": 97.01278966666668,
+      "start": 96.13054433333333,
+      "end": 96.53054433333334,
       "paragraph": 10
     },
     {
       "text": "Ten",
-      "start": 97.146123,
-      "end": 97.54612300000001,
+      "start": 96.58054433333334,
+      "end": 96.73054433333334,
       "paragraph": 10
     },
     {
       "text": "minutes",
-      "start": 97.57945633333334,
-      "end": 97.81278966666667,
+      "start": 96.76387766666667,
+      "end": 96.99721100000001,
       "paragraph": 10
     },
     {
       "text": "ago.",
-      "start": 97.87945633333334,
-      "end": 98.146123,
+      "start": 97.06387766666667,
+      "end": 97.33054433333334,
       "paragraph": 10
     },
     {
       "text": "She",
-      "start": 98.21278966666668,
-      "end": 98.41278966666667,
+      "start": 97.41387766666666,
+      "end": 97.66387766666666,
       "paragraph": 10
     },
     {
       "text": "didn't",
-      "start": 98.43945633333334,
-      "end": 98.61278966666667,
+      "start": 97.69054433333334,
+      "end": 97.897211,
       "paragraph": 10
     },
     {
       "text": "see",
-      "start": 98.646123,
-      "end": 98.74612300000001,
+      "start": 97.922211,
+      "end": 97.99721100000001,
       "paragraph": 10
     },
     {
       "text": "a",
-      "start": 98.77945633333334,
-      "end": 98.81278966666667,
+      "start": 98.03054433333334,
+      "end": 98.06387766666667,
       "paragraph": 10
     },
     {
       "text": "thing.",
-      "start": 98.85695633333334,
-      "end": 99.21278966666668,
+      "start": 98.119711,
+      "end": 98.53054433333334,
       "paragraph": 10
     },
     {
       "text": "But",
-      "start": 99.65959200000002,
-      "end": 99.72625866666668,
+      "start": 98.982676,
+      "end": 99.04934266666666,
       "paragraph": 11
     },
     {
       "text": "wait.",
-      "start": 99.77959200000002,
-      "end": 100.05959200000002,
+      "start": 99.102676,
+      "end": 99.382676,
       "paragraph": 11
     },
     {
       "text": "That's",
-      "start": 100.19292533333335,
-      "end": 100.79292533333336,
+      "start": 99.51600933333333,
+      "end": 100.11600933333334,
       "paragraph": 11
     },
     {
       "text": "strange.",
-      "start": 100.84292533333335,
-      "end": 101.25959200000001,
+      "start": 100.16600933333334,
+      "end": 100.58267599999999,
       "paragraph": 11
     },
     {
       "text": "Lena's",
-      "start": 101.41959200000002,
-      "end": 102.12625866666669,
+      "start": 100.742676,
+      "end": 101.44934266666667,
       "paragraph": 11
     },
     {
       "text": "days",
-      "start": 102.17959200000001,
-      "end": 102.39292533333335,
+      "start": 101.502676,
+      "end": 101.71600933333333,
       "paragraph": 11
     },
     {
       "text": "don't",
-      "start": 102.42625866666668,
-      "end": 102.59292533333335,
+      "start": 101.74934266666666,
+      "end": 101.91600933333334,
       "paragraph": 11
     },
     {
       "text": "fly",
-      "start": 102.65959200000002,
-      "end": 102.85959200000002,
+      "start": 101.982676,
+      "end": 102.182676,
       "paragraph": 11
     },
     {
       "text": "by.",
-      "start": 102.97042533333335,
-      "end": 103.39292533333335,
+      "start": 102.29350933333333,
+      "end": 102.71600933333333,
       "paragraph": 11
     },
     {
       "text": "Her",
-      "start": 103.45959200000001,
-      "end": 103.65959200000002,
+      "start": 102.782676,
+      "end": 102.982676,
       "paragraph": 11
     },
     {
       "text": "Tuesday",
-      "start": 103.70959200000001,
-      "end": 104.05959200000002,
+      "start": 103.032676,
+      "end": 103.382676,
       "paragraph": 11
     },
     {
       "text": "afternoons",
-      "start": 104.11542533333335,
-      "end": 104.72625866666668,
+      "start": 103.43850933333333,
+      "end": 104.04934266666666,
       "paragraph": 11
     },
     {
       "text": "crawl.",
-      "start": 104.85959200000002,
-      "end": 105.79292533333336,
+      "start": 104.182676,
+      "end": 105.11600933333334,
       "paragraph": 11
     },
     {
       "text": "So",
-      "start": 106.12625866666669,
-      "end": 106.79292533333336,
+      "start": 105.44934266666667,
+      "end": 106.11600933333334,
       "paragraph": 11
     },
     {
       "text": "how",
-      "start": 106.84292533333335,
-      "end": 106.99292533333335,
+      "start": 106.16600933333334,
+      "end": 106.31600933333333,
       "paragraph": 11
     },
     {
       "text": "can",
-      "start": 107.02625866666668,
-      "end": 107.12625866666669,
+      "start": 106.34934266666667,
+      "end": 106.44934266666667,
       "paragraph": 11
     },
     {
       "text": "the",
-      "start": 107.14292533333335,
-      "end": 107.19292533333335,
+      "start": 106.46600933333333,
+      "end": 106.51600933333333,
       "paragraph": 11
     },
     {
       "text": "days",
-      "start": 107.24625866666668,
-      "end": 107.45959200000001,
+      "start": 106.56934266666667,
+      "end": 106.782676,
       "paragraph": 11
     },
     {
       "text": "be",
-      "start": 107.50375866666668,
-      "end": 107.59292533333335,
+      "start": 106.82684266666666,
+      "end": 106.91600933333334,
       "paragraph": 11
     },
     {
       "text": "slow",
-      "start": 107.68625866666669,
-      "end": 108.05959200000002,
+      "start": 107.00934266666667,
+      "end": 107.382676,
       "paragraph": 11
     },
     {
       "text": "and",
-      "start": 108.12625866666669,
-      "end": 108.32625866666669,
+      "start": 107.44934266666667,
+      "end": 107.64934266666667,
       "paragraph": 11
     },
     {
       "text": "the",
-      "start": 108.34292533333335,
-      "end": 108.39292533333335,
+      "start": 107.66600933333334,
+      "end": 107.71600933333333,
       "paragraph": 11
     },
     {
       "text": "year",
-      "start": 108.44625866666668,
-      "end": 108.65959200000002,
+      "start": 107.76934266666666,
+      "end": 107.982676,
       "paragraph": 11
     },
     {
       "text": "be",
-      "start": 108.72625866666668,
-      "end": 108.85959200000002,
+      "start": 108.04934266666666,
+      "end": 108.182676,
       "paragraph": 11
     },
     {
       "text": "fast?",
-      "start": 108.95292533333335,
-      "end": 109.52625866666668,
+      "start": 108.27600933333333,
+      "end": 108.84934266666667,
       "paragraph": 11
     },
     {
       "text": "Here's",
-      "start": 109.97795900000001,
-      "end": 110.17795900000002,
+      "start": 109.301043,
+      "end": 109.50104300000001,
       "paragraph": 12
     },
     {
       "text": "the",
-      "start": 110.19462566666668,
-      "end": 110.24462566666668,
+      "start": 109.51770966666668,
+      "end": 109.56770966666667,
       "paragraph": 12
     },
     {
       "text": "twist.",
-      "start": 110.32212566666668,
-      "end": 110.77795900000001,
+      "start": 109.64520966666667,
+      "end": 110.101043,
       "paragraph": 12
     },
     {
       "text": "In",
-      "start": 110.97795900000001,
-      "end": 111.37795900000002,
+      "start": 110.301043,
+      "end": 110.70104300000001,
       "paragraph": 12
     },
     {
       "text": "one",
-      "start": 111.41129233333335,
-      "end": 111.51129233333334,
+      "start": 110.73437633333334,
+      "end": 110.83437633333334,
       "paragraph": 12
     },
     {
       "text": "study,",
-      "start": 111.56712566666668,
-      "end": 112.17795900000002,
+      "start": 110.89020966666668,
+      "end": 111.50104300000001,
       "paragraph": 12
     },
     {
       "text": "the",
-      "start": 112.19462566666668,
-      "end": 112.24462566666668,
+      "start": 111.51770966666668,
+      "end": 111.56770966666667,
       "paragraph": 12
     },
     {
       "text": "routine",
-      "start": 112.30295900000002,
-      "end": 112.71129233333335,
+      "start": 111.62604300000001,
+      "end": 112.03437633333334,
       "paragraph": 12
     },
     {
       "text": "task",
-      "start": 112.79129233333335,
-      "end": 113.11129233333335,
+      "start": 112.11437633333334,
+      "end": 112.43437633333335,
       "paragraph": 12
     },
     {
       "text": "felt",
-      "start": 113.17795900000002,
-      "end": 113.44462566666668,
+      "start": 112.50104300000001,
+      "end": 112.76770966666668,
       "paragraph": 12
     },
     {
       "text": "longer",
-      "start": 113.50212566666669,
-      "end": 113.84462566666667,
+      "start": 112.82520966666668,
+      "end": 113.16770966666667,
       "paragraph": 12
     },
     {
       "text": "while",
-      "start": 113.90045900000001,
-      "end": 114.17795900000002,
+      "start": 113.223543,
+      "end": 113.50104300000001,
       "paragraph": 12
     },
     {
       "text": "people",
-      "start": 114.21629233333334,
-      "end": 114.44462566666668,
+      "start": 113.53937633333334,
+      "end": 113.76770966666668,
       "paragraph": 12
     },
     {
       "text": "were",
-      "start": 114.47129233333335,
-      "end": 114.577959,
+      "start": 113.79437633333335,
+      "end": 113.901043,
       "paragraph": 12
     },
     {
       "text": "watching",
-      "start": 114.61462566666668,
-      "end": 114.91129233333335,
+      "start": 113.93770966666668,
+      "end": 114.23437633333334,
       "paragraph": 12
     },
     {
       "text": "the",
-      "start": 114.92795900000002,
-      "end": 114.97795900000001,
+      "start": 114.25104300000001,
+      "end": 114.301043,
       "paragraph": 12
     },
     {
       "text": "clock.",
-      "start": 115.04462566666668,
-      "end": 115.51129233333334,
+      "start": 114.36770966666667,
+      "end": 114.83437633333334,
       "paragraph": 12
     },
     {
       "text": "But",
-      "start": 115.64462566666668,
-      "end": 116.04462566666668,
+      "start": 114.96770966666668,
+      "end": 115.36770966666667,
       "paragraph": 12
     },
     {
       "text": "looking",
-      "start": 116.08629233333335,
-      "end": 116.37795900000002,
+      "start": 115.40937633333334,
+      "end": 115.70104300000001,
       "paragraph": 12
     },
     {
       "text": "back,",
-      "start": 116.44462566666668,
-      "end": 117.04462566666668,
+      "start": 115.76770966666668,
+      "end": 116.36770966666667,
       "paragraph": 12
     },
     {
       "text": "it",
-      "start": 117.08879233333334,
-      "end": 117.17795900000002,
+      "start": 116.41187633333334,
+      "end": 116.50104300000001,
       "paragraph": 12
     },
     {
       "text": "shrank.",
-      "start": 117.22212566666668,
-      "end": 117.64462566666668,
+      "start": 116.54520966666668,
+      "end": 116.96770966666668,
       "paragraph": 12
     },
     {
       "text": "Slow",
-      "start": 117.87129233333334,
-      "end": 118.77795900000001,
+      "start": 117.19437633333334,
+      "end": 118.101043,
       "paragraph": 12
     },
     {
       "text": "days.",
-      "start": 118.87129233333334,
-      "end": 119.61129233333335,
+      "start": 118.19437633333334,
+      "end": 118.93437633333335,
       "paragraph": 12
     },
     {
       "text": "Fast",
-      "start": 119.68462566666668,
-      "end": 119.97795900000001,
+      "start": 119.00770966666667,
+      "end": 119.301043,
       "paragraph": 12
     },
     {
       "text": "years.",
-      "start": 120.04462566666668,
-      "end": 120.51129233333334,
+      "start": 119.36770966666667,
+      "end": 119.83437633333334,
       "paragraph": 12
     },
     {
       "text": "Your",
-      "start": 120.64462566666668,
-      "end": 121.17795900000002,
+      "start": 119.96770966666668,
+      "end": 120.50104300000001,
       "paragraph": 12
     },
     {
       "text": "brain",
-      "start": 121.22212566666668,
-      "end": 121.44462566666668,
+      "start": 120.54520966666668,
+      "end": 120.76770966666668,
       "paragraph": 12
     },
     {
       "text": "doesn't",
-      "start": 121.47795900000001,
-      "end": 121.71129233333335,
+      "start": 120.801043,
+      "end": 121.03437633333334,
       "paragraph": 12
     },
     {
       "text": "keep",
-      "start": 121.76462566666667,
-      "end": 121.97795900000001,
+      "start": 121.08770966666667,
+      "end": 121.301043,
       "paragraph": 12
     },
     {
       "text": "one",
-      "start": 122.02795900000001,
-      "end": 122.17795900000002,
+      "start": 121.351043,
+      "end": 121.50104300000001,
       "paragraph": 12
     },
     {
       "text": "clock.",
-      "start": 122.24462566666668,
-      "end": 122.81129233333334,
+      "start": 121.56770966666667,
+      "end": 122.13437633333334,
       "paragraph": 12
     },
     {
       "text": "It",
-      "start": 122.88879233333334,
-      "end": 123.04462566666668,
+      "start": 122.21187633333334,
+      "end": 122.36770966666667,
       "paragraph": 12
     },
     {
       "text": "keeps",
-      "start": 123.08879233333334,
-      "end": 123.31129233333334,
+      "start": 122.41187633333334,
+      "end": 122.63437633333334,
       "paragraph": 12
     },
     {
       "text": "two.",
-      "start": 123.39462566666668,
-      "end": 123.77795900000001,
+      "start": 122.71770966666668,
+      "end": 123.101043,
       "paragraph": 12
     },
     {
       "text": "Which",
-      "start": 124.23387700000002,
-      "end": 124.36721033333336,
+      "start": 123.55696100000002,
+      "end": 123.69029433333336,
       "paragraph": 13
     },
     {
       "text": "brings",
-      "start": 124.40554366666669,
-      "end": 124.63387700000003,
+      "start": 123.72862766666668,
+      "end": 123.95696100000002,
       "paragraph": 13
     },
     {
       "text": "us",
-      "start": 124.70054366666669,
-      "end": 124.83387700000002,
+      "start": 124.02362766666668,
+      "end": 124.15696100000001,
       "paragraph": 13
     },
     {
       "text": "back",
-      "start": 124.87387700000002,
-      "end": 125.03387700000002,
+      "start": 124.19696100000002,
+      "end": 124.35696100000001,
       "paragraph": 13
     },
     {
       "text": "to",
-      "start": 125.07804366666669,
-      "end": 125.16721033333336,
+      "start": 124.40112766666668,
+      "end": 124.49029433333335,
       "paragraph": 13
     },
     {
       "text": "that",
-      "start": 125.19387700000001,
-      "end": 125.30054366666668,
+      "start": 124.51696100000001,
+      "end": 124.62362766666668,
       "paragraph": 13
     },
     {
       "text": "one",
-      "start": 125.36721033333336,
-      "end": 125.56721033333335,
+      "start": 124.69029433333336,
+      "end": 124.89029433333334,
       "paragraph": 13
     },
     {
       "text": "week.",
-      "start": 125.64721033333335,
-      "end": 126.10054366666668,
+      "start": 124.97029433333334,
+      "end": 125.42362766666668,
       "paragraph": 13
     },
     {
       "text": "Last",
-      "start": 126.24721033333336,
-      "end": 126.83387700000002,
+      "start": 125.57029433333335,
+      "end": 126.15696100000001,
       "paragraph": 13
     },
     {
       "text": "March,",
-      "start": 126.90054366666669,
-      "end": 127.43387700000002,
+      "start": 126.22362766666669,
+      "end": 126.75696100000002,
       "paragraph": 13
     },
     {
       "text": "her",
-      "start": 127.45054366666669,
-      "end": 127.50054366666669,
+      "start": 126.77362766666668,
+      "end": 126.82362766666668,
       "paragraph": 13
     },
     {
       "text": "car",
-      "start": 127.56721033333335,
-      "end": 127.76721033333335,
+      "start": 126.89029433333334,
+      "end": 127.09029433333335,
       "paragraph": 13
     },
     {
       "text": "broke",
-      "start": 127.80054366666668,
-      "end": 127.96721033333336,
+      "start": 127.12362766666668,
+      "end": 127.29029433333335,
       "paragraph": 13
     },
     {
       "text": "down.",
-      "start": 128.03387700000002,
-      "end": 128.36721033333336,
+      "start": 127.35696100000001,
+      "end": 127.69029433333336,
       "paragraph": 13
     },
     {
       "text": "For",
-      "start": 128.5505436666667,
-      "end": 129.10054366666668,
+      "start": 127.87362766666668,
+      "end": 128.42362766666668,
       "paragraph": 13
     },
     {
       "text": "six",
-      "start": 129.18387700000002,
-      "end": 129.43387700000002,
+      "start": 128.50696100000002,
+      "end": 128.75696100000002,
       "paragraph": 13
     },
     {
       "text": "days,",
-      "start": 129.5005436666667,
-      "end": 129.9005436666667,
+      "start": 128.82362766666668,
+      "end": 129.2236276666667,
       "paragraph": 13
     },
     {
       "text": "she",
-      "start": 129.93387700000002,
-      "end": 130.03387700000002,
+      "start": 129.25696100000002,
+      "end": 129.356961,
       "paragraph": 13
     },
     {
       "text": "had",
-      "start": 130.06721033333335,
-      "end": 130.16721033333334,
+      "start": 129.39029433333334,
+      "end": 129.49029433333334,
       "paragraph": 13
     },
     {
       "text": "to",
-      "start": 130.18971033333335,
-      "end": 130.233877,
+      "start": 129.51279433333335,
+      "end": 129.556961,
       "paragraph": 13
     },
     {
       "text": "find",
-      "start": 130.27387700000003,
-      "end": 130.43387700000002,
+      "start": 129.59696100000002,
+      "end": 129.75696100000002,
       "paragraph": 13
     },
     {
       "text": "another",
-      "start": 130.45887700000003,
-      "end": 130.633877,
+      "start": 129.78196100000002,
+      "end": 129.956961,
       "paragraph": 13
     },
     {
       "text": "way",
-      "start": 130.66721033333334,
-      "end": 130.76721033333337,
+      "start": 129.99029433333334,
+      "end": 130.09029433333336,
       "paragraph": 13
     },
     {
       "text": "to",
-      "start": 130.78971033333335,
-      "end": 130.83387700000003,
+      "start": 130.11279433333334,
+      "end": 130.15696100000002,
       "paragraph": 13
     },
     {
       "text": "work.",
-      "start": 130.9005436666667,
-      "end": 131.23387700000004,
+      "start": 130.2236276666667,
+      "end": 130.55696100000003,
       "paragraph": 13
     },
     {
       "text": "And",
-      "start": 131.383877,
-      "end": 131.83387700000003,
+      "start": 130.706961,
+      "end": 131.15696100000002,
       "paragraph": 13
     },
     {
       "text": "she",
-      "start": 131.91721033333334,
-      "end": 132.16721033333334,
+      "start": 131.24029433333334,
+      "end": 131.49029433333334,
       "paragraph": 13
     },
     {
       "text": "hated",
-      "start": 132.26721033333337,
-      "end": 132.76721033333337,
+      "start": 131.59029433333336,
+      "end": 132.09029433333336,
       "paragraph": 13
     },
     {
       "text": "it.",
-      "start": 132.83387700000003,
-      "end": 133.03387700000002,
+      "start": 132.15696100000002,
+      "end": 132.356961,
       "paragraph": 13
     },
     {
       "text": "Monday,",
-      "start": 133.489092,
-      "end": 134.089092,
+      "start": 132.812176,
+      "end": 133.412176,
       "paragraph": 14
     },
     {
       "text": "a",
-      "start": 134.12242533333333,
-      "end": 134.15575866666666,
+      "start": 133.44550933333332,
+      "end": 133.47884266666665,
       "paragraph": 14
     },
     {
       "text": "ferry,",
-      "start": 134.211592,
-      "end": 134.55575866666666,
+      "start": 133.534676,
+      "end": 133.87884266666666,
       "paragraph": 14
     },
     {
       "text": "with",
-      "start": 134.609092,
-      "end": 134.82242533333334,
+      "start": 133.932176,
+      "end": 134.14550933333334,
       "paragraph": 14
     },
     {
       "text": "her",
-      "start": 134.839092,
-      "end": 134.889092,
+      "start": 134.162176,
+      "end": 134.212176,
       "paragraph": 14
     },
     {
       "text": "hair",
-      "start": 134.94242533333335,
-      "end": 135.15575866666666,
+      "start": 134.26550933333334,
+      "end": 134.47884266666665,
       "paragraph": 14
     },
     {
       "text": "everywhere.",
-      "start": 135.204092,
-      "end": 135.889092,
+      "start": 134.527176,
+      "end": 135.212176,
       "paragraph": 14
     },
     {
       "text": "Tuesday,",
-      "start": 135.98075866666667,
-      "end": 136.789092,
+      "start": 135.30384266666667,
+      "end": 136.112176,
       "paragraph": 14
     },
     {
       "text": "a",
-      "start": 136.87242533333333,
-      "end": 136.95575866666667,
+      "start": 136.19550933333332,
+      "end": 136.27884266666666,
       "paragraph": 14
     },
     {
       "text": "wrong",
-      "start": 136.99992533333332,
-      "end": 137.22242533333332,
+      "start": 136.32300933333332,
+      "end": 136.5455093333333,
       "paragraph": 14
     },
     {
       "text": "turn",
-      "start": 137.27575866666666,
-      "end": 137.489092,
+      "start": 136.59884266666666,
+      "end": 136.812176,
       "paragraph": 14
     },
     {
       "text": "into",
-      "start": 137.529092,
-      "end": 137.689092,
+      "start": 136.852176,
+      "end": 137.01217599999998,
       "paragraph": 14
     },
     {
       "text": "a",
-      "start": 137.72242533333332,
-      "end": 137.75575866666668,
+      "start": 137.0455093333333,
+      "end": 137.07884266666667,
       "paragraph": 14
     },
     {
       "text": "flower",
-      "start": 137.794092,
-      "end": 138.02242533333333,
+      "start": 137.117176,
+      "end": 137.34550933333333,
       "paragraph": 14
     },
     {
       "text": "market.",
-      "start": 138.089092,
-      "end": 138.62242533333333,
+      "start": 137.412176,
+      "end": 137.94550933333332,
       "paragraph": 14
     },
     {
       "text": "Wednesday,",
-      "start": 138.70242533333334,
-      "end": 139.489092,
+      "start": 138.02550933333333,
+      "end": 138.812176,
       "paragraph": 14
     },
     {
       "text": "rain,",
-      "start": 139.649092,
-      "end": 140.42242533333334,
+      "start": 138.972176,
+      "end": 139.74550933333333,
       "paragraph": 14
     },
     {
       "text": "and",
-      "start": 140.45575866666667,
-      "end": 140.55575866666666,
+      "start": 139.77884266666666,
+      "end": 139.87884266666666,
       "paragraph": 14
     },
     {
       "text": "a",
-      "start": 140.589092,
-      "end": 140.62242533333333,
+      "start": 139.912176,
+      "end": 139.94550933333332,
       "paragraph": 14
     },
     {
       "text": "stranger",
-      "start": 140.674092,
-      "end": 141.089092,
+      "start": 139.997176,
+      "end": 140.412176,
       "paragraph": 14
     },
     {
       "text": "held",
-      "start": 141.12909199999999,
-      "end": 141.289092,
+      "start": 140.45217599999998,
+      "end": 140.612176,
       "paragraph": 14
     },
     {
       "text": "out",
-      "start": 141.32242533333334,
-      "end": 141.42242533333334,
+      "start": 140.64550933333334,
+      "end": 140.74550933333333,
       "paragraph": 14
     },
     {
       "text": "his",
-      "start": 141.45575866666667,
-      "end": 141.55575866666666,
+      "start": 140.77884266666666,
+      "end": 140.87884266666666,
       "paragraph": 14
     },
     {
       "text": "umbrella.",
-      "start": 141.60742533333334,
-      "end": 142.22242533333332,
+      "start": 140.93050933333333,
+      "end": 141.5455093333333,
       "paragraph": 14
     },
     {
       "text": "\"Going",
-      "start": 142.34742533333332,
-      "end": 142.54742533333334,
+      "start": 141.6705093333333,
+      "end": 141.87050933333333,
       "paragraph": 14
     },
     {
       "text": "my",
-      "start": 142.591592,
-      "end": 142.68075866666666,
+      "start": 141.914676,
+      "end": 142.00384266666666,
       "paragraph": 14
     },
     {
       "text": "way?\"",
-      "start": 142.73075866666667,
-      "end": 143.54742533333334,
+      "start": 142.05384266666667,
+      "end": 142.87050933333333,
       "paragraph": 14
     },
     {
       "text": "Thursday,",
-      "start": 143.67242533333334,
-      "end": 144.339092,
+      "start": 142.99550933333333,
+      "end": 143.662176,
       "paragraph": 14
     },
     {
       "text": "a",
-      "start": 144.40575866666666,
-      "end": 144.47242533333332,
+      "start": 143.72884266666665,
+      "end": 143.7955093333333,
       "paragraph": 14
     },
     {
       "text": "tiny",
-      "start": 144.539092,
-      "end": 144.80575866666666,
+      "start": 143.862176,
+      "end": 144.12884266666666,
       "paragraph": 14
     },
     {
       "text": "bakery",
-      "start": 144.86325866666667,
-      "end": 145.20575866666667,
+      "start": 144.18634266666666,
+      "end": 144.52884266666666,
       "paragraph": 14
     },
     {
       "text": "she'd",
-      "start": 145.239092,
-      "end": 145.40575866666666,
+      "start": 144.562176,
+      "end": 144.72884266666665,
       "paragraph": 14
     },
     {
       "text": "walked",
-      "start": 145.444092,
-      "end": 145.67242533333334,
+      "start": 144.767176,
+      "end": 144.99550933333333,
       "paragraph": 14
     },
     {
       "text": "past",
-      "start": 145.739092,
-      "end": 146.00575866666668,
+      "start": 145.062176,
+      "end": 145.32884266666667,
       "paragraph": 14
     },
     {
       "text": "for",
-      "start": 146.05575866666666,
-      "end": 146.20575866666667,
+      "start": 145.37884266666666,
+      "end": 145.52884266666666,
       "paragraph": 14
     },
     {
       "text": "six",
-      "start": 146.27242533333333,
-      "end": 146.47242533333332,
+      "start": 145.59550933333333,
+      "end": 145.7955093333333,
       "paragraph": 14
     },
     {
       "text": "years.",
-      "start": 146.52825866666666,
-      "end": 146.939092,
+      "start": 145.85134266666665,
+      "end": 146.26217599999998,
       "paragraph": 14
     },
     {
       "text": "It",
-      "start": 147.39194899999998,
-      "end": 147.5252823333333,
+      "start": 146.71503299999998,
+      "end": 146.8483663333333,
       "paragraph": 15
     },
     {
       "text": "wasn't",
-      "start": 147.56528233333333,
-      "end": 147.791949,
+      "start": 146.88836633333332,
+      "end": 147.11503299999998,
       "paragraph": 15
     },
     {
       "text": "a",
-      "start": 147.82528233333332,
-      "end": 147.85861566666665,
+      "start": 147.1483663333333,
+      "end": 147.18169966666665,
       "paragraph": 15
     },
     {
       "text": "good",
-      "start": 147.911949,
-      "end": 148.1252823333333,
+      "start": 147.235033,
+      "end": 147.4483663333333,
       "paragraph": 15
     },
     {
       "text": "week.",
-      "start": 148.191949,
-      "end": 148.5252823333333,
+      "start": 147.515033,
+      "end": 147.8483663333333,
       "paragraph": 15
     },
     {
       "text": "It",
-      "start": 148.68111566666664,
-      "end": 148.99194899999998,
+      "start": 148.00419966666664,
+      "end": 148.31503299999997,
       "paragraph": 15
     },
     {
       "text": "was",
-      "start": 149.041949,
-      "end": 149.191949,
+      "start": 148.36503299999998,
+      "end": 148.515033,
       "paragraph": 15
     },
     {
       "text": "an",
-      "start": 149.25861566666666,
-      "end": 149.39194899999998,
+      "start": 148.58169966666665,
+      "end": 148.71503299999998,
       "paragraph": 15
     },
     {
       "text": "annoying",
-      "start": 149.43611566666664,
-      "end": 149.791949,
+      "start": 148.75919966666663,
+      "end": 149.11503299999998,
       "paragraph": 15
     },
     {
       "text": "week.",
-      "start": 149.85861566666665,
-      "end": 150.25861566666666,
+      "start": 149.18169966666665,
+      "end": 149.58169966666665,
       "paragraph": 15
     },
     {
       "text": "That's",
-      "start": 150.41861566666665,
-      "end": 151.1252823333333,
+      "start": 149.74169966666665,
+      "end": 150.4483663333333,
       "paragraph": 15
     },
     {
       "text": "what",
-      "start": 151.13861566666665,
-      "end": 151.191949,
+      "start": 150.46169966666665,
+      "end": 150.515033,
       "paragraph": 15
     },
     {
       "text": "she'd",
-      "start": 151.22528233333333,
-      "end": 151.39194899999998,
+      "start": 150.54836633333332,
+      "end": 150.71503299999998,
       "paragraph": 15
     },
     {
       "text": "been",
-      "start": 151.4052823333333,
-      "end": 151.45861566666665,
+      "start": 150.7283663333333,
+      "end": 150.78169966666664,
       "paragraph": 15
     },
     {
       "text": "missing",
-      "start": 151.5002823333333,
-      "end": 151.791949,
+      "start": 150.8233663333333,
+      "end": 151.11503299999998,
       "paragraph": 15
     },
     {
       "text": "all",
-      "start": 151.85861566666665,
-      "end": 152.05861566666664,
+      "start": 151.18169966666665,
+      "end": 151.38169966666663,
       "paragraph": 15
     },
     {
       "text": "year.",
-      "start": 152.1252823333333,
-      "end": 152.75861566666666,
+      "start": 151.4483663333333,
+      "end": 152.08169966666665,
       "paragraph": 15
     },
     {
       "text": "Not",
-      "start": 152.85028233333333,
-      "end": 153.1252823333333,
+      "start": 152.17336633333332,
+      "end": 152.4483663333333,
       "paragraph": 15
     },
     {
       "text": "better",
-      "start": 153.16361566666666,
-      "end": 153.39194899999998,
+      "start": 152.48669966666665,
+      "end": 152.71503299999998,
       "paragraph": 15
     },
     {
       "text": "days.",
-      "start": 153.48528233333332,
-      "end": 154.25861566666666,
+      "start": 152.8083663333333,
+      "end": 153.58169966666665,
       "paragraph": 15
     },
     {
       "text": "Different",
-      "start": 154.29861566666665,
-      "end": 154.65861566666666,
+      "start": 153.62169966666664,
+      "end": 153.98169966666666,
       "paragraph": 15
     },
     {
       "text": "ones.",
-      "start": 154.73861566666665,
-      "end": 155.191949,
+      "start": 154.06169966666664,
+      "end": 154.515033,
       "paragraph": 15
     },
     {
       "text": "That's",
-      "start": 155.65532799999997,
-      "end": 155.7886613333333,
+      "start": 154.97841199999996,
+      "end": 155.1117453333333,
       "paragraph": 16
     },
     {
       "text": "what",
-      "start": 155.80199466666664,
-      "end": 155.85532799999996,
+      "start": 155.12507866666664,
+      "end": 155.17841199999995,
       "paragraph": 16
     },
     {
       "text": "the",
-      "start": 155.87199466666664,
-      "end": 155.92199466666665,
+      "start": 155.19507866666663,
+      "end": 155.24507866666664,
       "paragraph": 16
     },
     {
       "text": "researchers",
-      "start": 155.9611613333333,
-      "end": 156.3886613333333,
+      "start": 155.2842453333333,
+      "end": 155.71174533333328,
       "paragraph": 16
     },
     {
       "text": "think",
-      "start": 156.4111613333333,
-      "end": 156.52199466666664,
+      "start": 155.7342453333333,
+      "end": 155.84507866666664,
       "paragraph": 16
     },
     {
       "text": "is",
-      "start": 156.5661613333333,
-      "end": 156.65532799999997,
+      "start": 155.8892453333333,
+      "end": 155.97841199999996,
       "paragraph": 16
     },
     {
       "text": "going",
-      "start": 156.6886613333333,
-      "end": 156.85532799999996,
+      "start": 156.0117453333333,
+      "end": 156.17841199999995,
       "paragraph": 16
     },
     {
       "text": "on.",
-      "start": 156.94449466666663,
-      "end": 157.1886613333333,
+      "start": 156.26757866666662,
+      "end": 156.5117453333333,
       "paragraph": 16
     },
     {
       "text": "When",
-      "start": 157.3086613333333,
-      "end": 157.7886613333333,
+      "start": 156.6317453333333,
+      "end": 157.1117453333333,
       "paragraph": 16
     },
     {
       "text": "you",
-      "start": 157.80532799999997,
-      "end": 157.85532799999996,
+      "start": 157.12841199999997,
+      "end": 157.17841199999995,
       "paragraph": 16
     },
     {
       "text": "look",
-      "start": 157.88199466666663,
-      "end": 157.9886613333333,
+      "start": 157.20507866666662,
+      "end": 157.3117453333333,
       "paragraph": 16
     },
     {
       "text": "back,",
-      "start": 158.05532799999997,
-      "end": 158.65532799999997,
+      "start": 157.37841199999997,
+      "end": 157.97841199999996,
       "paragraph": 16
     },
     {
       "text": "your",
-      "start": 158.6686613333333,
-      "end": 158.72199466666663,
+      "start": 157.99174533333328,
+      "end": 158.04507866666663,
       "paragraph": 16
     },
     {
       "text": "brain",
-      "start": 158.77782799999997,
-      "end": 159.05532799999997,
+      "start": 158.10091199999997,
+      "end": 158.37841199999997,
       "paragraph": 16
     },
     {
       "text": "rebuilds",
-      "start": 159.13032799999996,
-      "end": 159.85532799999996,
+      "start": 158.45341199999996,
+      "end": 159.17841199999995,
       "paragraph": 16
     },
     {
       "text": "time",
-      "start": 159.89532799999998,
-      "end": 160.05532799999997,
+      "start": 159.21841199999997,
+      "end": 159.37841199999997,
       "paragraph": 16
     },
     {
       "text": "from",
-      "start": 160.09532799999997,
-      "end": 160.25532799999996,
+      "start": 159.41841199999996,
+      "end": 159.57841199999996,
       "paragraph": 16
     },
     {
       "text": "the",
-      "start": 160.27199466666664,
-      "end": 160.32199466666663,
+      "start": 159.59507866666664,
+      "end": 159.64507866666662,
       "paragraph": 16
     },
     {
       "text": "changes",
-      "start": 160.3636613333333,
-      "end": 160.65532799999997,
+      "start": 159.6867453333333,
+      "end": 159.97841199999996,
       "paragraph": 16
     },
     {
       "text": "it",
-      "start": 160.69949466666662,
-      "end": 160.7886613333333,
+      "start": 160.02257866666662,
+      "end": 160.1117453333333,
       "paragraph": 16
     },
     {
       "text": "saved.",
-      "start": 160.85532799999996,
-      "end": 161.25532799999996,
+      "start": 160.17841199999995,
+      "end": 160.57841199999996,
       "paragraph": 16
     },
     {
       "text": "A",
-      "start": 161.4886613333333,
-      "end": 161.72199466666663,
+      "start": 160.8117453333333,
+      "end": 161.04507866666663,
       "paragraph": 16
     },
     {
       "text": "new",
-      "start": 161.75532799999996,
-      "end": 161.85532799999996,
+      "start": 161.07841199999996,
+      "end": 161.17841199999995,
       "paragraph": 16
     },
     {
       "text": "day",
-      "start": 161.95532799999998,
-      "end": 162.25532799999996,
+      "start": 161.27841199999997,
+      "end": 161.57841199999996,
       "paragraph": 16
     },
     {
       "text": "leaves",
-      "start": 162.31282799999997,
-      "end": 162.65532799999997,
+      "start": 161.63591199999996,
+      "end": 161.97841199999996,
       "paragraph": 16
     },
     {
       "text": "a",
-      "start": 162.6886613333333,
-      "end": 162.72199466666663,
+      "start": 162.0117453333333,
+      "end": 162.04507866666663,
       "paragraph": 16
     },
     {
       "text": "mark.",
-      "start": 162.77532799999997,
-      "end": 163.05532799999997,
+      "start": 162.09841199999997,
+      "end": 162.37841199999997,
       "paragraph": 16
     },
     {
       "text": "A",
-      "start": 163.35532799999996,
-      "end": 163.65532799999997,
+      "start": 162.67841199999995,
+      "end": 162.97841199999996,
       "paragraph": 16
     },
     {
       "text": "copy",
-      "start": 163.7086613333333,
-      "end": 163.92199466666665,
+      "start": 163.0317453333333,
+      "end": 163.24507866666664,
       "paragraph": 16
     },
     {
       "text": "of",
-      "start": 163.94449466666663,
-      "end": 163.9886613333333,
+      "start": 163.26757866666662,
+      "end": 163.3117453333333,
       "paragraph": 16
     },
     {
       "text": "yesterday",
-      "start": 164.04199466666662,
-      "end": 164.52199466666664,
+      "start": 163.36507866666662,
+      "end": 163.84507866666664,
       "paragraph": 16
     },
     {
       "text": "leaves",
-      "start": 164.5886613333333,
-      "end": 164.9886613333333,
+      "start": 163.9117453333333,
+      "end": 164.3117453333333,
       "paragraph": 16
     },
     {
       "text": "almost",
-      "start": 165.0361613333333,
-      "end": 165.32199466666663,
+      "start": 164.3592453333333,
+      "end": 164.64507866666662,
       "paragraph": 16
     },
     {
       "text": "nothing.",
-      "start": 165.37199466666664,
-      "end": 165.85532799999996,
+      "start": 164.69507866666663,
+      "end": 165.17841199999995,
       "paragraph": 16
     },
     {
       "text": "They",
-      "start": 166.30614399999996,
-      "end": 166.4394773333333,
+      "start": 165.62922799999996,
+      "end": 165.76256133333328,
       "paragraph": 17
     },
     {
       "text": "even",
-      "start": 166.4794773333333,
-      "end": 166.6394773333333,
+      "start": 165.8025613333333,
+      "end": 165.9625613333333,
       "paragraph": 17
     },
     {
       "text": "asked",
-      "start": 166.68364399999996,
-      "end": 166.90614399999995,
+      "start": 166.00672799999995,
+      "end": 166.22922799999995,
       "paragraph": 17
     },
     {
       "text": "people",
-      "start": 166.94447733333328,
-      "end": 167.17281066666663,
+      "start": 166.26756133333328,
+      "end": 166.49589466666663,
       "paragraph": 17
     },
     {
       "text": "leaving",
-      "start": 167.20614399999997,
-      "end": 167.4394773333333,
+      "start": 166.52922799999996,
+      "end": 166.76256133333328,
       "paragraph": 17
     },
     {
       "text": "a",
-      "start": 167.47281066666662,
-      "end": 167.50614399999995,
+      "start": 166.7958946666666,
+      "end": 166.82922799999994,
       "paragraph": 17
     },
     {
       "text": "short",
-      "start": 167.55031066666663,
-      "end": 167.77281066666663,
+      "start": 166.87339466666663,
+      "end": 167.09589466666662,
       "paragraph": 17
     },
     {
       "text": "beach",
-      "start": 167.80614399999996,
-      "end": 167.97281066666662,
+      "start": 167.12922799999996,
+      "end": 167.2958946666666,
       "paragraph": 17
     },
     {
       "text": "holiday.",
-      "start": 168.03114399999995,
-      "end": 168.50614399999995,
+      "start": 167.35422799999995,
+      "end": 167.82922799999994,
       "paragraph": 17
     },
     {
       "text": "Most",
-      "start": 168.70614399999997,
-      "end": 169.50614399999995,
+      "start": 168.02922799999996,
+      "end": 168.82922799999994,
       "paragraph": 17
     },
     {
       "text": "said",
-      "start": 169.54614399999997,
-      "end": 169.70614399999997,
+      "start": 168.86922799999996,
+      "end": 169.02922799999996,
       "paragraph": 17
     },
     {
       "text": "the",
-      "start": 169.7394773333333,
-      "end": 169.8394773333333,
+      "start": 169.0625613333333,
+      "end": 169.1625613333333,
       "paragraph": 17
     },
     {
       "text": "first",
-      "start": 169.88364399999995,
-      "end": 170.10614399999997,
+      "start": 169.20672799999994,
+      "end": 169.42922799999997,
       "paragraph": 17
     },
     {
       "text": "part",
-      "start": 170.15947733333329,
-      "end": 170.37281066666662,
+      "start": 169.48256133333328,
+      "end": 169.69589466666662,
       "paragraph": 17
     },
     {
       "text": "felt",
-      "start": 170.42614399999997,
-      "end": 170.6394773333333,
+      "start": 169.74922799999996,
+      "end": 169.9625613333333,
       "paragraph": 17
     },
     {
       "text": "longest.",
-      "start": 170.70614399999997,
-      "end": 171.30614399999996,
+      "start": 170.02922799999996,
+      "end": 170.62922799999996,
       "paragraph": 17
     },
     {
       "text": "The",
-      "start": 171.37281066666662,
-      "end": 171.57281066666664,
+      "start": 170.69589466666662,
+      "end": 170.89589466666663,
       "paragraph": 17
     },
     {
       "text": "end",
-      "start": 171.6394773333333,
-      "end": 171.8394773333333,
+      "start": 170.9625613333333,
+      "end": 171.1625613333333,
       "paragraph": 17
     },
     {
       "text": "just",
-      "start": 171.89281066666663,
-      "end": 172.10614399999997,
+      "start": 171.21589466666663,
+      "end": 171.42922799999997,
       "paragraph": 17
     },
     {
       "text": "flew.",
-      "start": 172.1994773333333,
-      "end": 173.03947733333328,
+      "start": 171.5225613333333,
+      "end": 172.36256133333328,
       "paragraph": 17
     },
     {
       "text": "Same",
-      "start": 173.13281066666661,
-      "end": 173.50614399999995,
+      "start": 172.4558946666666,
+      "end": 172.82922799999994,
       "paragraph": 17
     },
     {
       "text": "sun,",
-      "start": 173.60614399999997,
-      "end": 174.17281066666663,
+      "start": 172.92922799999997,
+      "end": 173.49589466666663,
       "paragraph": 17
     },
     {
       "text": "same",
-      "start": 174.21281066666663,
-      "end": 174.37281066666662,
+      "start": 173.53589466666662,
+      "end": 173.69589466666662,
       "paragraph": 17
     },
     {
       "text": "pool.",
-      "start": 174.4394773333333,
-      "end": 174.77281066666663,
+      "start": 173.76256133333328,
+      "end": 174.09589466666662,
       "paragraph": 17
     },
     {
       "text": "But",
-      "start": 174.92281066666663,
-      "end": 175.37281066666662,
+      "start": 174.24589466666663,
+      "end": 174.69589466666662,
       "paragraph": 17
     },
     {
       "text": "by",
-      "start": 175.4394773333333,
-      "end": 175.5728106666666,
+      "start": 174.76256133333328,
+      "end": 174.8958946666666,
       "paragraph": 17
     },
     {
       "text": "day",
-      "start": 175.62281066666662,
-      "end": 175.77281066666663,
+      "start": 174.94589466666662,
+      "end": 175.09589466666662,
       "paragraph": 17
     },
     {
       "text": "three,",
-      "start": 175.82864399999997,
-      "end": 176.4394773333333,
+      "start": 175.15172799999996,
+      "end": 175.76256133333328,
       "paragraph": 17
     },
     {
       "text": "the",
-      "start": 176.45614399999997,
-      "end": 176.50614399999995,
+      "start": 175.77922799999996,
+      "end": 175.82922799999994,
       "paragraph": 17
     },
     {
       "text": "holiday",
-      "start": 176.54781066666663,
-      "end": 176.8394773333333,
+      "start": 175.87089466666663,
+      "end": 176.1625613333333,
       "paragraph": 17
     },
     {
       "text": "had",
-      "start": 176.8894773333333,
-      "end": 177.0394773333333,
+      "start": 176.2125613333333,
+      "end": 176.3625613333333,
       "paragraph": 17
     },
     {
       "text": "a",
-      "start": 177.15614399999995,
-      "end": 177.27281066666663,
+      "start": 176.47922799999995,
+      "end": 176.59589466666662,
       "paragraph": 17
     },
     {
       "text": "routine.",
-      "start": 177.3019773333333,
-      "end": 177.6394773333333,
+      "start": 176.6250613333333,
+      "end": 176.9625613333333,
       "paragraph": 17
     },
     {
       "text": "Lena",
-      "start": 178.10013499999994,
-      "end": 178.36680166666662,
+      "start": 177.42321899999993,
+      "end": 177.6898856666666,
       "paragraph": 18
     },
     {
       "text": "thinks",
-      "start": 178.39513499999993,
-      "end": 178.5668016666666,
+      "start": 177.71821899999992,
+      "end": 177.8898856666666,
       "paragraph": 18
     },
     {
       "text": "about",
-      "start": 178.60013499999994,
-      "end": 178.7668016666666,
+      "start": 177.92321899999993,
+      "end": 178.0898856666666,
       "paragraph": 18
     },
     {
       "text": "that",
-      "start": 178.80680166666662,
-      "end": 178.9668016666666,
+      "start": 178.1298856666666,
+      "end": 178.2898856666666,
       "paragraph": 18
     },
     {
       "text": "ferry.",
-      "start": 179.02263499999995,
-      "end": 179.36680166666662,
+      "start": 178.34571899999995,
+      "end": 178.6898856666666,
       "paragraph": 18
     },
     {
       "text": "Twenty",
-      "start": 179.50013499999994,
-      "end": 180.30013499999993,
+      "start": 178.82321899999994,
+      "end": 179.62321899999992,
       "paragraph": 18
     },
     {
       "text": "minutes.",
-      "start": 180.35846833333326,
-      "end": 180.90013499999995,
+      "start": 179.68155233333326,
+      "end": 180.22321899999994,
       "paragraph": 18
     },
     {
       "text": "In",
-      "start": 181.12263499999995,
-      "end": 181.5668016666666,
+      "start": 180.44571899999994,
+      "end": 180.8898856666666,
       "paragraph": 18
     },
     {
       "text": "her",
-      "start": 181.60013499999994,
-      "end": 181.70013499999993,
+      "start": 180.92321899999993,
+      "end": 181.02321899999993,
       "paragraph": 18
     },
     {
       "text": "memory,",
-      "start": 181.75763499999994,
-      "end": 182.30013499999993,
+      "start": 181.08071899999993,
+      "end": 181.62321899999992,
       "paragraph": 18
     },
     {
       "text": "it's",
-      "start": 182.32263499999993,
-      "end": 182.43346833333328,
+      "start": 181.64571899999993,
+      "end": 181.75655233333327,
       "paragraph": 18
     },
     {
       "text": "a",
-      "start": 182.50013499999994,
-      "end": 182.5668016666666,
+      "start": 181.82321899999994,
+      "end": 181.8898856666666,
       "paragraph": 18
     },
     {
       "text": "whole",
-      "start": 182.5893016666666,
-      "end": 182.70013499999993,
+      "start": 181.9123856666666,
+      "end": 182.02321899999993,
       "paragraph": 18
     },
     {
       "text": "afternoon.",
-      "start": 182.76013499999993,
-      "end": 183.36680166666662,
+      "start": 182.08321899999993,
+      "end": 182.6898856666666,
       "paragraph": 18
     },
     {
       "text": "And",
-      "start": 183.83070199999992,
-      "end": 183.89736866666658,
+      "start": 183.1537859999999,
+      "end": 183.22045266666657,
       "paragraph": 19
     },
     {
       "text": "here's",
-      "start": 183.93736866666657,
-      "end": 184.16403533333326,
+      "start": 183.26045266666657,
+      "end": 183.48711933333325,
       "paragraph": 19
     },
     {
       "text": "a",
-      "start": 184.23070199999992,
-      "end": 184.29736866666659,
+      "start": 183.55378599999992,
+      "end": 183.62045266666658,
       "paragraph": 19
     },
     {
       "text": "strange",
-      "start": 184.33070199999992,
-      "end": 184.56403533333324,
+      "start": 183.6537859999999,
+      "end": 183.88711933333323,
       "paragraph": 19
     },
     {
       "text": "one.",
-      "start": 184.63070199999993,
-      "end": 184.89736866666658,
+      "start": 183.95378599999992,
+      "end": 184.22045266666657,
       "paragraph": 19
     },
     {
       "text": "People",
-      "start": 185.0398686666666,
-      "end": 185.89736866666658,
+      "start": 184.3629526666666,
+      "end": 185.22045266666657,
       "paragraph": 19
     },
     {
       "text": "who",
-      "start": 185.9473686666666,
-      "end": 186.0973686666666,
+      "start": 185.27045266666659,
+      "end": 185.4204526666666,
       "paragraph": 19
     },
     {
       "text": "did",
-      "start": 186.13070199999993,
-      "end": 186.23070199999992,
+      "start": 185.45378599999992,
+      "end": 185.55378599999992,
       "paragraph": 19
     },
     {
       "text": "a",
-      "start": 186.26403533333325,
-      "end": 186.29736866666659,
+      "start": 185.58711933333325,
+      "end": 185.62045266666658,
       "paragraph": 19
     },
     {
       "text": "scary",
-      "start": 186.36403533333325,
-      "end": 186.6973686666666,
+      "start": 185.68711933333324,
+      "end": 186.02045266666659,
       "paragraph": 19
     },
     {
       "text": "free",
-      "start": 186.73736866666658,
-      "end": 186.89736866666658,
+      "start": 186.06045266666658,
+      "end": 186.22045266666657,
       "paragraph": 19
     },
     {
       "text": "fall",
-      "start": 186.95070199999992,
-      "end": 187.16403533333326,
+      "start": 186.27378599999992,
+      "end": 186.48711933333325,
       "paragraph": 19
     },
     {
       "text": "into",
-      "start": 187.21736866666657,
-      "end": 187.4307019999999,
+      "start": 186.54045266666657,
+      "end": 186.7537859999999,
       "paragraph": 19
     },
     {
       "text": "a",
-      "start": 187.46403533333324,
-      "end": 187.49736866666657,
+      "start": 186.78711933333324,
+      "end": 186.82045266666657,
       "paragraph": 19
     },
     {
       "text": "net",
-      "start": 187.5973686666666,
-      "end": 187.89736866666658,
+      "start": 186.9204526666666,
+      "end": 187.22045266666657,
       "paragraph": 19
     },
     {
       "text": "remembered",
-      "start": 187.96403533333324,
-      "end": 188.63070199999993,
+      "start": 187.28711933333324,
+      "end": 187.95378599999992,
       "paragraph": 19
     },
     {
       "text": "it",
-      "start": 188.67486866666658,
-      "end": 188.76403533333325,
+      "start": 187.99795266666658,
+      "end": 188.08711933333325,
       "paragraph": 19
     },
     {
       "text": "as",
-      "start": 188.83070199999992,
-      "end": 188.96403533333324,
+      "start": 188.1537859999999,
+      "end": 188.28711933333324,
       "paragraph": 19
     },
     {
       "text": "longer",
-      "start": 189.01153533333326,
-      "end": 189.29736866666659,
+      "start": 188.33461933333325,
+      "end": 188.62045266666658,
       "paragraph": 19
     },
     {
       "text": "than",
-      "start": 189.32403533333326,
-      "end": 189.4307019999999,
+      "start": 188.64711933333325,
+      "end": 188.7537859999999,
       "paragraph": 19
     },
     {
       "text": "it",
-      "start": 189.45320199999992,
-      "end": 189.49736866666657,
+      "start": 188.7762859999999,
+      "end": 188.82045266666657,
       "paragraph": 19
     },
     {
       "text": "was.",
-      "start": 189.5973686666666,
-      "end": 190.0307019999999,
+      "start": 188.9204526666666,
+      "end": 189.3537859999999,
       "paragraph": 19
     },
     {
       "text": "But",
-      "start": 190.21403533333324,
-      "end": 190.76403533333325,
+      "start": 189.53711933333324,
+      "end": 190.08711933333325,
       "paragraph": 19
     },
     {
       "text": "during",
-      "start": 190.80236866666658,
-      "end": 191.0307019999999,
+      "start": 190.12545266666658,
+      "end": 190.3537859999999,
       "paragraph": 19
     },
     {
       "text": "the",
-      "start": 191.04736866666659,
-      "end": 191.0973686666666,
+      "start": 190.37045266666658,
+      "end": 190.4204526666666,
       "paragraph": 19
     },
     {
       "text": "fall,",
-      "start": 191.16403533333326,
-      "end": 191.6973686666666,
+      "start": 190.48711933333325,
+      "end": 191.02045266666659,
       "paragraph": 19
     },
     {
       "text": "they",
-      "start": 191.72403533333326,
-      "end": 191.83070199999992,
+      "start": 191.04711933333326,
+      "end": 191.1537859999999,
       "paragraph": 19
     },
     {
       "text": "didn't",
-      "start": 191.8573686666666,
-      "end": 192.0973686666666,
+      "start": 191.18045266666658,
+      "end": 191.4204526666666,
       "paragraph": 19
     },
     {
       "text": "see",
-      "start": 192.13070199999993,
-      "end": 192.23070199999992,
+      "start": 191.45378599999992,
+      "end": 191.55378599999992,
       "paragraph": 19
     },
     {
       "text": "anything",
-      "start": 192.26736866666658,
-      "end": 192.56403533333327,
+      "start": 191.59045266666658,
+      "end": 191.88711933333326,
       "paragraph": 19
     },
     {
       "text": "in",
-      "start": 192.58653533333325,
-      "end": 192.63070199999993,
+      "start": 191.90961933333324,
+      "end": 191.95378599999992,
       "paragraph": 19
     },
     {
       "text": "slow",
-      "start": 192.68403533333324,
-      "end": 192.89736866666658,
+      "start": 192.00711933333324,
+      "end": 192.22045266666657,
       "paragraph": 19
     },
     {
       "text": "motion.",
-      "start": 192.95486866666658,
-      "end": 193.4307019999999,
+      "start": 192.27795266666658,
+      "end": 192.7537859999999,
       "paragraph": 19
     },
     {
       "text": "Time",
-      "start": 193.60403533333326,
-      "end": 194.29736866666659,
+      "start": 192.92711933333325,
+      "end": 193.62045266666658,
       "paragraph": 19
     },
     {
       "text": "didn't",
-      "start": 194.32403533333326,
-      "end": 194.49736866666657,
+      "start": 193.64711933333325,
+      "end": 193.82045266666657,
       "paragraph": 19
     },
     {
       "text": "stretch",
-      "start": 194.53903533333326,
-      "end": 194.83070199999992,
+      "start": 193.86211933333325,
+      "end": 194.1537859999999,
       "paragraph": 19
     },
     {
       "text": "in",
-      "start": 194.85320199999992,
-      "end": 194.89736866666658,
+      "start": 194.17628599999992,
+      "end": 194.22045266666657,
       "paragraph": 19
     },
     {
       "text": "the",
-      "start": 194.9307019999999,
-      "end": 195.0307019999999,
+      "start": 194.2537859999999,
+      "end": 194.3537859999999,
       "paragraph": 19
     },
     {
       "text": "moment.",
-      "start": 195.0882019999999,
-      "end": 195.49736866666657,
+      "start": 194.4112859999999,
+      "end": 194.82045266666657,
       "paragraph": 19
     },
     {
       "text": "It",
-      "start": 195.67486866666658,
-      "end": 196.0307019999999,
+      "start": 194.99795266666658,
+      "end": 195.3537859999999,
       "paragraph": 19
     },
     {
       "text": "stretched",
-      "start": 196.07070199999993,
-      "end": 196.4307019999999,
+      "start": 195.39378599999992,
+      "end": 195.7537859999999,
       "paragraph": 19
     },
     {
       "text": "in",
-      "start": 196.4748686666666,
-      "end": 196.56403533333324,
+      "start": 195.7979526666666,
+      "end": 195.88711933333323,
       "paragraph": 19
     },
     {
       "text": "the",
-      "start": 196.58070199999992,
-      "end": 196.63070199999993,
+      "start": 195.9037859999999,
+      "end": 195.95378599999992,
       "paragraph": 19
     },
     {
       "text": "memory.",
-      "start": 196.6973686666666,
-      "end": 197.16403533333326,
+      "start": 196.02045266666659,
+      "end": 196.48711933333325,
       "paragraph": 19
     },
     {
       "text": "A",
-      "start": 197.62816199999992,
-      "end": 197.69482866666658,
+      "start": 196.9512459999999,
+      "end": 197.01791266666658,
       "paragraph": 20
     },
     {
       "text": "psychologist",
-      "start": 197.7356619999999,
-      "end": 198.2281619999999,
+      "start": 197.0587459999999,
+      "end": 197.5512459999999,
       "paragraph": 20
     },
     {
       "text": "wrote",
-      "start": 198.26149533333324,
-      "end": 198.42816199999993,
+      "start": 197.58457933333324,
+      "end": 197.75124599999992,
       "paragraph": 20
     },
     {
       "text": "about",
-      "start": 198.46149533333326,
-      "end": 198.62816199999992,
+      "start": 197.78457933333326,
+      "end": 197.9512459999999,
       "paragraph": 20
     },
     {
       "text": "this",
-      "start": 198.6681619999999,
-      "end": 198.8281619999999,
+      "start": 197.9912459999999,
+      "end": 198.1512459999999,
       "paragraph": 20
     },
     {
       "text": "back",
-      "start": 198.85482866666658,
-      "end": 198.96149533333326,
+      "start": 198.17791266666657,
+      "end": 198.28457933333326,
       "paragraph": 20
     },
     {
       "text": "in",
-      "start": 199.00566199999992,
-      "end": 199.0948286666666,
+      "start": 198.3287459999999,
+      "end": 198.41791266666658,
       "paragraph": 20
     },
     {
       "text": "1890.",
-      "start": 199.16149533333325,
-      "end": 199.8948286666666,
+      "start": 198.48457933333324,
+      "end": 199.2179126666666,
       "paragraph": 20
     },
     {
       "text": "When",
-      "start": 200.0548286666666,
-      "end": 200.69482866666658,
+      "start": 199.3779126666666,
+      "end": 200.01791266666658,
       "paragraph": 20
     },
     {
       "text": "life",
-      "start": 200.73482866666657,
-      "end": 200.8948286666666,
+      "start": 200.05791266666657,
+      "end": 200.2179126666666,
       "paragraph": 20
     },
     {
       "text": "turns",
-      "start": 200.93899533333325,
-      "end": 201.16149533333325,
+      "start": 200.26207933333325,
+      "end": 200.48457933333324,
       "paragraph": 20
     },
     {
       "text": "into",
-      "start": 201.20149533333324,
-      "end": 201.36149533333324,
+      "start": 200.52457933333324,
+      "end": 200.68457933333323,
       "paragraph": 20
     },
     {
       "text": "routine,",
-      "start": 201.41982866666658,
-      "end": 201.8948286666666,
+      "start": 200.74291266666657,
+      "end": 201.2179126666666,
       "paragraph": 20
     },
     {
       "text": "he",
-      "start": 201.96149533333326,
-      "end": 202.0948286666666,
+      "start": 201.28457933333326,
+      "end": 201.41791266666658,
       "paragraph": 20
     },
     {
       "text": "said,",
-      "start": 202.13482866666658,
-      "end": 202.56149533333326,
+      "start": 201.45791266666657,
+      "end": 201.88457933333325,
       "paragraph": 20
     },
     {
       "text": "\"the",
-      "start": 202.62816199999992,
-      "end": 202.76149533333324,
+      "start": 201.9512459999999,
+      "end": 202.08457933333324,
       "paragraph": 20
     },
     {
       "text": "years",
-      "start": 202.81732866666658,
-      "end": 203.0948286666666,
+      "start": 202.14041266666658,
+      "end": 202.41791266666658,
       "paragraph": 20
     },
     {
       "text": "grow",
-      "start": 203.13482866666658,
-      "end": 203.29482866666658,
+      "start": 202.45791266666657,
+      "end": 202.61791266666657,
       "paragraph": 20
     },
     {
       "text": "hollow",
-      "start": 203.35232866666658,
-      "end": 203.69482866666658,
+      "start": 202.67541266666657,
+      "end": 203.01791266666658,
       "paragraph": 20
     },
     {
       "text": "and",
-      "start": 203.7448286666666,
-      "end": 203.8948286666666,
+      "start": 203.0679126666666,
+      "end": 203.2179126666666,
       "paragraph": 20
     },
     {
       "text": "collapse.\"",
-      "start": 203.95399533333324,
-      "end": 204.56149533333326,
+      "start": 203.27707933333323,
+      "end": 203.88457933333325,
       "paragraph": 20
     },
     {
       "text": "Lena",
-      "start": 204.78816199999991,
-      "end": 205.69482866666658,
+      "start": 204.1112459999999,
+      "end": 205.01791266666658,
       "paragraph": 20
     },
     {
       "text": "reads",
-      "start": 205.73899533333326,
-      "end": 205.96149533333326,
+      "start": 205.06207933333326,
+      "end": 205.28457933333326,
       "paragraph": 20
     },
     {
       "text": "that",
-      "start": 205.98816199999993,
-      "end": 206.0948286666666,
+      "start": 205.31124599999993,
+      "end": 205.41791266666658,
       "paragraph": 20
     },
     {
       "text": "line",
-      "start": 206.14816199999993,
-      "end": 206.36149533333327,
+      "start": 205.47124599999992,
+      "end": 205.68457933333326,
       "paragraph": 20
     },
     {
       "text": "twice.",
-      "start": 206.43899533333325,
-      "end": 206.89482866666657,
+      "start": 205.76207933333325,
+      "end": 206.21791266666656,
       "paragraph": 20
     },
     {
       "text": "Hollow.",
-      "start": 207.04732866666657,
-      "end": 208.02816199999992,
+      "start": 206.37041266666657,
+      "end": 207.35124599999992,
       "paragraph": 20
     },
     {
       "text": "That's",
-      "start": 208.16149533333325,
-      "end": 208.76149533333324,
+      "start": 207.48457933333324,
+      "end": 208.08457933333324,
       "paragraph": 20
     },
     {
       "text": "the",
-      "start": 208.77816199999992,
-      "end": 208.8281619999999,
+      "start": 208.10124599999992,
+      "end": 208.1512459999999,
       "paragraph": 20
     },
     {
       "text": "word.",
-      "start": 208.8948286666666,
-      "end": 209.2281619999999,
+      "start": 208.2179126666666,
+      "end": 208.5512459999999,
       "paragraph": 20
     },
     {
       "text": "One",
-      "start": 210.0942839999999,
-      "end": 210.22761733333323,
+      "start": 209.4173679999999,
+      "end": 209.55070133333322,
       "paragraph": 21
     },
     {
       "text": "honest",
-      "start": 210.28511733333323,
-      "end": 210.62761733333323,
+      "start": 209.60820133333323,
+      "end": 209.95070133333323,
       "paragraph": 21
     },
     {
       "text": "note:",
-      "start": 210.68095066666658,
-      "end": 210.96095066666658,
+      "start": 210.00403466666657,
+      "end": 210.28403466666657,
       "paragraph": 21
     },
     {
       "text": "these",
-      "start": 211.05011733333325,
-      "end": 211.4942839999999,
+      "start": 210.37320133333324,
+      "end": 210.8173679999999,
       "paragraph": 21
     },
     {
       "text": "were",
-      "start": 211.5342839999999,
-      "end": 211.6942839999999,
+      "start": 210.8573679999999,
+      "end": 211.0173679999999,
       "paragraph": 21
     },
     {
       "text": "small",
-      "start": 211.73845066666658,
-      "end": 211.96095066666658,
+      "start": 211.06153466666657,
+      "end": 211.28403466666657,
       "paragraph": 21
     },
     {
       "text": "studies,",
-      "start": 212.0192839999999,
-      "end": 212.56095066666657,
+      "start": 211.3423679999999,
+      "end": 211.88403466666657,
       "paragraph": 21
     },
     {
       "text": "with",
-      "start": 212.62761733333323,
-      "end": 212.8942839999999,
+      "start": 211.95070133333323,
+      "end": 212.2173679999999,
       "paragraph": 21
     },
     {
       "text": "students,",
-      "start": 212.95345066666658,
-      "end": 213.62761733333323,
+      "start": 212.27653466666658,
+      "end": 212.95070133333323,
       "paragraph": 21
     },
     {
       "text": "holidaymakers",
-      "start": 213.6692839999999,
-      "end": 214.36095066666658,
+      "start": 212.99236799999989,
+      "end": 213.68403466666658,
       "paragraph": 21
     },
     {
       "text": "and",
-      "start": 214.3942839999999,
-      "end": 214.4942839999999,
+      "start": 213.7173679999999,
+      "end": 213.8173679999999,
       "paragraph": 21
     },
     {
       "text": "kibbutz",
-      "start": 214.52761733333324,
-      "end": 214.9942839999999,
+      "start": 213.85070133333323,
+      "end": 214.3173679999999,
       "paragraph": 21
     },
     {
       "text": "workers",
-      "start": 215.01511733333322,
-      "end": 215.16095066666657,
+      "start": 214.33820133333322,
+      "end": 214.48403466666656,
       "paragraph": 21
     },
     {
       "text": "in",
-      "start": 215.20511733333325,
-      "end": 215.2942839999999,
+      "start": 214.52820133333324,
+      "end": 214.61736799999989,
       "paragraph": 21
     },
     {
       "text": "Israel,",
-      "start": 215.3517839999999,
-      "end": 216.16095066666657,
+      "start": 214.6748679999999,
+      "end": 215.48403466666656,
       "paragraph": 21
     },
     {
       "text": "and",
-      "start": 216.1942839999999,
-      "end": 216.2942839999999,
+      "start": 215.5173679999999,
+      "end": 215.61736799999989,
       "paragraph": 21
     },
     {
       "text": "they",
-      "start": 216.32095066666656,
-      "end": 216.42761733333325,
+      "start": 215.64403466666656,
+      "end": 215.75070133333324,
       "paragraph": 21
     },
     {
       "text": "measured",
-      "start": 216.45761733333325,
-      "end": 216.6942839999999,
+      "start": 215.78070133333324,
+      "end": 216.0173679999999,
       "paragraph": 21
     },
     {
       "text": "how",
-      "start": 216.72761733333323,
-      "end": 216.82761733333322,
+      "start": 216.05070133333322,
+      "end": 216.15070133333322,
       "paragraph": 21
     },
     {
       "text": "time",
-      "start": 216.88095066666656,
-      "end": 217.0942839999999,
+      "start": 216.20403466666656,
+      "end": 216.4173679999999,
       "paragraph": 21
     },
     {
       "text": "felt",
-      "start": 217.14761733333324,
-      "end": 217.36095066666658,
+      "start": 216.47070133333324,
+      "end": 216.68403466666658,
       "paragraph": 21
     },
     {
       "text": "looking",
-      "start": 217.3942839999999,
-      "end": 217.62761733333323,
+      "start": 216.7173679999999,
+      "end": 216.95070133333323,
       "paragraph": 21
     },
     {
       "text": "back.",
-      "start": 217.7342839999999,
-      "end": 218.2942839999999,
+      "start": 217.05736799999988,
+      "end": 217.61736799999989,
       "paragraph": 21
     },
     {
       "text": "Nobody",
-      "start": 218.42761733333325,
-      "end": 219.22761733333323,
+      "start": 217.75070133333324,
+      "end": 218.55070133333322,
       "paragraph": 21
     },
     {
       "text": "has",
-      "start": 219.26095066666656,
-      "end": 219.36095066666655,
+      "start": 218.58403466666655,
+      "end": 218.68403466666655,
       "paragraph": 21
     },
     {
       "text": "proved",
-      "start": 219.40845066666657,
-      "end": 219.6942839999999,
+      "start": 218.73153466666656,
+      "end": 219.0173679999999,
       "paragraph": 21
     },
     {
       "text": "routine",
-      "start": 219.73595066666658,
-      "end": 220.02761733333324,
+      "start": 219.05903466666658,
+      "end": 219.35070133333323,
       "paragraph": 21
     },
     {
       "text": "is",
-      "start": 220.0717839999999,
-      "end": 220.16095066666657,
+      "start": 219.3948679999999,
+      "end": 219.48403466666656,
       "paragraph": 21
     },
     {
       "text": "the",
-      "start": 220.1942839999999,
-      "end": 220.2942839999999,
+      "start": 219.5173679999999,
+      "end": 219.61736799999989,
       "paragraph": 21
     },
     {
       "text": "only",
-      "start": 220.36095066666658,
-      "end": 220.62761733333323,
+      "start": 219.68403466666658,
+      "end": 219.95070133333323,
       "paragraph": 21
     },
     {
       "text": "reason",
-      "start": 220.67511733333325,
-      "end": 220.96095066666658,
+      "start": 219.99820133333324,
+      "end": 220.28403466666657,
       "paragraph": 21
     },
     {
       "text": "the",
-      "start": 220.97761733333323,
-      "end": 221.02761733333324,
+      "start": 220.30070133333322,
+      "end": 220.35070133333323,
       "paragraph": 21
     },
     {
       "text": "years",
-      "start": 221.0717839999999,
-      "end": 221.2942839999999,
+      "start": 220.3948679999999,
+      "end": 220.61736799999989,
       "paragraph": 21
     },
     {
       "text": "speed",
-      "start": 221.33845066666657,
-      "end": 221.56095066666657,
+      "start": 220.66153466666657,
+      "end": 220.88403466666657,
       "paragraph": 21
     },
     {
       "text": "up.",
-      "start": 221.65011733333324,
-      "end": 222.22761733333323,
+      "start": 220.97320133333324,
+      "end": 221.55070133333322,
       "paragraph": 21
     },
     {
       "text": "But",
-      "start": 222.32761733333325,
-      "end": 222.62761733333323,
+      "start": 221.65070133333325,
+      "end": 221.95070133333323,
       "paragraph": 21
     },
     {
       "text": "it's",
-      "start": 222.7167839999999,
-      "end": 222.96095066666658,
+      "start": 222.0398679999999,
+      "end": 222.28403466666657,
       "paragraph": 21
     },
     {
       "text": "one",
-      "start": 223.01095066666656,
-      "end": 223.16095066666657,
+      "start": 222.33403466666655,
+      "end": 222.48403466666656,
       "paragraph": 21
     },
     {
       "text": "reason",
-      "start": 223.20845066666658,
-      "end": 223.4942839999999,
+      "start": 222.53153466666657,
+      "end": 222.8173679999999,
       "paragraph": 21
     },
     {
       "text": "we",
-      "start": 223.56095066666657,
-      "end": 223.6942839999999,
+      "start": 222.88403466666657,
+      "end": 223.0173679999999,
       "paragraph": 21
     },
     {
       "text": "can",
-      "start": 223.72761733333323,
-      "end": 223.82761733333325,
+      "start": 223.05070133333322,
+      "end": 223.15070133333325,
       "paragraph": 21
     },
     {
       "text": "actually",
-      "start": 223.85761733333322,
-      "end": 224.0942839999999,
+      "start": 223.18070133333322,
+      "end": 223.4173679999999,
       "paragraph": 21
     },
     {
       "text": "do",
-      "start": 224.16095066666657,
-      "end": 224.2942839999999,
+      "start": 223.48403466666656,
+      "end": 223.61736799999989,
       "paragraph": 21
     },
     {
       "text": "something",
-      "start": 224.32761733333322,
-      "end": 224.62761733333323,
+      "start": 223.65070133333322,
+      "end": 223.95070133333323,
       "paragraph": 21
     },
     {
       "text": "about.",
-      "start": 224.68345066666657,
-      "end": 225.02761733333324,
+      "start": 224.00653466666657,
+      "end": 224.35070133333323,
       "paragraph": 21
     },
     {
       "text": "So",
-      "start": 225.4796579999999,
-      "end": 225.67965799999988,
+      "start": 224.80274199999988,
+      "end": 225.00274199999987,
       "paragraph": 22
     },
     {
       "text": "in",
-      "start": 225.72382466666656,
-      "end": 225.81299133333323,
+      "start": 225.04690866666655,
+      "end": 225.13607533333322,
       "paragraph": 22
     },
     {
       "text": "January,",
-      "start": 225.8796579999999,
-      "end": 226.6129913333332,
+      "start": 225.2027419999999,
+      "end": 225.9360753333332,
       "paragraph": 22
     },
     {
       "text": "Lena",
-      "start": 226.66632466666655,
-      "end": 226.8796579999999,
+      "start": 225.98940866666655,
+      "end": 226.2027419999999,
       "paragraph": 22
     },
     {
       "text": "tries",
-      "start": 226.93549133333323,
-      "end": 227.2129913333332,
+      "start": 226.25857533333323,
+      "end": 226.5360753333332,
       "paragraph": 22
     },
     {
       "text": "three",
-      "start": 227.2571579999999,
-      "end": 227.4796579999999,
+      "start": 226.58024199999988,
+      "end": 226.80274199999988,
       "paragraph": 22
     },
     {
       "text": "things.",
-      "start": 227.5371579999999,
-      "end": 227.94632466666656,
+      "start": 226.8602419999999,
+      "end": 227.26940866666655,
       "paragraph": 22
     },
     {
       "text": "First,",
-      "start": 228.05715799999987,
-      "end": 228.67965799999988,
+      "start": 227.38024199999987,
+      "end": 228.00274199999987,
       "paragraph": 22
     },
     {
       "text": "one",
-      "start": 228.8629913333332,
-      "end": 229.41299133333322,
+      "start": 228.1860753333332,
+      "end": 228.73607533333322,
       "paragraph": 22
     },
     {
       "text": "small",
-      "start": 229.45715799999988,
-      "end": 229.67965799999988,
+      "start": 228.78024199999987,
+      "end": 229.00274199999987,
       "paragraph": 22
     },
     {
       "text": "first",
-      "start": 229.7571579999999,
-      "end": 230.14632466666654,
+      "start": 229.08024199999988,
+      "end": 229.46940866666654,
       "paragraph": 22
     },
     {
       "text": "every",
-      "start": 230.2129913333332,
-      "end": 230.54632466666655,
+      "start": 229.5360753333332,
+      "end": 229.86940866666654,
       "paragraph": 22
     },
     {
       "text": "week.",
-      "start": 230.6129913333332,
-      "end": 231.01299133333322,
+      "start": 229.9360753333332,
+      "end": 230.3360753333332,
       "paragraph": 22
     },
     {
       "text": "Not",
-      "start": 231.2129913333332,
-      "end": 231.81299133333323,
+      "start": 230.5360753333332,
+      "end": 231.13607533333322,
       "paragraph": 22
     },
     {
       "text": "a",
-      "start": 231.84632466666656,
-      "end": 231.8796579999999,
+      "start": 231.16940866666656,
+      "end": 231.2027419999999,
       "paragraph": 22
     },
     {
       "text": "trip",
-      "start": 231.91965799999988,
-      "end": 232.07965799999988,
+      "start": 231.24274199999988,
+      "end": 231.40274199999988,
       "paragraph": 22
     },
     {
       "text": "around",
-      "start": 232.10799133333322,
-      "end": 232.2796579999999,
+      "start": 231.4310753333332,
+      "end": 231.6027419999999,
       "paragraph": 22
     },
     {
       "text": "the",
-      "start": 232.29632466666655,
-      "end": 232.34632466666656,
+      "start": 231.61940866666654,
+      "end": 231.66940866666656,
       "paragraph": 22
     },
     {
       "text": "world.",
-      "start": 232.41299133333322,
-      "end": 232.81299133333323,
+      "start": 231.73607533333322,
+      "end": 232.13607533333322,
       "paragraph": 22
     },
     {
       "text": "A",
-      "start": 233.1129913333332,
-      "end": 233.41299133333322,
+      "start": 232.4360753333332,
+      "end": 232.73607533333322,
       "paragraph": 22
     },
     {
       "text": "new",
-      "start": 233.44632466666656,
-      "end": 233.54632466666655,
+      "start": 232.76940866666655,
+      "end": 232.86940866666654,
       "paragraph": 22
     },
     {
       "text": "street.",
-      "start": 233.60382466666655,
-      "end": 234.14632466666654,
+      "start": 232.92690866666655,
+      "end": 233.46940866666654,
       "paragraph": 22
     },
     {
       "text": "A",
-      "start": 234.31299133333323,
-      "end": 234.4796579999999,
+      "start": 233.63607533333322,
+      "end": 233.80274199999988,
       "paragraph": 22
     },
     {
       "text": "new",
-      "start": 234.51299133333322,
-      "end": 234.6129913333332,
+      "start": 233.8360753333332,
+      "end": 233.9360753333332,
       "paragraph": 22
     },
     {
       "text": "dish.",
-      "start": 234.69299133333323,
-      "end": 235.07965799999988,
+      "start": 234.01607533333322,
+      "end": 234.40274199999988,
       "paragraph": 22
     },
     {
       "text": "The",
-      "start": 235.2296579999999,
-      "end": 235.67965799999988,
+      "start": 234.55274199999988,
+      "end": 235.00274199999987,
       "paragraph": 22
     },
     {
       "text": "ferry,",
-      "start": 235.7571579999999,
-      "end": 236.34632466666656,
+      "start": 235.08024199999988,
+      "end": 235.66940866666656,
       "paragraph": 22
     },
     {
       "text": "just",
-      "start": 236.39965799999987,
-      "end": 236.6129913333332,
+      "start": 235.72274199999987,
+      "end": 235.9360753333332,
       "paragraph": 22
     },
     {
       "text": "on",
-      "start": 236.6571579999999,
-      "end": 236.74632466666657,
+      "start": 235.9802419999999,
+      "end": 236.06940866666656,
       "paragraph": 22
     },
     {
       "text": "Fridays,",
-      "start": 236.82132466666656,
-      "end": 237.67965799999988,
+      "start": 236.14440866666655,
+      "end": 237.00274199999987,
       "paragraph": 22
     },
     {
       "text": "because",
-      "start": 237.72132466666656,
-      "end": 238.01299133333322,
+      "start": 237.04440866666656,
+      "end": 237.3360753333332,
       "paragraph": 22
     },
     {
       "text": "she",
-      "start": 238.09632466666656,
-      "end": 238.34632466666656,
+      "start": 237.41940866666656,
+      "end": 237.66940866666656,
       "paragraph": 22
     },
     {
       "text": "secretly",
-      "start": 238.38299133333322,
-      "end": 238.67965799999988,
+      "start": 237.70607533333322,
+      "end": 238.00274199999987,
       "paragraph": 22
     },
     {
       "text": "liked",
-      "start": 238.72382466666656,
-      "end": 238.94632466666656,
+      "start": 238.04690866666655,
+      "end": 238.26940866666655,
       "paragraph": 22
     },
     {
       "text": "it.",
-      "start": 238.9904913333332,
-      "end": 239.14632466666654,
+      "start": 238.3135753333332,
+      "end": 238.46940866666654,
       "paragraph": 22
     },
     {
       "text": "Second,",
-      "start": 240.07695999999987,
-      "end": 240.67695999999987,
+      "start": 239.40004399999987,
+      "end": 239.9333773333332,
       "paragraph": 23
     },
     {
       "text": "she",
-      "start": 240.7102933333332,
-      "end": 240.8102933333332,
+      "start": 239.9833773333332,
+      "end": 240.1333773333332,
       "paragraph": 23
     },
     {
       "text": "breaks",
-      "start": 240.8577933333332,
-      "end": 241.14362666666653,
+      "start": 240.17171066666654,
+      "end": 240.40004399999987,
       "paragraph": 23
     },
     {
       "text": "one",
-      "start": 241.17695999999987,
-      "end": 241.27695999999986,
+      "start": 240.4333773333332,
+      "end": 240.5333773333332,
       "paragraph": 23
     },
     {
       "text": "routine",
-      "start": 241.3352933333332,
-      "end": 241.74362666666653,
+      "start": 240.5833773333332,
+      "end": 240.9333773333332,
       "paragraph": 23
     },
     {
       "text": "on",
-      "start": 241.7877933333332,
-      "end": 241.87695999999988,
+      "start": 241.00004399999986,
+      "end": 241.1333773333332,
       "paragraph": 23
     },
     {
       "text": "purpose.",
-      "start": 241.94362666666655,
-      "end": 242.54362666666654,
+      "start": 241.19171066666652,
+      "end": 241.7333773333332,
       "paragraph": 23
     },
     {
       "text": "Tuesday",
-      "start": 242.64362666666653,
-      "end": 243.34362666666655,
+      "start": 241.84171066666653,
+      "end": 242.60004399999985,
       "paragraph": 23
     },
     {
       "text": "lunch",
-      "start": 243.39945999999986,
-      "end": 243.67695999999987,
+      "start": 242.64421066666654,
+      "end": 242.86671066666653,
       "paragraph": 23
     },
     {
       "text": "moves",
-      "start": 243.7327933333332,
-      "end": 244.0102933333332,
+      "start": 242.92254399999987,
+      "end": 243.20004399999988,
       "paragraph": 23
     },
     {
       "text": "from",
-      "start": 244.03695999999988,
-      "end": 244.14362666666653,
+      "start": 243.22671066666652,
+      "end": 243.3333773333332,
       "paragraph": 23
     },
     {
       "text": "her",
-      "start": 244.17695999999987,
-      "end": 244.27695999999986,
+      "start": 243.36671066666653,
+      "end": 243.46671066666653,
       "paragraph": 23
     },
     {
       "text": "desk",
-      "start": 244.34362666666655,
-      "end": 244.6102933333332,
+      "start": 243.5333773333332,
+      "end": 243.80004399999987,
       "paragraph": 23
     },
     {
       "text": "to",
-      "start": 244.69945999999987,
-      "end": 244.87695999999988,
+      "start": 243.84421066666653,
+      "end": 243.9333773333332,
       "paragraph": 23
     },
     {
       "text": "a",
-      "start": 244.91029333333321,
-      "end": 244.94362666666655,
+      "start": 244.00004399999986,
+      "end": 244.06671066666652,
       "paragraph": 23
     },
     {
       "text": "park",
-      "start": 244.99695999999986,
-      "end": 245.2102933333332,
+      "start": 244.10671066666654,
+      "end": 244.26671066666654,
       "paragraph": 23
     },
     {
       "text": "bench.",
-      "start": 245.26612666666654,
-      "end": 245.6102933333332,
+      "start": 244.32254399999988,
+      "end": 244.66671066666655,
       "paragraph": 23
     },
     {
       "text": "Same",
-      "start": 245.75695999999988,
-      "end": 246.34362666666655,
+      "start": 244.8133773333332,
+      "end": 245.40004399999987,
       "paragraph": 23
     },
     {
       "text": "sandwich.",
-      "start": 246.4027933333332,
-      "end": 246.94362666666655,
+      "start": 245.44421066666652,
+      "end": 245.86671066666653,
       "paragraph": 23
     },
     {
       "text": "Different",
-      "start": 246.99695999999986,
-      "end": 247.47695999999988,
+      "start": 245.92004399999988,
+      "end": 246.40004399999987,
       "paragraph": 23
     },
     {
       "text": "day.",
-      "start": 247.54362666666654,
-      "end": 247.87695999999988,
+      "start": 246.46671066666653,
+      "end": 247.1333773333332,
       "paragraph": 23
     },
     {
       "text": "And",
-      "start": 248.04362666666654,
-      "end": 248.54362666666654,
+      "start": 247.25004399999986,
+      "end": 247.60004399999985,
       "paragraph": 23
     },
     {
       "text": "Jess",
-      "start": 248.62362666666655,
-      "end": 248.94362666666655,
+      "start": 247.64004399999988,
+      "end": 247.80004399999987,
       "paragraph": 23
     },
     {
       "text": "starts",
-      "start": 248.99112666666653,
-      "end": 249.27695999999986,
+      "start": 247.8383773333332,
+      "end": 248.06671066666652,
       "paragraph": 23
     },
     {
       "text": "showing",
-      "start": 249.31029333333322,
-      "end": 249.54362666666654,
+      "start": 248.10004399999985,
+      "end": 248.3333773333332,
       "paragraph": 23
     },
     {
       "text": "up",
-      "start": 249.5877933333332,
-      "end": 249.67695999999987,
+      "start": 248.37754399999986,
+      "end": 248.46671066666653,
       "paragraph": 23
     },
     {
       "text": "with",
-      "start": 249.70362666666654,
-      "end": 249.81029333333322,
+      "start": 248.4933773333332,
+      "end": 248.60004399999985,
       "paragraph": 23
     },
     {
       "text": "coffee.",
-      "start": 249.8577933333332,
-      "end": 250.2102933333332,
+      "start": 248.65754399999986,
+      "end": 249.13337733333321,
       "paragraph": 23
     },
     {
       "text": "\"Since",
-      "start": 250.3352933333332,
-      "end": 250.53529333333321,
+      "start": 249.25837733333321,
+      "end": 249.52504399999987,
       "paragraph": 23
     },
     {
       "text": "when",
-      "start": 250.56195999999989,
-      "end": 250.66862666666654,
+      "start": 249.55171066666654,
+      "end": 249.6583773333332,
       "paragraph": 23
     },
     {
       "text": "do",
-      "start": 250.7127933333332,
-      "end": 250.80195999999987,
+      "start": 249.70254399999988,
+      "end": 249.79171066666655,
       "paragraph": 23
     },
     {
       "text": "you",
-      "start": 250.81862666666655,
-      "end": 250.86862666666653,
+      "start": 249.8083773333332,
+      "end": 249.8583773333332,
       "paragraph": 23
     },
     {
       "text": "eat",
-      "start": 250.91862666666654,
-      "end": 251.06862666666655,
+      "start": 249.9083773333332,
+      "end": 250.0583773333332,
       "paragraph": 23
     },
     {
       "text": "outside?\"",
-      "start": 251.1352933333332,
-      "end": 251.66862666666654,
+      "start": 250.12504399999986,
+      "end": 250.6583773333332,
       "paragraph": 23
     },
     {
       "text": "Lena",
-      "start": 251.79362666666654,
-      "end": 252.06029333333322,
+      "start": 250.7833773333332,
+      "end": 250.9833773333332,
       "paragraph": 23
     },
     {
       "text": "shrugs.",
-      "start": 252.1102933333332,
-      "end": 252.66029333333321,
+      "start": 251.0333773333332,
+      "end": 251.5833773333332,
       "paragraph": 23
     },
     {
       "text": "\"Since",
-      "start": 252.78529333333321,
-      "end": 253.05195999999987,
+      "start": 251.7083773333332,
+      "end": 251.9083773333332,
       "paragraph": 23
     },
     {
       "text": "Tuesday.\"",
-      "start": 253.1102933333332,
-      "end": 253.71862666666655,
+      "start": 251.9583773333332,
+      "end": 252.37504399999986,
       "paragraph": 23
     },
     {
       "text": "Third,",
-      "start": 254.17884199999986,
-      "end": 254.77884199999986,
+      "start": 252.69435199999987,
+      "end": 253.29435199999986,
       "paragraph": 24
     },
     {
       "text": "she",
-      "start": 254.8121753333332,
-      "end": 254.91217533333318,
+      "start": 253.3276853333332,
+      "end": 253.4276853333332,
       "paragraph": 24
     },
     {
       "text": "marks",
-      "start": 254.95634199999986,
-      "end": 255.17884199999986,
+      "start": 253.47185199999987,
+      "end": 253.69435199999987,
       "paragraph": 24
     },
     {
       "text": "the",
-      "start": 255.19550866666654,
-      "end": 255.24550866666652,
+      "start": 253.71101866666655,
+      "end": 253.76101866666653,
       "paragraph": 24
     },
     {
       "text": "day.",
-      "start": 255.3121753333332,
-      "end": 255.57884199999987,
+      "start": 253.8276853333332,
+      "end": 254.09435199999987,
       "paragraph": 24
     },
     {
       "text": "One",
-      "start": 255.77884199999986,
-      "end": 256.37884199999985,
+      "start": 254.29435199999986,
+      "end": 254.89435199999986,
       "paragraph": 24
     },
     {
       "text": "photo,",
-      "start": 256.4455086666665,
-      "end": 256.7788419999999,
+      "start": 254.96101866666655,
+      "end": 255.29435199999986,
       "paragraph": 24
     },
     {
       "text": "or",
-      "start": 256.84550866666655,
-      "end": 256.9788419999999,
+      "start": 255.36101866666652,
+      "end": 255.49435199999988,
       "paragraph": 24
     },
     {
       "text": "one",
-      "start": 257.04550866666654,
-      "end": 257.2455086666665,
+      "start": 255.56101866666654,
+      "end": 255.76101866666653,
       "paragraph": 24
     },
     {
       "text": "line,",
-      "start": 257.3121753333332,
-      "end": 257.6455086666665,
+      "start": 255.8276853333332,
+      "end": 256.1610186666665,
       "paragraph": 24
     },
     {
       "text": "every",
-      "start": 257.6896753333332,
-      "end": 257.9121753333332,
+      "start": 256.2051853333332,
+      "end": 256.4276853333332,
       "paragraph": 24
     },
     {
       "text": "night.",
-      "start": 257.95634199999984,
-      "end": 258.3121753333332,
+      "start": 256.47185199999984,
+      "end": 256.8276853333332,
       "paragraph": 24
     },
     {
       "text": "Not",
-      "start": 258.4455086666665,
-      "end": 258.84550866666655,
+      "start": 256.9610186666665,
+      "end": 257.36101866666655,
       "paragraph": 24
     },
     {
       "text": "a",
-      "start": 258.87884199999985,
-      "end": 258.9121753333332,
+      "start": 257.39435199999986,
+      "end": 257.4276853333332,
       "paragraph": 24
     },
     {
       "text": "diary.",
-      "start": 258.9896753333332,
-      "end": 259.4455086666665,
+      "start": 257.5051853333332,
+      "end": 257.9610186666665,
       "paragraph": 24
     },
     {
       "text": "Just",
-      "start": 259.5521753333332,
-      "end": 259.9788419999999,
+      "start": 258.0676853333332,
+      "end": 258.4943519999999,
       "paragraph": 24
     },
     {
       "text": "something",
-      "start": 260.0121753333332,
-      "end": 260.3121753333332,
+      "start": 258.5276853333332,
+      "end": 258.8276853333332,
       "paragraph": 24
     },
     {
       "text": "for",
-      "start": 260.34550866666655,
-      "end": 260.4455086666665,
+      "start": 258.86101866666655,
+      "end": 258.9610186666665,
       "paragraph": 24
     },
     {
       "text": "her",
-      "start": 260.4621753333332,
-      "end": 260.5121753333332,
+      "start": 258.9776853333332,
+      "end": 259.0276853333332,
       "paragraph": 24
     },
     {
       "text": "memory",
-      "start": 260.55050866666653,
-      "end": 260.7788419999999,
+      "start": 259.06601866666654,
+      "end": 259.2943519999999,
       "paragraph": 24
     },
     {
       "text": "to",
-      "start": 260.8230086666665,
-      "end": 260.9121753333332,
+      "start": 259.3385186666665,
+      "end": 259.4276853333332,
       "paragraph": 24
     },
     {
       "text": "hold",
-      "start": 260.9521753333332,
-      "end": 261.1121753333332,
+      "start": 259.4676853333332,
+      "end": 259.6276853333332,
       "paragraph": 24
     },
     {
       "text": "on",
-      "start": 261.1563419999999,
-      "end": 261.2455086666665,
+      "start": 259.6718519999999,
+      "end": 259.76101866666653,
       "paragraph": 24
     },
     {
       "text": "to.",
-      "start": 261.3121753333332,
-      "end": 261.7121753333332,
+      "start": 259.8276853333332,
+      "end": 260.2276853333332,
       "paragraph": 24
     },
     {
       "text": "By",
-      "start": 262.17108699999983,
-      "end": 262.30442033333316,
+      "start": 260.68659699999984,
+      "end": 260.81993033333316,
       "paragraph": 25
     },
     {
       "text": "March,",
-      "start": 262.3710869999998,
-      "end": 262.8377536666665,
+      "start": 260.8865969999998,
+      "end": 261.3532636666665,
       "paragraph": 25
     },
     {
       "text": "the",
-      "start": 262.85442033333317,
-      "end": 262.9044203333332,
+      "start": 261.3699303333332,
+      "end": 261.4199303333332,
       "paragraph": 25
     },
     {
       "text": "notebook",
-      "start": 262.9485869999998,
-      "end": 263.30442033333316,
+      "start": 261.4640969999998,
+      "end": 261.81993033333316,
       "paragraph": 25
     },
     {
       "text": "has",
-      "start": 263.35442033333317,
-      "end": 263.50442033333314,
+      "start": 261.8699303333332,
+      "end": 262.01993033333315,
       "paragraph": 25
     },
     {
       "text": "sixty",
-      "start": 263.5602536666665,
-      "end": 263.8377536666665,
+      "start": 262.0757636666665,
+      "end": 262.3532636666665,
       "paragraph": 25
     },
     {
       "text": "lines.",
-      "start": 263.9152536666665,
-      "end": 264.5710869999998,
+      "start": 262.4307636666665,
+      "end": 263.0865969999998,
       "paragraph": 25
     },
     {
       "text": "And",
-      "start": 264.63775366666647,
-      "end": 264.8377536666665,
+      "start": 263.1532636666665,
+      "end": 263.3532636666665,
       "paragraph": 25
     },
     {
       "text": "for",
-      "start": 264.8710869999998,
-      "end": 264.97108699999984,
+      "start": 263.3865969999998,
+      "end": 263.48659699999985,
       "paragraph": 25
     },
     {
       "text": "the",
-      "start": 265.00442033333314,
-      "end": 265.10442033333317,
+      "start": 263.51993033333315,
+      "end": 263.6199303333332,
       "paragraph": 25
     },
     {
       "text": "first",
-      "start": 265.13775366666647,
-      "end": 265.30442033333316,
+      "start": 263.6532636666665,
+      "end": 263.81993033333316,
       "paragraph": 25
     },
     {
       "text": "time",
-      "start": 265.3444203333332,
-      "end": 265.50442033333314,
+      "start": 263.8599303333332,
+      "end": 264.01993033333315,
       "paragraph": 25
     },
     {
       "text": "in",
-      "start": 265.5269203333332,
-      "end": 265.5710869999998,
+      "start": 264.0424303333332,
+      "end": 264.0865969999998,
       "paragraph": 25
     },
     {
       "text": "years,",
-      "start": 265.6602536666665,
-      "end": 266.2377536666665,
+      "start": 264.1757636666665,
+      "end": 264.7532636666665,
       "paragraph": 25
     },
     {
       "text": "March",
-      "start": 266.29358699999983,
-      "end": 266.5710869999998,
+      "start": 264.80909699999984,
+      "end": 265.0865969999998,
       "paragraph": 25
     },
     {
       "text": "feels",
-      "start": 266.60442033333317,
-      "end": 266.77108699999985,
+      "start": 265.1199303333332,
+      "end": 265.28659699999986,
       "paragraph": 25
     },
     {
       "text": "like",
-      "start": 266.7977536666665,
-      "end": 266.9044203333332,
+      "start": 265.3132636666665,
+      "end": 265.4199303333332,
       "paragraph": 25
     },
     {
       "text": "a",
-      "start": 266.9377536666665,
-      "end": 266.97108699999984,
+      "start": 265.4532636666665,
+      "end": 265.48659699999985,
       "paragraph": 25
     },
     {
       "text": "real",
-      "start": 267.0244203333332,
-      "end": 267.2377536666665,
+      "start": 265.5399303333332,
+      "end": 265.7532636666665,
       "paragraph": 25
     },
     {
       "text": "month.",
-      "start": 267.29358699999983,
-      "end": 267.63775366666647,
+      "start": 265.80909699999984,
+      "end": 266.1532636666665,
       "paragraph": 25
     },
     {
       "text": "Next",
-      "start": 268.09795799999984,
-      "end": 268.2979579999998,
+      "start": 266.61346799999984,
+      "end": 266.81346799999983,
       "paragraph": 26
     },
     {
       "text": "December,",
-      "start": 268.3421246666665,
-      "end": 268.89795799999985,
+      "start": 266.8576346666665,
+      "end": 267.4801346666665,
       "paragraph": 26
     },
     {
       "text": "Jess",
-      "start": 268.9512913333332,
-      "end": 269.1646246666665,
+      "start": 267.53346799999986,
+      "end": 267.74680133333317,
       "paragraph": 26
     },
     {
       "text": "tries",
-      "start": 269.2087913333332,
-      "end": 269.43129133333315,
+      "start": 267.79096799999985,
+      "end": 268.0134679999998,
       "paragraph": 26
     },
     {
       "text": "her",
-      "start": 269.4646246666665,
-      "end": 269.5646246666665,
+      "start": 268.0301346666665,
+      "end": 268.0801346666665,
       "paragraph": 26
     },
     {
       "text": "question",
-      "start": 269.5946246666665,
-      "end": 269.8312913333332,
+      "start": 268.12430133333316,
+      "end": 268.4801346666665,
       "paragraph": 26
     },
     {
       "text": "again.",
-      "start": 269.8871246666665,
-      "end": 270.23129133333316,
+      "start": 268.53596799999985,
+      "end": 269.0134679999998,
       "paragraph": 26
     },
     {
       "text": "\"Okay.",
-      "start": 270.35629133333316,
-      "end": 270.6229579999998,
+      "start": 269.1384679999998,
+      "end": 269.53846799999985,
       "paragraph": 26
     },
     {
       "text": "What",
-      "start": 270.70295799999985,
-      "end": 271.02295799999985,
+      "start": 269.61846799999984,
+      "end": 269.93846799999983,
       "paragraph": 26
     },
     {
       "text": "did",
-      "start": 271.07295799999986,
-      "end": 271.22295799999984,
+      "start": 269.9718013333332,
+      "end": 270.07180133333316,
       "paragraph": 26
     },
     {
       "text": "you",
-      "start": 271.27295799999985,
-      "end": 271.4229579999998,
+      "start": 270.1384679999998,
+      "end": 270.33846799999986,
       "paragraph": 26
     },
     {
       "text": "actually",
-      "start": 271.5196246666665,
-      "end": 272.2896246666665,
+      "start": 270.39763466666653,
+      "end": 270.87180133333317,
       "paragraph": 26
     },
     {
       "text": "do",
-      "start": 272.40045799999984,
-      "end": 272.6229579999998,
+      "start": 270.91596799999985,
+      "end": 271.0051346666665,
       "paragraph": 26
     },
     {
       "text": "this",
-      "start": 272.66295799999983,
-      "end": 272.82295799999986,
+      "start": 271.0451346666665,
+      "end": 271.2051346666665,
       "paragraph": 26
     },
     {
       "text": "year?\"",
-      "start": 272.8629579999998,
-      "end": 273.1562913333332,
+      "start": 271.2584679999998,
+      "end": 271.53846799999985,
       "paragraph": 26
     },
     {
       "text": "Lena",
-      "start": 273.2812913333332,
-      "end": 273.5479579999998,
+      "start": 271.66346799999985,
+      "end": 271.9301346666665,
       "paragraph": 26
     },
     {
       "text": "grins.",
-      "start": 273.5921246666665,
-      "end": 274.0812913333332,
+      "start": 271.9743013333332,
+      "end": 272.5301346666665,
       "paragraph": 26
     },
     {
       "text": "\"Do",
-      "start": 274.3287913333332,
-      "end": 274.3396246666665,
+      "start": 272.71263466666653,
+      "end": 272.7218013333332,
       "paragraph": 26
     },
     {
       "text": "you",
-      "start": 274.35629133333316,
-      "end": 274.4062913333332,
+      "start": 272.73846799999984,
+      "end": 272.78846799999985,
       "paragraph": 26
     },
     {
       "text": "have",
-      "start": 274.4462913333332,
-      "end": 274.60629133333316,
+      "start": 272.8284679999998,
+      "end": 272.98846799999984,
       "paragraph": 26
     },
     {
       "text": "ten",
-      "start": 274.6729579999998,
-      "end": 274.8729579999998,
+      "start": 273.0218013333332,
+      "end": 273.12180133333317,
       "paragraph": 26
     },
     {
       "text": "minutes?\"",
-      "start": 274.93129133333315,
-      "end": 275.4062913333332,
+      "start": 273.16346799999985,
+      "end": 273.58846799999986,
       "paragraph": 26
     },
     {
       "text": "Her",
-      "start": 276.67258399999986,
-      "end": 276.8059173333332,
+      "start": 274.84369499999985,
+      "end": 274.9770283333332,
       "paragraph": 27
     },
     {
       "text": "year",
-      "start": 276.8592506666665,
-      "end": 277.07258399999984,
+      "start": 275.0303616666665,
+      "end": 275.24369499999983,
       "paragraph": 27
     },
     {
       "text": "wasn't",
-      "start": 277.11258399999986,
-      "end": 277.33925066666654,
+      "start": 275.28369499999985,
+      "end": 275.51036166666654,
       "paragraph": 27
     },
     {
       "text": "longer.",
-      "start": 277.4059173333332,
-      "end": 277.87258399999985,
+      "start": 275.5770283333332,
+      "end": 276.04369499999984,
       "paragraph": 27
     },
     {
       "text": "It",
-      "start": 278.05008399999986,
-      "end": 278.4059173333332,
+      "start": 276.22119499999985,
+      "end": 276.5770283333332,
       "paragraph": 27
     },
     {
       "text": "was",
-      "start": 278.4392506666665,
-      "end": 278.53925066666653,
+      "start": 276.6103616666665,
+      "end": 276.71036166666653,
       "paragraph": 27
     },
     {
       "text": "fuller.",
-      "start": 278.6059173333332,
-      "end": 279.2725839999999,
+      "start": 276.7770283333332,
+      "end": 277.4436949999999,
       "paragraph": 27
     },
     {
       "text": "And",
-      "start": 279.3892506666665,
-      "end": 279.7392506666665,
+      "start": 277.5603616666665,
+      "end": 277.9103616666665,
       "paragraph": 27
     },
     {
       "text": "looking",
-      "start": 279.7725839999999,
-      "end": 280.0059173333332,
+      "start": 277.9436949999999,
+      "end": 278.17702833333317,
       "paragraph": 27
     },
     {
       "text": "back,",
-      "start": 280.07258399999984,
-      "end": 280.67258399999986,
+      "start": 278.24369499999983,
+      "end": 278.84369499999985,
       "paragraph": 27
     },
     {
       "text": "full",
-      "start": 280.76591733333316,
-      "end": 281.1392506666665,
+      "start": 278.93702833333316,
+      "end": 279.3103616666665,
       "paragraph": 27
     },
     {
       "text": "is",
-      "start": 281.2059173333332,
-      "end": 281.33925066666654,
+      "start": 279.3770283333332,
+      "end": 279.51036166666654,
       "paragraph": 27
     },
     {
       "text": "what",
-      "start": 281.3659173333332,
-      "end": 281.47258399999987,
+      "start": 279.5370283333332,
+      "end": 279.64369499999987,
       "paragraph": 27
     },
     {
       "text": "feels",
-      "start": 281.51675066666655,
-      "end": 281.7392506666665,
+      "start": 279.68786166666655,
+      "end": 279.9103616666665,
       "paragraph": 27
     },
     {
       "text": "long.",
-      "start": 281.8059173333332,
-      "end": 282.2725839999999,
+      "start": 279.9770283333332,
+      "end": 280.4436949999999,
       "paragraph": 27
     },
     {
       "text": "If",
-      "start": 282.7349419999999,
-      "end": 282.8682753333332,
+      "start": 280.9060529999999,
+      "end": 281.0393863333332,
       "paragraph": 28
     },
     {
       "text": "you've",
-      "start": 282.88494199999985,
-      "end": 283.0682753333332,
+      "start": 281.05605299999985,
+      "end": 281.2393863333332,
       "paragraph": 28
     },
     {
       "text": "ever",
-      "start": 283.0949419999999,
-      "end": 283.2016086666665,
+      "start": 281.2660529999999,
+      "end": 281.3727196666665,
       "paragraph": 28
     },
     {
       "text": "lost",
-      "start": 283.26827533333324,
-      "end": 283.5349419999999,
+      "start": 281.43938633333323,
+      "end": 281.7060529999999,
       "paragraph": 28
     },
     {
       "text": "a",
-      "start": 283.60160866666655,
-      "end": 283.6682753333332,
+      "start": 281.77271966666655,
+      "end": 281.8393863333332,
       "paragraph": 28
     },
     {
       "text": "whole",
-      "start": 283.7016086666665,
-      "end": 283.8682753333332,
+      "start": 281.8727196666665,
+      "end": 282.0393863333332,
       "paragraph": 28
     },
     {
       "text": "year",
-      "start": 283.93494199999986,
-      "end": 284.2016086666665,
+      "start": 282.10605299999986,
+      "end": 282.3727196666665,
       "paragraph": 28
     },
     {
       "text": "in",
-      "start": 284.22410866666655,
-      "end": 284.26827533333324,
+      "start": 282.39521966666655,
+      "end": 282.43938633333323,
       "paragraph": 28
     },
     {
       "text": "a",
-      "start": 284.30160866666654,
-      "end": 284.3349419999999,
+      "start": 282.47271966666653,
+      "end": 282.5060529999999,
       "paragraph": 28
     },
     {
       "text": "blur,",
-      "start": 284.40160866666656,
-      "end": 284.8682753333332,
+      "start": 282.57271966666656,
+      "end": 283.0393863333332,
       "paragraph": 28
     },
     {
       "text": "this",
-      "start": 284.9082753333332,
-      "end": 285.0682753333332,
+      "start": 283.0793863333332,
+      "end": 283.2393863333332,
       "paragraph": 28
     },
     {
       "text": "channel",
-      "start": 285.10160866666655,
-      "end": 285.3349419999999,
+      "start": 283.27271966666655,
+      "end": 283.5060529999999,
       "paragraph": 28
     },
     {
       "text": "is",
-      "start": 285.3791086666665,
-      "end": 285.4682753333332,
+      "start": 283.5502196666665,
+      "end": 283.6393863333332,
       "paragraph": 28
     },
     {
       "text": "for",
-      "start": 285.5016086666665,
-      "end": 285.60160866666655,
+      "start": 283.6727196666665,
+      "end": 283.77271966666655,
       "paragraph": 28
     },
     {
       "text": "you.",
-      "start": 285.6682753333332,
-      "end": 286.0682753333332,
+      "start": 283.8393863333332,
+      "end": 284.2393863333332,
       "paragraph": 28
     },
     {
       "text": "Follow.",
-      "start": 286.15410866666656,
-      "end": 287.0682753333332,
+      "start": 284.32521966666656,
+      "end": 285.2393863333332,
       "paragraph": 28
     },
     {
       "text": "And",
-      "start": 287.1682753333332,
-      "end": 287.4682753333332,
+      "start": 285.3393863333332,
+      "end": 285.6393863333332,
       "paragraph": 28
     },
     {
       "text": "if",
-      "start": 287.51244199999985,
-      "end": 287.60160866666655,
+      "start": 285.68355299999985,
+      "end": 285.77271966666655,
       "paragraph": 28
     },
     {
       "text": "your",
-      "start": 287.61494199999987,
-      "end": 287.6682753333332,
+      "start": 285.78605299999987,
+      "end": 285.8393863333332,
       "paragraph": 28
     },
     {
       "text": "nights",
-      "start": 287.7157753333332,
-      "end": 288.0016086666665,
+      "start": 285.8868863333332,
+      "end": 286.1727196666665,
       "paragraph": 28
     },
     {
       "text": "are",
-      "start": 288.01827533333324,
-      "end": 288.0682753333332,
+      "start": 286.18938633333323,
+      "end": 286.2393863333332,
       "paragraph": 28
     },
     {
       "text": "where",
-      "start": 288.0907753333332,
-      "end": 288.2016086666665,
+      "start": 286.2618863333332,
+      "end": 286.3727196666665,
       "paragraph": 28
     },
     {
       "text": "your",
-      "start": 288.2282753333332,
-      "end": 288.3349419999999,
+      "start": 286.3993863333332,
+      "end": 286.5060529999999,
       "paragraph": 28
     },
     {
       "text": "time",
-      "start": 288.3882753333332,
-      "end": 288.60160866666655,
+      "start": 286.5593863333332,
+      "end": 286.77271966666655,
       "paragraph": 28
     },
     {
       "text": "disappears,",
-      "start": 288.6499419999999,
-      "end": 289.4682753333332,
+      "start": 286.8210529999999,
+      "end": 287.6393863333332,
       "paragraph": 28
     },
     {
       "text": "Lena",
-      "start": 289.52160866666657,
-      "end": 289.7349419999999,
+      "start": 287.69271966666656,
+      "end": 287.9060529999999,
       "paragraph": 28
     },
     {
       "text": "has",
-      "start": 289.76827533333324,
-      "end": 289.8682753333332,
+      "start": 287.93938633333323,
+      "end": 288.0393863333332,
       "paragraph": 28
     },
     {
       "text": "another",
-      "start": 289.90160866666656,
-      "end": 290.13494199999985,
+      "start": 288.07271966666656,
+      "end": 288.30605299999985,
       "paragraph": 28
     },
     {
       "text": "story",
-      "start": 290.1907753333332,
-      "end": 290.4682753333332,
+      "start": 288.3618863333332,
+      "end": 288.6393863333332,
       "paragraph": 28
     },
     {
       "text": "right",
-      "start": 290.5016086666665,
-      "end": 290.6682753333332,
+      "start": 288.6727196666665,
+      "end": 288.8393863333332,
       "paragraph": 28
     },
     {
       "text": "here.",
-      "start": 290.72160866666655,
-      "end": 291.0682753333332,
+      "start": 288.89271966666655,
+      "end": 289.2393863333332,
       "paragraph": 28
     }
   ]
