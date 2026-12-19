@@ -87,6 +87,81 @@ def _rng(seed: str) -> random.Random:
     return random.Random(int(hashlib.md5(seed.encode()).hexdigest()[:8], 16))
 
 
+def ease_back(u: float, k: float = 1.25) -> float:
+    """Ease-out with a small overshoot (brows, head settles): reaches ~1.04 then settles at 1."""
+    u = max(0.0, min(1.0, u))
+    return 1 + (k + 1) * (u - 1) ** 3 + k * (u - 1) ** 2
+
+
+def keyed_num(t: float, keys, blend: float, delay: float = 0.0, fn=ease_io) -> float:
+    """keyed() for numbers with a per-channel delay and easing function."""
+    cur = keys[0][1]
+    for k_t, val in keys[1:]:
+        k_t += delay
+        if t < k_t:
+            break
+        cur = cur + (val - cur) * fn((t - k_t) / blend) if t < k_t + blend else val
+    return cur
+
+
+# expression channels change at different moments, like a real face: brows lead (with a tiny overshoot), eyes
+# follow, the mouth settles last.
+_EXPR_TIMING = {"brow_in": (0.0, 0.26, ease_back), "brow_out": (0.0, 0.26, ease_back), "eye": (0.04, 0.32, ease_io),
+                "smile": (0.09, 0.42, ease_io), "open": (0.09, 0.36, ease_io)}
+
+
+def expr_at(t: float, expr) -> dict:
+    if not isinstance(expr, (list, tuple)) or not expr or not isinstance(expr[0], (list, tuple)):
+        return _params(expr)
+    out = {}
+    for n, (dl, bl, fn) in _EXPR_TIMING.items():
+        out[n] = keyed_num(t, [(k, _params(v)[n]) for k, v in expr], bl, dl, fn)
+    return out
+
+
+def expr_change_blink(t: float, expr) -> float:
+    """A soft half-blink right as a big expression change starts (people blink when their feeling shifts)."""
+    if not isinstance(expr, (list, tuple)) or not expr or not isinstance(expr[0], (list, tuple)):
+        return 0.0
+    c = 0.0
+    for (k0, a), (k1, b) in zip(expr, expr[1:]):
+        pa, pb = _params(a), _params(b)
+        big = sum(abs(pa[n] - pb[n]) for n in ("brow_in", "smile", "eye")) > 1.2
+        d = t - k1
+        if big and 0 <= d < 0.22:
+            c = max(c, 0.7 * math.sin(math.pi * d / 0.22))
+    return c
+
+
+def noise(t: float, seed: str, freq: float = 0.25) -> float:
+    """Smooth, non-repeating-looking idle motion in -1..1 (three seeded sines)."""
+    r = _rng(seed)
+    return sum(math.sin(t * freq * m * 2 * math.pi + r.uniform(0, 6.3)) * a for m, a in ((1.0, 0.55), (1.73, 0.3), (2.91, 0.15)))
+
+
+_SACC: dict[str, list] = {}
+
+
+def saccade(t: float, seed: str) -> tuple[float, float]:
+    """Tiny eye jumps (look units) every 0.7-2.6 s; each jump takes ~50 ms, then the eyes hold."""
+    ev = _SACC.get(seed)
+    if ev is None:
+        r = _rng("sacc" + seed)
+        ev, x, cur = [], -5.0, (0.0, 0.0)
+        while x < 4000:
+            nxt = (r.uniform(-0.28, 0.28), r.uniform(-0.18, 0.12)) if r.random() < 0.75 else (0.0, 0.0)
+            ev.append((x, cur, nxt))
+            cur, x = nxt, x + r.uniform(0.7, 2.6)
+        _SACC[seed] = ev
+    lo, hi = 0, len(ev) - 1
+    while lo < hi:                                         # last event at or before t
+        mid = (lo + hi + 1) // 2
+        lo, hi = (mid, hi) if ev[mid][0] <= t else (lo, mid - 1)
+    x0, a, b = ev[lo]
+    u = ease((t - x0) / 0.05)
+    return a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u
+
+
 _BLINK_CACHE: dict[str, list[float]] = {}
 
 
@@ -115,7 +190,48 @@ def _syllables(word: str) -> int:
     return max(1, len(re.findall(r"[aeiouy]+", word.lower().rstrip("e")) or [1]))
 
 
+_VIS = {"a": (1.0, 1.0), "e": (0.6, 1.22), "i": (0.5, 1.28), "y": (0.5, 1.2), "o": (0.78, 0.72), "u": (0.6, 0.66)}
+
+
+def _shape_raw(t, talk, words, seed):
+    if not talk or not (talk[0] - 0.05 <= t <= talk[1] + 0.05):
+        return 0.0, 1.0
+    if not words:
+        return _mouth_open_raw(t, talk, words, seed), 1.0
+    for i, w in enumerate(words):
+        if w["start"] <= t <= w["end"] and talk[0] - 0.05 <= w["start"] <= talk[1]:
+            vow = re.findall(r"[aeiouy]+", w["text"].lower().rstrip("e")) or ["a"]
+            n = len(vow)
+            u = (t - w["start"]) / max(0.05, w["end"] - w["start"]) * n
+            k = min(int(u), n - 1)
+            op, wd = _VIS.get(vow[k][0], (0.8, 1.0))
+            amp = 0.6 + 0.4 * _rng(f"{seed}{w['start']:.2f}{k}").random()
+            ph = u - int(u)
+            closing = re.match(r"[mbp]", w["text"].lower()) and k == 0 and ph < 0.2   # lips meet on m/b/p
+            v = 0.0 if closing else amp * op * math.sin(math.pi * min(1.0, ph * 1.15)) ** 0.7
+            return v, wd
+        if w["start"] > t:                                  # in a short gap between words: lips stay slightly apart
+            if i and t - words[i - 1]["end"] < 0.12 and w["start"] - t < 0.12:
+                return 0.12, 1.0
+            break
+    return 0.0, 1.0
+
+
+def mouth_shape(t: float, talk, words=None, seed: str = "") -> tuple[float, float]:
+    """(opening 0..1, width factor) for lip-sync: vowel shapes (wide e/i, round o/u, open a), the mouth moves ~40 ms
+    before the sound (as real mouths do) and neighbouring shapes blend (coarticulation)."""
+    ta = t + 0.04
+    samples = [_shape_raw(ta + d, talk, words, seed) for d in (-0.03, 0.0, 0.03)]
+    o = samples[0][0] * 0.25 + samples[1][0] * 0.5 + samples[2][0] * 0.25
+    w = samples[0][1] * 0.25 + samples[1][1] * 0.5 + samples[2][1] * 0.25
+    return o, w
+
+
 def mouth_open(t: float, talk, words=None, seed: str = "") -> float:
+    return mouth_shape(t, talk, words, seed)[0]
+
+
+def _mouth_open_raw(t: float, talk, words=None, seed: str = "") -> float:
     """Lip-sync opening 0..1 while talking. talk = (start, end). With narration word timings, one pulse per syllable
     and closed between words; without, a varied ~4.5 Hz syllable rhythm."""
     if not talk or not (talk[0] <= t <= talk[1]):
@@ -142,8 +258,9 @@ def _shade(hexcol: str, k: float) -> str:
 
 
 # ----------------------------------------------------------------------------------------------------- face
-def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0) -> str:
+def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0, eye_look=None, mouth_w=1.0) -> str:
     skin, hair = p["skin"], p["hair"]
+    el = look if eye_look is None else eye_look
     fx = look * 7 * s                                    # features shift a little when the head turns
     out = [f'<ellipse cx="{hx + fx - 36 * s}" cy="{hy + 22 * s}" rx="{11 * s}" ry="{7 * s}" fill="#e8907e" opacity="0.38"/>',
            f'<ellipse cx="{hx + fx + 36 * s}" cy="{hy + 22 * s}" rx="{11 * s}" ry="{7 * s}" fill="#e8907e" opacity="0.38"/>']
@@ -161,8 +278,8 @@ def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0) 
             cid = f"e{abs(hash((round(ex, 1), round(ey, 1)))) % 10 ** 8}"
             out.append(f'<clipPath id="{cid}"><ellipse cx="{ex}" cy="{ey}" rx="{9.6 * s}" ry="{ry}"/></clipPath>'
                        f'<ellipse cx="{ex}" cy="{ey}" rx="{9.6 * s}" ry="{ry}" fill="#ffffff"/>'
-                       f'<g clip-path="url(#{cid})"><circle cx="{ex + look * 3.2 * s}" cy="{ey + 1.2 * s + gaze_y * 3.5 * s}" r="{pr}" fill="{DARK}"/>'
-                       f'<circle cx="{ex + look * 3.2 * s - 1.8 * s}" cy="{ey - 1.6 * s + gaze_y * 3.5 * s}" r="{1.9 * s}" fill="#ffffff"/></g>'
+                       f'<g clip-path="url(#{cid})"><circle cx="{ex + el * 3.2 * s}" cy="{ey + 1.2 * s + gaze_y * 3.5 * s}" r="{pr}" fill="{DARK}"/>'
+                       f'<circle cx="{ex + el * 3.2 * s - 1.8 * s}" cy="{ey - 1.6 * s + gaze_y * 3.5 * s}" r="{1.9 * s}" fill="#ffffff"/></g>'
                        f'<path d="M{ex - 10 * s},{ey - ry * 0.35} Q{ex},{ey - ry - 1.5 * s} {ex + 10 * s},{ey - ry * 0.35}" '
                        f'stroke="{DARK}" stroke-width="{2.6 * s}" fill="none" stroke-linecap="round"/>')
         # brows: inner end at the nose side
@@ -179,7 +296,7 @@ def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0) 
     mx, my = hx + fx * 1.2, hy + 31 * s
     op = max(0.0, min(1.0, prm["open"] + open_extra))
     sm = prm["smile"]
-    w = (13 + 3 * sm) * s if op < 0.6 else (10 + 3 * sm) * s
+    w = ((13 + 3 * sm) * s if op < 0.6 else (10 + 3 * sm) * s) * (mouth_w if op > 0.07 else 1.0)
     if op < 0.07:
         out.append(f'<path d="M{mx - w},{my - sm * 2 * s} Q{mx},{my + sm * 10 * s} {mx + w},{my - sm * 2 * s}" stroke="{DARK}" '
                    f'stroke-width="{3.8 * s}" fill="none" stroke-linecap="round"/>')
@@ -230,7 +347,8 @@ def hair_front(hx, hy, s, p) -> str:
             f'stroke-width="{4.5 * s}" fill="none" stroke-linecap="round" opacity="0.7"/>')
 
 
-def head(x, y, s, p, prm, *, look=0.0, tilt=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0, dy=0.0) -> str:
+def head(x, y, s, p, prm, *, look=0.0, tilt=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0, dy=0.0, eye_look=None,
+         mouth_w=1.0) -> str:
     hx, hy = x + look * 3 * s, y - 92 * s + dy
     skin = p["skin"]
     sh = _shade(skin, -0.12)
@@ -241,7 +359,8 @@ def head(x, y, s, p, prm, *, look=0.0, tilt=0.0, blink=0.0, open_extra=0.0, gaze
              f'C{hx + 62 * s},{hy + 44 * s} {hx + 34 * s},{hy + 64 * s} {hx},{hy + 64 * s} '
              f'C{hx - 34 * s},{hy + 64 * s} {hx - 62 * s},{hy + 44 * s} {hx - 63 * s},{hy + 2 * s} '
              f'C{hx - 64 * s},{hy - 38 * s} {hx - 40 * s},{hy - 66 * s} {hx},{hy - 66 * s} Z" fill="{skin}"/>')
-    g.append(face(hx, hy, s, p, prm, look=look, blink=blink, open_extra=open_extra, gaze_y=gaze_y))
+    g.append(face(hx, hy, s, p, prm, look=look, blink=blink, open_extra=open_extra, gaze_y=gaze_y, eye_look=eye_look,
+                  mouth_w=mouth_w))
     g.append(hair_front(hx, hy, s, p))
     g.append("</g>")
     return "".join(g)
@@ -278,9 +397,32 @@ def _taper(a, b, w0, w1, col) -> str:
             f'<circle cx="{b[0]:.1f}" cy="{b[1]:.1f}" r="{w1 / 2:.1f}" fill="{col}"/>')
 
 
-def _arm(sx, sy, ex, ey, hx, hy, s, sleeve, skin) -> str:
-    """Upper arm (wide at the shoulder) + forearm (narrower) + a ribbed cuff + the hand; soft creases."""
-    ang = math.degrees(math.atan2(hy - ey, hx - ex)) - 90       # hand continues the forearm
+UPPER, FORE = 132, 124        # arm bone lengths (x s); every pose is solved with these, so arms never stretch
+
+
+def solve_elbow(sx, sy, hx, hy, ex, ey, s, bones=None):
+    """Two-bone IK: hand pulled within reach, elbow on the side of the hint (ex, ey). Returns (elbow, hand).
+    bones = (upper, fore) in px: the pose's own (foreshortened) lengths; default the full-length arm."""
+    L1, L2 = bones or (UPPER * s, FORE * s)
+    dx, dy = hx - sx, hy - sy
+    d = math.hypot(dx, dy) or 1e-6
+    dc = max(abs(L1 - L2) + 1e-3, min(L1 + L2 - 1e-3, d))
+    if dc != d:
+        hx, hy = sx + dx / d * dc, sy + dy / d * dc
+    a = (L1 * L1 - L2 * L2 + dc * dc) / (2 * dc)
+    hgt = math.sqrt(max(0.0, L1 * L1 - a * a))
+    mx, my = sx + dx / d * a, sy + dy / d * a
+    c1 = (mx - dy / d * hgt, my + dx / d * hgt)
+    c2 = (mx + dy / d * hgt, my - dx / d * hgt)
+    e = min((c1, c2), key=lambda c: (c[0] - ex) ** 2 + (c[1] - ey) ** 2)
+    return e, (hx, hy)
+
+
+def _arm(sx, sy, ex, ey, hx, hy, s, sleeve, skin, wrist=0.0, bones=None) -> str:
+    """Upper arm (wide at the shoulder) + forearm (narrower) + a ribbed cuff + the hand; soft creases.
+    Bone lengths are fixed (IK); wrist = extra hand rotation in degrees."""
+    (ex, ey), (hx, hy) = solve_elbow(sx, sy, hx, hy, ex, ey, s, bones)
+    ang = math.degrees(math.atan2(hy - ey, hx - ex)) - 90 + wrist  # hand continues the forearm
     thumb = 1 if hx < sx else -1                                 # thumb toward the body's centre line
     cuff = (hx - (hx - ex) * 0.17, hy - (hy - ey) * 0.17)
     crease = _shade(sleeve, -0.14)
@@ -483,39 +625,63 @@ def character(p, x, y, s, t, *, expr="calm", talk=None, words=None, look=0.0, ti
     cycle (move x yourself). lean = degrees the upper body tips (+ = toward screen-right) around the hips.
     gesture = 0..1 how much the raised hand moves with the speech rhythm. light = +1 window on the right, -1 left."""
     seed = seed or f'{p.get("shirt")}{p.get("hair")}'
-    prm = _params(keyed(t, expr))
-    lk, tl, ln_ = keyed(t, look, 0.4), keyed(t, tilt, 0.5), keyed(t, lean, 0.8)
+    prm = expr_at(t, expr)
+    lk = keyed(t, look, 0.55)                      # the head turns a little later and slower ...
+    lk_eye = keyed(t, look, 0.2)                   # ... than the eyes, which lead
+    tl, ln_ = keyed(t, tilt, 0.5), keyed(t, lean, 0.8)
     gy, hdy = keyed(t, gaze_y, 0.3), keyed(t, head_dy, 0.4)
     br = math.sin(t * 2 * math.pi / 3.8 + len(seed)) if breathe else 0.0
     ph = t * cadence * 2 * math.pi if walk else None
     bobv = -abs(math.cos(ph)) * 7 * s if walk else 0.0
-    sway = (math.sin(ph) * 1.5) if walk else math.sin(t * 0.9 + len(seed)) * 0.8
-    mo = mouth_open(t, talk, words, seed)
-    # slow speech envelope (for nods and hand beats): average mouth opening over the last ~0.3 s
+    sway = (math.sin(ph) * 1.5) if walk else noise(t, seed + "tilt", 0.18) * 1.6      # slow, irregular head drift
+    mo, mw = mouth_shape(t, talk, words, seed)
+    # slow speech envelope (for nods, shoulder lift and hand beats): average mouth opening over the last ~0.3 s
     env = sum(mouth_open(t - k * 0.06, talk, words, seed) for k in range(6)) / 6 if talk else 0.0
+    env_lag = sum(mouth_open(t - 0.08 - k * 0.06, talk, words, seed) for k in range(6)) / 6 if talk else 0.0
+    idle = 0.0 if walk else 1.0
+    ln_ = ln_ + idle * noise(t, seed + "lean", 0.11) * 0.9                             # weight shift
+    bx = idle * noise(t, seed + "shift", 0.09) * 3.5 * s                               # upper body drifts a few px
+    sx_lift = env * 3.0 * s                                                            # shoulders rise when speaking
     out = [f'<g transform="translate(0,{bobv:.2f})">']
     if shadow and (full or sit):
         gy_ = y + (534 if sit else 770) * s - bobv
         out.append(f'<ellipse cx="{x}" cy="{gy_}" rx="{150 * s}" ry="{22 * s}" fill="#3a2a1e" opacity="0.16"/>')
     if full or sit:
         out.append(legs(x, y, s, p, "sit" if sit else ph))
-    out.append(f'<g transform="rotate({ln_:.3f} {x} {y + 300 * s})">')
+    out.append(f'<g transform="rotate({ln_:.3f} {x} {y + 300 * s}) translate({bx:.2f},0)">')
     out.append(torso(x, y, s, p, br, uid=f"{abs(hash(seed)) % 10 ** 6}{int(x)}", light=light))
     sleeve, skin = _shade(p["shirt"], -0.06), p["skin"]
     swing = math.sin(ph) if walk else 0.0
-    pts = pose_points(t, pose, x, y - br * 2.5 * s, s, swing, rest)
-    if gesture and talk:
-        beat = env * gesture
-        pts = [(sh, el, (ha[0], ha[1] - beat * 16 * s)) if ha[1] < y + 100 * s else (sh, el, ha) for sh, el, ha in pts]
-    front = [a for a in pts if a[2][1] < y + 4 * s]
-    for sh, el, ha in pts:
-        if (sh, el, ha) not in front:
-            out.append(_arm(*sh, *el, *ha, s, sleeve, skin))
-    blink = blink_amount(t, seed)
-    nod = env * 3.0 * s
-    out.append(head(x, y - br * 1.5 * s, s * HEAD_K, p, prm, look=lk, tilt=tl + sway, blink=blink, open_extra=mo * 0.8,
-                    gaze_y=gy, dy=hdy * s + nod))
-    for sh, el, ha in front:
-        out.append(_arm(*sh, *el, *ha, s, sleeve, skin))
+    ys = y - br * 2.5 * s - sx_lift
+    pts = pose_points(t, pose, x, ys, s, swing, rest)
+    # bone lengths come from the pose itself (an arm on a table is foreshortened); gestures, beats and fidgets below
+    # only move the hand, and IK keeps these lengths, so the arm never stretches or shrinks
+    bones = [(math.dist(sh, el), math.dist(el, ha)) for sh, el, ha in pts]
+    prev = pose_points(t - 0.07, pose, x, ys, s, swing, rest)         # follow-through: the hand trails the arm
+    pts = [(sh, el, (ha[0] * 0.65 + pha[0] * 0.35, ha[1] * 0.65 + pha[1] * 0.35)) for (sh, el, ha), (_, _, pha) in zip(pts, prev)]
+    wr = [0.0, 0.0]
+    for i, (sh, el, ha) in enumerate(pts):
+        raised = ha[1] < y + 100 * s
+        fid = noise(t, f"{seed}hand{i}", 0.21)                         # resting hands never freeze completely
+        if raised and gesture and talk:
+            beat = env_lag * gesture
+            pts[i] = (sh, el, (ha[0] + (-1 if i == 0 else 1) * beat * 8 * s, ha[1] - beat * 20 * s))
+            wr[i] = (-1 if i == 0 else 1) * (beat * 22 + fid * 5)
+        else:
+            pts[i] = (sh, el, (ha[0] + fid * 2.2 * s, ha[1] + noise(t, f"{seed}handy{i}", 0.17) * 1.6 * s))
+            wr[i] = fid * 4
+    front = [i for i, a in enumerate(pts) if a[2][1] < y + 4 * s]
+    for i, (sh, el, ha) in enumerate(pts):
+        if i not in front:
+            out.append(_arm(*sh, *el, *ha, s, sleeve, skin, wr[i], bones[i]))
+    blink = max(blink_amount(t, seed), expr_change_blink(t, expr))
+    turn = abs(lk_eye - lk)
+    blink = max(blink, min(0.6, max(0.0, turn - 0.45) * 1.5))         # eyelids dip on a big head turn
+    sc_x, sc_y = saccade(t, seed)
+    nod = env * 3.0 * s + idle * noise(t, seed + "nod", 0.13) * 1.4 * s
+    out.append(head(x, y - br * 1.5 * s - sx_lift * 0.6, s * HEAD_K, p, prm, look=lk, tilt=tl + sway, blink=blink,
+                    open_extra=mo * 0.8, gaze_y=gy + sc_y, dy=hdy * s + nod, eye_look=lk_eye + sc_x, mouth_w=mw))
+    for i in front:
+        out.append(_arm(*pts[i][0], *pts[i][1], *pts[i][2], s, sleeve, skin, wr[i], bones[i]))
     out.append("</g></g>")
     return "".join(out)

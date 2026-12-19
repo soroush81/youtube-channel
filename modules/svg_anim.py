@@ -92,15 +92,23 @@ def _page_html(w: int, h: int) -> str:
 
 
 def render_animation(frame: Callable[[float], str], t0: float, t1: float, png: Path, w: int = 1080, h: int = 1920,
-                     fps: int = FPS) -> Path:
-    """Render frame(t) for t in [t0, t1) to png.with_suffix('.anim.mp4'); also writes the poster PNG and .anim.json."""
+                     fps: int = FPS, ss: int | None = None) -> Path:
+    """Render frame(t) for t in [t0, t1) to png.with_suffix('.anim.mp4'); also writes the poster PNG and .anim.json.
+    Frames are drawn natively by Chromium at w x h x ss (supersampling, default 2 = 3840x2160 for 1080p) and
+    downscaled once with Lanczos: even anti-aliasing on thin strokes and text, no shimmer between frames.
+    Intermediate clip: 4:4:4 chroma, CRF 10 (visually lossless; the final encode sets delivery quality)."""
+    import os
+
     from playwright.sync_api import sync_playwright
+    ss = ss or int(os.environ.get("ANIM_SS", "2"))
 
     png = Path(png)
     out = png.with_suffix(".anim.mp4")
     n = max(1, round((t1 - t0) * fps))
-    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(fps), "-i", "-",
-                           "-c:v", "libx264", "-preset", "medium", "-tune", "animation", "-crf", "14", "-pix_fmt", "yuv420p", str(out)],
+    vf = f"scale={w}:{h}:flags=lanczos+accurate_rnd+full_chroma_int" if ss > 1 else "null"
+    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(fps), "-i", "-", "-vf", vf,
+                           "-c:v", "libx264", "-preset", "medium", "-tune", "animation", "-crf", "10", "-pix_fmt", "yuv444p",
+                           "-r", str(fps), str(out)],
                           stdin=subprocess.PIPE)
     tmp_html = png.with_suffix(".anim.html")
     tmp_html.write_text(_page_html(w, h), encoding="utf-8")
@@ -108,7 +116,7 @@ def render_animation(frame: Callable[[float], str], t0: float, t1: float, png: P
         with sync_playwright() as p:
             from modules.illustration_kit import _chrome
             b = p.chromium.launch(executable_path=_chrome(), args=["--no-sandbox"])
-            page = b.new_page(viewport={"width": w, "height": h})
+            page = b.new_page(viewport={"width": w, "height": h}, device_scale_factor=ss)
             page.goto(tmp_html.as_uri())
             page.evaluate("document.fonts.ready")
             for k in range(n):
@@ -117,11 +125,14 @@ def render_animation(frame: Callable[[float], str], t0: float, t1: float, png: P
                 img = page.screenshot(type="jpeg", quality=100)   # q100: mean error 0.5/255 vs PNG, 4x faster (q93 rang at edges)
                 if k == min(n - 1, round(n * 0.6)):
                     png.write_bytes(page.screenshot(type="png"))      # poster frame for storyboards/contact sheets
+                    if ss > 1:
+                        from PIL import Image
+                        Image.open(png).resize((w, h), Image.LANCZOS).save(png)
                 ff.stdin.write(img)
             b.close()
     finally:
         ff.stdin.close()
         ff.wait()
         tmp_html.unlink(missing_ok=True)
-    png.with_suffix(".anim.json").write_text(json.dumps({"t0": t0, "t1": t1, "fps": fps}), encoding="utf-8")
+    png.with_suffix(".anim.json").write_text(json.dumps({"t0": t0, "t1": t1, "fps": fps, "ss": ss}), encoding="utf-8")
     return out

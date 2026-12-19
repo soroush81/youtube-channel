@@ -126,3 +126,19 @@ Open items first. When one is done, move it to "Done" with the date.
   `modules/style.brand(svg, mood)` (legacy colours snap to the palette, other colours graded 70C/30B, skin protected,
   optional mood wash). Lena = lavender, Jess = coral, stranger = sage, Nora = soft blue.
 - Still waiting: owner approval before migrating all scenes / making brand() the default in rendering.
+
+## 2026-12-19: art direction APPROVED + final motion/render polish (test only)
+- Owner: "The new visual direction is approved. IMPORTANT: Keep the current color palette and overall art direction.
+  Do not redesign the scene or change the approved colors." Approved = rig v3 characters + WARM CINEMATIC MODERN
+  (`config/palette.yaml`, `modules/style.brand`).
+- Then asked: subtler body movement, natural expressive hands, better head/eye animation, natural expression
+  transitions, better dialogue timing and mouth, no long static stretches, no deformation; native 1920x1080 30 fps
+  rendering (not upscaled), sharp, consistent anti-aliasing, no flicker, no unnecessary compression; "Before changing
+  the entire project, produce another 10-second test and compare it with the current version."
+- Built (rig v4, same API): eyes lead the head + saccades + eyelid dip on big turns; staggered expression channels
+  (brows lead with a tiny overshoot, mouth settles last) + soft blink on big feeling changes; viseme lip-sync
+  (a/e-i/o-u shapes, m/b/p closures, 40 ms anticipation, coarticulation); follow-through hands, wrist rotation on
+  speech beats, idle hand fidget, weight shift, shoulder lift while talking; two-bone IK keeps each pose's arm lengths
+  (fixed full lengths made table arms splay out, so lengths come from the pose and only change smoothly in blends).
+  Render: Chromium at 2x (3840x2160) -> one Lanczos downscale to 1920x1080, intermediate 4:4:4 CRF 10, final CRF 16 slow.
+- Waiting: owner approval of `exports/previews/motion_test_v4.mp4` before migrating all scenes.
