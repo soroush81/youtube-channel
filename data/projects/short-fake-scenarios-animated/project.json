@@ -25,7 +25,7 @@
       "the-liking-gap"
     ]
   },
-  "stage": "FINAL_QC",
+  "stage": "FINAL_APPROVED",
   "created_at": "2026-12-14T11:52:49+00:00",
   "source_video": "why-we-imagine-fake-scenarios",
   "history": [
@@ -74,6 +74,17 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_v2_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-19T19:50:58+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-19T19:50:59+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat)"
     }
   ]
 }
