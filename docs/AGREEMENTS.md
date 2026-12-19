@@ -47,3 +47,12 @@ Open items first. When one is done, move it to "Done" with the date.
 - Added (v009, one paragraph re-recorded): "And by the time Nora writes hers, you can write yours too." Owner: "اره ... خوبه".
 - Rule for future scripts: right after the hook's soft loop, one natural line that tells the viewer what *they* will get by staying (tied to the story's payoff and true to the tips), never "stay till the end".
 - 2026-12-19: final approved after preview v2 ("خوبه"). Upload package + library updated (5:03). Owner replaces the old upload with this one; end screen → video 5.
+
+### 2026-12-19 · Next Short: "Wrong Tab" (short-wrong-tab)
+- Owner rejected the "5 minutes tomorrow?" idea as repetitive; from new ideas (coffee pratfall, neighbour favour, peak-end trip)
+  and blunder variants (Mom, rolling chair, hug/handshake, wrong tab) owner chose the slide/wrong-tab version ("Write the slide script";
+  owner asked why she'd say "Mom" → believability matters for the blunder).
+- Search check (vidIQ, 5 credits): "interview mistakes" ~37k/mo, comp 45; "job interview mistakes" ~13k/mo (+99%).
+- Primary source (Aronson, Willerman & Floyd 1966, doi 10.3758/BF03342263) could not be opened (publisher host blocked);
+  the Short makes no research claim, so no source in the description unless it is read.
+- Voices: maria = Arabella (−2 dB), daniel = Chris. Script v001 waiting for owner OK + recording cost (~410 credits).

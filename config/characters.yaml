@@ -7,3 +7,5 @@ characters:
   nora:     {voice_id: Z3R5wn05IrDiVCyEkUrK, voice_name: Arabella, gain_db: -2.0, note: "owner: 'زنده‌تر ... یه کم بلند' -> 2 dB quieter"}
   jess:     {voice_id: cgSgspJ2msm6clMCkdW9, voice_name: Jessica, gain_db: 0.0, note: "owner: 'شاید همون a' (not fully happy)"}
   stranger: {voice_id: iP95p4xoKVk53GoZ742B, voice_name: Chris, gain_db: 0.0, note: "owner chose A"}
+  maria:    {voice_id: Z3R5wn05IrDiVCyEkUrK, voice_name: Arabella, gain_db: -2.0, note: "Short wrong-tab; same voice as Nora"}
+  daniel:   {voice_id: iP95p4xoKVk53GoZ742B, voice_name: Chris, gain_db: 0.0, note: "Short wrong-tab; same voice as the stranger"}

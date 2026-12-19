@@ -1,0 +1,50 @@
+{
+  "video_id": "short-wrong-tab",
+  "format": "short",
+  "idea": {
+    "id": "short-wrong-tab",
+    "working_title": "Wrong Tab (Short)",
+    "topic": "a small mistake in front of others makes a competent person more likable (pratfall effect)",
+    "target_audience": "adults who replay small embarrassing mistakes",
+    "viewer_problem": "One tiny mistake and I think everyone judged me.",
+    "emotional_hook": "sharing the wrong tab in a job interview",
+    "main_takeaway": "A small, human mistake often makes people like you more, not less.",
+    "storytelling_angle": "Maria shares the wrong tab (\"how to look confident in an interview\"), gets the job; twist: the interviewer searched \"how to interview someone without looking nervous\" the same morning",
+    "thumbnail_concept": "Not needed for Shorts.",
+    "format": "short",
+    "estimated_minutes": 1.0,
+    "research_requirements": [],
+    "originality_notes": "Original standalone story Short (new channel model).",
+    "evergreen_score": 9,
+    "status": "next",
+    "created_at": "2026-12-19T13:09:59+00:00",
+    "similar_to": []
+  },
+  "stage": "ENGLISH_QC",
+  "created_at": "2026-12-19T13:10:00+00:00",
+  "history": [
+    {
+      "ts": "2026-12-19T13:10:00+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-19T13:10:11+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/short-wrong-tab/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-19T13:10:20+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/short-wrong-tab/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-19T13:10:30+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-wrong-tab/scripts/script_v001.md"
+    }
+  ]
+}
