@@ -340,6 +340,14 @@ def build_visuals(script, manifest: dict, out_dir: Path, aspect: str = "16:9",
     size = ASPECTS[aspect]
     reg = AssetRegistry(out_dir / "assets.json")
     scenes = plan_scenes(script, manifest)
+    if not any(p.key_text for p in script.paragraphs):
+        # animated scenes (<image>.anim.mp4) draw their own on-screen text: no automatic key lines on top of them
+        for sc in scenes:
+            if sc.motif == "illustration" and sc.key_text:
+                src = Path(sc.asset)
+                src = src if src.is_absolute() else assets_root / src
+                if src.with_suffix(".anim.mp4").exists():
+                    sc.key_text = None
     for sc in scenes:
         if sc.motif == "illustration":
             src = Path(sc.asset)

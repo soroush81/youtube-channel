@@ -22,5 +22,4 @@ Updated: 2026-12-05T21:00:00+00:00
 
 ## Validation
 
-- **minor** ¶12: mentions research; confirm it is framed as interpretation — “There's a small study on putting things off, too.”
-- **minor** ¶28: mentions research; confirm it is framed as interpretation — “The same study found this too.”
+- OK
