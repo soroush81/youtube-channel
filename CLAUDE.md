@@ -188,6 +188,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 ## Approved production choices
 - Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 1.2 from video 10 (owner, 2026-12-09: "از دفه دیگه ۱.۲۰ کافیه"). History: video 9
   at 1.15 (5:59), video 8 re-tempoed to 1.25 (6:16, approved "خوبه"); 0.95 earlier. Set `narration_tempo` in project.json; changing tempo later is free. Mastered −16 LUFS. ~3,000 credits per 8-min video.
+- Character voices for dialogue (owner, 2026-12-19, video 9 test): Nora = Arabella (2 dB quieter: "یه کم بلند"),
+  Jess = Jessica ("شاید همون a"), stranger = Chris; `config/characters.yaml`. In a script: `{jess}"Line."`
+  (`modules/narration.py` speaks it in that voice; braces never show in subtitles). Narrator stays Annie K.
 - Visuals: original flat illustrations drawn with `modules/illustration_kit.py` (one `stories/<video>.py` per
   video, rendered with headless Chromium). In-video text: Nunito. Thumbnails: Anton, warm orange background,
   heavy dark outline, accent word in #E0552B (see `stories/why_we_say_im_fine_thumbnail.py`). Keep this style
