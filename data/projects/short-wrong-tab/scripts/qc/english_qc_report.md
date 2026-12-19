@@ -1,9 +1,9 @@
 # English Quality Report — Wrong Tab
 
-- **Status:** `READY_FOR_HUMAN_APPROVAL`
-  - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-19T13:10:30+00:00
-- Words: 133 · Estimated narration: 1.0 min
+- **Status:** `NEEDS_REVISION`
+  - 1 major issue(s) open.
+- Checked: 2026-12-19T13:16:01+00:00
+- Words: 165 · Estimated narration: 1.2 min
 - Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
@@ -11,7 +11,7 @@
 | Category | Score | Result |
 |---|---|---|
 | Grammar | 100.0 | PASS |
-| Naturalness (native fluency) | 100.0 | PASS |
+| Naturalness (native fluency) | 92.0 | PASS |
 | American English | 100.0 | PASS |
 | Spoken fluency | 100.0 | PASS |
 | Tone | 100.0 | PASS |
@@ -21,11 +21,11 @@
 
 ## Statistics
 
-- Paragraphs: 11
-- Sentences: 28
-- Avg sentence words: 4.8
+- Paragraphs: 14
+- Sentences: 38
+- Avg sentence words: 4.3
 - Longest sentence words: 15
-- Flesch reading ease: 86.2
+- Flesch reading ease: 90.1
 - Sections: ['HOOK', 'STORY', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
@@ -34,6 +34,8 @@
 - LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only
 - Editor review (LLM or human): complete
 
-## Issues — 0 critical · 0 major · 0 minor · 0 info
+## Issues — 0 critical · 1 major · 0 minor · 0 info
 
-_No open issues._
+### Major
+
+- [¶9] **Naturalness** — Sentence repeated verbatim. “"So... that's my research."”

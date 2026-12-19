@@ -45,6 +45,18 @@
       "stage": "ENGLISH_QC",
       "event": "READY_FOR_HUMAN_APPROVAL",
       "script": "/home/user/youtube-channel/data/projects/short-wrong-tab/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-19T13:15:55+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/short-wrong-tab/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-19T13:16:01+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/short-wrong-tab/scripts/script_v002.md"
     }
   ]
 }
