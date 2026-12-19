@@ -156,3 +156,8 @@ Open items first. When one is done, move it to "Done" with the date.
   `modules/color_palette.py` added. Next: inspection + implementation plan sent to the owner; prototype (reference
   sheet, environment, conversation, infographic, emotional scene, short animated sequence) only after the plan is OK;
   nothing applied globally before the prototype is approved.
+
+- 2026-12-19 · Animation prototype (rig v5) built for the master prompt ("Build the prototype"): reference sheets
+  (Lena, Jess), layered café, conversation, infographic, emotional scene, 20.5 s 1080p30 sequence, before/after,
+  evaluation in `docs/style/PROTOTYPE_EVALUATION.md`. Code: `modules/rig5.py`, `stories/proto_reference.py`,
+  `stories/proto_scenes.py`. NOT applied to any video until the owner approves.
