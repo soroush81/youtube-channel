@@ -1,0 +1,29 @@
+{
+  "video_id": "short-adhd-just-focus",
+  "format": "short",
+  "idea": {
+    "id": "short-adhd-just-focus",
+    "working_title": "It Was a Five-Minute Email (Short)",
+    "topic": "everyday struggles people with ADHD often describe (starting tasks, time, forgetting, being called lazy)",
+    "target_audience": "adults with ADHD and the people around them",
+    "viewer_problem": "Why can't she just focus like everyone else?",
+    "emotional_hook": "a five-minute email that takes all afternoon to start",
+    "main_takeaway": "It isn't laziness; understanding replaces 'just try harder'.",
+    "storytelling_angle": "one ordinary day of a character who has an ADHD diagnosis",
+    "thumbnail_concept": "character surrounded by sticky notes, one unopened email",
+    "format": "short",
+    "estimated_minutes": 1.0,
+    "research_requirements": [
+      "only reviews/large studies, read in full; no clinical detail"
+    ],
+    "originality_notes": "Cut-down of the long video; reuses its narration.",
+    "evergreen_score": 9,
+    "status": "later",
+    "created_at": "2026-11-29T20:13:17+00:00",
+    "similar_to": []
+  },
+  "stage": "SCRIPT",
+  "created_at": "2026-12-19T20:43:08+00:00",
+  "source_video": "adhd-just-focus",
+  "history": []
+}

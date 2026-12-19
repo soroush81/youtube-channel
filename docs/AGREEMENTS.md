@@ -177,3 +177,12 @@ Open items first. When one is done, move it to "Done" with the date.
   are now skipped while the scene's own writing is in the caption band (checked on the rendered frame). Test v4 sent.
 - 2026-12-19 · Owner on caption test v4 + "burn on long videos too?": "خوبه" → word captions burned in by default on Shorts
   AND long videos from the next render (`produce` default). Already approved videos are not re-rendered unless asked.
+
+### 2026-12-19 · Short from video 8 (ADHD), new format (short-adhd-just-focus)
+- Owner approved the pitch and the branch merge ("دوتای اول سومی رو نمیخواد"): excerpt of video 8 without research
+  (hook "five-minute email ... still says Hi Mark" → time slipping → Ben "If you really cared..." → Ellie "Starting is the
+  hard part" → "Read me the first line"), new engine/art direction, word captions, no follow card. End line (Annie):
+  "If you've ever lost a whole day to one small task, this channel is for you. Follow." Related video: video 8.
+- Short 7's v2 follow line ("follow for more stories like this") stays as approved; owner doesn't want it changed.
+- Voice candidates recorded with the exact lines (owner: "آره تأیید، بساز"; 346 credits): Ellie = Sarah / Laura / Bella,
+  Ben = Will / Liam / Roger; files exports/previews/short-adhd_*_voices_v1.mp3. Waiting for the owner's picks.

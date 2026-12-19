@@ -1,0 +1,144 @@
+{
+  "created": "2026-12-19T20:43:08+00:00",
+  "entries": [
+    {
+      "ts": "2026-12-19T20:43:08+00:00",
+      "kind": "approval",
+      "service": "elevenlabs",
+      "description": "ADHD Short: voice candidates + follow line (788 chars, owner approved in chat: 'آره تأیید، بساز')",
+      "usd": 0.0867,
+      "approved_by": "cli-flag"
+    },
+    {
+      "ts": "2026-12-19T20:43:09+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ellie sarah i_know",
+      "usd": 0.0015,
+      "units": 7,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:11+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ellie sarah starting",
+      "usd": 0.009,
+      "units": 41,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:12+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ellie laura i_know",
+      "usd": 0.0015,
+      "units": 7,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:14+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ellie laura starting",
+      "usd": 0.009,
+      "units": 41,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:15+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ellie bella i_know",
+      "usd": 0.0015,
+      "units": 7,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:17+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ellie bella starting",
+      "usd": 0.009,
+      "units": 41,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:19+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ben will one_email",
+      "usd": 0.0088,
+      "units": 40,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:20+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ben will first_line",
+      "usd": 0.0031,
+      "units": 14,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:22+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ben liam one_email",
+      "usd": 0.0088,
+      "units": 40,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:24+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ben liam first_line",
+      "usd": 0.0031,
+      "units": 14,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:25+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ben roger one_email",
+      "usd": 0.0088,
+      "units": 40,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:26+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short ben roger first_line",
+      "usd": 0.0031,
+      "units": 14,
+      "unit_name": "credits",
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T20:43:28+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short narrator annie follow",
+      "usd": 0.0088,
+      "units": 40,
+      "unit_name": "credits",
+      "estimated_price": true
+    }
+  ],
+  "budget_usd": 5.0
+}
