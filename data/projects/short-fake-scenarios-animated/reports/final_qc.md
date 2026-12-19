@@ -1,8 +1,8 @@
 # Final QC — PASS
 
-- Video: `/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_final_9x16.mp4` (9:16, final)
-- Duration: 1.19 min · Production cost: $0.00
-- Approval: awaiting human approval
+- Video: `/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_v2_9x16.mp4` (9:16, final)
+- Duration: 1.24 min · Production cost: $0.01
+- Approval: FINAL approved
 
 ## Issues
 
@@ -37,6 +37,7 @@
 - motion_06_s6_first: Original animated illustration drawn for The Human Side; no third-party material.
 - motion_07_s7_nonefit: Original animated illustration drawn for The Human Side; no third-party material.
 - motion_08_s8_kinder: Original animated illustration drawn for The Human Side; no third-party material.
+- motion_09_s9_follow: Original animated illustration drawn for The Human Side; no third-party material.
 - music_bed: Original work of The Human Side, generated in code; no third-party material.
 - sound_effects: Original work of The Human Side, generated in code; no third-party material.
 - fonts: OFL (SIL Open Font License)

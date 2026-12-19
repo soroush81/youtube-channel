@@ -1,0 +1,6 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 95, "american": 100, "spoken": 96, "tone": 96},
+  "issues": [], "revised_paragraphs": [], "meaning_changes": "none",
+  "notes": "v2 = approved v001 text unchanged plus one closing line: 'If you do this too, follow for more stories like this.' (owner asked for a follow line at the end, 2026-12-19). The CTA comes only after the payoff, so it does not cut the story."
+}

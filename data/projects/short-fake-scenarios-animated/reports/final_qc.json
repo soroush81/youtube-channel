@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-14T17:13:38+00:00",
-  "video": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_final_9x16.mp4",
+  "checked_at": "2026-12-19T19:48:51+00:00",
+  "video": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_v2_9x16.mp4",
   "aspect": "9:16",
   "mode": "final",
   "result": "PASS",
@@ -36,7 +36,7 @@
     }
   ],
   "video_facts": {
-    "duration": 71.633333,
+    "duration": 74.633333,
     "width": 1080,
     "height": 1920,
     "fps": "30/1",
@@ -45,13 +45,13 @@
     "black_segments": []
   },
   "audio": {
-    "duration": 71.626,
-    "lufs": -16.63,
-    "peak": -1.725967,
+    "duration": 74.601,
+    "lufs": -16.58,
+    "peak": -1.499683,
     "passed": true
   },
-  "estimated_duration_min": 1.19,
-  "production_cost_usd": 0,
+  "estimated_duration_min": 1.24,
+  "production_cost_usd": 0.0062,
   "assets": [
     {
       "id": "motion_00_s0_shower",
@@ -90,6 +90,10 @@
       "license": "Original animated illustration drawn for The Human Side; no third-party material."
     },
     {
+      "id": "motion_09_s9_follow",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
       "id": "music_bed",
       "license": "Original work of The Human Side, generated in code; no third-party material."
     },
@@ -115,5 +119,5 @@
     "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
     "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line."
   ],
-  "approval_status": "awaiting human approval"
+  "approval_status": "FINAL approved"
 }
