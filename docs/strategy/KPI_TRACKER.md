@@ -23,6 +23,9 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
 | S0 | Lonely at a Full Table | (none) | 76 (5 days, counter) | | |
 | S1 | The Message She Kept Typing and Deleting | video 1 | 45 (4 days, counter) | | |
 | S2 | He Was Sure She Didn't Like Him | video 2 | 135 (~37 h, counter) | | |
+| S6 | She Was Sure Everyone Saw the Stain (75 s) | video 6 | 1,476 (Studio, to 2026-12-18) | avg ~22 s/view (9.0 h) ≈ 29% | 0 |
+| Sk | Why a One-Word Reply… ("k", 58 s, animated story) | video 2 | 1,081 (~1 day) | avg ~27 s/view (8.0 h) ≈ 46% | 3 |
+| ? | She Typed It, … | | 742 (Studio, to 2026-12-18) | avg ~23 s/view (4.7 h) | 0 |
 
 ## Notes
 - 2026-12-05 video 2 (vidIQ, 10 credits, ~29 viewers in the retention curve; small sample): Browse features 74 views
@@ -74,3 +77,8 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   follow line ("If you've ever read a whole story into one text, this channel is for you. Follow."). Still to get:
   stayed-to-watch %. Strongest candidate so far for the next long video (channel model).
   Update (owner): stayed to watch 67% (target ≥60% met; best so far vs S6 61%, S3 45%).
+- 2026-12-19 Shorts geography (owner's Studio screenshots, last 90 days): Sk 53% US (577 of 1,081), India 6.6%, UK 5.6%;
+  S6 UK 13.8%, Canada 11.5%, US 11.4%, NL 5.7%, Australia 4.6%; "She Typed It" India 11.5% (but 4% of watch time), NL 7.8%, UK 6.3%.
+  Read: Sk (new animated story model, 58 s) has the best watch per view (~27 s ≈ 46%), the most US viewers and the only
+  subscribers; the 75-s S6 got more views but ~29% viewed and 0 subs. NL appears in all three (owner's own region).
+  Working hypothesis (small samples): ~55–60 s US-specific animated stories hold best; check 'stayed to watch' per Short.
