@@ -109,3 +109,20 @@ Open items first. When one is done, move it to "Done" with the date.
 - Done as a test only: `docs/style/VISUAL_STYLE_GUIDE.md` (draft), before/after of viewers/tip2/fuller
   (`exports/previews/consistency_test/consistency_before_after_v3.png`), colour test
   (`exports/previews/color_test/color_test_v2.png`). No existing scene changed. Waiting for the owner's choice.
+
+## 2026-12-19: unified art direction (decided, test only, global change waits for approval)
+- Owner: "Use Option B (Slightly More Vibrant, Modern) as the primary color direction. Borrow a little of the richer
+  depth and contrast from Option C. Keep the warm beige environments." and "Continue with the improved AFTER direction.
+  Keep full-body characters whenever the scene composition allows ... Avoid primitive cylindrical bodies".
+  "Before applying these decisions globally, create one final sample scene that combines both improvements."
+- Built: rig v3 in `modules/character.py` (head 12% bigger, tapered arms with creases and cuffs, shaped sweater with
+  waist, ribbed hem and collar, hips block, tapered legs, knee creases, trouser hems, shoes with soles; same API);
+  colour identity "Warm Cinematic Modern". Test: `stories/art_direction_test.py` (4 scenes + 10-s sample).
+- Owner (same day, the prompt part that was missed): "WARM CINEMATIC MODERN ... 70% of Option C ... 30% of Option B ...
+  This is now the official color standard" with the official palette (Warm Beige #E9D7BF, Soft Cream #F5EBDD, Deep
+  Lavender #8271B5, Warm Coral #C96F65, Sage Green #8BA987, Soft Blue #83B5D2, Warm Brown #765640, Dark Outline #342B27),
+  emotional colour direction, and "Before applying changes globally ... three representative scenes ... before-and-after
+  ... check character/background contrast ... visual consistency". Built: `config/palette.yaml` (single source) +
+  `modules/style.brand(svg, mood)` (legacy colours snap to the palette, other colours graded 70C/30B, skin protected,
+  optional mood wash). Lena = lavender, Jess = coral, stranger = sage, Nora = soft blue.
+- Still waiting: owner approval before migrating all scenes / making brand() the default in rendering.

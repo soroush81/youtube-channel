@@ -41,6 +41,9 @@ EXPR["look_right"] = EXPR["calm"]
 EXPR["look_left"] = EXPR["calm"]
 
 
+HEAD_K = 1.12          # head size relative to the body (rig v3, 2026-12-19: friendlier proportions)
+
+
 def ease(u: float) -> float:
     u = max(0.0, min(1.0, u))
     return u * u * (3 - 2 * u)
@@ -262,13 +265,32 @@ def _hand(x, y, s, skin, ang=0.0, thumb=1) -> str:
             f'stroke="{sh}" stroke-width="{2 * s}" stroke-linecap="round"/></g>')
 
 
+def _taper(a, b, w0, w1, col) -> str:
+    """A limb segment from a (width w0) to b (width w1): a rounded tapered shape instead of a tube."""
+    ang = math.atan2(b[1] - a[1], b[0] - a[0])
+    nx, ny = -math.sin(ang), math.cos(ang)
+    p1 = (a[0] + nx * w0 / 2, a[1] + ny * w0 / 2)
+    p2 = (b[0] + nx * w1 / 2, b[1] + ny * w1 / 2)
+    p3 = (b[0] - nx * w1 / 2, b[1] - ny * w1 / 2)
+    p4 = (a[0] - nx * w0 / 2, a[1] - ny * w0 / 2)
+    return (f'<path d="M{p1[0]:.1f},{p1[1]:.1f} L{p2[0]:.1f},{p2[1]:.1f} L{p3[0]:.1f},{p3[1]:.1f} L{p4[0]:.1f},{p4[1]:.1f} Z" '
+            f'fill="{col}"/><circle cx="{a[0]:.1f}" cy="{a[1]:.1f}" r="{w0 / 2:.1f}" fill="{col}"/>'
+            f'<circle cx="{b[0]:.1f}" cy="{b[1]:.1f}" r="{w1 / 2:.1f}" fill="{col}"/>')
+
+
 def _arm(sx, sy, ex, ey, hx, hy, s, sleeve, skin) -> str:
+    """Upper arm (wide at the shoulder) + forearm (narrower) + a ribbed cuff + the hand; soft creases."""
     ang = math.degrees(math.atan2(hy - ey, hx - ex)) - 90       # hand continues the forearm
     thumb = 1 if hx < sx else -1                                 # thumb toward the body's centre line
-    cuff = (hx - (hx - ex) * 0.14, hy - (hy - ey) * 0.14)
-    return (_limb([(sx, sy), (ex, ey), cuff], sleeve, 40 * s)
-            + _hand(hx, hy, s, skin, ang, thumb)
-            + f'<circle cx="{cuff[0]:.1f}" cy="{cuff[1]:.1f}" r="{19 * s}" fill="{_shade(sleeve, 0.07)}"/>')
+    cuff = (hx - (hx - ex) * 0.17, hy - (hy - ey) * 0.17)
+    crease = _shade(sleeve, -0.14)
+    return (_taper((sx, sy), (ex, ey), 50 * s, 38 * s, sleeve)
+            + _taper((ex, ey), cuff, 38 * s, 33 * s, sleeve)
+            + f'<path d="M{ex - 10 * s:.1f},{ey - 4 * s:.1f} q{8 * s:.1f},{6 * s:.1f} {18 * s:.1f},{2 * s:.1f}" stroke="{crease}" '
+              f'stroke-width="{3 * s:.1f}" fill="none" stroke-linecap="round" opacity="0.7"/>'
+            + _hand(hx, hy, s * 1.18, skin, ang, thumb)
+            + f'<circle cx="{cuff[0]:.1f}" cy="{cuff[1]:.1f}" r="{18 * s:.1f}" fill="{_shade(sleeve, -0.08)}"/>'
+            + f'<circle cx="{cuff[0]:.1f}" cy="{cuff[1]:.1f}" r="{12 * s:.1f}" fill="{_shade(sleeve, 0.04)}" opacity="0.6"/>')
 
 
 def bubble(x, y, text, k, *, tail_to=None, size=40, maxw=760, font="Nunito") -> str:
@@ -308,22 +330,33 @@ def bubble(x, y, text, k, *, tail_to=None, size=40, maxw=760, font="Nunito") -> 
 
 
 def torso(x, y, s, p, breath=0.0, uid="t", light=0) -> str:
+    """Sweater: rounded shoulders, slight waist, ribbed hem band and crew collar, two soft folds, side shading."""
     shirt = p["shirt"]
+    dark, rib = _shade(shirt, -0.16), _shade(shirt, -0.08)
     sy = y - breath * 2.5 * s                             # shoulders rise a little when breathing in
-    path = (f'M{x - 106 * s},{sy + 40 * s} C{x - 108 * s},{sy + 6 * s} {x - 82 * s},{sy - 8 * s} {x - 40 * s},{sy - 8 * s} '
-            f'L{x + 40 * s},{sy - 8 * s} C{x + 82 * s},{sy - 8 * s} {x + 108 * s},{sy + 6 * s} {x + 106 * s},{sy + 40 * s} '
-            f'L{x + 98 * s},{y + 320 * s} Q{x},{y + 334 * s} {x - 98 * s},{y + 320 * s} Z')
+    path = (f'M{x - 104 * s},{sy + 44 * s} C{x - 108 * s},{sy + 6 * s} {x - 80 * s},{sy - 8 * s} {x - 38 * s},{sy - 8 * s} '
+            f'L{x + 38 * s},{sy - 8 * s} C{x + 80 * s},{sy - 8 * s} {x + 108 * s},{sy + 6 * s} {x + 104 * s},{sy + 44 * s} '
+            f'C{x + 102 * s},{y + 140 * s} {x + 86 * s},{y + 210 * s} {x + 88 * s},{y + 286 * s} '
+            f'L{x + 90 * s},{y + 322 * s} Q{x},{y + 332 * s} {x - 90 * s},{y + 322 * s} L{x - 88 * s},{y + 286 * s} '
+            f'C{x - 86 * s},{y + 210 * s} {x - 102 * s},{y + 140 * s} {x - 104 * s},{sy + 44 * s} Z')
     cid = f"tc{uid}"
     return (f'<clipPath id="{cid}"><path d="{path}"/></clipPath><path d="{path}" fill="{shirt}"/>'
-            f'<g clip-path="url(#{cid})"><rect x="{x - 120 * s}" y="{sy - 20 * s}" width="{46 * s}" height="{380 * s}" fill="#000" opacity="0.09"/>'
+            f'<g clip-path="url(#{cid})"><rect x="{x - 120 * s}" y="{sy - 20 * s}" width="{44 * s}" height="{380 * s}" fill="#000" opacity="0.10"/>'
             f'<ellipse cx="{x}" cy="{sy - 2 * s}" rx="{44 * s}" ry="{22 * s}" fill="#000" opacity="0.10"/>'
+            f'<rect x="{x - 120 * s}" y="{y + 292 * s}" width="{240 * s}" height="{50 * s}" fill="{rib}"/>'
+            + "".join(f'<line x1="{x + k * 14 * s:.1f}" y1="{y + 296 * s:.1f}" x2="{x + k * 14 * s:.1f}" y2="{y + 326 * s:.1f}" '
+                      f'stroke="{dark}" stroke-width="{2 * s:.1f}" opacity="0.3"/>' for k in range(-6, 7))
+            + f'<path d="M{x - 52 * s},{y + 200 * s} q{22 * s},{18 * s} {40 * s},{8 * s}" stroke="{dark}" stroke-width="{3.5 * s}" '
+              f'fill="none" stroke-linecap="round" opacity="0.45"/>'
+              f'<path d="M{x + 18 * s},{y + 236 * s} q{20 * s},{12 * s} {38 * s},{2 * s}" stroke="{dark}" stroke-width="{3.5 * s}" '
+              f'fill="none" stroke-linecap="round" opacity="0.38"/>'
             + (f'<rect x="{x + light * 112 * s - (46 * s if light > 0 else 0)}" y="{sy - 20 * s}" width="{46 * s}" height="{380 * s}" '
-               f'fill="#fff4dc" opacity="0.13"/>' if light else '') + '</g>'
+               f'fill="#fff4dc" opacity="0.14"/>' if light else '') + '</g>'
             f'<rect x="{x - 17 * s}" y="{sy - 46 * s}" width="{34 * s}" height="{46 * s}" rx="{8 * s}" fill="{p["skin"]}"/>'
             f'<rect x="{x - 17 * s}" y="{sy - 46 * s}" width="{34 * s}" height="{16 * s}" fill="#000" opacity="0.10"/>'
             f'<path d="M{x - 30 * s},{sy - 8 * s} Q{x},{sy + 26 * s} {x + 30 * s},{sy - 8 * s} Z" fill="{p["skin"]}"/>'
-            f'<path d="M{x - 32 * s},{sy - 8 * s} Q{x},{sy + 30 * s} {x + 32 * s},{sy - 8 * s}" stroke="{_shade(shirt, -0.18)}" '
-            f'stroke-width="{6 * s}" fill="none" stroke-linecap="round"/>')
+            f'<path d="M{x - 33 * s},{sy - 8 * s} Q{x},{sy + 32 * s} {x + 33 * s},{sy - 8 * s}" stroke="{rib}" '
+            f'stroke-width="{9 * s}" fill="none" stroke-linecap="round"/>')
 
 
 def _side(kind, d, x, y, s, t):
@@ -393,34 +426,51 @@ def pose_points(t, pose, x, y, s, swing=0.0, rest="table", blend=0.55):
     return cur
 
 
+def _shoe(fx, fy, s, d, shoes) -> str:
+    """Shoe seen from the front-ish: rounded toe, a lighter sole line and a lace highlight."""
+    return (f'<path d="M{fx - 40 * s + d * 6 * s:.1f},{fy + 22 * s:.1f} C{fx - 44 * s + d * 6 * s:.1f},{fy - 2 * s:.1f} '
+            f'{fx - 20 * s:.1f},{fy - 6 * s:.1f} {fx + d * 6 * s:.1f},{fy - 6 * s:.1f} '
+            f'C{fx + 26 * s + d * 8 * s:.1f},{fy - 6 * s:.1f} {fx + 46 * s + d * 8 * s:.1f},{fy + 6 * s:.1f} {fx + 44 * s + d * 8 * s:.1f},{fy + 22 * s:.1f} Z" '
+            f'fill="{shoes}"/>'
+            f'<rect x="{fx - 40 * s + d * 6 * s:.1f}" y="{fy + 19 * s:.1f}" width="{84 * s:.1f}" height="{7 * s:.1f}" rx="{3.5 * s:.1f}" '
+            f'fill="#f3e9dc" opacity="0.85"/>'
+            f'<ellipse cx="{fx + d * 4 * s:.1f}" cy="{fy + 2 * s:.1f}" rx="{14 * s:.1f}" ry="{4 * s:.1f}" fill="#ffffff" opacity="0.16"/>')
+
+
 def legs(x, y, s, p, phase=None) -> str:
-    """Two-segment legs from the hips (y + 300 s) to the feet (y + 760 s); phase = walk cycle angle or None (standing)."""
+    """Hips block + tapered legs from the hips (y + 300 s) to the feet (y + 760 s); phase = walk cycle angle, None
+    (standing) or "sit" (seated, front view). Knee crease, trouser hem, shoes with a sole."""
     pants, shoes = p.get("pants", "#3b4a63"), p.get("shoes", "#2a2420")
-    out = []
+    crease = _shade(pants, -0.2)
+    out = [f'<path d="M{x - 88 * s},{y + 300 * s} L{x + 88 * s},{y + 300 * s} L{x + 82 * s},{y + 372 * s} '
+           f'Q{x},{y + 392 * s} {x - 82 * s},{y + 372 * s} Z" fill="{pants}"/>']
     for d in (-1, 1):
-        hipx, hipy = x + d * 44 * s, y + 300 * s
+        hipx, hipy = x + d * 46 * s, y + 318 * s
+        col = pants if d > 0 else _shade(pants, -0.12)
         if phase == "sit":                                            # seated, seen from the front: thighs toward us, short shins
-            col = pants if d > 0 else _shade(pants, -0.12)
             kx = hipx + d * 18 * s
-            out.append(f'<rect x="{min(hipx, kx) - 36 * s:.1f}" y="{hipy - 10 * s:.1f}" width="{abs(kx - hipx) + 72 * s:.1f}" '
-                       f'height="{96 * s:.1f}" rx="{34 * s:.1f}" fill="{col}"/>'
-                       f'<ellipse cx="{kx:.1f}" cy="{hipy + 66 * s:.1f}" rx="{30 * s:.1f}" ry="{14 * s:.1f}" fill="#ffffff" opacity="0.10"/>')
-            knee, foot = (kx, hipy + 70 * s), (kx + d * 6 * s, y + 520 * s)
-            out.append(_limb([knee, ((knee[0] + foot[0]) / 2, (knee[1] + foot[1]) / 2), foot], _shade(col, -0.05), 58 * s))
-            out.append(f'<ellipse cx="{foot[0] + d * 4 * s:.1f}" cy="{foot[1] + 12 * s:.1f}" rx="{42 * s}" ry="{18 * s}" fill="{shoes}"/>')
+            out.append(f'<rect x="{min(hipx, kx) - 38 * s:.1f}" y="{hipy - 26 * s:.1f}" width="{abs(kx - hipx) + 76 * s:.1f}" '
+                       f'height="{104 * s:.1f}" rx="{36 * s:.1f}" fill="{col}"/>'
+                       f'<ellipse cx="{kx:.1f}" cy="{hipy + 50 * s:.1f}" rx="{30 * s:.1f}" ry="{14 * s:.1f}" fill="#ffffff" opacity="0.10"/>')
+            knee, foot = (kx, hipy + 54 * s), (kx + d * 6 * s, y + 520 * s)
+            out.append(_taper(knee, (foot[0], foot[1] - 20 * s), 60 * s, 50 * s, _shade(col, -0.05)))
+            out.append(_shoe(foot[0], foot[1] - 6 * s, s, d, shoes))
             continue
-        elif phase is None:
-            knee, foot = (hipx + d * 4 * s, y + 530 * s), (hipx + d * 8 * s, y + 742 * s)
+        if phase is None:
+            knee, foot = (hipx + d * 6 * s, y + 530 * s), (hipx + d * 12 * s, y + 732 * s)
         else:
-            a = math.sin(phase + (0 if d < 0 else math.pi))  # noqa           # -1..1, forward when > 0
+            a = math.sin(phase + (0 if d < 0 else math.pi))           # -1..1, forward when > 0
             thigh = math.radians(24 * a)
             bend = math.radians(max(0.0, 34 * math.sin(phase + (0 if d < 0 else math.pi) + 1.2)))
-            knee = (hipx + math.sin(thigh) * 230 * s, hipy + math.cos(thigh) * 230 * s)
-            foot = (knee[0] + math.sin(thigh - bend) * 222 * s, knee[1] + math.cos(thigh - bend) * 222 * s)
-        col = pants if d > 0 else _shade(pants, -0.12)
-        out.append(_limb([(hipx, hipy), knee, foot], col, 64 * s))
-        out.append(f'<ellipse cx="{foot[0] + d * 6 * s:.1f}" cy="{foot[1] + 14 * s:.1f}" rx="{44 * s}" ry="{19 * s}" fill="{shoes}"/>'
-                   f'<ellipse cx="{foot[0] + d * 2 * s:.1f}" cy="{foot[1] + 8 * s:.1f}" rx="{26 * s}" ry="{6 * s}" fill="#ffffff" opacity="0.12"/>')
+            knee = (hipx + math.sin(thigh) * 215 * s, hipy + math.cos(thigh) * 215 * s)
+            foot = (knee[0] + math.sin(thigh - bend) * 205 * s, knee[1] + math.cos(thigh - bend) * 205 * s)
+        out.append(_taper((hipx, hipy), knee, 76 * s, 58 * s, col))
+        out.append(_taper(knee, foot, 58 * s, 54 * s, col))
+        out.append(f'<path d="M{knee[0] - 12 * s:.1f},{knee[1] - 4 * s:.1f} q{12 * s:.1f},{8 * s:.1f} {24 * s:.1f},{0:.1f}" stroke="{crease}" '
+                   f'stroke-width="{3 * s:.1f}" fill="none" stroke-linecap="round" opacity="0.6"/>')
+        out.append(f'<rect x="{foot[0] - 30 * s:.1f}" y="{foot[1] - 10 * s:.1f}" width="{60 * s:.1f}" height="{12 * s:.1f}" '
+                   f'rx="{5 * s:.1f}" fill="{crease}" opacity="0.55"/>')
+        out.append(_shoe(foot[0], foot[1] + 4 * s, s, d, shoes))
     return "".join(out)
 
 
@@ -463,7 +513,7 @@ def character(p, x, y, s, t, *, expr="calm", talk=None, words=None, look=0.0, ti
             out.append(_arm(*sh, *el, *ha, s, sleeve, skin))
     blink = blink_amount(t, seed)
     nod = env * 3.0 * s
-    out.append(head(x, y - br * 1.5 * s, s, p, prm, look=lk, tilt=tl + sway, blink=blink, open_extra=mo * 0.8,
+    out.append(head(x, y - br * 1.5 * s, s * HEAD_K, p, prm, look=lk, tilt=tl + sway, blink=blink, open_extra=mo * 0.8,
                     gaze_y=gy, dy=hdy * s + nod))
     for sh, el, ha in front:
         out.append(_arm(*sh, *el, *ha, s, sleeve, skin))

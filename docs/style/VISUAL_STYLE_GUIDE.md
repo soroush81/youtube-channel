@@ -25,5 +25,13 @@ Tests: `stories/consistency_test.py`, `stories/color_test.py` (images in `export
 - Clothing (primary/secondary): lavender #7a6fa8, coral #c9736b, teal #4f8a9a, sage #8aa37b, mustard #d9a441, slate #5b7bb0.
 - Accent: #e0552b (one thing per scene), highlight yellow #f2b84b.
 - Outline/shadow: ink #2a2233, shadow #3a2a1e at 12–18% opacity. No neon, no heavy gradients (max one soft wall/sky gradient).
-- Colour treatment (A warm-soft / B vibrant-modern / C rich-contrast): owner to choose; applied by role via
-  `stories/color_test.py:grade()`.
+- Colour identity: **WARM CINEMATIC MODERN** (owner 2026-12-19: 70% option C depth + 30% option B warmth).
+  Official palette and moods live in `config/palette.yaml`; every frame goes through `modules/style.brand(svg, mood)`.
+  Core: cream #F5EBDD / beige #E9D7BF backgrounds, lavender #8271B5, coral #C96F65, sage #8BA987, soft blue #83B5D2,
+  warm brown #765640 furniture, outline #342B27. Other colours are allowed when harmonious (graded automatically).
+- Moods (light soft-light wash, chosen per scene, never mechanical): loneliness, relationships, anxiety, happiness, reflection.
+- Contrast rule (from the check, `exports/previews/art_direction/checks_v2.json`): soft blue (Nora) and sage (stranger)
+  are close to sky/grass in lightness: never put them flat against sky or grass; keep a cream/brown/wall area behind,
+  or a darker element (bench, wall, tree trunk) between. Lavender and coral read well everywhere.
+- Character rig v3: head ×1.12, tapered limbs, shaped sweater (waist, ribbed hem, collar, folds), hips, knee creases,
+  trouser hems, shoes with soles.
