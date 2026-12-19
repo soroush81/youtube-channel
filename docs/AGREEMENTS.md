@@ -88,3 +88,10 @@ Open items first. When one is done, move it to "Done" with the date.
   2026-12-13 agreement says bright/saturated (CTR evidence). Plan: AI draws the art only, our code adds the Anton text,
   ring/arrow and runs the existing phone-size checks.
 - time-speeds-up: 20-s animation sample sent; all 32 scenes rendering.
+
+### 2026-12-19 · Thumbnail style reference from the owner
+- Owner sent a sample ("WHY YOU OVERTHINK": dark navy night room, flat-vector girl on a bed, thought cloud with the
+  metaphor, lamp glow, shelf, white rounded text + black text on a yellow brush): "این یه سمپل خوب از تامبنیله اگه خودت
+  میتونی بسازی عالی وگرنه از اون ابزارای اینگریت کن". Saved as `docs/strategy/thumbnail_reference_overthink.png`.
+- Built in code, free: `stories/time_speeds_up_thumbnail.py` (A "WHY TIME / SPEEDS UP", B "WHERE DID / 2026 GO?").
+  Cloudflare FLUX integration on hold until the owner decides whether the code version is good enough.
