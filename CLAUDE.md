@@ -135,6 +135,8 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   Follow."). The line names the viewer's own experience from the story ("If you've ever..."), never a generic
   "Follow for more stories" (that was "خیلی تابلو و بد"). Agree the wording with the owner before recording. The visual
   card (`modules/short_endcard.py`) is no longer added by default.
+  **Long videos too** (owner, 2026-12-19, video 9: "اخرش فالو نداره"): the last paragraph has one story-tied follow
+  line ("If you've ever..., this channel is for you. Follow.") before the end-screen hand-off.
 - **Shorts are animated, not still pictures** (owner, 2026-12-16, "مگه قرار نشد انیمیشن بشه"): characters blink, talk
   when they speak, move; objects move (water, road, bars grow). Engine `modules/svg_anim.py` (frame(t) -> SVG, piped to
   ffmpeg; `video_editor` uses `<scene>.anim.mp4` instead of a camera move). Characters stay normal size in a full
