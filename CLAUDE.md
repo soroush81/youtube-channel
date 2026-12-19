@@ -152,6 +152,11 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   copy of a file with the same name. For changed lines, also send short clips of just those moments.
 - **Shorts captions** (owner, 2026-12-06, after checking on the phone): burned-in captions sit lower (bottom margin
   440 px of 1920, set in `modules/video_editor.py`), still clear of the Shorts title and buttons.
+- **Word captions** (owner, 2026-12-19, reference screenshots: "۱ تا سه هر چی میگه اون لحظه با همین فرمت"): burned-in
+  captions show only what is said at that moment, 1–3 words (never across a sentence end), bold rounded Nunito, white
+  with a dark outline, the word being spoken in yellow, a tiny pop on each new group (`video_editor.word_caption_events`;
+  `produce(burn_captions=...)` passes the narration word timings). Shorts: lower third (margin 440); long videos:
+  bottom centre (test sent; whether long videos burn them by default awaits the owner's OK). The SRT stays as well.
 - **Shorts keep the original full-screen look** (owner, 2026-12-16, after the bright "framed card" test,
   `modules/short_style_v2.py`: "این قاب داره رو خوشم نمیاد ... همین فرمت ویدیوی متحرک ... S5 و S6 که خوب ویو خورد"):
   full-screen moving illustrations as in S5/S6 (normal `produce(aspect="9:16")`). Don't use the framed style.

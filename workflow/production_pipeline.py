@@ -137,7 +137,7 @@ class Project:
         burn = (aspect == "9:16") if burn_captions is None else burn_captions
         tag = f"{'final' if final else 'preview'}_{aspect.replace(':', 'x')}"
         video = render_video(scenes, Path(manifest["audio"]), self.dir / "exports" / f"{self.id}_{tag}.mp4", aspect,
-                             preview=not final, captions=cues if burn else None,
+                             preview=not final, captions=manifest["words"] if burn else None,
                              work_dir=self.dir / "exports" / f"_work_{tag}")
         # scene clips are kept as a cache (exports/_work_*) so later fixes only re-render what changed
         self.checkpoint("ASSEMBLY", f"rendered {video.name}")

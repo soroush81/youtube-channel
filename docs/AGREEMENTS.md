@@ -168,3 +168,6 @@ Open items first. When one is done, move it to "Done" with the date.
   dark gradient background, countdown ring, big word-by-word captions with one yellow word): "این‌جور کیفیتیه برا
   تصاویر خوبه" ("this kind of quality is good for the visuals"). → Simple, cohesive flat style is the target
   (supports "Cohesion over detail"). Inspiration only: no copying of that channel's characters or look.
+- 2026-12-19 · Captions: owner, with two reference screenshots: "نه ا تا سه هر چی میگه اون احظه با همبن فرمت" → 1–3 spoken
+  words at a time, bold rounded white with dark outline, current word yellow. Built (`video_editor.word_caption_events`),
+  tests `exports/previews/caption_test_{16x9,9x16}_v2.mp4` sent. Long videos burning them by default: awaiting OK.

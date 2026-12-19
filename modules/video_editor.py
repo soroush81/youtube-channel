@@ -205,6 +205,9 @@ def build_ass(width: int, height: int, key_lines: list[tuple[float, float, str]]
     cap_size = int((46 if not vertical else 62) * s)
     cap_margin = int((70 if not vertical else 440) * s)  # 9:16: lower, still above the Shorts title/buttons (owner, 2026-12-06)
     key_margin_v = int(height * (0.26 if not vertical else 0.22))
+    word_size = int((66 if not vertical else 92) * s)      # word captions (owner 2026-12-19): 1-3 spoken words
+    word_ol = 6 if not vertical else 8
+    word_margin = int((54 if not vertical else 440) * s)
     # ASS colors are &HAABBGGRR. warm_light F2E6D8 -> D8E6F2 ; ink 14161A -> 1A1614
     head = f"""[Script Info]
 ScriptType: v4.00+
@@ -217,6 +220,7 @@ ScaledBorderAndShadow: yes
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Key,Nunito,{key_size},&H00D8E6F2,&H00D8E6F2,&H5A1A1614,&H5A1A1614,-1,0,0,0,100,100,0,0,3,{max(8, int(22 * s))},0,8,{int(120 * s)},{int(120 * s)},{key_margin_v},1
 Style: Caption,Inter Medium,{cap_size},&H00FFFFFF,&H00FFFFFF,&H501A1614,&H501A1614,0,0,0,0,100,100,0,0,3,{max(2, int(10 * s))},0,2,{int(160 * s)},{int(160 * s)},{cap_margin},1
+Style: Word,Nunito,{word_size},&H00FFFFFF,&H00FFFFFF,&H00221A16,&H8C000000,-1,0,0,0,100,100,1,0,1,{max(3, int(word_ol * s))},{max(1, int(3 * s))},2,{int(120 * s)},{int(120 * s)},{word_margin},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -235,12 +239,57 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     def _n(t: str) -> str:
         return re.sub(r"[^a-z0-9]", "", t.lower())
 
+    if captions and isinstance(captions[0], dict):          # word timings -> 1-3 word captions
+        ev += word_caption_events(captions)
+        captions = []
     for c in captions or []:
         # a caption that repeats an on-screen key line is redundant: the key line carries it
         if any(_n(c.text) and _n(c.text) in _n(k[2]) and c.start < k[1] and c.end > k[0] for k in key_lines):
             continue
         ev.append(f"Dialogue: 0,{_ass_time(c.start)},{_ass_time(c.end)},Caption,,0,0,0,,{_ass_escape(c.text)}")
     return head + "\n".join(ev) + "\n"
+
+
+WORD_YELLOW = "&H003BC3F5&"          # #F5C33B (ASS is BGR)
+
+
+def word_groups(words: list[dict], max_words: int = 3, max_chars: int = 18) -> list[list[dict]]:
+    """Groups of 1-3 spoken words; never across a sentence end or a paragraph."""
+    groups, cur = [], []
+    for w in words:
+        if not w.get("text", "").strip():
+            continue
+        if cur and (len(cur) == max_words or len(" ".join(x["text"] for x in cur + [w])) > max_chars
+                    or w.get("paragraph") != cur[-1].get("paragraph")):
+            groups.append(cur)
+            cur = []
+        cur.append(w)
+        if re.search(r"[.?!:;,]\W*$", w["text"].strip()):
+            groups.append(cur)
+            cur = []
+    if cur:
+        groups.append(cur)
+    return groups
+
+
+def word_caption_events(words: list[dict]) -> list[str]:
+    """Burned-in captions (owner, 2026-12-19, reference screenshots): what is said at that moment, 1-3 words, bold
+    rounded white with a dark outline, the word being spoken in yellow, a tiny pop when a new group starts."""
+    ev = []
+    groups = word_groups(words)
+    for gi, g in enumerate(groups):
+        nxt = groups[gi + 1][0]["start"] if gi + 1 < len(groups) else g[-1]["end"] + 0.6
+        g_end = min(nxt, g[-1]["end"] + 0.6)
+        for wi, w in enumerate(g):
+            st = w["start"]
+            en = g[wi + 1]["start"] if wi + 1 < len(g) else g_end
+            if en - st < 0.02:
+                continue
+            parts = [(f"{{\\c{WORD_YELLOW}}}{_ass_escape(x['text'])}{{\\c&H00FFFFFF&}}" if wj == wi else _ass_escape(x["text"]))
+                     for wj, x in enumerate(g)]
+            pop = "{\\fscx108\\fscy108\\t(0,90,\\fscx100\\fscy100)}" if wi == 0 else ""
+            ev.append(f"Dialogue: 0,{_ass_time(st)},{_ass_time(en)},Word,,0,0,0,,{pop}{' '.join(parts)}")
+    return ev
 
 
 def finalize(video: Path, narration: Path, out: Path, prof: RenderProfile, ass_file: Path | None,
