@@ -1,603 +1,576 @@
 1
-00:00:00,177 --> 00:00:04,760
-For two years, Nora has quit
-her job every single night.
+00:00:00,215 --> 00:00:01,968
+Nora quit her job last night.
 
 2
-00:00:04,800 --> 00:00:06,163
-Only in her head.
+00:00:02,008 --> 00:00:03,584
+And the night before.
 
 3
-00:00:07,286 --> 00:00:09,702
-She pictures her own little bakery.
+00:00:03,624 --> 00:00:06,010
+And every night for two years.
 
 4
-00:00:09,742 --> 00:00:11,383
-It feels wonderful.
+00:00:07,344 --> 00:00:08,859
+Only in her head.
 
 5
-00:00:11,463 --> 00:00:15,140
-And every morning,
-she goes back to the same desk.
+00:00:08,899 --> 00:00:11,422
+In there, she owns a little bakery.
 
 6
-00:00:15,354 --> 00:00:17,993
-She's doing what everyone
-says: think positive,
+00:00:11,462 --> 00:00:15,144
+Out here, the alarm goes off,
+and she's back at desk fourteen.
 
 7
-00:00:18,033 --> 00:00:19,152
-picture what you want.
+00:00:15,362 --> 00:00:17,157
+She's doing everything the posters say.
 
 8
-00:00:19,227 --> 00:00:22,114
-So why isn't positive
-thinking working for her?
+00:00:17,197 --> 00:00:19,094
+Dream big. Picture it.
 
 9
-00:00:22,154 --> 00:00:27,123
-Researchers have a surprising answer, and
-it has to do with that wonderful feeling.
+00:00:19,134 --> 00:00:22,058
+Believe it. So why hasn't
+one single thing changed?
 
 10
-00:00:27,163 --> 00:00:31,430
-And by the end, Nora will write one
-short sentence on a sticky note.
+00:00:22,098 --> 00:00:25,002
+Researchers think the answer
+is hiding in the best part:
 
 11
-00:00:31,470 --> 00:00:33,986
-It starts with the word "If."
+00:00:25,042 --> 00:00:26,418
+the good feeling.
 
 12
-00:00:34,026 --> 00:00:35,431
-Hold on to that word.
+00:00:26,458 --> 00:00:29,178
+One short sentence is going
+to change her evenings.
 
 13
-00:00:35,626 --> 00:00:37,465
-Maybe you have a dream like hers.
+00:00:29,218 --> 00:00:30,597
+She just doesn't know it yet.
 
 14
-00:00:37,505 --> 00:00:40,560
-A new job, a move, something you'd build.
+00:00:30,637 --> 00:00:32,570
+It starts with "If."
 
 15
-00:00:40,600 --> 00:00:42,952
-You think about it all the time.
+00:00:32,610 --> 00:00:35,516
+And by the time Nora writes hers,
+you can write yours too.
 
 16
-00:00:42,992 --> 00:00:44,642
-You just haven't started.
+00:00:35,732 --> 00:00:36,940
+Maybe you have one too.
 
 17
-00:00:44,848 --> 00:00:46,338
-Every night it's the same.
+00:00:36,980 --> 00:00:38,812
+A dream you visit every night.
 
 18
-00:00:46,378 --> 00:00:48,269
-Nora scrolls through bakery photos.
+00:00:38,852 --> 00:00:42,204
+You know the colors, the music,
+the first thing you'd say.
 
 19
-00:00:48,309 --> 00:00:49,730
-She sketches a logo.
+00:00:42,244 --> 00:00:44,430
+You just haven't taken step one.
 
 20
-00:00:49,770 --> 00:00:52,756
-She imagines the smell of
-bread at six in the morning.
+00:00:44,641 --> 00:00:45,881
+Here's Nora's night.
 
 21
-00:00:52,796 --> 00:00:57,480
-And the first stranger who says,
-"This is the best thing I've ever eaten."
+00:00:45,921 --> 00:00:48,057
+Eleven p.m. Bakery videos.
 
 22
-00:00:57,690 --> 00:00:59,124
-Then she falls asleep happy.
+00:00:48,097 --> 00:00:49,785
+She names her sourdough.
 
 23
-00:00:59,164 --> 00:01:01,209
-Like she did something today.
+00:00:49,825 --> 00:00:51,257
+She picks the font for the sign.
 
 24
-00:01:01,414 --> 00:01:05,534
-At lunch, her friend Jess asks, "Did you
-call about that empty shop on the corner?"
+00:00:51,297 --> 00:00:54,611
+She hears a stranger say, "This is
+the best thing I've ever eaten."
 
 25
-00:01:05,574 --> 00:01:07,217
-Nora smiles.
+00:00:54,817 --> 00:00:56,057
+She falls asleep smiling.
 
 26
-00:01:07,257 --> 00:01:09,495
-"Not yet. Soon."
+00:00:56,097 --> 00:00:58,011
+Like she did something today.
 
 27
-00:01:09,535 --> 00:01:11,820
-She's said "soon" for months.
+00:00:58,218 --> 00:00:59,058
+Monday lunch.
 
 28
-00:01:12,025 --> 00:01:12,907
-She isn't lazy.
+00:00:59,098 --> 00:01:00,714
+Her best friend Jess leans in.
 
 29
-00:01:12,947 --> 00:01:14,803
-She works hard all day.
+00:01:00,754 --> 00:01:02,882
+"Did you call about the
+empty shop on the corner?"
 
 30
-00:01:14,843 --> 00:01:17,226
-The bakery is the thing she wants most.
+00:01:02,922 --> 00:01:04,746
+"Not yet. Soon."
 
 31
-00:01:17,266 --> 00:01:20,206
-So why is it the one
-thing she never touches?
+00:01:04,786 --> 00:01:07,468
+Jess has been hearing
+"soon" since last spring.
 
 32
-00:01:20,412 --> 00:01:25,506
-In 2002, psychologists Gabriele
-Oettingen and Doris Mayer looked at this.
+00:01:07,677 --> 00:01:08,821
+Nora isn't lazy.
 
 33
-00:01:25,546 --> 00:01:29,443
-They asked young graduates in Germany
-how they pictured finding a job,
+00:01:08,861 --> 00:01:11,573
+She's the first one in
+and the last one out.
 
 34
-00:01:29,483 --> 00:01:31,096
-then checked on them two years later.
+00:01:11,613 --> 00:01:14,335
+And here's the part
+she'd never say out loud:
 
 35
-00:01:31,136 --> 00:01:35,342
-Those whose daydreams were the most
-positive had sent fewer applications.
+00:01:14,375 --> 00:01:16,693
+in her head, the bakery can't fail.
 
 36
-00:01:35,382 --> 00:01:37,346
-They'd gotten fewer job offers.
+00:01:16,733 --> 00:01:18,551
+Out here, it could.
 
 37
-00:01:37,386 --> 00:01:39,723
-And they were earning less money.
+00:01:18,757 --> 00:01:20,138
+Here's the strange part.
 
 38
-00:01:39,932 --> 00:01:42,504
-They found the same pattern
-in students with a crush,
+00:01:20,178 --> 00:01:22,829
+Researchers followed young
+graduates for two years.
 
 39
-00:01:42,544 --> 00:01:46,152
-students before an exam,
-and patients recovering from hip surgery.
+00:01:22,869 --> 00:01:26,525
+The ones with the brightest daydreams
+about a new job sent fewer applications.
 
 40
-00:01:46,192 --> 00:01:49,295
-The brighter the fantasy,
-the less got done.
+00:01:26,565 --> 00:01:27,958
+Got fewer offers.
 
 41
-00:01:49,501 --> 00:01:50,504
-But here's the key.
+00:01:27,998 --> 00:01:29,375
+Earned less money.
 
 42
-00:01:50,544 --> 00:01:53,899
-Believing you can do it,
-based on what you've done before,
+00:01:29,586 --> 00:01:32,586
+Crushes, exams, even
+recovering from surgery:
 
 43
-00:01:53,939 --> 00:01:56,539
-went with more effort, not less.
+00:01:32,626 --> 00:01:34,956
+the prettier the dream, the less got done.
 
 44
-00:01:56,579 --> 00:01:58,411
-The problem wasn't hope.
+00:01:35,153 --> 00:01:38,300
+But believing you could do it,
+because you'd done hard things before?
 
 45
-00:01:58,451 --> 00:02:01,513
-It was the dreaming that
-floats free of what it takes.
+00:01:38,340 --> 00:01:40,907
+That went with more effort, not less.
 
 46
-00:02:01,553 --> 00:02:05,997
-The authors suggest that for hard goals,
-the dream tempts people to enjoy the
+00:01:41,019 --> 00:01:42,882
+So hope isn't the villain.
 
 47
-00:02:06,037 --> 00:02:08,533
-future now, instead of
-doing the hard part.
+00:01:42,922 --> 00:01:43,881
+Nora scrolls on.
 
 48
-00:02:08,723 --> 00:02:10,436
-Remember that wonderful feeling?
+00:01:43,921 --> 00:01:45,209
+Another bakery video.
 
 49
-00:02:10,476 --> 00:02:11,629
-Here's the twist.
+00:01:45,249 --> 00:01:46,249
+She saves it.
 
 50
-00:02:11,669 --> 00:02:13,251
-It isn't a bonus.
+00:01:46,361 --> 00:01:47,294
+And here's the twist.
 
 51
-00:02:13,291 --> 00:02:14,817
-It might be the problem.
+00:01:47,334 --> 00:01:50,631
+That wonderful feeling isn't the reward.
 
 52
-00:02:15,030 --> 00:02:18,514
-In experiments by Heather
-Kappes and Gabriele Oettingen,
+00:01:50,671 --> 00:01:52,115
+It might be the problem.
 
 53
-00:02:18,554 --> 00:02:22,486
-students who imagined an ideal
-future felt less energized afterward.
+00:01:52,320 --> 00:01:55,974
+In other experiments, people who pictured
+a perfect future walked away with less
 
 54
-00:02:22,526 --> 00:02:26,148
-One even found that their blood
-pressure, a sign of energy,
+00:01:56,014 --> 00:01:59,512
+energy. In one, their blood
+pressure actually dropped.
 
 55
-00:02:26,188 --> 00:02:30,642
-went down. And students who pictured a
-perfect week said they got less done that
+00:01:59,552 --> 00:02:03,258
+And those who pictured a perfect
+week got less done that week.
 
 56
-00:02:30,682 --> 00:02:31,443
-week.
+00:02:03,464 --> 00:02:06,471
+Your brain gets a taste of
+the win, and it relaxes,
 
 57
-00:02:31,483 --> 00:02:33,975
-It's as if the dream gives
-you a small taste of the win.
+00:02:06,511 --> 00:02:07,994
+like the work is already done.
 
 58
-00:02:34,015 --> 00:02:36,869
-Your mind relaxes, like
-the work is already done.
+00:02:08,034 --> 00:02:09,912
+That's Nora at eleven p.m.
 
 59
-00:02:36,909 --> 00:02:40,289
-That's exactly how Nora
-feels at eleven every night.
+00:02:09,952 --> 00:02:11,488
+Totally relaxed.
 
 60
-00:02:40,506 --> 00:02:43,921
-Then, one Saturday, Nora walks
-past the shop on the corner.
+00:02:11,528 --> 00:02:12,610
+Zero loaves.
 
 61
-00:02:43,961 --> 00:02:45,875
-There's a new sign in the window.
+00:02:12,821 --> 00:02:16,143
+Then, one Saturday, she walks
+past the shop on the corner.
 
 62
-00:02:45,915 --> 00:02:48,617
-Someone else is opening a café there.
+00:02:17,144 --> 00:02:18,288
+There's a sign in the window.
 
 63
-00:02:49,622 --> 00:02:51,356
-That night, she calls Jess.
+00:02:18,328 --> 00:02:20,104
+"Coming soon: a café."
 
 64
-00:02:51,396 --> 00:02:53,826
-"I've been thinking about
-this for two years!"
+00:02:20,144 --> 00:02:22,130
+Someone else's.
 
 65
-00:02:53,866 --> 00:02:55,982
-Jess is quiet for a second.
+00:02:22,342 --> 00:02:23,936
+That night, she calls Jess.
 
 66
-00:02:56,022 --> 00:02:59,785
-Then she says, gently, "Thinking about it,
+00:02:24,030 --> 00:02:27,918
+"Two years! I've been thinking
+about this for two years!"
 
 67
-00:02:59,825 --> 00:03:01,072
-or planning it?"
+00:02:27,958 --> 00:02:31,601
+A pause. Then Jess,
+gently: "Thinking about it?
 
 68
-00:03:01,284 --> 00:03:04,317
-It stings. Because she knows the answer.
+00:02:31,641 --> 00:02:32,744
+Or planning it?"
 
 69
-00:03:04,527 --> 00:03:05,565
-So what does work?
+00:02:32,962 --> 00:02:34,194
+Nora doesn't answer.
 
 70
-00:03:05,605 --> 00:03:07,177
-Not dreaming less.
+00:02:34,234 --> 00:02:35,452
+She doesn't have to.
 
 71
-00:03:07,217 --> 00:03:09,959
-Dreaming, and then going one step further.
+00:02:35,651 --> 00:02:37,123
+So what actually works?
 
 72
-00:03:09,999 --> 00:03:12,932
-In a small study by Angela
-Duckworth and colleagues,
+00:02:37,163 --> 00:02:38,235
+Not dreaming less.
 
 73
-00:03:12,972 --> 00:03:16,568
-high school students spent thirty minutes
-on a writing exercise before a big test.
+00:02:38,275 --> 00:02:39,857
+Dreaming, plus two more steps.
 
 74
-00:03:16,608 --> 00:03:18,064
-It had three steps.
+00:02:39,897 --> 00:02:43,133
+Researchers taught it to high
+school students before a big test.
 
 75
-00:03:18,275 --> 00:03:20,058
-First, picture the best outcome.
+00:02:43,342 --> 00:02:45,756
+Step one: picture the best outcome.
 
 76
-00:03:20,098 --> 00:03:22,705
-Then, picture the obstacle
-that stands in the way.
+00:02:45,796 --> 00:02:48,136
+Enjoy it. Really.
 
 77
-00:03:22,745 --> 00:03:24,059
-Not out in the world.
+00:02:48,339 --> 00:02:50,659
+Step two: picture the obstacle.
 
 78
-00:03:24,099 --> 00:03:27,070
-Inside you. That second step matters.
+00:02:50,699 --> 00:02:51,835
+Not the economy.
 
 79
-00:03:27,110 --> 00:03:30,166
-The dream alone tells your
-mind, "We're already there."
+00:02:51,875 --> 00:02:52,827
+Not bad luck.
 
 80
-00:03:30,206 --> 00:03:32,879
-The obstacle answers, "Not yet.
+00:02:52,867 --> 00:02:54,283
+The thing inside you.
 
 81
-00:03:32,919 --> 00:03:34,595
-Something has to happen first."
+00:02:54,323 --> 00:02:56,555
+The dream tells your brain, "We made it."
 
 82
-00:03:34,801 --> 00:03:37,903
-Nora's dream has never
-had a "not yet" in it.
+00:02:56,595 --> 00:02:58,629
+The obstacle says, "Not yet."
 
 83
-00:03:37,943 --> 00:03:41,173
-Every night, it ends at
-the line out the door.
+00:02:58,669 --> 00:03:01,069
+That "not yet" is what wakes you up.
 
 84
-00:03:41,367 --> 00:03:43,309
-The third step is the plan.
+00:03:01,269 --> 00:03:04,003
+Nora's dream has never had a "not yet."
 
 85
-00:03:43,349 --> 00:03:44,979
-Not "I'll try harder."
+00:03:04,043 --> 00:03:06,703
+It always ends at the line out the door.
 
 86
-00:03:45,019 --> 00:03:49,223
-A plan with two halves: "If this
-happens, then I will do this."
+00:03:06,916 --> 00:03:09,662
+Step three: one plan with two halves.
 
 87
-00:03:49,263 --> 00:03:52,440
-The "if" is the exact moment
-the obstacle shows up.
+00:03:09,764 --> 00:03:11,772
+"If this happens, then I'll do that."
 
 88
-00:03:52,480 --> 00:03:55,918
-The "then" is one small
-thing you'll do right then.
+00:03:11,812 --> 00:03:14,556
+The "if" is the exact
+moment you usually slip.
 
 89
-00:03:55,958 --> 00:03:58,023
-You decide once, ahead of time.
+00:03:14,596 --> 00:03:16,780
+The "then" is one small move.
 
 90
-00:03:58,063 --> 00:04:01,240
-So when the moment comes,
-you don't have to argue with yourself.
+00:03:16,820 --> 00:03:20,071
+You decide once, ahead of time,
+so when the moment comes,
 
 91
-00:04:01,280 --> 00:04:04,753
-The researchers describe these
-plans as helping people get started,
+00:03:20,111 --> 00:03:21,438
+there's nothing to argue about.
 
 92
-00:04:04,793 --> 00:04:06,104
-and stay on track.
+00:03:21,646 --> 00:03:23,321
+And the students who did all three steps?
 
 93
-00:04:06,313 --> 00:04:10,020
-Over the summer, the students who did
-all three steps completed more than sixty
+00:03:23,361 --> 00:03:27,400
+They finished more than sixty percent
+more practice questions that summer.
 
 94
-00:04:10,060 --> 00:04:11,726
-percent more practice questions.
-
-95
-00:04:11,766 --> 00:04:14,284
-That's compared with students
-who wrote a different essay.
-
-96
-00:04:14,485 --> 00:04:15,540
+00:03:27,605 --> 00:03:28,628
 So Nora tries it.
 
+95
+00:03:28,668 --> 00:03:30,215
+Step one is easy.
+
+96
+00:03:30,255 --> 00:03:32,783
+Warm bread. Her name on the sign.
+
 97
-00:04:15,580 --> 00:04:17,575
-The best outcome is easy.
+00:03:32,993 --> 00:03:34,745
+Step two hurts.
 
 98
-00:04:17,615 --> 00:04:21,413
-Warm bread, her name on a
-sign, a line out the door.
-
-99
-00:04:21,617 --> 00:04:22,829
-The obstacle is harder.
-
-100
-00:04:22,869 --> 00:04:24,662
+00:03:34,785 --> 00:03:36,473
 What's really stopping her?
 
+99
+00:03:36,513 --> 00:03:38,799
+Not money. Not time.
+
+100
+00:03:38,839 --> 00:03:39,977
+It's seven p.m.
+
 101
-00:04:24,702 --> 00:04:26,818
-It isn't money, not yet.
+00:03:40,017 --> 00:03:43,481
+She gets home tired, grabs her
+phone, and the night is gone.
 
 102
-00:04:26,858 --> 00:04:30,516
-It's this: she gets home
-tired, picks up her phone,
+00:03:43,521 --> 00:03:46,031
+And under that, the quiet part again.
 
 103
-00:04:30,556 --> 00:04:32,047
-and the evening is gone.
-
-104
-00:04:32,087 --> 00:04:34,377
-And under that, a quieter fear.
-
-105
-00:04:34,417 --> 00:04:37,798
+00:03:46,071 --> 00:03:49,563
 If she really tries, she might
 find out it doesn't work.
 
+104
+00:03:49,777 --> 00:03:51,106
+Then she writes on a sticky note.
+
+105
+00:03:51,146 --> 00:03:52,528
+That's the sentence.
+
 106
-00:04:37,995 --> 00:04:39,849
-Then she writes one line on a sticky note.
+00:03:52,568 --> 00:03:54,669
+"If I get home tired
+and reach for my phone,
 
 107
-00:04:39,889 --> 00:04:41,683
-Remember that word from the beginning?
-
-108
-00:04:41,723 --> 00:04:45,690
-Here it is. "If I get home
-tired and reach for my phone,
-
-109
-00:04:45,730 --> 00:04:47,816
+00:03:54,709 --> 00:03:56,633
 then I'll bake one recipe."
 
+108
+00:03:56,673 --> 00:03:57,947
+On the fridge it goes.
+
+109
+00:03:58,161 --> 00:03:59,481
+Tuesday. Seven p.m.
+
 110
-00:04:47,856 --> 00:04:49,514
-She sticks it on the fridge.
+00:03:59,521 --> 00:04:02,716
+Bag down. Her hand is already
+reaching for the phone.
 
 111
-00:04:49,719 --> 00:04:51,070
-Tuesday, seven p.m.
+00:04:02,756 --> 00:04:04,553
+Then she sees the yellow note.
 
 112
-00:04:51,110 --> 00:04:54,799
-She walks in, drops her bag, and her
-hand goes straight for the screen.
-
-113
-00:04:54,839 --> 00:04:56,966
-Then she sees the note.
-
-114
-00:04:57,006 --> 00:04:58,977
+00:04:04,593 --> 00:04:06,697
 She doesn't have to decide anything.
 
-115
-00:04:59,017 --> 00:05:00,270
+113
+00:04:06,737 --> 00:04:08,318
 It's already decided.
 
+114
+00:04:08,358 --> 00:04:11,275
+Phone down. Flour out.
+
+115
+00:04:11,477 --> 00:04:14,167
+One honest note: these were small studies,
+
 116
-00:05:00,310 --> 00:05:02,908
-She puts it down and gets out the flour.
+00:04:14,207 --> 00:04:16,797
+often with students,
+and some only show links,
 
 117
-00:05:03,112 --> 00:05:04,811
-A few honest limits.
+00:04:16,837 --> 00:04:20,815
+not cause. Nora is one
+story, not a promise.
 
 118
-00:05:04,851 --> 00:05:07,959
-The first study measured links, not cause.
+00:04:21,018 --> 00:04:22,791
+So here's what to steal from Nora.
 
 119
-00:05:07,999 --> 00:05:10,916
-The energy experiments were
-short, and with students.
-
-120
-00:05:10,956 --> 00:05:13,535
-And the planning study
-was small, at one school,
-
-121
-00:05:13,575 --> 00:05:14,620
-with teenagers.
-
-122
-00:05:14,660 --> 00:05:18,180
-Nora's story is one
-example, not a promise.
-
-123
-00:05:18,392 --> 00:05:20,451
-So, three things to take from Nora.
-
-124
-00:05:20,646 --> 00:05:22,498
+00:04:22,831 --> 00:04:24,476
 First, keep the dream.
 
-125
-00:05:22,538 --> 00:05:25,487
-Just treat it as a starting
-line, not the finish.
+120
+00:04:24,516 --> 00:04:27,028
+It's the starting line, not the finish.
 
-126
-00:05:25,691 --> 00:05:28,920
-Second, name the real obstacle,
+121
+00:04:27,232 --> 00:04:30,552
+Second, find your real obstacle,
 the one inside you.
 
-127
-00:05:28,960 --> 00:05:31,506
-Be honest, and be kind about it.
+122
+00:04:30,592 --> 00:04:32,730
+And be kind about it.
 
-128
-00:05:31,708 --> 00:05:35,393
+123
+00:04:32,934 --> 00:04:37,033
 Third, write one "if, then"
 plan for that exact moment.
 
-129
-00:05:35,433 --> 00:05:38,149
-Specific beats big and vague.
+124
+00:04:37,073 --> 00:04:39,648
+Small and specific beats big and vague.
 
-130
-00:05:38,367 --> 00:05:41,596
-Two months later, Nora has a
-small table at a Saturday market.
+125
+00:04:39,861 --> 00:04:40,749
+Two months later.
 
-131
-00:05:41,636 --> 00:05:43,266
+126
+00:04:40,789 --> 00:04:43,112
+A folding table at a Saturday market.
+
+127
+00:04:43,152 --> 00:04:44,301
 Twelve loaves.
 
-132
-00:05:43,306 --> 00:05:46,327
-By noon, a stranger takes a bite and says,
+128
+00:04:44,341 --> 00:04:46,831
+By noon, a stranger takes a bite.
 
-133
-00:05:46,367 --> 00:05:47,869
-"This is really good."
+129
+00:04:47,110 --> 00:04:48,871
+"Okay. This is really good."
 
-134
-00:05:48,881 --> 00:05:50,772
-She still dreams about
+130
+00:04:49,886 --> 00:04:52,006
+Nora still dreams about
 the bakery at night.
 
-135
-00:05:50,812 --> 00:05:53,792
+131
+00:04:52,046 --> 00:04:54,680
 But now the dream ends with "If."
 
-136
-00:05:54,010 --> 00:05:56,725
-And if your nights are
+132
+00:04:54,887 --> 00:04:57,112
+If you've ever lived a
+whole dream in your head,
+
+133
+00:04:57,152 --> 00:04:58,540
+this channel is for you.
+
+134
+00:04:58,580 --> 00:05:01,234
+Follow. And if your nights are
 where your plans go to hide,
 
-137
-00:05:56,765 --> 00:05:58,990
+135
+00:05:01,274 --> 00:05:03,137
 that story is right here.

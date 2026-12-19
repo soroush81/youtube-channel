@@ -46,3 +46,4 @@ Open items first. When one is done, move it to "Done" with the date.
 - Owner: "اونجایی که میگه why hasn't one single thing changed ... جای یه جمله خالیه که بیننده رو تا اخر ویدیو نگه داره ... طبیعیترینش".
 - Added (v009, one paragraph re-recorded): "And by the time Nora writes hers, you can write yours too." Owner: "اره ... خوبه".
 - Rule for future scripts: right after the hook's soft loop, one natural line that tells the viewer what *they* will get by staying (tied to the story's payoff and true to the tips), never "stay till the end".
+- 2026-12-19: final approved after preview v2 ("خوبه"). Upload package + library updated (5:03). Owner replaces the old upload with this one; end screen → video 5.
