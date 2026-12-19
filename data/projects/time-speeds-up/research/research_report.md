@@ -20,7 +20,6 @@ Updated: 2026-12-19T15:00:00+00:00
 
 - **minor** ¶3: mentions research; confirm it is framed as interpretation — “Researchers have a surprising suspect.”
 - **minor** ¶9: mentions research; confirm it is framed as interpretation — “Researchers tried a tiny version of Lena's year.”
-- **critical** ¶9: claim without source tag — “Half of them hunted for the same digit in every row.”
-- **minor** ¶12: mentions research; confirm it is framed as interpretation — “In one study, the routine task felt longer while people were watching the clock.”
-- **minor** ¶16: mentions research; confirm it is framed as interpretation — “That's what the researchers think is going on.”
-- **minor** ¶20: mentions research; confirm it is framed as interpretation — “A psychologist wrote about this back in 1890.”
+- **minor** ¶13: mentions research; confirm it is framed as interpretation — “In one study, the routine task felt longer while people were watching the clock.”
+- **minor** ¶17: mentions research; confirm it is framed as interpretation — “That's what the researchers think is going on.”
+- **minor** ¶21: mentions research; confirm it is framed as interpretation — “A psychologist wrote about this back in 1890.”

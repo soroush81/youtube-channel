@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T14:55:18+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/time-speeds-up/scripts/script_v001.md",
+      "sha256": "cbbca91ad9ee81294eac694aff4bf7e88594f8e224655bab920b858fb2e5659e",
+      "notes": "Owner: 'Approve time script' after reading the full v001 in chat with the ~2,225-credit estimate (one [S1] tag added after approval; spoken text unchanged)"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T14:55:18+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/time-speeds-up/scripts/script_v001.md",
+      "sha256": "cbbca91ad9ee81294eac694aff4bf7e88594f8e224655bab920b858fb2e5659e",
+      "notes": "Owner: 'Approve time script' after reading the full v001 in chat with the ~2,225-credit estimate (one [S1] tag added after approval; spoken text unchanged)",
+      "event": "approved"
+    }
+  ]
+}

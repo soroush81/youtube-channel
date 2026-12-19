@@ -35,7 +35,7 @@ She tries May. Nothing. June. Nothing. July is just a hot bus. Twelve months, an
 
 ## INSIGHT
 <!-- visual: two rows of digits; in one, the same 5 is circled every row; in the other, a new digit each row; two stopwatches -->
-Researchers tried a tiny version of Lena's year. People spent two minutes counting digits on a page. Half of them hunted for the same digit in every row. The rest, a different one each row. Same task. Same clock. [S1]
+Researchers tried a tiny version of Lena's year. People spent two minutes counting digits on a page. Half of them hunted for the same digit in every row. [S1] The rest, a different one each row. Same task. Same clock. [S1]
 
 <!-- visual: the "same digit" stopwatch shrinks; Lena's nine bus stops blur into one -->
 Afterwards, the "same digit" people remembered those two minutes as shorter. [S1] Less change. Less time. Lena's bus has nine stops. Her memory has one.
