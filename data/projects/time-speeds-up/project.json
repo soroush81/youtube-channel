@@ -26,7 +26,7 @@
       "why-we-stay-up-late"
     ]
   },
-  "stage": "AUDIO_QC",
+  "stage": "VISUALS",
   "created_at": "2026-12-19T14:43:45+00:00",
   "history": [
     {
@@ -101,6 +101,29 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 289.25
+    },
+    {
+      "ts": "2026-12-19T15:34:57+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/time-speeds-up/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-19T15:35:01+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/time-speeds-up/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-19T15:35:29+00:00",
+      "stage": "SUBTITLES",
+      "event": "124 cues, 14 issues"
+    },
+    {
+      "ts": "2026-12-19T15:35:40+00:00",
+      "stage": "VISUALS",
+      "event": "32 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/time-speeds-up/visuals/storyboard_16x9.png"
     }
   ],
   "narration_tempo": 1.2
