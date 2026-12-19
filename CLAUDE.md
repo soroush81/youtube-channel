@@ -232,6 +232,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Missing cached segments** (container replaced): rebuild the unchanged raw segments from the approved audio (cut per
   segment, undo the tempo with `atempo`, write the alignment from the word timings) so only changed paragraphs cost credits.
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
+  **At most one long video a week, and only from a winning Short** (owner, 2026-12-19: "الان که فقط شورتا دیده میشه ... ویدیوی لانگو هفته ای یه بار بیشتر نذاریم" → "آره ثبتش کن"; Shorts ~1,100 views and the only subs, long videos 30–300 impressions):
+  a long video is made only from a Short that proved itself (stayed to watch ≥ 60% or brought subscribers); a week with no
+  winning Short has no new long video, and the effort goes to Shorts. Long videos are kept (watch hours for monetization).
 
 - **Rules from the animated-refresh branch (2026-12-13/14, merged 2026-12-19):**
   - **Research credits go in the description, not the narration** (owner, 2026-12-13: "اسم محققا و دانشگاه و تایتلو نگیم

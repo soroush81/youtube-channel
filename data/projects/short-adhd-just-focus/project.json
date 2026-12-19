@@ -22,7 +22,7 @@
     "created_at": "2026-11-29T20:13:17+00:00",
     "similar_to": []
   },
-  "stage": "FINAL_QC",
+  "stage": "FINAL_APPROVED",
   "created_at": "2026-12-19T20:43:08+00:00",
   "source_video": "adhd-just-focus",
   "history": [
@@ -120,6 +120,11 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-adhd-just-focus/exports/short-adhd-just-focus_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-19T22:28:53+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat)"
     }
   ]
 }

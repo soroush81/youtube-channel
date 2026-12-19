@@ -110,7 +110,7 @@ papers only.
 
 | Code | Format | Length | Frequency | Cost | Purpose |
 |---|---|---|---|---|---|
-| **A** | Flagship story (current format) | 8–9 min | 1/week | ~3,000 TTS credits | Watch hours, subscribers, brand |
+| **A** | Flagship story (current format) | 8–9 min | max 1/week, only from a winning Short (2026-12-19) | ~3,000 TTS credits | Watch hours, subscribers, brand |
 | **B** | Short cut from the flagship (`modules/short_excerpt.py`) | 30–60 s | 3/week | 0 TTS | Discovery, link to A |
 | **C** | Stand-alone Short on one study (new narration) | 30–45 s | optional, from month 2 | ~300–500 credits | Test topics cheaply before a flagship |
 | **D** | Story collection ("The Stories We Tell Ourselves, Vol. 1": 4–5 past stories + new connecting narration) | 30–45 min | monthly, from ~video 8 | ~500 credits for the bridges | Watch-hour engine for night viewing |

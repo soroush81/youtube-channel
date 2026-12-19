@@ -188,3 +188,6 @@ Open items first. When one is done, move it to "Done" with the date.
   Ben = Will / Liam / Roger; files exports/previews/short-adhd_*_voices_v1.mp3. Waiting for the owner's picks.
 
 - 2026-12-19 · ADHD Short closing line: owner asked to point viewers to the long video ("تو جمله اخر اینم بگیم که اگه میخوای بدونی چطور این کارو کرد ویدیوی زیر این شورتو ببین"); chose option C and approved the recording ("همون سی خوبه، تأیید، ضبطش کن"): "What actually helped her? It's in the full story, linked below. If this felt familiar, follow." 150 credits (3 takes, take 1 used at tempo 1.2, ~181 wpm). Rule for all excerpt Shorts added to CLAUDE.md.
+
+- 2026-12-19 · Long-video cadence: owner ("الان که فقط شورتا دیده میشه پ بانگا نه بهتر نیست کلا ویدیوی لانگو هفته ای یه بار بیشتر نذاریم؟" → "آره ثبتش کن"): at most one long video a week, only from a winning Short (stayed to watch ≥ 60% or subscribers); no winner → no long video that week. Current candidate: Short k.
+- 2026-12-19 · ADHD Short (S8-anim) final approved ("آره ثبتش کن، پکیج شورت هم بساز"); upload package built; proposed Mon 2027-01-04 19:30 NL, Related video = video 8.

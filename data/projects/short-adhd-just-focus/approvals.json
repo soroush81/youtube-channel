@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-adhd-just-focus/scripts/script_v003.md",
       "sha256": "209da3a06f0d98b70ae798c928fdc6d34609935226e82be01c31b0b39a696452",
       "notes": "v003 = v002 with the closing line changed to option C, chosen and approved by the owner ('همون سی خوبه، تأیید، ضبطش کن', 2026-12-19). Rest of the text as approved before; full text was shown to the owner."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T22:28:53+00:00",
+      "artifact": "data/projects/short-adhd-just-focus/exports/short-adhd-just-focus_final_9x16.mp4",
+      "sha256": "f29d6a7649639341d8c6e615e1bee1987ed676c18d7255575f046a7ff2b537bc",
+      "notes": "v3 with closing line C; owner: 'آره ثبتش کن، پکیج شورت هم بساز' (2026-12-19)"
     }
   },
   "log": [
@@ -26,6 +34,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-adhd-just-focus/scripts/script_v003.md",
       "sha256": "209da3a06f0d98b70ae798c928fdc6d34609935226e82be01c31b0b39a696452",
       "notes": "v003 = v002 with the closing line changed to option C, chosen and approved by the owner ('همون سی خوبه، تأیید، ضبطش کن', 2026-12-19). Rest of the text as approved before; full text was shown to the owner.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T22:28:53+00:00",
+      "artifact": "data/projects/short-adhd-just-focus/exports/short-adhd-just-focus_final_9x16.mp4",
+      "sha256": "f29d6a7649639341d8c6e615e1bee1987ed676c18d7255575f046a7ff2b537bc",
+      "notes": "v3 with closing line C; owner: 'آره ثبتش کن، پکیج شورت هم بساز' (2026-12-19)",
       "event": "approved"
     }
   ]
