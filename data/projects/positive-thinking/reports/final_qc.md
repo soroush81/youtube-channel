@@ -1,30 +1,30 @@
 # Final QC — PASS
 
 - Video: `/home/user/youtube-channel/data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4` (16:9, final)
-- Duration: 5.02 min · Production cost: $0.91
+- Duration: 5.05 min · Production cost: $0.94
 - Approval: FINAL approved
 
 ## Issues
 
-- **minor** [subtitles] cue 7: reading speed 21.3 chars/s
-- **minor** [subtitles] cue 13: reading speed 20.2 chars/s
-- **minor** [subtitles] cue 22: reading speed 22.3 chars/s
-- **minor** [subtitles] cue 23: reading speed 20.2 chars/s
+- **minor** [subtitles] cue 7: reading speed 21.7 chars/s
+- **minor** [subtitles] cue 13: reading speed 21.0 chars/s
+- **minor** [subtitles] cue 23: reading speed 22.3 chars/s
 - **minor** [subtitles] cue 24: reading speed 20.2 chars/s
-- **minor** [subtitles] cue 28: reading speed 23.5 chars/s
-- **minor** [subtitles] cue 38: reading speed 21.3 chars/s
-- **minor** [subtitles] cue 43: reading speed 21.9 chars/s
-- **minor** [subtitles] cue 49: reading speed 22.5 chars/s
-- **minor** [subtitles] cue 52: reading speed 21.9 chars/s
-- **minor** [subtitles] cue 56: reading speed 20.2 chars/s
-- **minor** [subtitles] cue 61: reading speed 25.3 chars/s
-- **minor** [subtitles] cue 90: reading speed 23.3 chars/s
-- **minor** [subtitles] cue 91: reading speed 24.5 chars/s
-- **minor** [subtitles] cue 103: reading speed 24.8 chars/s
-- **minor** [subtitles] cue 105: reading speed 20.9 chars/s
-- **minor** [subtitles] cue 129: reading speed 20.8 chars/s
-- **minor** [subtitles] cue 131: reading speed 21.6 chars/s
-- **minor** [subtitles] cue 133: reading speed 22.2 chars/s
+- **minor** [subtitles] cue 25: reading speed 20.2 chars/s
+- **minor** [subtitles] cue 29: reading speed 23.5 chars/s
+- **minor** [subtitles] cue 39: reading speed 21.3 chars/s
+- **minor** [subtitles] cue 44: reading speed 21.9 chars/s
+- **minor** [subtitles] cue 50: reading speed 22.5 chars/s
+- **minor** [subtitles] cue 53: reading speed 21.9 chars/s
+- **minor** [subtitles] cue 57: reading speed 20.2 chars/s
+- **minor** [subtitles] cue 62: reading speed 25.3 chars/s
+- **minor** [subtitles] cue 91: reading speed 23.4 chars/s
+- **minor** [subtitles] cue 92: reading speed 24.5 chars/s
+- **minor** [subtitles] cue 104: reading speed 24.8 chars/s
+- **minor** [subtitles] cue 106: reading speed 20.9 chars/s
+- **minor** [subtitles] cue 130: reading speed 20.8 chars/s
+- **minor** [subtitles] cue 132: reading speed 21.6 chars/s
+- **minor** [subtitles] cue 134: reading speed 22.2 chars/s
 - **minor** [thumbnail] Low contrast (3.25:1, want ≥ 4.5:1).
 - **major** [compliance:violence_mentions] “blood” … 'uture walked away with less energy. In one, their blood pressure actually dropped. And those who pictured'
 - **major** [compliance:violence_mentions] “blood” … ' (2011), Educational Psychology A sign of energy (blood pressure) went down Kappes &amp; Oettingen (2011)'

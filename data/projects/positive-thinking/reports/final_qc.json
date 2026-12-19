@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T10:50:22+00:00",
+  "checked_at": "2026-12-19T11:35:45+00:00",
   "video": "/home/user/youtube-channel/data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4",
   "aspect": "16:9",
   "mode": "final",
@@ -8,25 +8,19 @@
     {
       "severity": "minor",
       "cue": 7,
-      "message": "cue 7: reading speed 21.3 chars/s",
+      "message": "cue 7: reading speed 21.7 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
       "cue": 13,
-      "message": "cue 13: reading speed 20.2 chars/s",
-      "area": "subtitles"
-    },
-    {
-      "severity": "minor",
-      "cue": 22,
-      "message": "cue 22: reading speed 22.3 chars/s",
+      "message": "cue 13: reading speed 21.0 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
       "cue": 23,
-      "message": "cue 23: reading speed 20.2 chars/s",
+      "message": "cue 23: reading speed 22.3 chars/s",
       "area": "subtitles"
     },
     {
@@ -37,86 +31,92 @@
     },
     {
       "severity": "minor",
-      "cue": 28,
-      "message": "cue 28: reading speed 23.5 chars/s",
+      "cue": 25,
+      "message": "cue 25: reading speed 20.2 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 38,
-      "message": "cue 38: reading speed 21.3 chars/s",
+      "cue": 29,
+      "message": "cue 29: reading speed 23.5 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 43,
-      "message": "cue 43: reading speed 21.9 chars/s",
+      "cue": 39,
+      "message": "cue 39: reading speed 21.3 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 49,
-      "message": "cue 49: reading speed 22.5 chars/s",
+      "cue": 44,
+      "message": "cue 44: reading speed 21.9 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 52,
-      "message": "cue 52: reading speed 21.9 chars/s",
+      "cue": 50,
+      "message": "cue 50: reading speed 22.5 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 56,
-      "message": "cue 56: reading speed 20.2 chars/s",
+      "cue": 53,
+      "message": "cue 53: reading speed 21.9 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 61,
-      "message": "cue 61: reading speed 25.3 chars/s",
+      "cue": 57,
+      "message": "cue 57: reading speed 20.2 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 90,
-      "message": "cue 90: reading speed 23.3 chars/s",
+      "cue": 62,
+      "message": "cue 62: reading speed 25.3 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
       "cue": 91,
-      "message": "cue 91: reading speed 24.5 chars/s",
+      "message": "cue 91: reading speed 23.4 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 103,
-      "message": "cue 103: reading speed 24.8 chars/s",
+      "cue": 92,
+      "message": "cue 92: reading speed 24.5 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 105,
-      "message": "cue 105: reading speed 20.9 chars/s",
+      "cue": 104,
+      "message": "cue 104: reading speed 24.8 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 129,
-      "message": "cue 129: reading speed 20.8 chars/s",
+      "cue": 106,
+      "message": "cue 106: reading speed 20.9 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 131,
-      "message": "cue 131: reading speed 21.6 chars/s",
+      "cue": 130,
+      "message": "cue 130: reading speed 20.8 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 133,
-      "message": "cue 133: reading speed 22.2 chars/s",
+      "cue": 132,
+      "message": "cue 132: reading speed 21.6 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 134,
+      "message": "cue 134: reading speed 22.2 chars/s",
       "area": "subtitles"
     },
     {
@@ -136,7 +136,7 @@
     }
   ],
   "video_facts": {
-    "duration": 301.1,
+    "duration": 302.9,
     "width": 1920,
     "height": 1080,
     "fps": "30/1",
@@ -145,13 +145,13 @@
     "black_segments": []
   },
   "audio": {
-    "duration": 301.084,
-    "lufs": -16.08,
-    "peak": -1.490237,
+    "duration": 302.892,
+    "lufs": -16.11,
+    "peak": -1.489923,
     "passed": true
   },
-  "estimated_duration_min": 5.02,
-  "production_cost_usd": 0.907,
+  "estimated_duration_min": 5.05,
+  "production_cost_usd": 0.9409,
   "assets": [
     {
       "id": "bg_16x9_000_illus_quits_night",

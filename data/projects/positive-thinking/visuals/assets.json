@@ -789,7 +789,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:14+00:00"
+    "created_at": "2026-12-19T11:25:21+00:00"
   },
   {
     "id": "bg_16x9_001_illus_pop",
@@ -801,7 +801,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:15+00:00"
+    "created_at": "2026-12-19T11:25:21+00:00"
   },
   {
     "id": "bg_16x9_002_illus_alarm",
@@ -813,7 +813,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:15+00:00"
+    "created_at": "2026-12-19T11:25:22+00:00"
   },
   {
     "id": "bg_16x9_003_illus_desk14",
@@ -825,7 +825,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:15+00:00"
+    "created_at": "2026-12-19T11:25:22+00:00"
   },
   {
     "id": "bg_16x9_004_illus_posters",
@@ -833,11 +833,11 @@
     "source": "illustration posters.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 4,
-    "duration": 4.377,
+    "duration": 4.441,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:16+00:00"
+    "created_at": "2026-12-19T11:25:22+00:00"
   },
   {
     "id": "bg_16x9_005_illus_question",
@@ -845,11 +845,11 @@
     "source": "illustration question.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 5,
-    "duration": 2.651,
+    "duration": 2.32,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:16+00:00"
+    "created_at": "2026-12-19T11:25:23+00:00"
   },
   {
     "id": "bg_16x9_006_illus_feeling",
@@ -857,11 +857,11 @@
     "source": "illustration feeling.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 6,
-    "duration": 4.789,
+    "duration": 4.36,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:16+00:00"
+    "created_at": "2026-12-19T11:25:23+00:00"
   },
   {
     "id": "bg_16x9_007_illus_ifnote",
@@ -869,11 +869,11 @@
     "source": "illustration ifnote.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 7,
-    "duration": 6.744,
+    "duration": 9.249,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:16+00:00"
+    "created_at": "2026-12-19T11:25:23+00:00"
   },
   {
     "id": "bg_16x9_008_illus_viewers",
@@ -881,11 +881,11 @@
     "source": "illustration viewers.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 8,
-    "duration": 8.91,
+    "duration": 8.909,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:17+00:00"
+    "created_at": "2026-12-19T11:25:23+00:00"
   },
   {
     "id": "bg_16x9_009_illus_night",
@@ -897,7 +897,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:17+00:00"
+    "created_at": "2026-12-19T11:25:24+00:00"
   },
   {
     "id": "bg_16x9_010_illus_best",
@@ -909,7 +909,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:17+00:00"
+    "created_at": "2026-12-19T11:25:24+00:00"
   },
   {
     "id": "bg_16x9_011_illus_asleep",
@@ -917,11 +917,11 @@
     "source": "illustration asleep.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 11,
-    "duration": 3.4,
+    "duration": 3.401,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:17+00:00"
+    "created_at": "2026-12-19T11:25:24+00:00"
   },
   {
     "id": "bg_16x9_012_illus_lunch",
@@ -933,7 +933,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:18+00:00"
+    "created_at": "2026-12-19T11:25:24+00:00"
   },
   {
     "id": "bg_16x9_013_illus_soon",
@@ -945,7 +945,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:18+00:00"
+    "created_at": "2026-12-19T11:25:25+00:00"
   },
   {
     "id": "bg_16x9_014_illus_firstlast",
@@ -957,7 +957,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:18+00:00"
+    "created_at": "2026-12-19T11:25:25+00:00"
   },
   {
     "id": "bg_16x9_015_illus_dome",
@@ -969,7 +969,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:18+00:00"
+    "created_at": "2026-12-19T11:25:25+00:00"
   },
   {
     "id": "bg_16x9_016_illus_grads",
@@ -981,7 +981,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:19+00:00"
+    "created_at": "2026-12-19T11:25:25+00:00"
   },
   {
     "id": "bg_16x9_017_illus_fewer",
@@ -993,7 +993,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:19+00:00"
+    "created_at": "2026-12-19T11:25:26+00:00"
   },
   {
     "id": "bg_16x9_018_illus_crushes",
@@ -1005,7 +1005,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:19+00:00"
+    "created_at": "2026-12-19T11:25:26+00:00"
   },
   {
     "id": "bg_16x9_019_illus_steps",
@@ -1013,11 +1013,11 @@
     "source": "illustration steps.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 19,
-    "duration": 5.892,
+    "duration": 5.891,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:19+00:00"
+    "created_at": "2026-12-19T11:25:26+00:00"
   },
   {
     "id": "bg_16x9_020_illus_saves",
@@ -1025,11 +1025,11 @@
     "source": "illustration saves.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 20,
-    "duration": 5.316,
+    "duration": 5.317,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:20+00:00"
+    "created_at": "2026-12-19T11:25:26+00:00"
   },
   {
     "id": "bg_16x9_021_illus_blanket",
@@ -1037,11 +1037,11 @@
     "source": "illustration blanket.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 21,
-    "duration": 5.96,
+    "duration": 5.959,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:20+00:00"
+    "created_at": "2026-12-19T11:25:27+00:00"
   },
   {
     "id": "bg_16x9_022_illus_battery",
@@ -1053,7 +1053,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:20+00:00"
+    "created_at": "2026-12-19T11:25:27+00:00"
   },
   {
     "id": "bg_16x9_023_illus_gauge",
@@ -1065,7 +1065,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:21+00:00"
+    "created_at": "2026-12-19T11:25:27+00:00"
   },
   {
     "id": "bg_16x9_024_illus_week",
@@ -1077,7 +1077,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:21+00:00"
+    "created_at": "2026-12-19T11:25:28+00:00"
   },
   {
     "id": "bg_16x9_025_illus_brain",
@@ -1085,11 +1085,11 @@
     "source": "illustration brain.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 25,
-    "duration": 4.594,
+    "duration": 4.595,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:21+00:00"
+    "created_at": "2026-12-19T11:25:28+00:00"
   },
   {
     "id": "bg_16x9_026_illus_zero",
@@ -1101,7 +1101,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:21+00:00"
+    "created_at": "2026-12-19T11:25:28+00:00"
   },
   {
     "id": "bg_16x9_027_illus_walk",
@@ -1109,11 +1109,11 @@
     "source": "illustration walk.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 27,
-    "duration": 4.299,
+    "duration": 4.298,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:22+00:00"
+    "created_at": "2026-12-19T11:25:28+00:00"
   },
   {
     "id": "bg_16x9_028_illus_sign",
@@ -1125,7 +1125,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:22+00:00"
+    "created_at": "2026-12-19T11:25:29+00:00"
   },
   {
     "id": "bg_16x9_029_illus_call",
@@ -1137,7 +1137,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:22+00:00"
+    "created_at": "2026-12-19T11:25:29+00:00"
   },
   {
     "id": "bg_16x9_030_illus_jessline",
@@ -1149,7 +1149,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:22+00:00"
+    "created_at": "2026-12-19T11:25:29+00:00"
   },
   {
     "id": "bg_16x9_031_illus_silent",
@@ -1161,7 +1161,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:23+00:00"
+    "created_at": "2026-12-19T11:25:29+00:00"
   },
   {
     "id": "bg_16x9_032_illus_board",
@@ -1173,7 +1173,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:23+00:00"
+    "created_at": "2026-12-19T11:25:30+00:00"
   },
   {
     "id": "bg_16x9_033_illus_step1",
@@ -1185,7 +1185,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:23+00:00"
+    "created_at": "2026-12-19T11:25:30+00:00"
   },
   {
     "id": "bg_16x9_034_illus_wall",
@@ -1197,7 +1197,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:23+00:00"
+    "created_at": "2026-12-19T11:25:30+00:00"
   },
   {
     "id": "bg_16x9_035_illus_madeit",
@@ -1209,7 +1209,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:24+00:00"
+    "created_at": "2026-12-19T11:25:30+00:00"
   },
   {
     "id": "bg_16x9_036_illus_nowall",
@@ -1221,7 +1221,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:24+00:00"
+    "created_at": "2026-12-19T11:25:31+00:00"
   },
   {
     "id": "bg_16x9_037_illus_switch",
@@ -1229,11 +1229,11 @@
     "source": "illustration switch.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 37,
-    "duration": 5.763,
+    "duration": 5.764,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:24+00:00"
+    "created_at": "2026-12-19T11:25:31+00:00"
   },
   {
     "id": "bg_16x9_038_illus_decide",
@@ -1241,11 +1241,11 @@
     "source": "illustration decide.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 38,
-    "duration": 8.967,
+    "duration": 8.966,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:25+00:00"
+    "created_at": "2026-12-19T11:25:31+00:00"
   },
   {
     "id": "bg_16x9_039_illus_sheets",
@@ -1257,7 +1257,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:25+00:00"
+    "created_at": "2026-12-19T11:25:32+00:00"
   },
   {
     "id": "bg_16x9_040_illus_tries",
@@ -1269,7 +1269,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:25+00:00"
+    "created_at": "2026-12-19T11:25:32+00:00"
   },
   {
     "id": "bg_16x9_041_illus_obstacle",
@@ -1281,7 +1281,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:25+00:00"
+    "created_at": "2026-12-19T11:25:32+00:00"
   },
   {
     "id": "bg_16x9_042_illus_fear",
@@ -1289,11 +1289,11 @@
     "source": "illustration fear.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 42,
-    "duration": 6.23,
+    "duration": 6.231,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:26+00:00"
+    "created_at": "2026-12-19T11:25:32+00:00"
   },
   {
     "id": "bg_16x9_043_illus_note",
@@ -1305,7 +1305,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:26+00:00"
+    "created_at": "2026-12-19T11:25:33+00:00"
   },
   {
     "id": "bg_16x9_044_illus_tuesday",
@@ -1313,11 +1313,11 @@
     "source": "illustration tuesday.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 44,
-    "duration": 4.621,
+    "duration": 4.62,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:26+00:00"
+    "created_at": "2026-12-19T11:25:33+00:00"
   },
   {
     "id": "bg_16x9_045_illus_flour",
@@ -1325,11 +1325,11 @@
     "source": "illustration flour.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 45,
-    "duration": 8.695,
+    "duration": 8.696,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:26+00:00"
+    "created_at": "2026-12-19T11:25:33+00:00"
   },
   {
     "id": "bg_16x9_046_illus_honest",
@@ -1341,7 +1341,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:27+00:00"
+    "created_at": "2026-12-19T11:25:33+00:00"
   },
   {
     "id": "bg_16x9_047_illus_tip1",
@@ -1353,7 +1353,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:27+00:00"
+    "created_at": "2026-12-19T11:25:34+00:00"
   },
   {
     "id": "bg_16x9_048_illus_tip2",
@@ -1361,11 +1361,11 @@
     "source": "illustration tip2.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 48,
-    "duration": 5.703,
+    "duration": 5.702,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:27+00:00"
+    "created_at": "2026-12-19T11:25:34+00:00"
   },
   {
     "id": "bg_16x9_049_illus_tip3",
@@ -1373,11 +1373,11 @@
     "source": "illustration tip3.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 49,
-    "duration": 6.926,
+    "duration": 6.927,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:28+00:00"
+    "created_at": "2026-12-19T11:25:34+00:00"
   },
   {
     "id": "bg_16x9_050_illus_market",
@@ -1389,7 +1389,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:28+00:00"
+    "created_at": "2026-12-19T11:25:35+00:00"
   },
   {
     "id": "bg_16x9_051_illus_bite",
@@ -1401,7 +1401,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:28+00:00"
+    "created_at": "2026-12-19T11:25:35+00:00"
   },
   {
     "id": "bg_16x9_052_illus_dreamif",
@@ -1413,7 +1413,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:28+00:00"
+    "created_at": "2026-12-19T11:25:35+00:00"
   },
   {
     "id": "bg_16x9_053_illus_follow",
@@ -1425,7 +1425,7 @@
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:29+00:00"
+    "created_at": "2026-12-19T11:25:35+00:00"
   },
   {
     "id": "bg_16x9_054_illus_endcard",
@@ -1433,10 +1433,10 @@
     "source": "illustration endcard.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 54,
-    "duration": 3.902,
+    "duration": 3.901,
     "resolution": "2208x1242",
     "aspect_ratio": "16:9",
     "motif": "illustration",
-    "created_at": "2026-12-19T10:39:29+00:00"
+    "created_at": "2026-12-19T11:25:36+00:00"
   }
 ]
