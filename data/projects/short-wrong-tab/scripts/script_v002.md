@@ -34,7 +34,7 @@ She closes the laptop. And the replay starts.
 In the shower. Click. Wrong tab.
 
 <!-- visual: dinner, fork frozen mid-air; the line replays in a bubble; she groans into her pasta -->
-At dinner. "So... that's my research." She groans into her pasta.
+At dinner. "That's my research." She groans into her pasta.
 
 <!-- visual: 3:04 a.m., Maria in bed typing comebacks on her phone; versions stack up and get crossed out -->
 Three a.m. She writes the perfect comeback. Six versions. All too late.
