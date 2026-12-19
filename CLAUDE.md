@@ -111,6 +111,16 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   Draw faces with `thumb_kit.big_head2` (owner, 2026-12-15, "ابزارو ارتقا بده": brows, big eyes with highlights,
   shading, hair highlight, rim light, sweat drop; faces worried/sad/happy/shocked/tired/calm/angry/hopeful); example
   `stories/spotlight_effect_thumbnail_v3.py` (M). The old `big_head` stays for re-rendering older thumbnails.
+- **AI thumbnails with free Cloudflare FLUX** (owner, 2026-12-19: sample `docs/strategy/thumbnail_reference_overthink.png`,
+  "این یه سمپل خوب از تامبنیله"; the code-drawn try was "نه این خوب نیست"). For every video, without being asked: write 3
+  concepts (character-driven, symbolic metaphor, emotion-driven) in `responses/thumbnail_concepts.json`, then
+  `CLOUDFLARE_API_TOKEN=proxy-injected python -m modules.ai_thumbnail <id>`: FLUX draws the picture with NO text (dark
+  navy night room, soft flat-vector character, ONE metaphor, warm lamp, right 45% empty), our code adds white Baloo +
+  black Anton on a yellow brush, runs checks and makes a compare sheet with a phone-size row. Free models only
+  (`modules/cf_image.py`: flux-2-klein-4b, flux-1-schnell; ~156 Neurons per image of 10,000 free a day; local cap 8,000;
+  stops on quota/auth errors, never switches model or provider, never makes a placeholder). Keep the Cloudflare account
+  on Workers Free (no charges possible). Don't pass third-party images as references (the owner's sample was copied
+  almost exactly); describe the style in words. Recurring characters keep their look (Lena: messy bun, lavender sweater).
 - **Thumbnails (old, superseded 2026-12-13; kept for history):** warm channel theme only (no off-brand palettes); make sure the character doesn't blend into the
   orange background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
   Build them with the HTML/CSS template `modules/thumbnail_html.py` (same brand style + soft text shadow, glow behind

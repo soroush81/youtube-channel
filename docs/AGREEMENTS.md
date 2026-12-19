@@ -95,3 +95,8 @@ Open items first. When one is done, move it to "Done" with the date.
   میتونی بسازی عالی وگرنه از اون ابزارای اینگریت کن". Saved as `docs/strategy/thumbnail_reference_overthink.png`.
 - Built in code, free: `stories/time_speeds_up_thumbnail.py` (A "WHY TIME / SPEEDS UP", B "WHERE DID / 2026 GO?").
   Cloudflare FLUX integration on hold until the owner decides whether the code version is good enough.
+- 2026-12-19 (later): code-drawn version rejected ("نه این خوب نیست"). Owner gave the Cloudflare Account ID and saved the
+  Workers AI token in the secure form. Built `modules/cf_image.py` + `modules/ai_thumbnail.py` (free FLUX klein-4b,
+  ledger `data/usage/cloudflare_neurons.json`, cap 8,000/day). time-speeds-up: 3 concepts made (character, metaphor,
+  emotion), 943 Neurons used today incl. tests. Proposed main = metaphor "WHERE DID / 2026 GO?", test = emotion.
+  Rule added to CLAUDE.md.

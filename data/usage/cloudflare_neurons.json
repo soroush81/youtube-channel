@@ -1,0 +1,68 @@
+{
+ "2026-12-19": {
+  "neurons_estimated": 943.17,
+  "images": 6,
+  "calls": [
+   {
+    "time": "2026-12-19T15:31:12+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 1,
+    "neurons_estimated": 161.67,
+    "out": "data/projects/time-speeds-up/thumbnails/ai/test_art_v1.png",
+    "ok": true,
+    "seconds": 4.9
+   },
+   {
+    "time": "2026-12-19T15:32:05+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/time-speeds-up/thumbnails/ai/character_art_v1.png",
+    "ok": true,
+    "seconds": 2.6
+   },
+   {
+    "time": "2026-12-19T15:32:09+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/time-speeds-up/thumbnails/ai/metaphor_art_v1.png",
+    "ok": true,
+    "seconds": 3.6
+   },
+   {
+    "time": "2026-12-19T15:32:13+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/time-speeds-up/thumbnails/ai/emotion_art_v1.png",
+    "ok": true,
+    "seconds": 3.0
+   },
+   {
+    "time": "2026-12-19T15:32:29+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/time-speeds-up/thumbnails/ai/character_art_v2.png",
+    "ok": true,
+    "seconds": 3.9
+   },
+   {
+    "time": "2026-12-19T15:32:33+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/time-speeds-up/thumbnails/ai/emotion_art_v2.png",
+    "ok": true,
+    "seconds": 3.2
+   }
+  ]
+ }
+}
