@@ -1,12 +1,12 @@
 # Audio QC — narration.wav
 
 - **Result:** PASS
-- Duration: 325.74s · Sample rate: 44100 · Channels: 1
-- Peak: -1.4937 dBFS · RMS: -16.761845 dBFS
-- Loudness: -16.07 LUFS · True peak: -1.49 dBTP · LRA: 3.1 LU
+- Duration: 301.08s · Sample rate: 44100 · Channels: 1
+- Peak: -1.490237 dBFS · RMS: -16.71325 dBFS
+- Loudness: -16.08 LUFS · True peak: -1.49 dBTP · LRA: 2.9 LU
 - Leading / trailing silence: 0.0s / 0.0s
-- Internal pauses: 134 · Pace: 154.9 wpm
+- Internal pauses: 127 · Pace: 167.6 wpm
 
 ## Issues
 
-- **minor** `pacing` — Pace is 154.9 words/min (expected 160–185).
+- none

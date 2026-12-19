@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-19T10:16:50+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v007.md",
-      "sha256": "e723394f6f4a63bdf16a6d51c2d9d778efa417ee7f46eabcb7751215f549f81c",
-      "notes": "v007: writing-standard rewrite with character voices. Owner: 1-min voices test approved ('اوکیه، تست رو بساز'), then 'اوکیه، بقیه‌شو ضبط کن' (full recording ~1,900 credits quoted). Refresh requested 2026-12-17/19 ('بکنش الان ... قسمت تحقیقشو کم کنی ... اسم محققا نیاد', 'اسکریپت نویسیتم باید تغییر بدی'). Old approved version kept in approved_v2_tempo1.15/."
+      "at": "2026-12-19T10:39:12+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v008.md",
+      "sha256": "a95107169c1a4ef12eeaa28133f4445c6a12db7477e120c4c923dab69959c5e2",
+      "notes": "v008 = v007 text unchanged + 55 animated scene directives (stories/positive_thinking_anim.py). Owner: '۱.۲۵ خوبه، انیمیشنو بساز'."
     },
     "FINAL": {
       "gate": "FINAL",
@@ -61,6 +61,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v007.md",
       "sha256": "e723394f6f4a63bdf16a6d51c2d9d778efa417ee7f46eabcb7751215f549f81c",
       "notes": "v007: writing-standard rewrite with character voices. Owner: 1-min voices test approved ('اوکیه، تست رو بساز'), then 'اوکیه، بقیه‌شو ضبط کن' (full recording ~1,900 credits quoted). Refresh requested 2026-12-17/19 ('بکنش الان ... قسمت تحقیقشو کم کنی ... اسم محققا نیاد', 'اسکریپت نویسیتم باید تغییر بدی'). Old approved version kept in approved_v2_tempo1.15/.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T10:39:12+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v008.md",
+      "sha256": "a95107169c1a4ef12eeaa28133f4445c6a12db7477e120c4c923dab69959c5e2",
+      "notes": "v008 = v007 text unchanged + 55 animated scene directives (stories/positive_thinking_anim.py). Owner: '۱.۲۵ خوبه، انیمیشنو بساز'.",
       "event": "approved"
     }
   ]
