@@ -76,3 +76,15 @@ Open items first. When one is done, move it to "Done" with the date.
   was on Nora's voice and Daniel on the stranger's → new voices before recording). Real narration cost: see KPI/costs.
 - 2026-12-19: Lena voice samples (Sarah / Laura / Danielle, ~120 credits): owner chose "۳" → Lena = Danielle. Lena's 4
   paragraphs re-recorded (est. 316 credits). Narration 4:49 at tempo 1.2. Next: animation (svg_anim), sample first.
+
+### 2026-12-19 · Thumbnail generation upgrade (owner's prompt, pending decisions)
+- Owner pasted a prompt: automatic, production-ready AI thumbnails (analyse → 3 concepts: character / metaphor /
+  emotion → prompts → 3 real images via an image API, our frames as style reference → score → save → comparison sheet;
+  keys only via env, no placeholders on failure).
+- Audit: today thumbnails are drawn in code (thumb_kit + thumbnail_html, checks in thumbnail_generator). No image API is
+  configured (only ElevenLabs). vidIQ image tools exist but only in chat and cost vidIQ credits (5 left).
+- Waiting for the owner: (1) provider + API key via the secure credential form (recommended: Google Gemini image model,
+  uses reference images; alternative: Recraft for pure vector style); (2) colours: the prompt says "muted", the
+  2026-12-13 agreement says bright/saturated (CTR evidence). Plan: AI draws the art only, our code adds the Anton text,
+  ring/arrow and runs the existing phone-size checks.
+- time-speeds-up: 20-s animation sample sent; all 32 scenes rendering.
