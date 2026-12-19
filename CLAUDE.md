@@ -169,6 +169,10 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   Follow."). The line names the viewer's own experience from the story ("If you've ever..."), never a generic
   "Follow for more stories" (that was "خیلی تابلو و بد"). Agree the wording with the owner before recording. The visual
   card (`modules/short_endcard.py`) is no longer added by default.
+  **Shorts cut from a long video point to it** (owner, 2026-12-19, ADHD Short: "برای اینکه بیننده رو تشویق کنیم ویدیوی
+  بلندو باز کنه ..."; chose "What actually helped her? It's in the full story, linked below. If this felt familiar, follow."):
+  when the Short leaves the "how" for the long video, the closing line asks that question, says it's in the full story
+  linked below (set the long video as Related video), then a short story-tied follow. Only claim what the long video shows.
   **Long videos too** (owner, 2026-12-19, video 9: "اخرش فالو نداره"): the last paragraph has one story-tied follow
   line ("If you've ever..., this channel is for you. Follow.") before the end-screen hand-off.
 - **Shorts are animated, not still pictures** (owner, 2026-12-16, "مگه قرار نشد انیمیشن بشه"): characters blink, talk

@@ -186,3 +186,5 @@ Open items first. When one is done, move it to "Done" with the date.
 - Short 7's v2 follow line ("follow for more stories like this") stays as approved; owner doesn't want it changed.
 - Voice candidates recorded with the exact lines (owner: "آره تأیید، بساز"; 346 credits): Ellie = Sarah / Laura / Bella,
   Ben = Will / Liam / Roger; files exports/previews/short-adhd_*_voices_v1.mp3. Waiting for the owner's picks.
+
+- 2026-12-19 · ADHD Short closing line: owner asked to point viewers to the long video ("تو جمله اخر اینم بگیم که اگه میخوای بدونی چطور این کارو کرد ویدیوی زیر این شورتو ببین"); chose option C and approved the recording ("همون سی خوبه، تأیید، ضبطش کن"): "What actually helped her? It's in the full story, linked below. If this felt familiar, follow." 150 credits (3 takes, take 1 used at tempo 1.2, ~181 wpm). Rule for all excerpt Shorts added to CLAUDE.md.
