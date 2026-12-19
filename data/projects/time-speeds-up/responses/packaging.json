@@ -1,0 +1,79 @@
+{
+ "concept": "Lena loses another year in a blur and remembers only the annoying week her car broke down; research shows routine time is remembered as shorter (while it can feel slower in the moment) and new experiences stretch time in memory; three small ways to make a year feel longer.",
+ "pillar": "working-against-ourselves",
+ "viewer_promise": "Understand why years seem to fly by, and three small, researched-backed ideas to make the next one feel longer.",
+ "search_check": {
+  "keyword": "why does time go faster as you get older",
+  "monthly_searches": 31480,
+  "competition": 48,
+  "trend": "null (stable); related 'perception of time' +86.9%",
+  "source": "vidIQ keyword research, 2026-12-19"
+ },
+ "titles": [
+  {
+   "text": "Why Time Speeds Up as You Get Older",
+   "type": "search"
+  },
+  {
+   "text": "Why Time Goes Faster as You Get Older (And How to Slow It Down)",
+   "type": "search"
+  },
+  {
+   "text": "Why Your Years Feel Shorter Every Year",
+   "type": "browse"
+  }
+ ],
+ "chosen_title": "Why Time Speeds Up as You Get Older",
+ "thumbnails": [
+  {
+   "id": "A",
+   "variant": "safe",
+   "format": "metaphor",
+   "text": "WHERE DID 2026 GO?",
+   "concept": "Bright teal background; Lena (sticker style, shocked) holding a calendar whose pages fly away like birds; red ring on the last page. Honest: a question."
+  },
+  {
+   "id": "B",
+   "variant": "bold",
+   "format": "before_after",
+   "text": "SAME DAY. AGAIN?",
+   "concept": "Left grey: Lena at the same desk, many identical copies; right bright: Lena on a ferry, wind in her hair. True to the story."
+  }
+ ],
+ "hooks": [
+  "Lena blinked. And it was December again.",
+  "Out of the whole year, Lena can remember one week. And it's the strangest week to remember.",
+  "Lena's days crawl. Her years fly. Both are true."
+ ],
+ "chosen_hook": 0,
+ "opening_scene": [
+  {
+   "t": "0:00-0:04",
+   "visual": "calendar flips Jan to Dec in one blink",
+   "line": "Lena blinked. And it was December again.",
+   "job": "tension first line"
+  },
+  {
+   "t": "0:04-0:20",
+   "visual": "jar with one glowing marble",
+   "line": "Out of the whole year, she can remember one week... She just doesn't know why.",
+   "job": "soft loop + viewer hold line"
+  },
+  {
+   "t": "0:20-0:32",
+   "visual": "old calendars fly past",
+   "line": "Why does time speed up as we get older? ... might not be your age at all.",
+   "job": "title promise + surprise hint"
+  }
+ ],
+ "ctas": {
+  "soft_subscribe_at": "none before the end; one story-tied follow line at the end",
+  "pinned_comment": "What's one week from this year you remember in detail? What made it different?",
+  "end_screen": "Psychology of People Who Stay Up Late (Even When Tired) (video 5, Lena, public)"
+ },
+ "why_it_works": {
+  "click": "Exact search words (~31k/mo); universal December feeling; a question title.",
+  "watch": "Soft loop (the one week), mid twist (slow days, fast years), recurring character Lena, three tips shown working.",
+  "share": "'Do you have ten minutes?' ending; January timing (new-year plans)."
+ }
+}

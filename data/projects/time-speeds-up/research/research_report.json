@@ -1,0 +1,39 @@
+{
+ "video_id": "time-speeds-up",
+ "updated_at": "2026-12-19T15:00:00+00:00",
+ "sources": [
+  {
+   "id": "S1",
+   "claim": "Avni-Babad & Ritov (2003), 4 lab experiments + 2 field studies: time spent in a routine activity is REMEMBERED as shorter than the same time in a non-routine activity. Study 2: counting the same digit (5) every row vs a different digit each row, 2 minutes; the non-routine group remembered it as longer. Study 3: the effect reversed when people knew in advance they'd judge time (prospective): routine felt LONGER while watching the clock ('watched pot'), but shorter when looking back. Study 5: 41 Club Med guests on a 3-4 day holiday: 51% said the last part felt shortest, 37% the middle, 12% the first; the first part was remembered as longest. Study 6: 44 kibbutz members: time remembered as passing faster on their routine job than on a temporary non-routine job, although both were rated equally interesting. Authors' explanation: routine leaves few 'change points' in memory to rebuild the duration from. They link it to the idea that weeks seem to get shorter as the years go by, and quote a psychologist from 1890: 'the years grow hollow and collapse'.",
+   "source_title": "Routine and the perception of time",
+   "url": "https://doi.org/10.1037/0096-3445.132.4.543",
+   "publisher": "Journal of Experimental Psychology: General 132(4), 543-550 (2003). Full text read (author PDF, pluto.huji.ac.il).",
+   "authors": "Dinah Avni-Babad, Ilana Ritov",
+   "year": 2003,
+   "evidence_level": "emerging",
+   "notes": "Read in full. Small samples (19-45 per group; 41 vacationers; 44 kibbutz members), Israeli students and adults. Field studies are self-reports. Say 'in several studies', 'looking back'. The link to ageing is the authors' suggestion, not tested: never 'proved that time speeds up with age because of routine'. James quote is fine without the name (<25 words).",
+   "verified": true,
+   "verified_by": "Claude (full-text read, Dec 19 2026)"
+  },
+  {
+   "id": "S2",
+   "claim": "Stetson, Fiesta & Eagleman (2007): people did a 31 m free fall (2.49 s) into a net. They remembered their own fall as lasting about 36% longer than others' falls (stopwatch re-enactment, 7 participants), but a wrist display showed their perception was NOT faster during the fall. Authors: time-slowing is a function of recollection, not perception; a richer memory may make an event seem, looking back, to have lasted longer.",
+   "source_title": "Does Time Really Slow Down during a Frightening Event?",
+   "url": "https://doi.org/10.1371/journal.pone.0001295",
+   "publisher": "PLoS ONE 2(12): e1295 (2007). Full text read (open access).",
+   "authors": "Chess Stetson, Matthew P. Fiesta, David M. Eagleman",
+   "year": 2007,
+   "evidence_level": "emerging",
+   "notes": "Read in full. Very small (duration estimate n=7; 20 in total). Use only as a one-line surprise: 'a frightening few seconds feels longer looking back, but you don't actually see in slow motion'. Don't say '36%' unless needed; one clear number at most.",
+   "verified": true,
+   "verified_by": "Claude (full-text read, Dec 19 2026)"
+  }
+ ],
+ "removed_or_qualified": [
+  "'Time speeds up with age' as a fact: NOT used until S3/S4 are read; abstracts suggest age differences are small except for long spans (the last 10 years)."
+ ],
+ "open_questions": [
+  "S3 Friedman & Janssen (2010) Aging and the speed of time, Acta Psychologica 134(2):130-141, doi 10.1016/j.actpsy.2010.01.004: full text not reachable (no open PDF); asked owner for PDF.",
+  "S4 Wittmann & Lehnhoff (2005) Age effects in perception of time, Psychological Reports 97(3):921-935, doi 10.2466/pr0.97.3.921-935: publisher page blocks automated access; asked owner for PDF."
+ ]
+}

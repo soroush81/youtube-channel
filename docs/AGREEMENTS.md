@@ -62,3 +62,12 @@ Open items first. When one is done, move it to "Done" with the date.
   long ~5–6 min, no "dark psychology" titles) + rule in CLAUDE.md. First idea bank: `docs/strategy/IDEA_BANK_2026-12-19.md`
   (vidIQ 10 credits: "why do i hate my voice" ~12k/mo; "why does time go faster as you get older" ~31k/mo).
 - Still pending: owner OK on Short "Wrong Tab" v002 + recording (~486 credits).
+
+### 2026-12-19 · Long video: time-speeds-up ("Why Time Speeds Up as You Get Older")
+- Owner picked it from the idea bank and OK'd the pitch ("Time pitch OK"). Search check: ~31k/mo, competition 48.
+- Sources read in full: S1 Avni-Babad & Ritov 2003 (routine remembered shorter), S2 Stetson et al. 2007 (free fall).
+  Hosts journals.plos.org, pluto.huji.ac.il, dare.uva.nl, digitalcommons.oberlin.edu added (owner approved the card).
+  S3 Friedman & Janssen 2010 and S4 Wittmann & Lehnhoff 2005 not readable (no open PDF / bot check): asked owner for PDFs;
+  no age claims in the script until read.
+- Script v001 (Lena, video 5's character; Jess; stranger): QC READY, compliance PASS, retention OK; ~4.5 min; ~2,210 credits
+  estimated. Lena's voice = Arabella for now (same as Nora): owner to confirm. Waiting for owner OK.

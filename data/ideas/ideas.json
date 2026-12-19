@@ -385,5 +385,38 @@
     "created_at": "2026-12-19T13:09:59+00:00",
     "similar_to": [],
     "pillar": "relationships"
+  },
+  {
+    "id": "time-speeds-up",
+    "working_title": "Why Time Speeds Up as You Get Older",
+    "topic": "why time seems to pass faster with age: routine compresses remembered time, novelty stretches it",
+    "target_audience": "adults who feel the years are flying by",
+    "viewer_problem": "Another year vanished and I barely remember it.",
+    "emotional_hook": "\"Lena blinked, and it was December again.\"",
+    "main_takeaway": "Time speeds up less with age than with sameness; small new things make a year feel longer.",
+    "storytelling_angle": "Lena remembers only one week of her year: the week her car broke down and she took a new route every day",
+    "thumbnail_concept": "Nora in bed smiling at a dream bubble (her own little shop); text: TWO YEARS.",
+    "format": "long",
+    "estimated_minutes": 6,
+    "research_requirements": [
+      "Oettingen & Mayer 2002 (read)",
+      "Kappes & Oettingen 2011 (read)",
+      "Duckworth et al. 2011 MCII (read)"
+    ],
+    "originality_notes": "Science answer to 'law of attraction' content; owner approved pitch 2026-12-08.",
+    "evergreen_score": 9,
+    "status": "in_production",
+    "created_at": "2026-12-19T14:43:44+00:00",
+    "similar_to": [
+      "why-we-stay-up-late"
+    ],
+    "pillar": "working-against-ourselves",
+    "search_demand_note": "vidIQ 2026-12-08: 'why positive thinking doesn't work' ~8,730/month, +91.5%, competition 57",
+    "search_check": {
+      "keyword": "why does time go faster as you get older",
+      "monthly_searches": 31480,
+      "competition": 48,
+      "source": "vidIQ keyword research 2026-12-19"
+    }
   }
 ]
