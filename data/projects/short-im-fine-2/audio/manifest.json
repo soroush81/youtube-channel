@@ -1,0 +1,981 @@
+{
+  "created_at": "2026-12-06T19:40:11+00:00",
+  "script_title": "She Called Her Friend Brave. Then Judged Herself.",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 0.95,
+    "source": "excerpt of why-we-say-im-fine/audio/narration.wav"
+  },
+  "duration": 64.791,
+  "audio": "/home/user/youtube-channel/data/projects/short-im-fine-2/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.12,
+      "end": 8.709,
+      "pause_after": 0.0,
+      "display_text": "\"Can I tell you something? I've been having panic attacks at work. I haven't told anyone. I feel like such a mess.\"",
+      "tts_text": "\"Can I tell you something? I've been having panic attacks at work. I haven't told anyone. I feel like such a mess.\"",
+      "key": "excerpt:6:18:None"
+    },
+    {
+      "index": 1,
+      "section": "STORY",
+      "start": 9.496,
+      "end": 15.56,
+      "pause_after": 0.0,
+      "display_text": "Leah doesn't think, What a mess. She thinks, That must have been so hard to say.",
+      "tts_text": "Leah doesn't think, What a mess. She thinks, That must have been so hard to say.",
+      "key": "excerpt:7:0:16"
+    },
+    {
+      "index": 2,
+      "section": "STORY",
+      "start": 16.283,
+      "end": 18.683,
+      "pause_after": 0.0,
+      "display_text": "She thinks Dani is brave.",
+      "tts_text": "She thinks Dani is brave.",
+      "key": "excerpt:7:26:None"
+    },
+    {
+      "index": 3,
+      "section": "STORY",
+      "start": 19.474,
+      "end": 27.389,
+      "pause_after": 0.0,
+      "display_text": "And then, a second later, a strange thought arrives. If I told her about my job, she'd think I was a failure.",
+      "tts_text": "And then, a second later, a strange thought arrives. If I told her about my job, she'd think I was a failure.",
+      "key": "excerpt:8:0:None"
+    },
+    {
+      "index": 4,
+      "section": "STORY",
+      "start": 28.182,
+      "end": 37.192,
+      "pause_after": 0.0,
+      "display_text": "Same friendship. Same kind of honesty. Two completely different verdicts: one for Dani, and one for herself.",
+      "tts_text": "Same friendship. Same kind of honesty. Two completely different verdicts: one for Dani, and one for herself.",
+      "key": "excerpt:9:0:None"
+    },
+    {
+      "index": 5,
+      "section": "INSIGHT",
+      "start": 37.976,
+      "end": 51.882,
+      "pause_after": 0.0,
+      "display_text": "People judged their own vulnerability more harshly than the same vulnerability in someone else. When someone else did it, it looked more like courage. When we did it ourselves, it looked more like weakness.",
+      "tts_text": "People judged their own vulnerability more harshly than the same vulnerability in someone else. When someone else did it, it looked more like courage. When we did it ourselves, it looked more like weakness.",
+      "key": "excerpt:12:7:41"
+    },
+    {
+      "index": 6,
+      "section": "CONCLUSION",
+      "start": 52.532,
+      "end": 64.574,
+      "pause_after": 0.0,
+      "display_text": "Before you decide your struggle makes you look weak, ask yourself: If my best friend told me this, what would I think of them? That's probably closer to what they'll think of you.",
+      "tts_text": "Before you decide your struggle makes you look weak, ask yourself: If my best friend told me this, what would I think of them? That's probably closer to what they'll think of you.",
+      "key": "excerpt:22:4:None"
+    }
+  ],
+  "words": [
+    {
+      "text": "\"Can",
+      "start": 0.12,
+      "end": 0.709,
+      "paragraph": 0
+    },
+    {
+      "text": "I",
+      "start": 0.794,
+      "end": 0.878,
+      "paragraph": 0
+    },
+    {
+      "text": "tell",
+      "start": 0.912,
+      "end": 1.046,
+      "paragraph": 0
+    },
+    {
+      "text": "you",
+      "start": 1.088,
+      "end": 1.215,
+      "paragraph": 0
+    },
+    {
+      "text": "something?",
+      "start": 1.265,
+      "end": 1.804,
+      "paragraph": 0
+    },
+    {
+      "text": "I've",
+      "start": 2.225,
+      "end": 2.731,
+      "paragraph": 0
+    },
+    {
+      "text": "been",
+      "start": 2.764,
+      "end": 2.899,
+      "paragraph": 0
+    },
+    {
+      "text": "having",
+      "start": 2.947,
+      "end": 3.236,
+      "paragraph": 0
+    },
+    {
+      "text": "panic",
+      "start": 3.292,
+      "end": 3.573,
+      "paragraph": 0
+    },
+    {
+      "text": "attacks",
+      "start": 3.625,
+      "end": 3.994,
+      "paragraph": 0
+    },
+    {
+      "text": "at",
+      "start": 4.022,
+      "end": 4.078,
+      "paragraph": 0
+    },
+    {
+      "text": "work.",
+      "start": 4.179,
+      "end": 4.667,
+      "paragraph": 0
+    },
+    {
+      "text": "I",
+      "start": 5.046,
+      "end": 5.425,
+      "paragraph": 0
+    },
+    {
+      "text": "haven't",
+      "start": 5.454,
+      "end": 5.678,
+      "paragraph": 0
+    },
+    {
+      "text": "told",
+      "start": 5.728,
+      "end": 5.931,
+      "paragraph": 0
+    },
+    {
+      "text": "anyone.",
+      "start": 6.003,
+      "end": 6.52,
+      "paragraph": 0
+    },
+    {
+      "text": "I",
+      "start": 6.899,
+      "end": 7.278,
+      "paragraph": 0
+    },
+    {
+      "text": "feel",
+      "start": 7.312,
+      "end": 7.446,
+      "paragraph": 0
+    },
+    {
+      "text": "like",
+      "start": 7.48,
+      "end": 7.615,
+      "paragraph": 0
+    },
+    {
+      "text": "such",
+      "start": 7.682,
+      "end": 7.952,
+      "paragraph": 0
+    },
+    {
+      "text": "a",
+      "start": 7.994,
+      "end": 8.036,
+      "paragraph": 0
+    },
+    {
+      "text": "mess.\"",
+      "start": 8.137,
+      "end": 8.709,
+      "paragraph": 0
+    },
+    {
+      "text": "Leah",
+      "start": 9.496,
+      "end": 9.749,
+      "paragraph": 1
+    },
+    {
+      "text": "doesn't",
+      "start": 9.791,
+      "end": 10.086,
+      "paragraph": 1
+    },
+    {
+      "text": "think,",
+      "start": 10.142,
+      "end": 10.507,
+      "paragraph": 1
+    },
+    {
+      "text": "What",
+      "start": 10.591,
+      "end": 10.928,
+      "paragraph": 1
+    },
+    {
+      "text": "a",
+      "start": 10.97,
+      "end": 11.012,
+      "paragraph": 1
+    },
+    {
+      "text": "mess.",
+      "start": 11.147,
+      "end": 11.854,
+      "paragraph": 1
+    },
+    {
+      "text": "She",
+      "start": 11.96,
+      "end": 12.275,
+      "paragraph": 1
+    },
+    {
+      "text": "thinks,",
+      "start": 12.348,
+      "end": 12.865,
+      "paragraph": 1
+    },
+    {
+      "text": "That",
+      "start": 12.983,
+      "end": 13.454,
+      "paragraph": 1
+    },
+    {
+      "text": "must",
+      "start": 13.505,
+      "end": 13.707,
+      "paragraph": 1
+    },
+    {
+      "text": "have",
+      "start": 13.724,
+      "end": 13.791,
+      "paragraph": 1
+    },
+    {
+      "text": "been",
+      "start": 13.825,
+      "end": 13.96,
+      "paragraph": 1
+    },
+    {
+      "text": "so",
+      "start": 14.1,
+      "end": 14.381,
+      "paragraph": 1
+    },
+    {
+      "text": "hard",
+      "start": 14.465,
+      "end": 14.802,
+      "paragraph": 1
+    },
+    {
+      "text": "to",
+      "start": 14.886,
+      "end": 15.054,
+      "paragraph": 1
+    },
+    {
+      "text": "say.",
+      "start": 15.16,
+      "end": 15.56,
+      "paragraph": 1
+    },
+    {
+      "text": "She",
+      "start": 16.283,
+      "end": 16.915,
+      "paragraph": 2
+    },
+    {
+      "text": "thinks",
+      "start": 16.963,
+      "end": 17.252,
+      "paragraph": 2
+    },
+    {
+      "text": "Dani",
+      "start": 17.336,
+      "end": 17.673,
+      "paragraph": 2
+    },
+    {
+      "text": "is",
+      "start": 17.757,
+      "end": 17.925,
+      "paragraph": 2
+    },
+    {
+      "text": "brave.",
+      "start": 18.023,
+      "end": 18.683,
+      "paragraph": 2
+    },
+    {
+      "text": "And",
+      "start": 19.474,
+      "end": 19.642,
+      "paragraph": 3
+    },
+    {
+      "text": "then,",
+      "start": 19.726,
+      "end": 20.231,
+      "paragraph": 3
+    },
+    {
+      "text": "a",
+      "start": 20.274,
+      "end": 20.316,
+      "paragraph": 3
+    },
+    {
+      "text": "second",
+      "start": 20.376,
+      "end": 20.737,
+      "paragraph": 3
+    },
+    {
+      "text": "later,",
+      "start": 20.807,
+      "end": 21.41,
+      "paragraph": 3
+    },
+    {
+      "text": "a",
+      "start": 21.495,
+      "end": 21.579,
+      "paragraph": 3
+    },
+    {
+      "text": "strange",
+      "start": 21.631,
+      "end": 22.0,
+      "paragraph": 3
+    },
+    {
+      "text": "thought",
+      "start": 22.031,
+      "end": 22.253,
+      "paragraph": 3
+    },
+    {
+      "text": "arrives.",
+      "start": 22.326,
+      "end": 23.01,
+      "paragraph": 3
+    },
+    {
+      "text": "If",
+      "start": 23.347,
+      "end": 24.021,
+      "paragraph": 3
+    },
+    {
+      "text": "I",
+      "start": 24.105,
+      "end": 24.189,
+      "paragraph": 3
+    },
+    {
+      "text": "told",
+      "start": 24.257,
+      "end": 24.526,
+      "paragraph": 3
+    },
+    {
+      "text": "her",
+      "start": 24.547,
+      "end": 24.61,
+      "paragraph": 3
+    },
+    {
+      "text": "about",
+      "start": 24.653,
+      "end": 24.863,
+      "paragraph": 3
+    },
+    {
+      "text": "my",
+      "start": 24.919,
+      "end": 25.031,
+      "paragraph": 3
+    },
+    {
+      "text": "job,",
+      "start": 25.158,
+      "end": 25.958,
+      "paragraph": 3
+    },
+    {
+      "text": "she'd",
+      "start": 25.979,
+      "end": 26.21,
+      "paragraph": 3
+    },
+    {
+      "text": "think",
+      "start": 26.239,
+      "end": 26.379,
+      "paragraph": 3
+    },
+    {
+      "text": "I",
+      "start": 26.421,
+      "end": 26.463,
+      "paragraph": 3
+    },
+    {
+      "text": "was",
+      "start": 26.505,
+      "end": 26.631,
+      "paragraph": 3
+    },
+    {
+      "text": "a",
+      "start": 26.674,
+      "end": 26.716,
+      "paragraph": 3
+    },
+    {
+      "text": "failure.",
+      "start": 26.789,
+      "end": 27.389,
+      "paragraph": 3
+    },
+    {
+      "text": "Same",
+      "start": 28.182,
+      "end": 28.434,
+      "paragraph": 4
+    },
+    {
+      "text": "friendship.",
+      "start": 28.488,
+      "end": 29.108,
+      "paragraph": 4
+    },
+    {
+      "text": "Same",
+      "start": 29.26,
+      "end": 29.866,
+      "paragraph": 4
+    },
+    {
+      "text": "kind",
+      "start": 29.916,
+      "end": 30.119,
+      "paragraph": 4
+    },
+    {
+      "text": "of",
+      "start": 30.147,
+      "end": 30.203,
+      "paragraph": 4
+    },
+    {
+      "text": "honesty.",
+      "start": 30.276,
+      "end": 30.961,
+      "paragraph": 4
+    },
+    {
+      "text": "Two",
+      "start": 31.255,
+      "end": 32.14,
+      "paragraph": 4
+    },
+    {
+      "text": "completely",
+      "start": 32.216,
+      "end": 32.982,
+      "paragraph": 4
+    },
+    {
+      "text": "different",
+      "start": 33.015,
+      "end": 33.319,
+      "paragraph": 4
+    },
+    {
+      "text": "verdicts:",
+      "start": 33.371,
+      "end": 34.666,
+      "paragraph": 4
+    },
+    {
+      "text": "one",
+      "start": 34.708,
+      "end": 34.834,
+      "paragraph": 4
+    },
+    {
+      "text": "for",
+      "start": 34.876,
+      "end": 35.003,
+      "paragraph": 4
+    },
+    {
+      "text": "Dani,",
+      "start": 35.087,
+      "end": 35.508,
+      "paragraph": 4
+    },
+    {
+      "text": "and",
+      "start": 35.698,
+      "end": 36.266,
+      "paragraph": 4
+    },
+    {
+      "text": "one",
+      "start": 36.308,
+      "end": 36.434,
+      "paragraph": 4
+    },
+    {
+      "text": "for",
+      "start": 36.476,
+      "end": 36.603,
+      "paragraph": 4
+    },
+    {
+      "text": "herself.",
+      "start": 36.666,
+      "end": 37.192,
+      "paragraph": 4
+    },
+    {
+      "text": "People",
+      "start": 37.976,
+      "end": 38.914,
+      "paragraph": 5
+    },
+    {
+      "text": "judged",
+      "start": 38.974,
+      "end": 39.335,
+      "paragraph": 5
+    },
+    {
+      "text": "their",
+      "start": 39.363,
+      "end": 39.503,
+      "paragraph": 5
+    },
+    {
+      "text": "own",
+      "start": 39.566,
+      "end": 39.756,
+      "paragraph": 5
+    },
+    {
+      "text": "vulnerability",
+      "start": 39.828,
+      "end": 40.766,
+      "paragraph": 5
+    },
+    {
+      "text": "more",
+      "start": 40.817,
+      "end": 41.019,
+      "paragraph": 5
+    },
+    {
+      "text": "harshly",
+      "start": 41.075,
+      "end": 41.777,
+      "paragraph": 5
+    },
+    {
+      "text": "than",
+      "start": 41.811,
+      "end": 41.945,
+      "paragraph": 5
+    },
+    {
+      "text": "the",
+      "start": 41.987,
+      "end": 42.114,
+      "paragraph": 5
+    },
+    {
+      "text": "same",
+      "start": 42.164,
+      "end": 42.366,
+      "paragraph": 5
+    },
+    {
+      "text": "vulnerability",
+      "start": 42.433,
+      "end": 43.293,
+      "paragraph": 5
+    },
+    {
+      "text": "in",
+      "start": 43.348,
+      "end": 43.461,
+      "paragraph": 5
+    },
+    {
+      "text": "someone",
+      "start": 43.493,
+      "end": 43.714,
+      "paragraph": 5
+    },
+    {
+      "text": "else.",
+      "start": 43.815,
+      "end": 44.387,
+      "paragraph": 5
+    },
+    {
+      "text": "When",
+      "start": 44.573,
+      "end": 45.314,
+      "paragraph": 5
+    },
+    {
+      "text": "someone",
+      "start": 45.345,
+      "end": 45.566,
+      "paragraph": 5
+    },
+    {
+      "text": "else",
+      "start": 45.634,
+      "end": 45.903,
+      "paragraph": 5
+    },
+    {
+      "text": "did",
+      "start": 45.945,
+      "end": 46.072,
+      "paragraph": 5
+    },
+    {
+      "text": "it,",
+      "start": 46.156,
+      "end": 46.661,
+      "paragraph": 5
+    },
+    {
+      "text": "it",
+      "start": 46.69,
+      "end": 46.745,
+      "paragraph": 5
+    },
+    {
+      "text": "looked",
+      "start": 46.781,
+      "end": 46.998,
+      "paragraph": 5
+    },
+    {
+      "text": "more",
+      "start": 47.048,
+      "end": 47.251,
+      "paragraph": 5
+    },
+    {
+      "text": "like",
+      "start": 47.284,
+      "end": 47.419,
+      "paragraph": 5
+    },
+    {
+      "text": "courage.",
+      "start": 47.493,
+      "end": 48.093,
+      "paragraph": 5
+    },
+    {
+      "text": "When",
+      "start": 48.244,
+      "end": 48.851,
+      "paragraph": 5
+    },
+    {
+      "text": "we",
+      "start": 48.906,
+      "end": 49.019,
+      "paragraph": 5
+    },
+    {
+      "text": "did",
+      "start": 49.061,
+      "end": 49.187,
+      "paragraph": 5
+    },
+    {
+      "text": "it",
+      "start": 49.216,
+      "end": 49.272,
+      "paragraph": 5
+    },
+    {
+      "text": "ourselves,",
+      "start": 49.347,
+      "end": 50.366,
+      "paragraph": 5
+    },
+    {
+      "text": "it",
+      "start": 50.422,
+      "end": 50.535,
+      "paragraph": 5
+    },
+    {
+      "text": "looked",
+      "start": 50.559,
+      "end": 50.703,
+      "paragraph": 5
+    },
+    {
+      "text": "more",
+      "start": 50.737,
+      "end": 50.872,
+      "paragraph": 5
+    },
+    {
+      "text": "like",
+      "start": 50.922,
+      "end": 51.124,
+      "paragraph": 5
+    },
+    {
+      "text": "weakness.",
+      "start": 51.19,
+      "end": 51.882,
+      "paragraph": 5
+    },
+    {
+      "text": "Before",
+      "start": 52.532,
+      "end": 53.037,
+      "paragraph": 6
+    },
+    {
+      "text": "you",
+      "start": 53.08,
+      "end": 53.206,
+      "paragraph": 6
+    },
+    {
+      "text": "decide",
+      "start": 53.278,
+      "end": 53.711,
+      "paragraph": 6
+    },
+    {
+      "text": "your",
+      "start": 53.745,
+      "end": 53.88,
+      "paragraph": 6
+    },
+    {
+      "text": "struggle",
+      "start": 53.917,
+      "end": 54.216,
+      "paragraph": 6
+    },
+    {
+      "text": "makes",
+      "start": 54.272,
+      "end": 54.553,
+      "paragraph": 6
+    },
+    {
+      "text": "you",
+      "start": 54.574,
+      "end": 54.637,
+      "paragraph": 6
+    },
+    {
+      "text": "look",
+      "start": 54.688,
+      "end": 54.89,
+      "paragraph": 6
+    },
+    {
+      "text": "weak,",
+      "start": 54.974,
+      "end": 55.732,
+      "paragraph": 6
+    },
+    {
+      "text": "ask",
+      "start": 55.816,
+      "end": 56.069,
+      "paragraph": 6
+    },
+    {
+      "text": "yourself:",
+      "start": 56.125,
+      "end": 56.658,
+      "paragraph": 6
+    },
+    {
+      "text": "If",
+      "start": 56.967,
+      "end": 57.585,
+      "paragraph": 6
+    },
+    {
+      "text": "my",
+      "start": 57.669,
+      "end": 57.837,
+      "paragraph": 6
+    },
+    {
+      "text": "best",
+      "start": 57.905,
+      "end": 58.174,
+      "paragraph": 6
+    },
+    {
+      "text": "friend",
+      "start": 58.234,
+      "end": 58.595,
+      "paragraph": 6
+    },
+    {
+      "text": "told",
+      "start": 58.629,
+      "end": 58.764,
+      "paragraph": 6
+    },
+    {
+      "text": "me",
+      "start": 58.82,
+      "end": 58.932,
+      "paragraph": 6
+    },
+    {
+      "text": "this,",
+      "start": 59.0,
+      "end": 59.606,
+      "paragraph": 6
+    },
+    {
+      "text": "what",
+      "start": 59.673,
+      "end": 59.943,
+      "paragraph": 6
+    },
+    {
+      "text": "would",
+      "start": 59.956,
+      "end": 60.027,
+      "paragraph": 6
+    },
+    {
+      "text": "I",
+      "start": 60.153,
+      "end": 60.28,
+      "paragraph": 6
+    },
+    {
+      "text": "think",
+      "start": 60.308,
+      "end": 60.448,
+      "paragraph": 6
+    },
+    {
+      "text": "of",
+      "start": 60.476,
+      "end": 60.532,
+      "paragraph": 6
+    },
+    {
+      "text": "them?",
+      "start": 60.616,
+      "end": 61.037,
+      "paragraph": 6
+    },
+    {
+      "text": "That's",
+      "start": 61.273,
+      "end": 62.301,
+      "paragraph": 6
+    },
+    {
+      "text": "probably",
+      "start": 62.356,
+      "end": 62.806,
+      "paragraph": 6
+    },
+    {
+      "text": "closer",
+      "start": 62.866,
+      "end": 63.227,
+      "paragraph": 6
+    },
+    {
+      "text": "to",
+      "start": 63.283,
+      "end": 63.395,
+      "paragraph": 6
+    },
+    {
+      "text": "what",
+      "start": 63.429,
+      "end": 63.564,
+      "paragraph": 6
+    },
+    {
+      "text": "they'll",
+      "start": 63.597,
+      "end": 63.816,
+      "paragraph": 6
+    },
+    {
+      "text": "think",
+      "start": 63.858,
+      "end": 64.069,
+      "paragraph": 6
+    },
+    {
+      "text": "of",
+      "start": 64.097,
+      "end": 64.153,
+      "paragraph": 6
+    },
+    {
+      "text": "you.",
+      "start": 64.237,
+      "end": 64.574,
+      "paragraph": 6
+    }
+  ]
+}

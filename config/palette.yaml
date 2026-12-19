@@ -1,0 +1,58 @@
+# WARM CINEMATIC MODERN: the channel's official colour system (owner, 2026-12-19).
+# 70% option C (richer colours, deeper contrast, stronger definition) + 30% option B (warm, soft, friendly, modern).
+# Single source of truth: modules/style.py loads this file (P, CAST, brand()). Scene code takes colours from there.
+
+core:                      # the brand colours (not the only colours allowed; complementary shades are fine)
+  warm_beige: "#E9D7BF"
+  soft_cream: "#F5EBDD"
+  deep_lavender: "#8271B5"
+  warm_coral: "#C96F65"
+  sage_green: "#8BA987"
+  soft_blue: "#83B5D2"
+  warm_brown: "#765640"
+  dark_outline: "#342B27"
+  golden_yellow: "#E6B75A"   # accent (owner master prompt 2026-12-19)
+  deep_blue: "#243A43"       # accent (owner master prompt 2026-12-19)
+
+# Recurring characters keep ONE clothing colour in every video.
+cast_colours:
+  lena: deep_lavender
+  jess: warm_coral
+  stranger: sage_green
+  nora: soft_blue
+
+# Older scenes and kits used earlier colours; brand() moves them (and shades near them) onto the core colours,
+# so legacy scene code gets the identity without being rewritten.
+legacy_anchors:
+  "#7a6fa8": "#8271B5"     # old lavender
+  "#c9736b": "#C96F65"     # old coral
+  "#8aa37b": "#8BA987"     # old sage
+  "#4f8a9a": "#4F86A8"     # old teal -> deeper blue of the soft-blue family (soft blue itself is too light on beige)
+  "#efe1d1": "#F5EBDD"     # walls -> cream
+  "#f2e6d8": "#F5EBDD"
+  "#f6f1ea": "#F7EFE3"
+  "#e0ccb6": "#E9D7BF"     # lower wall -> beige
+  "#e9ded0": "#E9D7BF"
+  "#8a6d58": "#765640"     # furniture -> warm brown
+  "#6b5240": "#5C4231"
+  "#2a2233": "#342B27"     # outline / ink
+  "#3a2a1e": "#342B27"     # shadow colour
+anchor_radius: 46          # RGB distance within which a colour follows its anchor (fades out to the edge)
+
+# Grade for every other colour (role by lightness). Mix: 0.7 x C + 0.3 x B, but backgrounds stay cream/beige.
+grade:
+  bg:   {sat: 1.08, light: -0.015, warm: 2}
+  mid:  {sat: 1.26, light: -0.055, warm: 0}
+  dark: {sat: 1.10, light: -0.05, warm: 0}
+  contrast: 1.15
+  sat_cap_mid: 0.70        # rich, never neon
+  sat_cap_other: 0.60
+
+# Emotional direction: a very light soft-light wash over a scene, chosen by the scene (never mechanical).
+moods:
+  neutral:       null
+  loneliness:    {colour: "#6F8FB3", opacity: 0.22}
+  relationships: {colour: "#E08A6E", opacity: 0.18}
+  anxiety:       {colour: "#7C8AA0", opacity: 0.22}
+  happiness:     {colour: "#FFC27A", opacity: 0.20}
+  reflection:    {colour: "#9C8CC8", opacity: 0.18}

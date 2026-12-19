@@ -1,0 +1,24 @@
+from modules.retention_check import check_script
+from modules.script_format import parse_script
+
+HEAD = "---\ntitle: T\nformat: long\nvideo_id: t\nidea_id: t\n---\n\n"
+
+
+def _words(n: int, word: str = "word") -> str:
+    return " ".join([word] * n) + "."
+
+
+def test_good_structure_has_no_warnings():
+    body = ("## HOOK\n" + _words(30) + "\n\n## QUESTION\nWhy do we do it?\n\n## STORY\n"
+            + "\n\n".join(_words(100) + " What happened next?" for _ in range(6))
+            + "\n\n## INSIGHT\n" + _words(120) + " [S1]\n\n" + _words(80) + " But here's the surprising part.\n\n"
+            + _words(120) + " [S2]\n\n## CONCLUSION\n" + _words(100) + " Remember?\n")
+    r = check_script(parse_script(HEAD + body))
+    assert [i for i in r["issues"] if i["severity"] == "warning" and i["rule"] != "length"] == []
+
+
+def test_flags_long_hook_late_question_and_long_research_run():
+    body = ("## HOOK\n" + _words(80) + "\n\n## SITUATION\n" + _words(120) + "\n\n## QUESTION\nWhy?\n\n"
+            "## INSIGHT\n" + _words(120) + " [S1]\n\n" + _words(120) + " [S2]\n")
+    rules = {i["rule"] for i in check_script(parse_script(HEAD + body))["issues"]}
+    assert {"hook_length", "promise", "research_run", "length"} <= rules

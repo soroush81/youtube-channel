@@ -39,3 +39,30 @@ if __name__ == "__main__":
     render_svg(thumbnail(True), out / "thumbnail.png", 1280, 720)
     render_svg(thumbnail(False), out / "thumbnail_bg.png", 1280, 720)
     print(out)
+
+
+def thumbnail_b(with_text=True) -> str:
+    """Thumbnail B (A/B test, 'bolder but true'): one big worried face + the answer.
+
+    Sam awake in bed, thought bubble "Was I weird?"; Anton title "YOU WEREN'T." (accent in #E0552B).
+    In the story Jess thought he was really nice, so the answer is what the video shows.
+    """
+    bg = '<rect width="1280" height="720" fill="url(#warm)"/><circle cx="420" cy="470" r="380" fill="url(#g)" opacity="0.55"/>'
+    art = ('<g transform="translate(-370 -600) scale(1.55)">' + bed(300, 760, w=900) + lying(SAM, 480, 700, 1.0, "sad")
+           + blanket(560, 720, 700) + '</g>'
+           + '<g transform="translate(400 175) scale(1.45) translate(-360 -150)">' + thought_bubble(360, 150, "Was I weird?", w=430, tail_to=(380, 290)) + '</g>'
+           + '<rect width="1280" height="720" fill="url(#vig)"/>')
+    text = ""
+    if with_text:
+        style = ('font-family="Anton" font-weight="400" font-size="180" stroke="#14161a" stroke-width="18" '
+                 'stroke-linejoin="round" style="paint-order:stroke"')
+        text = (f'<text x="1230" y="420" text-anchor="end" {style} fill="#ffffff">YOU</text>'
+                f'<text x="1230" y="620" text-anchor="end" {style} fill="#E0552B">WEREN\'T.</text>')
+    return _doc(bg, art, text)
+
+
+def render_b():
+    out = Path("data/projects/the-liking-gap/thumbnails"); out.mkdir(parents=True, exist_ok=True)
+    render_svg(thumbnail_b(True), out / "thumbnail_B.png", 1280, 720)
+    render_svg(thumbnail_b(False), out / "thumbnail_B_bg.png", 1280, 720)
+    return out / "thumbnail_B.png"

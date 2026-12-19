@@ -1,0 +1,13 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/short-spotlight/thumbnails/thumbnail.jpg",
+  "small_preview": "/home/user/youtube-channel/data/projects/short-spotlight/thumbnails/thumbnail_small.png",
+  "text": "What stain?",
+  "words": 2,
+  "contrast_ratio": 2.76,
+  "bytes": 47063,
+  "text_height_px_at_168w": 16.1,
+  "issues": [
+    "Low contrast (2.76:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
+}

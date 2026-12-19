@@ -1,0 +1,179 @@
+# Agreements with the owner (read at the start of every session)
+
+Open items first. When one is done, move it to "Done" with the date.
+
+## Open
+- **Short "k"** (owner 2026-12-16: "آره قبوله، با شورت k شروع کن"): script v004 approved and recorded; fully animated
+  (`stories/k_short.py`, 13 scenes); v1 rejected (characters too big). v2 look approved from a 7 s sample (owner:
+  "خوبه"): `stories/k_short_v2.py`; full v2 Short rendered 2026-12-16 (preview `exports/previews/short-k_preview_v2.mp4`, script v006 = v004 text + v2 scenes); owner liked it ("خوب بود") but asked (2026-12-16): remove the visual FOLLOW card and end on ONE spoken conditional line ("if ..., follow"), owner chose line 2 ("آره دو خوبه"): recorded (36 credits), script v007, no card; preview `exports/previews/short-k_preview_v3.mp4`, upload file `short-k_final_9x16_upload.mp4`. FINAL APPROVED ("خوبه", 2026-12-16); upload package + UPLOAD_GUIDE in `data/projects/short-k/exports/upload_package/` (proposed Fri 18 Dec 19:30; Related video: video 2, switch to video 7 when public). Result 2026-12-19 (owner): ~1,100 views, 3 subscribers, stayed to watch 67%.
+- **Animation** (agreed 2026-12-15, reminded 2026-12-16 "مگه قرار نشد انیمیشن بشه"): Shorts (and then long videos)
+  get real animation, not still images with a camera move. In progress: Short "You too" (`stories/you_too_short.py`,
+  engine `modules/svg_anim.py`).
+- **Video 9 refresh** (owner 2026-12-17: "بکنش الان ... قسمت تحقیقشو کم کنی ویدیو کوتاهتر شه اسم محققا نیاد فقط یه اشاره جذاب"):
+  animate video 9 (positive-thinking) now; shorter research, NO researcher names in the narration ("researchers found..."),
+  only a catchy hint of the finding. Script v004 drafted (~4.9 min, 11 paragraphs re-recorded ≈ 980 credits), waiting for
+  owner OK on text + cost. 2026-12-19 owner on the uploaded version: "متحرکم نیست ... قسمت تحقیقش طولانیه و اسم محققا رم میاره ... خسته کننده میشه اخرش فالو نداره" → v004 also ends with a story-tied follow line (≈1,060 credits total). Then ("خوبه ... ویدیوشو خیلی جذاب بساز ... اسکریپت نویسیتم باید تغییر بدی مدلشو خیلی بورینگه"): new script STYLE drafted as v005 (Short-k style: short punchy lines, concrete scenes, dialogue, research as one-line surprises inside the story); full re-record ≈2,300 credits, waiting for owner OK before recording. 2026-12-19: owner pasted a master prompt as the standard for every script → `config/templates/writing_standard.md` + checks; video 9 rewritten to it as v006 with `responses/script_brief.md` (≈2,320 credits), waiting for owner OK. Character voices (owner 2026-12-19): narrator stays Annie ("صدای راوی فعلی خوبه" → kept on my advice); samples approved ("اوکیه، نمونه‌ها رو بساز", 791 chars); picks: Nora A Arabella (a bit loud → −2 dB), stranger A Chris, Jess A Jessica (owner not fully happy). Script v007 = v006 + voice marks; full recording ≈2,380 credits WAITING for owner OK. 1-min voices test approved ("اوکیه، تست رو بساز"): ¶4–7, 14–17 generated (399 credits, cached for the full recording), `exports/previews/positive-thinking_voices_test_v1.mp3`. Then animation (svg_anim) for the whole video. Old approved version stays in approved_v1_*/.
+- **Short "You too"** (ON HOLD, owner 2026-12-16: "الان این موضوعو ول کن"): spoken follow line removed (owner: "خیلی تابلو و بد"); visual card only; research paragraph
+  replaced by the sister saying the insight (script v006, ~66 credits, waiting for owner OK). Deliver animated.
+- **Daily Shorts** (`docs/strategy/RESET_PLAN_2026-12.md`): new Shorts from videos 3–6.
+- **Unresolved facts:** which Short got the 1,200 views (S5 sleep or S6 spotlight)? Which of S3b/S4/S5 are already
+  public (avoid duplicates)?
+- **Owner's decisions pending:** video 5 title -> "Psychology of People Who Stay Up Late (Even When Tired)";
+  video 3 title -> "Why You Keep Hiding Your True Feelings"; channel banner/About text.
+
+## Channel model (owner 2026-12-16: "آره قبوله")
+- Shorts = one everyday moment, pure story + twist, animated, ~5–7 a week, any psychology topic (not only past videos).
+  They also test ideas: the best Short of the week becomes the next long video.
+- Long videos = the same moment and character, deeper: why it happens (short research inside the story), 2–3 practical
+  tips, warm ending; ~6 min, title in search words. Each Short links to its long video as "Related video".
+- Recurring cast (Emma, Leo, Noah, Maya...) so viewers recognise the channel.
+
+## Standing style decisions
+- Shorts characters (owner 2026-12-16, after Short k v1: "شخصیتا بیش از حد بزرگن ... محیطم نشون داده بشه ... چشما معمولی ...
+  در حد شورت ۶ و ۷"): the S5/S6 illustration-kit look: normal-size characters (illustration_kit figure()/up(), dot
+  eyes) inside a full environment; no giant big_head2 busts in Shorts (big_head2 stays for thumbnails). Eyes a bit
+  more open than S5/S6 (owner: "چشا بسته اس یه کم بازتر"): small open eyes with a highlight, normal size.
+- Shorts: pure story, no research/studies/numbers/charts; the insight is said inside the story (2026-12-16).
+- Shorts: full-screen moving illustrations (S5/S6 look), never the framed card style.
+- Shorts end: visual FOLLOW card only, never a spoken CTA.
+- Thumbnails: bright style (THUMBNAIL_BRIEF.md); owner may use ChatGPT images (video 6 MAIN = ChatGPT "O").
+- End screens point only to videos already public.
+
+## Done
+- 2026-12-16: video 6 thumbnails (MAIN O ChatGPT, TEST N).
+
+### 2026-12-19 · Video 9: hold line after the hook
+- Owner: "اونجایی که میگه why hasn't one single thing changed ... جای یه جمله خالیه که بیننده رو تا اخر ویدیو نگه داره ... طبیعیترینش".
+- Added (v009, one paragraph re-recorded): "And by the time Nora writes hers, you can write yours too." Owner: "اره ... خوبه".
+- Rule for future scripts: right after the hook's soft loop, one natural line that tells the viewer what *they* will get by staying (tied to the story's payoff and true to the tips), never "stay till the end".
+- 2026-12-19: final approved after preview v2 ("خوبه"). Upload package + library updated (5:03). Owner replaces the old upload with this one; end screen → video 5.
+
+### 2026-12-19 · Next Short: "Wrong Tab" (short-wrong-tab)
+- Owner rejected the "5 minutes tomorrow?" idea as repetitive; from new ideas (coffee pratfall, neighbour favour, peak-end trip)
+  and blunder variants (Mom, rolling chair, hug/handshake, wrong tab) owner chose the slide/wrong-tab version ("Write the slide script";
+  owner asked why she'd say "Mom" → believability matters for the blunder).
+- Search check (vidIQ, 5 credits): "interview mistakes" ~37k/mo, comp 45; "job interview mistakes" ~13k/mo (+99%).
+- Primary source (Aronson, Willerman & Floyd 1966, doi 10.3758/BF03342263) could not be opened (publisher host blocked);
+  the Short makes no research claim, so no source in the description unless it is read.
+- Voices: maria = Arabella (−2 dB), daniel = Chris. Script v001 waiting for owner OK + recording cost (~410 credits).
+
+### 2026-12-19 · Idea standard
+- Owner pasted an idea-research master prompt → `config/templates/idea_standard.md` (adapted: Shorts = story moments,
+  long ~5–6 min, no "dark psychology" titles) + rule in CLAUDE.md. First idea bank: `docs/strategy/IDEA_BANK_2026-12-19.md`
+  (vidIQ 10 credits: "why do i hate my voice" ~12k/mo; "why does time go faster as you get older" ~31k/mo).
+- Still pending: owner OK on Short "Wrong Tab" v002 + recording (~486 credits).
+
+### 2026-12-19 · Long video: time-speeds-up ("Why Time Speeds Up as You Get Older")
+- Owner picked it from the idea bank and OK'd the pitch ("Time pitch OK"). Search check: ~31k/mo, competition 48.
+- Sources read in full: S1 Avni-Babad & Ritov 2003 (routine remembered shorter), S2 Stetson et al. 2007 (free fall).
+  Hosts journals.plos.org, pluto.huji.ac.il, dare.uva.nl, digitalcommons.oberlin.edu added (owner approved the card).
+  S3 Friedman & Janssen 2010 and S4 Wittmann & Lehnhoff 2005 not readable (no open PDF / bot check): asked owner for PDFs;
+  no age claims in the script until read.
+- Script v001 (Lena, video 5's character; Jess; stranger): QC READY, compliance PASS, retention OK; ~4.5 min; ~2,210 credits
+  estimated. Lena's voice = Arabella for now (same as Nora): owner to confirm. Waiting for owner OK.
+- 2026-12-19 time-speeds-up: owner chose tempo 1.2 ("۱.۲"). Rule (owner): every character gets their own voice
+  automatically, never shared between characters (Lena was on Nora's voice → to be re-voiced; Short "Wrong Tab": Maria
+  was on Nora's voice and Daniel on the stranger's → new voices before recording). Real narration cost: see KPI/costs.
+- 2026-12-19: Lena voice samples (Sarah / Laura / Danielle, ~120 credits): owner chose "۳" → Lena = Danielle. Lena's 4
+  paragraphs re-recorded (est. 316 credits). Narration 4:49 at tempo 1.2. Next: animation (svg_anim), sample first.
+
+### 2026-12-19 · Thumbnail generation upgrade (owner's prompt, pending decisions)
+- Owner pasted a prompt: automatic, production-ready AI thumbnails (analyse → 3 concepts: character / metaphor /
+  emotion → prompts → 3 real images via an image API, our frames as style reference → score → save → comparison sheet;
+  keys only via env, no placeholders on failure).
+- Audit: today thumbnails are drawn in code (thumb_kit + thumbnail_html, checks in thumbnail_generator). No image API is
+  configured (only ElevenLabs). vidIQ image tools exist but only in chat and cost vidIQ credits (5 left).
+- Waiting for the owner: (1) provider + API key via the secure credential form (recommended: Google Gemini image model,
+  uses reference images; alternative: Recraft for pure vector style); (2) colours: the prompt says "muted", the
+  2026-12-13 agreement says bright/saturated (CTR evidence). Plan: AI draws the art only, our code adds the Anton text,
+  ring/arrow and runs the existing phone-size checks.
+- time-speeds-up: 20-s animation sample sent; all 32 scenes rendering.
+
+### 2026-12-19 · Thumbnail style reference from the owner
+- Owner sent a sample ("WHY YOU OVERTHINK": dark navy night room, flat-vector girl on a bed, thought cloud with the
+  metaphor, lamp glow, shelf, white rounded text + black text on a yellow brush): "این یه سمپل خوب از تامبنیله اگه خودت
+  میتونی بسازی عالی وگرنه از اون ابزارای اینگریت کن". Saved as `docs/strategy/thumbnail_reference_overthink.png`.
+- Built in code, free: `stories/time_speeds_up_thumbnail.py` (A "WHY TIME / SPEEDS UP", B "WHERE DID / 2026 GO?").
+  Cloudflare FLUX integration on hold until the owner decides whether the code version is good enough.
+- 2026-12-19 (later): code-drawn version rejected ("نه این خوب نیست"). Owner gave the Cloudflare Account ID and saved the
+  Workers AI token in the secure form. Built `modules/cf_image.py` + `modules/ai_thumbnail.py` (free FLUX klein-4b,
+  ledger `data/usage/cloudflare_neurons.json`, cap 8,000/day). time-speeds-up: 3 concepts made (character, metaphor,
+  emotion), 943 Neurons used today incl. tests. Proposed main = metaphor "WHERE DID / 2026 GO?", test = emotion.
+  Rule added to CLAUDE.md.
+- 2026-12-19: owner approved main = metaphor, test = emotion ("خوبه"); recorded in packaging.json `thumbnail_choice`.
+
+## 2026-12-19: visual consistency + colour test (pending approval)
+- Owner: "Create a reusable visual style guide and character design system ... Do not modify the entire project until I
+  approve the visual improvements." and a colour test "A. Warm and soft. B. Slightly more vibrant and modern. C. Richer
+  contrast with deeper colors ... Only change the color treatment."
+- Done as a test only: `docs/style/VISUAL_STYLE_GUIDE.md` (draft), before/after of viewers/tip2/fuller
+  (`exports/previews/consistency_test/consistency_before_after_v3.png`), colour test
+  (`exports/previews/color_test/color_test_v2.png`). No existing scene changed. Waiting for the owner's choice.
+
+## 2026-12-19: unified art direction (decided, test only, global change waits for approval)
+- Owner: "Use Option B (Slightly More Vibrant, Modern) as the primary color direction. Borrow a little of the richer
+  depth and contrast from Option C. Keep the warm beige environments." and "Continue with the improved AFTER direction.
+  Keep full-body characters whenever the scene composition allows ... Avoid primitive cylindrical bodies".
+  "Before applying these decisions globally, create one final sample scene that combines both improvements."
+- Built: rig v3 in `modules/character.py` (head 12% bigger, tapered arms with creases and cuffs, shaped sweater with
+  waist, ribbed hem and collar, hips block, tapered legs, knee creases, trouser hems, shoes with soles; same API);
+  colour identity "Warm Cinematic Modern". Test: `stories/art_direction_test.py` (4 scenes + 10-s sample).
+- Owner (same day, the prompt part that was missed): "WARM CINEMATIC MODERN ... 70% of Option C ... 30% of Option B ...
+  This is now the official color standard" with the official palette (Warm Beige #E9D7BF, Soft Cream #F5EBDD, Deep
+  Lavender #8271B5, Warm Coral #C96F65, Sage Green #8BA987, Soft Blue #83B5D2, Warm Brown #765640, Dark Outline #342B27),
+  emotional colour direction, and "Before applying changes globally ... three representative scenes ... before-and-after
+  ... check character/background contrast ... visual consistency". Built: `config/palette.yaml` (single source) +
+  `modules/style.brand(svg, mood)` (legacy colours snap to the palette, other colours graded 70C/30B, skin protected,
+  optional mood wash). Lena = lavender, Jess = coral, stranger = sage, Nora = soft blue.
+- Still waiting: owner approval before migrating all scenes / making brand() the default in rendering.
+
+## 2026-12-19: art direction APPROVED + final motion/render polish (test only)
+- Owner: "The new visual direction is approved. IMPORTANT: Keep the current color palette and overall art direction.
+  Do not redesign the scene or change the approved colors." Approved = rig v3 characters + WARM CINEMATIC MODERN
+  (`config/palette.yaml`, `modules/style.brand`).
+- Then asked: subtler body movement, natural expressive hands, better head/eye animation, natural expression
+  transitions, better dialogue timing and mouth, no long static stretches, no deformation; native 1920x1080 30 fps
+  rendering (not upscaled), sharp, consistent anti-aliasing, no flicker, no unnecessary compression; "Before changing
+  the entire project, produce another 10-second test and compare it with the current version."
+- Built (rig v4, same API): eyes lead the head + saccades + eyelid dip on big turns; staggered expression channels
+  (brows lead with a tiny overshoot, mouth settles last) + soft blink on big feeling changes; viseme lip-sync
+  (a/e-i/o-u shapes, m/b/p closures, 40 ms anticipation, coarticulation); follow-through hands, wrist rotation on
+  speech beats, idle hand fidget, weight shift, shoulder lift while talking; two-bone IK keeps each pose's arm lengths
+  (fixed full lengths made table arms splay out, so lengths come from the pose and only change smoothly in blends).
+  Render: Chromium at 2x (3840x2160) -> one Lanczos downscale to 1920x1080, intermediate 4:4:4 CRF 10, final CRF 16 slow.
+- Waiting: owner approval of `exports/previews/motion_test_v4.mp4` before migrating all scenes.
+- Owner: "Yes" (2026-12-19) to applying the v4 test globally. Applied to time-speeds-up: all 32 scenes now use rig v4
+  through the same char()/walker() calls, lunch/viewers/tip2/fuller use the rebuilt scenes, every frame goes through
+  brand() with a light mood per scene (`MOOD` in `stories/time_speeds_up_anim.py`), 2x supersampled render.
+  Old renders kept in `visuals/illustrations/anim_v1_oldchars/` and `exports/time-speeds-up_final_16x9_v1_oldchars.mp4`.
+
+## 2026-12-19: time-speeds-up final approved + animation master prompt for the NEXT animations
+- Owner: "برای این انیمیش تا همین حد کیفیت خوبه ولی از انیمیشن بعدی میخوام اینا رو رعایت کنی" + pasted "MASTER PROMPT:
+  PROFESSIONAL AI-ASSISTED 2D ANIMATION UPGRADE" (saved verbatim: `docs/style/ANIMATION_MASTER_PROMPT.md`).
+- time-speeds-up: approve-final recorded with that quote; upload package + UPLOAD_GUIDE + library `10_time-speeds-up`.
+  Proposed Sat 2026-12-26 19:00 NL (topic fits year-end; video 7 would move a week: owner to confirm).
+- Master prompt: palette gets accents Golden Yellow #E6B75A and Deep Blue #243A43 (`config/palette.yaml`);
+  `modules/color_palette.py` added. Next: inspection + implementation plan sent to the owner; prototype (reference
+  sheet, environment, conversation, infographic, emotional scene, short animated sequence) only after the plan is OK;
+  nothing applied globally before the prototype is approved.
+
+- 2026-12-19 · Animation prototype (rig v5) built for the master prompt ("Build the prototype"): reference sheets
+  (Lena, Jess), layered café, conversation, infographic, emotional scene, 20.5 s 1080p30 sequence, before/after,
+  evaluation in `docs/style/PROTOTYPE_EVALUATION.md`. Code: `modules/rig5.py`, `stories/proto_reference.py`,
+  `stories/proto_scenes.py`. NOT applied to any video until the owner approves.
+- 2026-12-19 · Owner reviewed the v4 vs v5 before/after: "rig v4 currently looks more visually cohesive, balanced,
+  and polished, even though rig v5 has more detailed environments. I do NOT want more detail at the expense of overall
+  visual quality." → rig v5 NOT approved; rig v4 stays the standard. Rule "Cohesion over detail" added to CLAUDE.md.
+- 2026-12-19 · Owner sent two screenshots of a simple flat animated Short (big heads, dot eyes, no outlines, plain
+  dark gradient background, countdown ring, big word-by-word captions with one yellow word): "این‌جور کیفیتیه برا
+  تصاویر خوبه" ("this kind of quality is good for the visuals"). → Simple, cohesive flat style is the target
+  (supports "Cohesion over detail"). Inspiration only: no copying of that channel's characters or look.
+- 2026-12-19 · Captions: owner, with two reference screenshots: "نه ا تا سه هر چی میگه اون احظه با همبن فرمت" → 1–3 spoken
+  words at a time, bold rounded white with dark outline, current word yellow. Built (`video_editor.word_caption_events`),
+  tests `exports/previews/caption_test_{16x9,9x16}_v2.mp4` sent. Long videos burning them by default: awaiting OK.
+- 2026-12-19 · Owner: "این که زیرنویس ها با نوشته های قبلی رو هم بیفتن بد نیست؟" → captions that repeat an on-screen key
+  line are skipped; key lines avoid the bottom; new scenes keep the bottom ~15% free of drawn text. Test v3 sent.
+- 2026-12-19 · Owner: "الان این ویدبو که فرستادی که همون مسکلو داره؟" (v3 still overlapped an in-animation label) → captions
+  are now skipped while the scene's own writing is in the caption band (checked on the rendered frame). Test v4 sent.
+- 2026-12-19 · Owner on caption test v4 + "burn on long videos too?": "خوبه" → word captions burned in by default on Shorts
+  AND long videos from the next render (`produce` default). Already approved videos are not re-rendered unless asked.
