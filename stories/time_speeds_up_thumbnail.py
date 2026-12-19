@@ -153,6 +153,56 @@ def lena():
     return "".join(s)
 
 
+def limb(points, color, width):
+    d = "M" + " L".join(f"{x},{y}" for x, y in points)
+    return f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round"/>'
+
+
+def lena2():
+    """Big, soft, outline-free Lena (owner's sample style): knees up on the bed, hand on her cheek, worried."""
+    PANTS_B = "#171a3a"
+    s = ['<ellipse cx="410" cy="700" rx="240" ry="26" fill="#000" opacity=".22"/>']
+    # legs (knees raised): back leg darker, front leg
+    s.append(limb([(330, 625), (478, 478), (520, 688)], PANTS_B, 92))
+    s.append(limb([(350, 640), (510, 498), (565, 686)], PANTS, 92))
+    s.append('<path d="M478 455 Q510 448 540 466" stroke="#3a4080" stroke-width="6" fill="none" stroke-linecap="round" opacity=".6"/>')
+    # torso with soft shading
+    s.append(f'<path d="M222 655 Q200 520 228 462 Q258 414 335 405 Q410 410 444 458 Q466 520 458 655Z" fill="{SHIRT}"/>')
+    s.append(f'<path d="M230 468 Q210 545 224 655 L268 655 Q252 560 270 470 Q252 455 230 468Z" fill="{SHIRT_D}"/>')
+    s.append(f'<rect x="318" y="382" width="36" height="34" rx="10" fill="{SKIN_D}"/>')
+    # socks
+    s.append('<ellipse cx="520" cy="702" rx="44" ry="22" fill="#d9d6e6"/><ellipse cx="572" cy="700" rx="46" ry="24" fill="#f1eff7"/>')
+    # left arm hugging the shins
+    s.append(limb([(272, 500), (310, 585), (522, 596)], SHIRT_D, 54))
+    s.append(f'<ellipse cx="542" cy="592" rx="28" ry="24" fill="{SKIN_D}"/>')
+    # right arm: elbow on the knee, hand on the cheek
+    s.append(limb([(425, 455), (500, 470)], SHIRT, 58))
+    s.append(limb([(500, 470), (412, 392)], SHIRT, 52))
+    # head, tilted into the hand
+    h = ['<g transform="rotate(-7 335 320)">']
+    h.append(f'<ellipse cx="335" cy="300" rx="97" ry="100" fill="{HAIR}"/>')
+    h.append(f'<path d="M238 290 Q226 370 250 420 Q268 385 262 300Z" fill="{HAIR}"/>')
+    h.append(f'<path d="M432 290 Q446 370 420 420 Q404 385 410 300Z" fill="{HAIR}"/>')
+    h.append(f'<circle cx="335" cy="200" r="42" fill="{HAIR}"/><path d="M300 222 Q335 236 370 222" stroke="#c9736b" stroke-width="9" fill="none" stroke-linecap="round"/>')
+    h.append('<path d="M305 182 Q330 168 356 176" stroke="#6a4a34" stroke-width="6" fill="none" stroke-linecap="round"/>')
+    h.append(f'<ellipse cx="335" cy="328" rx="82" ry="86" fill="{SKIN}"/>')
+    h.append(f'<ellipse cx="254" cy="334" rx="12" ry="18" fill="{SKIN_D}"/>')
+    h.append(f'<path d="M246 300 Q250 216 335 212 Q420 216 424 300 Q398 254 338 250 Q288 254 246 300Z" fill="{HAIR}"/>')
+    h.append('<path d="M290 236 Q330 222 372 230" stroke="#6a4a34" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/>')
+    for ex in (306, 366):
+        h.append(f'<ellipse cx="{ex}" cy="330" rx="12" ry="17" fill="#2a2233"/><circle cx="{ex + 4}" cy="323" r="5" fill="#fff"/>')
+    h.append('<path d="M284 304 Q300 296 320 292" stroke="#3b2618" stroke-width="6" fill="none" stroke-linecap="round"/>')
+    h.append('<path d="M352 292 Q372 296 388 304" stroke="#3b2618" stroke-width="6" fill="none" stroke-linecap="round"/>')
+    h.append('<path d="M322 378 Q336 367 350 378" stroke="#2a2233" stroke-width="6" fill="none" stroke-linecap="round"/>')
+    h.append('<ellipse cx="284" cy="362" rx="15" ry="8" fill="#f09a86" opacity=".55"/><ellipse cx="390" cy="362" rx="15" ry="8" fill="#f09a86" opacity=".55"/>')
+    h.append('</g>')
+    s += h
+    # hand on the cheek (in front of the face)
+    s.append(f'<path d="M386 400 Q376 360 392 344 Q412 334 428 350 Q440 372 430 398 Q414 414 386 400Z" fill="{SKIN}"/>')
+    s.append(f'<path d="M398 352 Q404 372 400 392 M414 350 Q420 372 416 396" stroke="{SKIN_D}" stroke-width="4" fill="none" stroke-linecap="round"/>')
+    return "".join(s)
+
+
 def html(variant):
     fonts = "".join(f"@font-face{{font-family:'{n}';src:url('{(FONTS / f).as_uri()}')}}"
                     for n, f in [("Baloo", "Baloo2-800.ttf"), ("Anton", "Anton-400.ttf")])
@@ -163,7 +213,7 @@ def html(variant):
             '<marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">'
             '<path d="M0,0 L10,5 L0,10Z" fill="#e8e4ff"/></marker></defs>')
     l1, l2 = ("WHY TIME", "SPEEDS UP") if variant != "b" else ("WHERE DID", "2026 GO?")
-    art = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">{defs}{room()}<g transform="translate(20,0) scale(0.78)">{thought(variant)}</g><g transform="translate(0,150) scale(0.96)">{lena()}</g>' \
+    art = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">{defs}{room()}<g transform="translate(14,-18) scale(0.66)">{thought(variant)}</g>{lena2()}' \
           f'{brush(700, 396, 545, 160)}' \
           f'<line x1="1180" y1="150" x2="1200" y2="105" stroke="{YELLOW}" stroke-width="9" stroke-linecap="round"/>' \
           f'<line x1="1210" y1="185" x2="1250" y2="160" stroke="{YELLOW}" stroke-width="9" stroke-linecap="round"/></svg>'
@@ -178,6 +228,6 @@ html,body{{margin:0;width:1280px;height:720px;overflow:hidden;background:#1a1d3d
 
 if __name__ == "__main__":
     for v in (sys.argv[1:] or ["a", "b"]):
-        out = OUT / f"thumb_sample_style_{v}_v1.png"
+        out = OUT / f"thumb_sample_style_{v}_v2.png"
         render(html(v), out)
         print(out)
