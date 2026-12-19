@@ -57,6 +57,9 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
   the viewer. Answer it naturally ~1:30 by echoing the hook's words ("That's what she was waiting for..."), and let the
   answer open the next soft loop that pays off at the end. Don't give the answer away in the hook. Never "we promised",
   "as promised", "remember ... from the beginning". `pipeline retention` accepts soft loops and flags `obvious_loop`.
+- **Viewer hold line after the hook** (owner, 2026-12-19, video 9: "جای یه جمله خالیه که بیننده رو تا اخر ویدیو نگه داره ... طبیعیترینش"):
+  right after the hook's soft loop, one natural line saying what the viewer gets by staying, tied to the story's payoff
+  and true to the tips ("And by the time Nora writes hers, you can write yours too."). Never "stay till the end".
 - **Research is never a lecture** (owner, 2026-12-11, "قسمت تحقیق ... بورینگ نشده باشه"): keep blocks short and put a
   one-line character beat every ~15–20 s inside them (what Lena does or feels right then). The `research_run` check
   resets when a cited paragraph mentions a story character (names are detected automatically).

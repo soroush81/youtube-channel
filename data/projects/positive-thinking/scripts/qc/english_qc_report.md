@@ -2,8 +2,8 @@
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-19T10:36:33+00:00
-- Words: 845 · Estimated narration: 6.3 min
+- Checked: 2026-12-19T11:18:55+00:00
+- Words: 857 · Estimated narration: 6.4 min
 - Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
@@ -11,7 +11,7 @@
 | Category | Score | Result |
 |---|---|---|
 | Grammar | 98.0 | PASS |
-| Naturalness (native fluency) | 91.1 | PASS |
+| Naturalness (native fluency) | 91.2 | PASS |
 | American English | 100.0 | PASS |
 | Spoken fluency | 98.0 | PASS |
 | Tone | 97.0 | PASS |
@@ -22,10 +22,10 @@
 ## Statistics
 
 - Paragraphs: 35
-- Sentences: 139
+- Sentences: 140
 - Avg sentence words: 6.1
 - Longest sentence words: 17
-- Flesch reading ease: 91.0
+- Flesch reading ease: 91.2
 - Sections: ['HOOK', 'QUESTION', 'SITUATION', 'STORY', 'INSIGHT', 'SHIFT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)

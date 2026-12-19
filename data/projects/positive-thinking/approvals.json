@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-19T10:39:12+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v008.md",
-      "sha256": "a95107169c1a4ef12eeaa28133f4445c6a12db7477e120c4c923dab69959c5e2",
-      "notes": "v008 = v007 text unchanged + 55 animated scene directives (stories/positive_thinking_anim.py). Owner: '۱.۲۵ خوبه، انیمیشنو بساز'."
+      "at": "2026-12-19T11:19:01+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v009.md",
+      "sha256": "8d87debbfadf387066fe814663d94f21a7c0ff97641862652ade4db59b81e0c5",
+      "notes": "v009 = v008 + one hold line after 'It starts with \"If.\"': 'And by the time Nora writes hers, you can write yours too.' Owner: 'اره And by the time Nora writes hers, you can write yours too خوبه' (cost ~176 credits quoted)"
     },
     "FINAL": {
       "gate": "FINAL",
@@ -70,6 +70,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v008.md",
       "sha256": "a95107169c1a4ef12eeaa28133f4445c6a12db7477e120c4c923dab69959c5e2",
       "notes": "v008 = v007 text unchanged + 55 animated scene directives (stories/positive_thinking_anim.py). Owner: '۱.۲۵ خوبه، انیمیشنو بساز'.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T11:19:01+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v009.md",
+      "sha256": "8d87debbfadf387066fe814663d94f21a7c0ff97641862652ade4db59b81e0c5",
+      "notes": "v009 = v008 + one hold line after 'It starts with \"If.\"': 'And by the time Nora writes hers, you can write yours too.' Owner: 'اره And by the time Nora writes hers, you can write yours too خوبه' (cost ~176 credits quoted)",
       "event": "approved"
     }
   ]

@@ -41,3 +41,8 @@ Open items first. When one is done, move it to "Done" with the date.
 
 ## Done
 - 2026-12-16: video 6 thumbnails (MAIN O ChatGPT, TEST N).
+
+### 2026-12-19 · Video 9: hold line after the hook
+- Owner: "اونجایی که میگه why hasn't one single thing changed ... جای یه جمله خالیه که بیننده رو تا اخر ویدیو نگه داره ... طبیعیترینش".
+- Added (v009, one paragraph re-recorded): "And by the time Nora writes hers, you can write yours too." Owner: "اره ... خوبه".
+- Rule for future scripts: right after the hook's soft loop, one natural line that tells the viewer what *they* will get by staying (tied to the story's payoff and true to the tips), never "stay till the end".
