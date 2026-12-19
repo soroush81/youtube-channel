@@ -2,8 +2,8 @@
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-13T22:03:22+00:00
-- Words: 996 · Estimated narration: 7.4 min
+- Checked: 2026-12-19T11:18:55+00:00
+- Words: 857 · Estimated narration: 6.4 min
 - Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
@@ -11,21 +11,21 @@
 | Category | Score | Result |
 |---|---|---|
 | Grammar | 98.0 | PASS |
-| Naturalness (native fluency) | 96.0 | PASS |
-| American English | 99.0 | PASS |
-| Spoken fluency | 97.0 | PASS |
+| Naturalness (native fluency) | 91.2 | PASS |
+| American English | 100.0 | PASS |
+| Spoken fluency | 98.0 | PASS |
 | Tone | 97.0 | PASS |
-| Pronunciation (100 = no risk) | 97.5 | PASS |
+| Pronunciation (100 = no risk) | 100.0 | PASS |
 
-**Pronunciation risk score:** 2.5 / 100 (lower is better)
+**Pronunciation risk score:** 0.0 / 100 (lower is better)
 
 ## Statistics
 
-- Paragraphs: 34
-- Sentences: 125
-- Avg sentence words: 8.0
-- Longest sentence words: 22
-- Flesch reading ease: 88.3
+- Paragraphs: 35
+- Sentences: 140
+- Avg sentence words: 6.1
+- Longest sentence words: 17
+- Flesch reading ease: 91.2
 - Sections: ['HOOK', 'QUESTION', 'SITUATION', 'STORY', 'INSIGHT', 'SHIFT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
@@ -34,14 +34,12 @@
 - LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only
 - Editor review (LLM or human): complete
 
-## Issues — 0 critical · 0 major · 0 minor · 1 info
+## Issues — 0 critical · 0 major · 5 minor · 0 info
 
-### Info
+### Minor
 
-- [¶18] **Pronunciation** — Heteronym: two pronunciations exist. “does” → _Listen for this word in the narration._
-
-## Pronunciation notes for narration
-
-| Term | TTS alias | IPA | Alias applied | Note |
-|---|---|---|---|---|
-| does |  |  | no | Heteronym — listen to confirm the intended pronunciation |
+- [¶1] **Naturalness** — 'night' is used 3 times in a short span. “night” → _Use a synonym or restructure._
+- [¶5] **Naturalness** — Three sentences in a row start with 'She'. “She hears a stranger say, "This is the best thing I've ever ” → _Vary the openings (unless it's deliberate repetition)._
+- [¶6] **Naturalness** — Three sentences in a row start with 'She'. “She falls asleep smiling.” → _Vary the openings (unless it's deliberate repetition)._
+- [¶21] **Naturalness** — Three sentences in a row start with 'The'. “The obstacle says, "Not yet."” → _Vary the openings (unless it's deliberate repetition)._
+- [¶27] **Naturalness** — 'phone' is used 3 times in a short span. “phone” → _Use a synonym or restructure._

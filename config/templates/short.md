@@ -1,4 +1,6 @@
-# Shorts script template — The Human Side (30–60 seconds, ~75–150 words, 9:16)
+# Shorts script template — The Human Side (45–60 seconds, ~120–170 words, 9:16)
+
+**Read `config/templates/writing_standard.md` first (owner, 2026-12-19). Shorts are pure story (owner, 2026-12-16): no studies, numbers, researchers or charts; the insight is said inside the story, ideally by a character, and a twist proves it. Fully animated (`modules/svg_anim.py`). Model: `data/projects/short-k` (67% stayed, first Short with subscribers).**
 
 A Short must be a complete experience: hook, one insight, one landing line. It is not a clip.
 
@@ -6,13 +8,13 @@ A Short must be a complete experience: hook, one insight, one landing line. It i
 | Section | Purpose | Length |
 |---|---|---|
 | `## HOOK` | First 2 seconds must create curiosity through a specific moment or a surprising truth. | 1–2 sentences |
-| `## INSIGHT` | One idea, explained through one image or example. Source tag if it's a research claim. | 3–6 sentences |
-| `## CONCLUSION` | A line that reframes the hook. Optionally invite viewers to the long-form video. | 1–2 sentences |
+| `## STORY` | One everyday moment, escalating; the twist reframes everything. No research block. | 6–10 short paragraphs |
+| `## CONCLUSION` | A line that reframes the hook, then ONE story-tied follow line ("If you've ever..., this channel is for you. Follow."), agreed with the owner before recording. | 2–3 sentences |
 
 ## Rules
 - Front matter: `title`, `format: short`, `video_id`, `idea_id`, optional `parent_video_id`.
 - Sentences ≤ 16 words. No `[PAUSE]` longer than 0.8 s.
-- No "Follow for more", no "Part 2", no clickbait.
+- No generic "Follow for more", no "Part 2", no clickbait. No visual follow card.
 
 ## Click and retention (Shorts)
 - The first frame IS the thumbnail: a face mid-emotion + 1–4 words on screen. No logo, no intro.

@@ -23,7 +23,7 @@ idea_id: positive-thinking
 <!-- image: illustrations/think_positive.png -->
 <!-- image: illustrations/why_not_working.png | from: So why isn't -->
 <!-- image: illustrations/if_word.png | from: And by the end -->
-She's doing what everyone says: think positive, picture what you want. So why isn't positive thinking working for her? Researchers have a surprising answer, and it has to do with that wonderful feeling. [S1] And by the end, Nora will write one short sentence on a sticky note. It starts with the word "If." Hold on to that word.
+She's doing what everyone says: think positive, picture what you want. So why isn't positive thinking working for her? Researchers have a surprising answer, and it has to do with that wonderful feeling. [S1] One short sentence is going to change her evenings. She just doesn't know it yet. It starts with the word "If."
 
 ## SITUATION
 <!-- visual: the viewer's version: a saved "dream" folder, a notebook with a business name, a phone at midnight -->
@@ -56,18 +56,18 @@ She isn't lazy. She works hard all day. The bakery is the thing she wants most. 
 <!-- visual: a small study card: "Graduates looking for a job, followed for 2 years" -->
 <!-- image: illustrations/study_jobs.png -->
 <!-- image: illustrations/three_less.png | from: Those whose daydreams -->
-In 2002, researchers looked at this. [S1] They asked young graduates in Germany how they pictured finding a job, then checked on them two years later. [S1] Those whose daydreams were the most positive had sent fewer applications. They'd gotten fewer job offers. And they were earning less money. [S1]
+Researchers followed young graduates for two years. [S1] The ones with the brightest daydreams about their dream job sent fewer applications, got fewer offers, and earned less money. [S1]
 
 <!-- visual: three small icons: a heart (a crush), an exam paper, a hospital bed -->
 <!-- image: illustrations/three_icons.png -->
 <!-- image: illustrations/brighter_less.png | from: The brighter -->
-They found the same pattern in students with a crush, students before an exam, and patients recovering from hip surgery. [S1] The brighter the fantasy, the less got done.
+Same with crushes, exams, even recovering from surgery. [S1] The brighter the fantasy, the less got done.
 
 <!-- visual: two thought bubbles: "I've done this before, I can do it" vs a glowing dream scene -->
 <!-- image: illustrations/two_kinds.png -->
 <!-- image: illustrations/not_hope.png | from: The problem wasn't hope -->
 <!-- image: illustrations/enjoy_now.png | from: The authors suggest -->
-But here's the key. Believing you can do it, based on what you've done before, went with more effort, not less. [S1] The problem wasn't hope. It was the dreaming that floats free of what it takes. The authors suggest that for hard goals, the dream tempts people to enjoy the future now, instead of doing the hard part. [S1]
+But believing you can do it, because you've done hard things before, went with more effort, not less. [S1] So hope isn't the problem. A dream that skips the hard part is.
 
 ## SHIFT
 <!-- visual: Nora at 11 p.m. again, but the dream bubble now shows a "battery" draining -->
@@ -78,7 +78,7 @@ Remember that wonderful feeling? Here's the twist. It isn't a bonus. It might be
 <!-- image: illustrations/study_energy.png -->
 <!-- image: illustrations/pressure_down.png | from: One even found -->
 <!-- image: illustrations/perfect_week.png | from: And students -->
-In later experiments, students who imagined an ideal future felt less energized afterward. [S2] One even found that their blood pressure, a sign of energy, went down. [S2] And students who pictured a perfect week said they got less done that week. [S2]
+In other experiments, people who pictured a perfect future felt less energy afterward. [S2] In one, their blood pressure even dropped. [S2] And those who pictured a perfect week got less done that week. [S2]
 
 <!-- visual: Nora's brain as a little trophy shelf with a fake trophy -->
 <!-- image: illustrations/fake_trophy.png -->
@@ -105,13 +105,13 @@ It stings. Because she knows the answer.
 <!-- visual: three steps on a path: "Picture it" → "The obstacle" → "If... then..." -->
 <!-- image: illustrations/three_steps.png -->
 <!-- image: illustrations/study_students.png | from: In a small study -->
-So what does work? Not dreaming less. Dreaming, and then going one step further. [S3] In a small study, high school students spent thirty minutes on a writing exercise before a big test. [S3] It had three steps.
+So what does work? Not dreaming less. Dreaming, and then going one step further. [S3] Researchers gave high school students a simple exercise before a big test. Three steps. [S3]
 
 <!-- visual: step 1 and 2: a dream bubble, then a rock on the path in front of it -->
 <!-- image: illustrations/step_one.png -->
 <!-- image: illustrations/step_two.png | from: Then, picture the obstacle -->
 <!-- image: illustrations/not_yet.png | from: The dream alone -->
-First, picture the best outcome. Then, picture the obstacle that stands in the way. Not out in the world. Inside you. That second step matters. The dream alone tells your mind, "We're already there." The obstacle answers, "Not yet. Something has to happen first." [S3]
+First, picture the best outcome. Then, picture the obstacle. Not out in the world. Inside you. The dream alone tells your mind, "We're already there." The obstacle answers, "Not yet." [S3]
 
 <!-- visual: Nora in bed, her dream bubble ending at the line out the door -->
 <!-- image: illustrations/no_not_yet.png -->
@@ -122,11 +122,11 @@ Nora's dream has never had a "not yet" in it. Every night, it ends at the line o
 <!-- image: illustrations/if_then_halves.png | from: The "if" is -->
 <!-- image: illustrations/decide_once.png | from: You decide once -->
 <!-- image: illustrations/start_track.png | from: The researchers describe -->
-The third step is the plan. Not "I'll try harder." A plan with two halves: "If this happens, then I will do this." [S3] The "if" is the exact moment the obstacle shows up. The "then" is one small thing you'll do right then. You decide once, ahead of time. So when the moment comes, you don't have to argue with yourself. The researchers describe these plans as helping people get started, and stay on track. [S3]
+Third, a plan with two halves: "If this happens, then I will do this." [S3] The "if" is the moment the obstacle shows up. The "then" is one small thing you'll do right then. You decide once, ahead of time, so you don't have to argue with yourself later. [S3]
 
 <!-- visual: a stack of practice questions growing taller on one side -->
 <!-- image: illustrations/practice_stack.png -->
-Over the summer, the students who did all three steps completed more than sixty percent more practice questions. [S3] That's compared with students who wrote a different essay.
+The students who did all three steps finished more than sixty percent more practice questions that summer. [S3]
 
 ## STORY
 <!-- visual: Nora at the kitchen table with a notebook: "Best outcome" -->
@@ -143,7 +143,7 @@ The obstacle is harder. What's really stopping her? It isn't money, not yet. It'
 <!-- image: illustrations/write_note.png -->
 <!-- image: illustrations/the_note.png | from: Here it is -->
 <!-- image: illustrations/fridge.png | from: She sticks -->
-Then she writes one line on a sticky note. Remember that word from the beginning? Here it is. "If I get home tired and reach for my phone, then I'll bake one recipe." She sticks it on the fridge.
+Then she writes one line on a sticky note. That's the sentence. "If I get home tired and reach for my phone, then I'll bake one recipe." She sticks it on the fridge.
 
 <!-- visual: Tuesday evening, Nora at the door, phone in hand, her eyes on the yellow note -->
 <!-- image: illustrations/tuesday_door.png -->
@@ -155,7 +155,7 @@ Tuesday, seven p.m. She walks in, drops her bag, and her hand goes straight for 
 <!-- visual: a short list on screen: "linked, not proven", "students", "small study" -->
 <!-- image: illustrations/limits.png -->
 <!-- image: illustrations/one_example.png | from: Nora's story is -->
-A few honest limits. The first study measured links, not cause. [S1] The energy experiments were short, and with students. [S2] And the planning study was small, at one school, with teenagers. [S3] Nora's story is one example, not a promise.
+An honest note: these were small studies, often with students, and some only show links, not cause. [S1] [S2] [S3] Nora's story is one example, not a promise.
 
 <!-- visual: "Three small things" with Nora at the fridge -->
 <!-- image: illustrations/three_things.png -->
@@ -187,4 +187,4 @@ She still dreams about the bakery at night. But now the dream ends with "If."
 
 <!-- visual: end screen: "Revenge Bedtime Procrastination: Why We Stay Up Late" -->
 <!-- image: illustrations/end_card.png -->
-And if your nights are where your plans go to hide, that story is right here.
+If you've ever lived a whole dream in your head, this channel is for you. Follow. And if your nights are where your plans go to hide, that story is right here.

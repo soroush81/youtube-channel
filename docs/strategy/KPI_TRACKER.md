@@ -23,7 +23,9 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
 | S0 | Lonely at a Full Table | (none) | 76 (5 days, counter) | | |
 | S1 | The Message She Kept Typing and Deleting | video 1 | 45 (4 days, counter) | | |
 | S2 | He Was Sure She Didn't Like Him | video 2 | 135 (~37 h, counter) | | |
-| S4-anim | She Typed It, Then Deleted It (first ANIMATED Short) | video 1 | 700 views, 23 likes at ~2 h (owner, 2026-12-13); vs best still Short S2: 135 views at ~37 h | | |
+| S6 | She Was Sure Everyone Saw the Stain (75 s) | video 6 | 1,476 (Studio, to 2026-12-18) | avg ~22 s/view (9.0 h) ≈ 29% | 0 |
+| Sk | Why a One-Word Reply… ("k", 58 s, animated story) | video 2 | 1,081 (~1 day) | avg ~27 s/view (8.0 h) ≈ 46% | 3 |
+| ? | She Typed It, … | | 742 (Studio, to 2026-12-18) | avg ~23 s/view (4.7 h) | 0 |
 
 ## Notes
 - 2026-12-05 video 2 (vidIQ, 10 credits, ~29 viewers in the retention curve; small sample): Browse features 74 views
@@ -62,4 +64,21 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   Read: YouTube *does* test every video on the home feed (Browse ~80% of views; so no "made for kids" block). It shows a
   video to ~200 people, then judges CTR + watch time. Video 4 failed the test on CTR (3.2%); video 3 passed weakly (~6%) and
   keeps trickling. Search ~0 and suggested <10%: no other videos of ours to be suggested next to yet.
-- 2026-12-13 Short S4-anim (first animated Short), ~2 h after upload: 700 views, 23 likes (owner). ~5x the best still-image Short (S2, 135 views at ~37 h) in a fraction of the time: early sign the animation rule (2026-12-13) works. Next: read 'stayed to watch' % and subs gained at 24 h and 7 d; compare with S3 (45.4%).
+- 2026-12-15/16 Short S6 (spotlight, Related video = video 6): ~1,200 views and still rising (best Short so far; S2 had 135).
+  Video 6 long: only ~1 view from the Short, 22 thumbnail impressions. Shorts viewers rarely click through; the bridge is
+  subscribers (they get the long videos in Browse/notifications). Next: read subs gained + "stayed to watch" of S6;
+  daily Shorts now backed by data; end-card "full story" on new Shorts.
+  S6 follow-up (owner): stayed to watch 61% (target ≥60% met), ~40 likes, 0 subscribers from ~1,200 views.
+  Read: the content holds people; nothing gives them a reason to follow (no series promise, no follow line, no channel
+  identity on screen). Fix: end card "Follow for a new psychology story every day" + "Full story ↑"; daily Shorts in one
+  recognizable look so the series itself is the reason to subscribe.
+- 2026-12-19, Short k "When He Replies "k"" (owner): ~1,100 views, 3 subscribers (published ~18 Dec). First Short that
+  brought subscribers (S6: 0 from ~1,200). Differences: standalone animated story with a twist, story-tied spoken
+  follow line ("If you've ever read a whole story into one text, this channel is for you. Follow."). Still to get:
+  stayed-to-watch %. Strongest candidate so far for the next long video (channel model).
+  Update (owner): stayed to watch 67% (target ≥60% met; best so far vs S6 61%, S3 45%).
+- 2026-12-19 Shorts geography (owner's Studio screenshots, last 90 days): Sk 53% US (577 of 1,081), India 6.6%, UK 5.6%;
+  S6 UK 13.8%, Canada 11.5%, US 11.4%, NL 5.7%, Australia 4.6%; "She Typed It" India 11.5% (but 4% of watch time), NL 7.8%, UK 6.3%.
+  Read: Sk (new animated story model, 58 s) has the best watch per view (~27 s ≈ 46%), the most US viewers and the only
+  subscribers; the 75-s S6 got more views but ~29% viewed and 0 subs. NL appears in all three (owner's own region).
+  Working hypothesis (small samples): ~55–60 s US-specific animated stories hold best; check 'stayed to watch' per Short.

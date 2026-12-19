@@ -16,6 +16,7 @@ Motifs (abstract visual metaphors):
 from __future__ import annotations
 
 import hashlib
+import shutil
 import math
 import re
 from dataclasses import asdict, dataclass
@@ -348,6 +349,13 @@ def build_visuals(script, manifest: dict, out_dir: Path, aspect: str = "16:9",
             fname = out_dir / f"bg_{aspect.replace(':', 'x')}_{sc.index:03d}_illus_{src.stem}.png"
             fit_cover(Image.open(src).convert("RGB"), (int(size[0] * OVERSCAN), int(size[1] * OVERSCAN))).save(fname)
             source, lic = f"illustration {src.name} (modules/illustration_kit.py)", ILLUSTRATION_LICENSE
+            anim = src.with_suffix(".anim.mp4")   # real animation (modules/svg_anim.py) travels with its poster
+            for ext in (".anim.mp4", ".anim.json"):
+                link = fname.with_suffix(ext)
+                if anim.exists():
+                    shutil.copyfile(src.with_suffix(ext), link)
+                elif link.exists():
+                    link.unlink()
         else:
             fname = out_dir / f"bg_{aspect.replace(':', 'x')}_{sc.index:03d}_{sc.motif}_{sc.seed:08x}.png"
             if not fname.exists():

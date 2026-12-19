@@ -1,6 +1,6 @@
 # CLAUDE.md: The Human Side (YouTube channel production system)
 
-Read this first in every session. The owner writes in Persian (sometimes English); answer in the
+Read this first in every session, then `docs/AGREEMENTS.md`. The owner writes in Persian (sometimes English); answer in the
 language they use. Keep replies short and practical; the owner reads on a phone.
 
 ## Channel
@@ -8,9 +8,10 @@ language they use. Keep replies short and practical; the owner reads on a phone.
   American English narration, global audience (US-first). Name was checked for trademark risk (Nov 2026): keep it.
 - Each long video: one everyday story with recurring illustrated characters, real peer-reviewed research
   (verified by reading the source), honest limits, 3 small takeaways, warm ending. ~6 min from video 9 (5.5–6.8; was 8–9).
-- Shorts: cut from the approved long video (reuse its narration, zero TTS cost): `modules/short_excerpt.py`
-  for the audio, then ANIMATED with `modules/motion_short.py` (reference: `stories/reach_out_short_animated.py`,
-  structure HOOK → CURIOSITY → REVELATION → PAYOFF, hook visual in the first second).
+- **Channel model from 2026-12-16** (owner: "آره قبوله"; details in `docs/AGREEMENTS.md`): Shorts are standalone
+  animated story moments with a twist (~5–7/week, any everyday-psychology topic, no research block); the best Short of
+  the week becomes the next long video, which opens on that moment and goes deeper (research inside the story + tips).
+  Excerpt Shorts from long videos (`modules/short_excerpt.py`) are still possible, without research paragraphs.
 - Playlist: "The Stories We Tell Ourselves" (long videos only).
 - **Strategy:** `docs/strategy/GROWTH_PLAN.md` (positioning, 4 content pillars, formats, retention framework,
   monetization path, weekly schedule). Weekly numbers go in `docs/strategy/KPI_TRACKER.md`. Every idea has a
@@ -56,6 +57,9 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
   the viewer. Answer it naturally ~1:30 by echoing the hook's words ("That's what she was waiting for..."), and let the
   answer open the next soft loop that pays off at the end. Don't give the answer away in the hook. Never "we promised",
   "as promised", "remember ... from the beginning". `pipeline retention` accepts soft loops and flags `obvious_loop`.
+- **Viewer hold line after the hook** (owner, 2026-12-19, video 9: "جای یه جمله خالیه که بیننده رو تا اخر ویدیو نگه داره ... طبیعیترینش"):
+  right after the hook's soft loop, one natural line saying what the viewer gets by staying, tied to the story's payoff
+  and true to the tips ("And by the time Nora writes hers, you can write yours too."). Never "stay till the end".
 - **Research is never a lecture** (owner, 2026-12-11, "قسمت تحقیق ... بورینگ نشده باشه"): keep blocks short and put a
   one-line character beat every ~15–20 s inside them (what Lena does or feels right then). The `research_run` check
   resets when a cited paragraph mentions a story character (names are detected automatically).
@@ -63,6 +67,18 @@ Write it safe from the start, then check it. Nothing goes to the owner for appro
 ## Rules learned from the owner (keep adding)
 **Meta-rule (owner, 2026-12-05):** every improvement we agree on becomes a rule here for all future videos, the same
 day, plus an automatic check in the pipeline when it can be checked. Tell the owner what was added.
+- **Writing standard for every script** (owner, 2026-12-19, pasted master prompt: "From now on, every script must meet
+  this standard"; after "اسکریپت نویسیت ... خیلی بورینگه"): `config/templates/writing_standard.md` (loaded by
+  `modules/script_writer.py`, referenced by `long_form.md` / `short.md`). Short punchy story lines, a pattern
+  interrupt every 20–40 s, research as one-line surprises inside the story with NO researcher names, a
+  `<!-- visual: -->` per paragraph (animation-first), self-critique before sending, and a `responses/script_brief.md`
+  (3 hooks + pick, visuals, transitions, sound mood, duration, retention analysis, 3 titles). Long videos ~4.5–6 min
+  (owner 2026-12-17: shorter). `pipeline retention` warns: `researcher_named`, `flat_run`, `script_brief`.
+  Example: video 9 v006 (`data/projects/positive-thinking`).
+- **Idea standard** (owner, 2026-12-19, pasted master prompt "ELITE YOUTUBE CONTENT STRATEGIST & VIRAL PSYCHOLOGY IDEA
+  RESEARCHER"): `config/templates/idea_standard.md`. Audit covered topics and real numbers first, research (web + vidIQ),
+  label verified vs hypothesis, honest 100-point scores, animation-first, named paper per idea; Shorts stay story moments.
+  Output A–E saved as `docs/strategy/IDEA_BANK_<date>.md` (first: 2026-12-19) plus a short chat summary.
 - **Pitch before work:** before research or scripting, send the owner the angle in a few lines (story, main beats,
   which studies, title idea) and wait for OK. (Video 8: started without pitching; owner objected.)
 - **Search check before pitching** (owner, 2026-12-08; vidIQ bottleneck test: our first bottleneck is low
@@ -85,16 +101,28 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   use only what was actually read.
 - **Sensitive health topics** (ADHD etc.): the character has the condition; never diagnose viewers ("that isn't a
   diagnosis"); no symptom lists, treatment or medication talk; no mocking; professional-help line at the end.
-- **Thumbnails: BRIGHT style from 2026-12-13** (owner: "میخوام فرمت تامبنیل رو کامل عوض کنم ... رنگای هیجان انگیز و فرمت
-  جذابتر"; video 4 stalled at CTR 3.2% with the old cream/grey style; again for video 6: "قرار بود رنگا شاد باشه"). Every
-  thumbnail: saturated background in the video's OWN colour (3 teal, 4 magenta, 5 cobalt, 6 hot red-orange; pick a new one
-  so the channel page isn't one colour), the character as a white-outlined "sticker" (`stk` filter), a glow behind the
-  key object, a red ring + arrow on it, yellow/white tilted Anton with a heavy dark outline. Helpers and examples:
-  `stories/why_we_stay_up_late_thumbnail_v3.py`, `stories/bright_thumbnails_v3_v4.py`, `stories/spotlight_effect_thumbnail_v3.py`.
-  The rules below (metaphor + before/after, thumb_kit characters, short honest text) still apply, drawn in this style;
-  set `"style": "bright (...)"` in packaging.json (`pipeline packaging` warns: `thumbnail_style`). Older notes that say
-  "warm channel theme only" / "warm orange background" describe the pre-2026-12-13 style.
-- **Thumbnails (earlier rules, still valid):** make sure the character doesn't blend into the background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
+- **Thumbnails: bright style + creative-director process** (owner, 2026-12-13/15: old warm/grey thumbnails got CTR 3.2%
+  on video 4; "میخوام فرمت تامبنیل رو کامل عوض کنم ... رنگای هیجان انگیز"; brief in `docs/strategy/THUMBNAIL_BRIEF.md`).
+  This REPLACES the warm-only palette, "no neon" and the grey/warm before/after default below. For every video, without
+  being asked: insight → 3 concepts → draw the best (main) + runner-up (test) → QC at phone-feed size → send both.
+  Saturated background (a different colour per video), white-outlined sticker character with a clear emotion, ONE
+  metaphor/key detail with a red ring + arrow, 2–4 Anton words (white + yellow). Honest wording (a "?" keeps it true).
+  Examples: `stories/why_we_stay_up_late_thumbnail_v3.py` (E), `stories/spotlight_effect_thumbnail_v2.py` (J/L).
+  Draw faces with `thumb_kit.big_head2` (owner, 2026-12-15, "ابزارو ارتقا بده": brows, big eyes with highlights,
+  shading, hair highlight, rim light, sweat drop; faces worried/sad/happy/shocked/tired/calm/angry/hopeful); example
+  `stories/spotlight_effect_thumbnail_v3.py` (M). The old `big_head` stays for re-rendering older thumbnails.
+- **AI thumbnails with free Cloudflare FLUX** (owner, 2026-12-19: sample `docs/strategy/thumbnail_reference_overthink.png`,
+  "این یه سمپل خوب از تامبنیله"; the code-drawn try was "نه این خوب نیست"). For every video, without being asked: write 3
+  concepts (character-driven, symbolic metaphor, emotion-driven) in `responses/thumbnail_concepts.json`, then
+  `CLOUDFLARE_API_TOKEN=proxy-injected python -m modules.ai_thumbnail <id>`: FLUX draws the picture with NO text (dark
+  navy night room, soft flat-vector character, ONE metaphor, warm lamp, right 45% empty), our code adds white Baloo +
+  black Anton on a yellow brush, runs checks and makes a compare sheet with a phone-size row. Free models only
+  (`modules/cf_image.py`: flux-2-klein-4b, flux-1-schnell; ~156 Neurons per image of 10,000 free a day; local cap 8,000;
+  stops on quota/auth errors, never switches model or provider, never makes a placeholder). Keep the Cloudflare account
+  on Workers Free (no charges possible). Don't pass third-party images as references (the owner's sample was copied
+  almost exactly); describe the style in words. Recurring characters keep their look (Lena: messy bun, lavender sweater).
+- **Thumbnails (old, superseded 2026-12-13; kept for history):** warm channel theme only (no off-brand palettes); make sure the character doesn't blend into the
+  orange background (e.g. orange shirt on orange). Always A ("safe") + B ("bold but true"); owner picks main + test.
   Build them with the HTML/CSS template `modules/thumbnail_html.py` (same brand style + soft text shadow, glow behind
   the character, subtle grain; example `stories/adhd_just_focus_thumbnail.py`). No neon or glass effects (off-brand).
   If the owner leaves the choice to Claude, recommend one main + one test and record that in metadata.
@@ -124,6 +152,54 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   copy of a file with the same name. For changed lines, also send short clips of just those moments.
 - **Shorts captions** (owner, 2026-12-06, after checking on the phone): burned-in captions sit lower (bottom margin
   440 px of 1920, set in `modules/video_editor.py`), still clear of the Shorts title and buttons.
+- **Word captions** (owner, 2026-12-19, reference screenshots: "۱ تا سه هر چی میگه اون لحظه با همین فرمت"): burned-in
+  captions show only what is said at that moment, 1–3 words (never across a sentence end), bold rounded Nunito, white
+  with a dark outline, the word being spoken in yellow, a tiny pop on each new group (`video_editor.word_caption_events`;
+  `produce(burn_captions=...)` passes the narration word timings). Shorts: lower third (margin 440); long videos:
+  bottom centre, burned in by default on both (owner approved test v4: "خوبه"). The SRT stays as well.
+  No overlap (owner, 2026-12-19: "زیرنویس ها با نوشته های قبلی رو هم بیفتن بد نیست؟"): a caption group whose words are
+  already on screen as a key line is skipped; key lines move away from the bottom when captions are burned
+  (`avoid_bottom`); when the rendered scene shows its own writing in the caption band at that moment (sampled from
+  the clip, `text_lift`), that caption group is skipped; new scenes keep the bottom ~15% free of drawn text (caption band).
+- **Shorts keep the original full-screen look** (owner, 2026-12-16, after the bright "framed card" test,
+  `modules/short_style_v2.py`: "این قاب داره رو خوشم نمیاد ... همین فرمت ویدیوی متحرک ... S5 و S6 که خوب ویو خورد"):
+  full-screen moving illustrations as in S5/S6 (normal `produce(aspect="9:16")`). Don't use the framed style.
+- **Shorts end on ONE spoken line tied to the story, no follow card** (owner, 2026-12-16, Short k: "اون فالو رو اخرش بردار
+  یه جمله بگو اگه فلان کانال دنبال کن"; chose "If you've ever read a whole story into one text, this channel is for you.
+  Follow."). The line names the viewer's own experience from the story ("If you've ever..."), never a generic
+  "Follow for more stories" (that was "خیلی تابلو و بد"). Agree the wording with the owner before recording. The visual
+  card (`modules/short_endcard.py`) is no longer added by default.
+  **Long videos too** (owner, 2026-12-19, video 9: "اخرش فالو نداره"): the last paragraph has one story-tied follow
+  line ("If you've ever..., this channel is for you. Follow.") before the end-screen hand-off.
+- **Shorts are animated, not still pictures** (owner, 2026-12-16, "مگه قرار نشد انیمیشن بشه"): characters blink, talk
+  when they speak, move; objects move (water, road, bars grow). Engine `modules/svg_anim.py` (frame(t) -> SVG, piped to
+  ffmpeg; `video_editor` uses `<scene>.anim.mp4` instead of a camera move). Characters stay normal size in a full
+  environment, S5/S6 illustration-kit look with dot eyes (owner, 2026-12-16: big `big_head2` busts were "بیش از حد بزرگ").
+- **Art direction: WARM CINEMATIC MODERN + rig v3/v4** (owner, 2026-12-19: "The new visual direction is approved ... Do not
+  redesign the scene or change the approved colors."): every animated scene uses `modules/character.py` characters
+  (full bodies when the floor is in frame, fixed proportions) in `modules/style.py` environments, and every frame goes
+  through `modules/style.brand(svg, mood)` with the official palette in `config/palette.yaml` (Lena lavender, Jess coral,
+  stranger sage, Nora soft blue; never soft blue/sage flat against sky/grass). Guide: `docs/style/VISUAL_STYLE_GUIDE.md`.
+  Animation renders at 2x supersampling to native 1920x1080 30 fps (`svg_anim.render_animation`, `ANIM_SS`).
+- **Animation master prompt from the next animation** (owner, 2026-12-19: "از انیمیشن بعدی میخوام اینا رو رعایت کنی"):
+  `docs/style/ANIMATION_MASTER_PROMPT.md`: premium minimal 2D (not primitive shapes), a main-character reference sheet
+  (front / side / 3/4, expressions, gestures) that never changes randomly, free AI visual development (Cloudflare FLUX,
+  never paid without approval, never shown as if it were the animation), reconstruction into animatable SVG parts,
+  layered environments, art-directed infographics, colours only from `modules/color_palette.py` / `config/palette.yaml`,
+  native 1080p 30 fps H.264 yuv420p. Prototype first; global changes only after the owner approves it.
+- **Cohesion over detail** (owner, 2026-12-19, after the rig v5 prototype: "rig v4 currently looks more visually
+  cohesive, balanced, and polished ... I do NOT want more detail at the expense of overall visual quality"): rig v4 +
+  the current environments stay the standard; rig v5 (`modules/rig5.py`) is NOT approved. Any upgrade must keep one
+  level of detail across characters and environments, the same outline weight and shape language, and calm
+  backgrounds that support the characters; judge every change in a side-by-side with v4 at full size and phone size,
+  and only keep it if the whole frame looks better, not just the part that changed.
+- **Keep agreements** (owner, 2026-12-16: "بعضی چیزا رو فراموش میکنی"): every agreement goes into
+  `docs/AGREEMENTS.md` the same day; read it at the start of every session and before building anything.
+- **Shorts are pure story, no research block** (owner, 2026-12-16: "قرار دادن تحقیق تو شورت خیلی بورینگش میکنه ...
+  کلا داستانی و نکته تو داستان گفته بشه"): no studies, numbers, researchers or charts in a Short. The insight is said
+  inside the story, ideally by a character ("Everyone's too busy replaying their own."), and a twist proves it. The
+  source can stay in the description. Shorts may be new standalone stories (~45–60 s, new narration, cost approved
+  first), e.g. `stories/you_too_short.py`. Excerpts from long videos skip their research paragraphs.
 - **Shorts open on the strongest line** (owner, 2026-12-07; S3 opened on calm small talk and only 45% stayed):
   the first 1–3 s are a confession, a conflict line or a surprising moment, never scene-setting. Target "stayed to
   watch" ≥ 60%; keep Shorts ≤ ~70 s. `pipeline retention` runs Shorts-specific checks (`check_short`); judge the
@@ -137,11 +213,6 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Explain the method, don't just name it** (owner, 2026-12-07, video 9: the if-then part felt rushed): the practical
   tool of a video gets its own beat: each step one by one, why it works (from the source), and a story scene where the
   character uses it and it works. Judge this in the editor review; at least ~45 s of airtime for the method.
-- **Research credits go in the description, not the narration** (owner, 2026-12-13: "اسم محققا و دانشگاه و تایتلو نگیم
-  فقط بذاریمشون تو دیسکریپشن و تو ویدیو فقط بگیم ریسرچر"): from video 10, the narration says "researchers" /
-  "a 2022 study of 162 adults" (one concrete detail is fine), never researcher names, universities, journals or paper
-  titles; on screen at most a small source tag ("Study, 2022 · [S1]"). Full citations + DOI stay in the description's
-  Sources (accuracy rules unchanged). Keeps research blocks short. `pipeline retention` warns (`research_credits`).
 - **Related findings, briefly and carefully** (owner, 2026-12-11, phones in video 5: "یه جوری اضافه کن که بگه اینم هست
   ولی موضوع اصلی ویدیو رو خراب نکنه"): when the viewer will expect a related factor (e.g. phones), add 1–2 sentences
   from sources read in full, in careful words ("seem to play a part", "in several studies"), never "addiction" unless the
@@ -149,9 +220,6 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Speed check before recording** (owner, 2026-12-11, video 5 at 1.2 sounded fast; "۱.۱۵ خوب بود"): the target is
   ~175–178 words per minute *measured*, not a fixed tempo; the same tempo gives different speeds per script and take.
   Before a full recording, send short clips at 2–3 tempos with their wpm; set `narration_tempo` per video.
-  **Re-recorded lines too** (owner, 2026-12-13, video 8: the new CTA line came out at 224 wpm vs ~180, "یه کم زیاد تند
-  نیست؟"): after any partial re-record, measure the wpm of each new sentence against its neighbours; if it is > ~10% faster,
-  slow just that part of the raw segment (atempo on the cut + scale its alignment), free, before sending the clip.
 - **Show the full script before recording**, with changed lines marked ★ NEW, so the owner reads it in context.
 - **Refresh before release** (owner, 2026-12-11, video 5, after videos 3–4 got few views): an approved video that isn't
   public yet can be improved: search check, viewer title, metaphor + before/after thumbnails, broad tags, hook and
@@ -159,31 +227,34 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   scheduled upload (YouTube can't swap the file).
 - **Missing cached segments** (container replaced): rebuild the unchanged raw segments from the approved audio (cut per
   segment, undo the tempo with `atempo`, write the alignment from the word timings) so only changed paragraphs cost credits.
-- **Channel CTA: soft, mid-video, linked to the story** (owner, 2026-12-13, "آره هر دو رو انجام بده"): no CTA before 1:00.
-  ONE short line right after a payoff (~50–80% in) that ties the channel to this story ("If this changes how you'll walk
-  into your next meeting, this channel is full of stories like this one."), never a generic "like and subscribe" /
-  "smash that like". In animated videos, show a small animated Subscribe button in channel colors (our own drawing, no
-  platform logo) while that line plays (example: scene 29 of `stories/spotlight_effect_animated.py`). The ending
-  hands viewers to the next video (end screen), never "thanks for watching". `pipeline retention` checks this
-  (`mid_cta`, `generic_cta`, `early_cta`, `end_cta`).
 - **Release spacing:** one long video a week (Saturday); the owner may upload early and schedule; that's fine.
+
+- **Rules from the animated-refresh branch (2026-12-13/14, merged 2026-12-19):**
+  - **Research credits go in the description, not the narration** (owner, 2026-12-13: "اسم محققا و دانشگاه و تایتلو نگیم
+    فقط بذاریمشون تو دیسکریپشن و تو ویدیو فقط بگیم ریسرچر"): narration says "researchers" / "a 2022 study of 162 adults",
+    never names, universities, journals or paper titles; full citations + DOI in the description's Sources.
+  - **Re-recorded lines too** (owner, 2026-12-13, video 8: a new line came out at 224 wpm vs ~180, "یه کم زیاد تند نیست؟"):
+    after any partial re-record, measure the wpm of each new sentence against its neighbours; if > ~10% faster, slow just
+    that part (atempo on the cut + scale its alignment), free, before sending the clip.
+  - **Every UPLOAD_GUIDE says Age restriction: No** (owner had "Yes, restrict to over 18" selected, 2026-12-13; 18+ hides
+    the video from recommendations and ads; our content never needs it).
+  - Videos 6–9 and Shorts S4/S6/S7 were re-made as animations with `modules/motion_short.py` (per-scene cache,
+    `render_scenes`); re-render those with their `stories/*_animated.py`. New work uses the engine and art direction above.
 
 ## Approved production choices
 - Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 1.2 from video 10 (owner, 2026-12-09: "از دفه دیگه ۱.۲۰ کافیه"). History: video 9
   at 1.15 (5:59), video 8 re-tempoed to 1.25 (6:16, approved "خوبه"); 0.95 earlier. Set `narration_tempo` in project.json; changing tempo later is free. Mastered −16 LUFS. ~3,000 credits per 8-min video.
-- **Visuals = animation, never a slideshow (owner, Dec 13 2026: "از این به بعد میخوام ویدیو هامم همینجوری
-  انیمیشن باشه هر چقد رنگ و لعابش خوش رنگ تر بهتر").** Applies to Shorts AND long videos. Every frame is drawn
-  from time t with `modules/motion_short.py` (SVG → headless Chromium → ffmpeg): characters from the
-  illustration kit with live faces (blinks, gaze, expressions, breathing), actions synced to word timings,
-  camera moves, motion transitions, visual metaphors for each idea, kinetic typography, word-synced captions
-  (keywords orange) inside the safe zone, original generated music bed + sound effects. Colors: every scene uses
-  a named mood from `MOODS` (`backdrop`, `backlight`, `mood_overlay`; channel grade `CHANNEL_LOOK` at encode):
-  bright, saturated and warm; dark only for brief emotional beats, with a vivid accent. Long videos:
-  `set_canvas("16:9")`. Render with `render_scenes` (per-scene cache). Plan: `docs/STUDIO_UPGRADE_PLAN.md`.
-  The illustration kit (`modules/illustration_kit.py`) stays the character/style source. In-video text: Nunito. Thumbnails: Anton, warm orange background,
+- Character voices for dialogue (owner, 2026-12-19, video 9 test): Nora = Arabella (2 dB quieter: "یه کم بلند"),
+  Jess = Jessica ("شاید همون a"), stranger = Chris; `config/characters.yaml`. In a script: `{jess}"Line."`
+  (`modules/narration.py` speaks it in that voice; braces never show in subtitles). Narrator stays Annie K.
+  **Every character has their own voice, without being asked** (owner, 2026-12-19: "آدمای مختلفو با صدای مختلف ضبط
+  میکنی دیگه. دیگه لازم نیست بگم که؟"): all dialogue in a character voice; never one voice for two characters, also
+  across videos (recurring characters keep theirs); a new character gets a new voice from short samples first.
+- Visuals: original flat illustrations drawn with `modules/illustration_kit.py` (one `stories/<video>.py` per
+  video, rendered with headless Chromium). In-video text: Nunito. Thumbnails: Anton, warm orange background,
   heavy dark outline, accent word in #E0552B (see `stories/why_we_say_im_fine_thumbnail.py`). Keep this style
   consistent across videos.
-- To save usage: review frames as ONE contact sheet (`python stories/<video>.py sheet`), not image by image.
+- To save usage: review illustrations as ONE contact sheet, not image by image.
 
 ## Workflow (per video)
 1. Idea → `data/ideas/ideas.json`; `python main.py project new <id>`. **Packaging first:** write
@@ -209,8 +280,6 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
    (include: end screen → a video that is **already public** by this video's release date, same pillar if one is,
    else the closest public one, plus a note to switch it later (owner, 2026-12-11: video 5 pointed to the unpublished ADHD video), pinned comment with one specific question, playlist;
    for Shorts: set the parent long video as "Related video").
-   Every UPLOAD_GUIDE says **Age restriction: No** (owner had "Yes, restrict to over 18" selected, 2026-12-13; 18+ hides
-   the video from recommendations and ads; our content never needs it).
 8. Commit and push to the working branch after each step.
 
 ## Status

@@ -25,7 +25,7 @@ from modules.common import read_json
 ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / "assets" / "fonts"
 W, H, FPS = 1080, 1920, 30
-CARD = (150, 400, 780, 1040)          # x, y, w, h of the picture inside the frame (3:4)
+CARD = (150, 418, 780, 1022)          # x, y, w, h of the picture inside the frame (3:4)
 BORDER = 14
 CAP_Y = 1520                          # caption centre line
 YELLOW = "&H000AD6FF&"                # ASS BGR for #FFD60A
@@ -79,14 +79,43 @@ def _background(colors: tuple[str, str], headline: list[str], out: Path) -> None
     d = ImageDraw.Draw(im)
     d.rounded_rectangle([x - BORDER, y - BORDER, x + w + BORDER, y + h + BORDER], radius=36, fill="#ffffff")
     # headline: white box, black Anton, one line per entry
+    small = ImageFont.truetype(str(FONTS / "Anton-400.ttf"), 40)
+    tag = "THE HUMAN SIDE  \u00b7  PSYCHOLOGY STORIES"
+    tw = d.textlength(tag, font=small)
+    d.rounded_rectangle([(W - tw) / 2 - 22, 34, (W + tw) / 2 + 22, 90], radius=28, fill="#111111")
+    d.text((W / 2, 62), tag, font=small, fill="#FFD60A", anchor="mm")
     font = ImageFont.truetype(str(FONTS / "Anton-400.ttf"), 92)
-    yy = 90
+    yy = 108
     for line in headline:
         tw = d.textlength(line, font=font)
         bx0, bx1 = (W - tw) / 2 - 28, (W + tw) / 2 + 28
         d.rounded_rectangle([bx0, yy, bx1, yy + 124], radius=18, fill="#ffffff")
         d.text((W / 2, yy + 62), line, font=font, fill="#111111", anchor="mm")
         yy += 138
+    im.save(out)
+
+
+END = 2.8   # seconds of end card after the narration (owner, 2026-12-16: S6 got 1,200 views and 0 subscribers)
+
+
+def _end_card(out: Path) -> None:
+    """Follow promise + pointer to the Related-video link (it sits under the captions, bottom left, in the Shorts player)."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W, H], fill=(10, 10, 20, 150))
+    big = ImageFont.truetype(str(FONTS / "Anton-400.ttf"), 150)
+    mid = ImageFont.truetype(str(FONTS / "Anton-400.ttf"), 78)
+    d.rounded_rectangle([90, 470, W - 90, 1130], radius=40, fill="#ffffff")
+    d.text((W / 2, 610), "FOLLOW", font=big, fill="#111111", anchor="mm")
+    for i, line in enumerate(["FOR A NEW PSYCHOLOGY", "STORY EVERY DAY"]):
+        d.text((W / 2, 780 + i * 100), line, font=mid, fill="#111111", anchor="mm")
+    d.rounded_rectangle([W / 2 - 240, 960, W / 2 + 240, 1080], radius=60, fill="#FF2E3F")
+    d.text((W / 2, 1020), "SUBSCRIBE", font=mid, fill="#ffffff", anchor="mm")
+    d.text((W / 2, 1300), "FULL STORY: TAP THE LINK", font=mid, fill="#FFD60A", anchor="mm",
+           stroke_width=8, stroke_fill="#111111")
+    ax, ay = 300, 1390                                    # arrow down-left, toward the Related-video link
+    d.line([(ax + 120, ay), (ax, ay + 230)], fill="#FFD60A", width=26)
+    d.polygon([(ax - 40, ay + 170), (ax - 10, ay + 270), (ax + 70, ay + 205)], fill="#FFD60A")
     im.save(out)
 
 
@@ -151,8 +180,9 @@ def render_bright_short(video_id: str, headline: list[str], colors: tuple[str, s
     project = ROOT / "data" / "projects" / video_id
     m = read_json(project / "audio" / "manifest.json")
     segs, dur = m["segments"], float(m["duration"])
+    total = dur + END
     if seconds:
-        dur = min(dur, seconds)
+        dur = total = min(dur, seconds)
     scenes = _scenes(project)
     assert sum(len(p) for _, p in scenes) == len(segs), "paragraphs and narration segments don't line up"
     starts = [0.0] + [segs[p[0]]["start"] for _, p in scenes[1:]]
@@ -167,8 +197,8 @@ def render_bright_short(video_id: str, headline: list[str], colors: tuple[str, s
             s = starts[i]
             if s >= dur:
                 break
-            e = starts[i + 1] if i + 1 < len(scenes) else dur
-            e = min(e, dur)
+            e = starts[i + 1] if i + 1 < len(scenes) else total
+            e = min(e, total)
             _card(img, tmp / f"c{i}.png")
             frames = max(1, round((e - s) * FPS))
             inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{e - s:.3f}", "-i", str(tmp / f"c{i}.png")]
@@ -177,11 +207,16 @@ def render_bright_short(video_id: str, headline: list[str], colors: tuple[str, s
                           f"s={CARD[2]}x{CARD[3]}:fps={FPS},trim=end_frame={frames},setpts=PTS-STARTPTS[s{i}]")
             labels.append(f"[s{i}]")
             n_used += 1
-        _ass([w for w in m["words"] if w["start"] < dur], dur, tmp / "cap.ass")
+        _ass([w for w in m["words"] if w["start"] < dur], total, tmp / "cap.ass")
+        _end_card(tmp / "end.png")
+        inputs += ["-loop", "1", "-i", str(tmp / "end.png")]
         fc = ";".join(chains) + f";{''.join(labels)}concat=n={n_used}:v=1:a=0[cards];" \
-             f"[0:v][cards]overlay={CARD[0]}:{CARD[1]}:shortest=1,ass={tmp / 'cap.ass'}:fontsdir={FONTS},format=yuv420p[v]"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-i", m["audio"], "-filter_complex", fc,
-                        "-map", "[v]", "-map", f"{n_used + 1}:a", "-t", f"{dur:.3f}", "-r", str(FPS),
+             f"[0:v][cards]overlay={CARD[0]}:{CARD[1]}:shortest=1,ass={tmp / 'cap.ass'}:fontsdir={FONTS}[base];" \
+             f"[base][{n_used + 1}:v]overlay=0:0:enable='gte(t,{dur:.3f})',format=yuv420p[v];" \
+             f"[{n_used + 2}:a]apad[a]"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-i", str(project / "audio" / "narration.wav"),
+                        "-filter_complex", fc,
+                        "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", "-r", str(FPS),
                         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "192k",
                         "-movflags", "+faststart", str(out)], check=True)
     return out
