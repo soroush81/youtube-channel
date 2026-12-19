@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-19T14:55:18+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/time-speeds-up/scripts/script_v001.md",
-      "sha256": "cbbca91ad9ee81294eac694aff4bf7e88594f8e224655bab920b858fb2e5659e",
-      "notes": "Owner: 'Approve time script' after reading the full v001 in chat with the ~2,225-credit estimate (one [S1] tag added after approval; spoken text unchanged)"
+      "at": "2026-12-19T15:35:01+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/time-speeds-up/scripts/script_v002.md",
+      "sha256": "359635bc378f6ce9a83aee7c8272cc2fb292d9378448154703cb13925ea6484e",
+      "notes": "v002 = v001 + 32 animation image directives only; spoken text unchanged. Owner: 'اوکیه، ویدیوی نهایی رو رندر کن' (2026-12-19)."
     }
   },
   "log": [
@@ -17,6 +17,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/time-speeds-up/scripts/script_v001.md",
       "sha256": "cbbca91ad9ee81294eac694aff4bf7e88594f8e224655bab920b858fb2e5659e",
       "notes": "Owner: 'Approve time script' after reading the full v001 in chat with the ~2,225-credit estimate (one [S1] tag added after approval; spoken text unchanged)",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T15:35:01+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/time-speeds-up/scripts/script_v002.md",
+      "sha256": "359635bc378f6ce9a83aee7c8272cc2fb292d9378448154703cb13925ea6484e",
+      "notes": "v002 = v001 + 32 animation image directives only; spoken text unchanged. Owner: 'اوکیه، ویدیوی نهایی رو رندر کن' (2026-12-19).",
       "event": "approved"
     }
   ]
