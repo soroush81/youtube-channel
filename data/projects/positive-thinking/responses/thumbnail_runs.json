@@ -1,0 +1,47 @@
+[
+ {
+  "key": "character",
+  "type": "character-driven",
+  "art": "data/projects/positive-thinking/thumbnails/ai/character_art_v1.png",
+  "thumb": "data/projects/positive-thinking/thumbnails/ai/character_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.076,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0007,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: A young woman (a young woman with long brown hair, light skin, wearing a soft teal sweater) sits on her bed in a cozy dark navy bedroom at night, hugging a pillow, a warm glowing bedside lamp at the far left edge of the frame. She smiles dreamily with her eyes half closed, looking up. Above her a big soft purple thought cloud holds a tiny cozy bakery shop front with warm lit windows, loaves of bread and croissants on a counter, and a striped awning. On the floor next to the bed a work bag and a closed laptop. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "metaphor",
+  "type": "symbolic metaphor",
+  "art": "data/projects/positive-thinking/thumbnails/ai/metaphor_art_v1.png",
+  "thumb": "data/projects/positive-thinking/thumbnails/ai/metaphor_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.105,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0014,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: In a dark navy night scene lit by a warm lamp glow, a young woman (a young woman with long brown hair, light skin, wearing a soft teal sweater) lies peacefully asleep and smiling on a big soft floating cloud like a bed. Below the cloud, on the ground, stands a small closed wooden shop door with a warm glowing window and a little bread loaf painted on it, and a big golden key lies on the doormat, untouched, with a few cobwebs on the door handle. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "emotion",
+  "type": "emotion-driven",
+  "art": "data/projects/positive-thinking/thumbnails/ai/emotion_art_v1.png",
+  "thumb": "data/projects/positive-thinking/thumbnails/ai/emotion_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.08,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0001,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: Medium close-up, placed in the far LEFT third of the frame only, of a young woman (a young woman with long brown hair, light skin, wearing a soft teal sweater) in a dark navy room at night, warm lamp glow on her face. She looks wistful and a little sad, eyebrows raised, holding up an old crumpled paper sketch of a little bakery shop front with both hands. A soft purple thought cloud with tiny croissants floats behind her head. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ }
+]
