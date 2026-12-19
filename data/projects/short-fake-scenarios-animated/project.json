@@ -1,0 +1,90 @@
+{
+  "video_id": "short-fake-scenarios-animated",
+  "format": "short",
+  "idea": {
+    "id": "short-fake-scenarios-animated",
+    "working_title": "He Won the Argument. It Never Happened. (Short)",
+    "topic": "imagined conversations and scenarios (rehearsing arguments, replaying, daydreaming); mental simulation and rumination",
+    "target_audience": "adults who rehearse conversations in the shower or before sleep",
+    "viewer_problem": "Why do I keep imagining conversations that will never happen?",
+    "emotional_hook": "winning an argument in the shower with someone who isn't there",
+    "main_takeaway": "Imagined scenarios are the mind rehearsing; useful in small doses, and there are gentle ways to step out of the loop.",
+    "storytelling_angle": "one evening of imagined conversations, and the real one that went differently",
+    "thumbnail_concept": "Character in the shower with three thought-bubble versions of the same conversation. Text: NEVER HAPPENED.",
+    "format": "short",
+    "estimated_minutes": 1.0,
+    "research_requirements": [
+      "Mental simulation / prospective imagery research: find, read full text, verify",
+      "Rumination vs problem-solving research: find and verify; avoid clinical framing"
+    ],
+    "originality_notes": "Cut-down of the long video; reuses its narration.",
+    "evergreen_score": 8,
+    "status": "new",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": [
+      "the-liking-gap"
+    ]
+  },
+  "stage": "FINAL_APPROVED",
+  "created_at": "2026-12-14T11:52:49+00:00",
+  "source_video": "why-we-imagine-fake-scenarios",
+  "history": [
+    {
+      "ts": "2026-12-14T17:13:23+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-14T17:13:28+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "data/projects/short-fake-scenarios-animated/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-14T17:13:38+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-14T17:13:38+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat)"
+    },
+    {
+      "ts": "2026-12-19T19:48:25+00:00",
+      "stage": "FINAL_QC",
+      "event": "FAIL",
+      "video": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_v2_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-19T19:48:36+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-19T19:48:42+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-19T19:48:51+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_v2_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-19T19:50:58+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-19T19:50:59+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat)"
+    }
+  ]
+}

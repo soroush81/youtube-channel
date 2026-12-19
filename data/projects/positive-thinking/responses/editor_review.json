@@ -1,0 +1,14 @@
+{
+  "verdict": "pass",
+  "scores": {
+    "grammar": 98,
+    "naturalness": 96,
+    "american": 99,
+    "spoken": 97,
+    "tone": 97
+  },
+  "issues": [],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "script_v002: owner felt the if-then part was too quick ('حس کردم به کن میس شدم'). Now: three steps explained one by one, why the obstacle matters (dream says 'already there', obstacle says 'not yet'), what each half of the if-then plan is and why deciding ahead helps (S3 intro), a Nora beat inside the block, and a new scene showing the plan working (Tuesday, 7 p.m., the note). Editor pass by Claude (owner's story rules + format change 1: ~6 min, conflict first line). First line is the tension ('quit her job every single night. Only in her head.'), scene set after. Two loops: 'that wonderful feeling' (planted ~0:25, paid at the twist ~3:00, 'Remember that wonderful feeling?') and the word 'If' (planted ~0:30, paid ~4:50, 'Remember that word... Here it is.'). Mid-video twist: the good feeling itself is the problem (S2), then a story turn (the shop is taken; 'Thinking about it, or planning it?'). Research blocks under ~45 s each, straight back to Nora. Claims checked against research_report.json: S1 graduates in Germany followed 2 years, fewer applications/offers/less money, same pattern in crush/exam/hip-surgery studies, expectations based on experience went with MORE effort (so the video doesn't say hope is bad), authors' 'seduce...indulge' idea paraphrased; S2 experiments with students, less energized, blood pressure down in one, perfect week -> less done; S3 small study, 30-min writing exercise, best outcome -> obstacle -> if-then, more than 60% more practice questions. Limits named for all three. No 'WOOP' name, no law-of-attraction claims. Fictional characters; 'the corner shop' instead of a street name."
+}

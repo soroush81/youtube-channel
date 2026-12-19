@@ -1,0 +1,47 @@
+[
+ {
+  "key": "character",
+  "type": "character-driven",
+  "art": "data/projects/adhd-just-focus/thumbnails/ai/character_art_v1.png",
+  "thumb": "data/projects/adhd-just-focus/thumbnails/ai/character_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.105,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0011,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: A young woman (a young woman with long brown hair down past her shoulders, light skin, wearing a soft teal-green sweater) sits at a small desk in a cozy dark navy room at night, a warm glowing desk lamp at the far left edge of the frame. She rests her cheek on one hand and stares at an open laptop with a tired, defeated look. The laptop screen shows a mostly empty white page with one short grey line. Beside the laptop a cold coffee mug and a round wall clock above her showing late at night. A few crumpled paper balls on the desk. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "metaphor",
+  "type": "symbolic metaphor",
+  "art": "data/projects/adhd-just-focus/thumbnails/ai/metaphor_art_v1.png",
+  "thumb": "data/projects/adhd-just-focus/thumbnails/ai/metaphor_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.064,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0006,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: In a dark navy room at night lit by a warm desk lamp, a young woman (a young woman with long brown hair, light skin, wearing a soft teal-green sweater) sits at a desk holding her head with both hands, overwhelmed, eyebrows raised. On the desk in front of her lies one single tiny white envelope. Around her head swirls a big tangled ball of glowing yellow and coral threads mixed with many small floating blank rectangles like little browser windows and phone notifications, all spinning in a loop. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "emotion",
+  "type": "emotion-driven",
+  "art": "data/projects/adhd-just-focus/thumbnails/ai/emotion_art_v1.png",
+  "thumb": "data/projects/adhd-just-focus/thumbnails/ai/emotion_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.139,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0023,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: Close-up, chest up, placed on the left side of the frame, of a young woman (a young woman with long brown hair, light skin, wearing a soft teal-green sweater) in a dark navy room at night, a warm lamp glow on one side of her face. She looks tired and hurt, eyes a little watery, lips pressed together, one hand pressed to her forehead. Behind her on the left part of the wall a round wall clock and a few colourful sticky notes, one falling off. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ }
+]

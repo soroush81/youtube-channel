@@ -50,3 +50,9 @@ logs/*
 *.m4a
 !data/voice_tests/sample_script.md
 !data/voice_tests/approved_voice.json
+
+# Video library: one small upload-ready mp4 per video, kept in git so the owner can always download it
+!exports/library/*/video_1080p.mp4
+
+# Transient previews sent to the owner (re-creatable)
+exports/previews/

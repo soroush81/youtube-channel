@@ -1,0 +1,363 @@
+[
+  {
+    "id": "motion_00_s00_quit",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 0,
+    "source": "animated scene s00_quit (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 7.275,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_01_s01_desk",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 1,
+    "source": "animated scene s01_desk (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 8.53,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_02_s02_why",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 2,
+    "source": "animated scene s02_why (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 21.163,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_03_s03_you",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 3,
+    "source": "animated scene s03_you (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 9.615,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_04_s04_scroll",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 4,
+    "source": "animated scene s04_scroll (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 13.394,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_05_s05_asleep",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 5,
+    "source": "animated scene s05_asleep (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 3.852,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_06_s06_lunch",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 6,
+    "source": "animated scene s06_lunch (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 11.069,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_07_s07_never",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 7,
+    "source": "animated scene s07_never (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 8.739,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_08_s08_grads",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 8,
+    "source": "animated scene s08_grads (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 17.631,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_09_s09_pattern",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 9,
+    "source": "animated scene s09_pattern (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 9.989,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_10_s10_key",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 10,
+    "source": "animated scene s10_key (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 20.067,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_11_s11_twist",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 11,
+    "source": "animated scene s11_twist (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 6.569,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_12_s12_energy",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 12,
+    "source": "animated scene s12_energy (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 13.767,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_13_s13_taste",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 13,
+    "source": "animated scene s13_taste (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 9.399,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_14_s14_cafe",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 14,
+    "source": "animated scene s14_cafe (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 9.464,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_15_s15_call",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 15,
+    "source": "animated scene s15_call (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 12.159,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_16_s16_stings",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 16,
+    "source": "animated scene s16_stings (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 3.35,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_17_s17_what",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 17,
+    "source": "animated scene s17_what (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 13.842,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_18_s18_obstacle",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 18,
+    "source": "animated scene s18_obstacle (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 17.248,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_19_s19_notyet",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 19,
+    "source": "animated scene s19_notyet (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 6.83,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_20_s20_plan",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 20,
+    "source": "animated scene s20_plan (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 26.06,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_21_s21_sixty",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 21,
+    "source": "animated scene s21_sixty (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 8.504,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_22_s22_tries",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 22,
+    "source": "animated scene s22_tries (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 7.43,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_23_s23_harder",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 23,
+    "source": "animated scene s23_harder (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 17.091,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_24_s24_note",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 24,
+    "source": "animated scene s24_note (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 12.243,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_25_s25_tuesday",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 25,
+    "source": "animated scene s25_tuesday (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 13.981,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_26_s26_limits",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 26,
+    "source": "animated scene s26_limits (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 15.954,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_27_s27_three",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 27,
+    "source": "animated scene s27_three (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 2.332,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_28_s28_tip1",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 28,
+    "source": "animated scene s28_tip1 (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 5.246,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_29_s29_tip2",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 29,
+    "source": "animated scene s29_tip2 (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 6.276,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_30_s30_tip3",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 30,
+    "source": "animated scene s30_tip3 (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 6.928,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_31_s31_market",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 31,
+    "source": "animated scene s31_market (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 10.917,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_32_s32_dream_if",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 32,
+    "source": "animated scene s32_dream_if (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 5.343,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "motion_33_s33_end",
+    "file": "stories/positive_thinking_animated.py",
+    "scene": 33,
+    "source": "animated scene s33_end (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 6.25,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "music_bed",
+    "file": "modules/motion_short.py#music_bed",
+    "source": "procedurally generated piano/pad bed",
+    "license": "Original work of The Human Side, generated in code; no third-party material.",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "sound_effects",
+    "file": "modules/motion_short.py#sfx",
+    "source": "synthesized sound effects",
+    "license": "Original work of The Human Side, generated in code; no third-party material.",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  },
+  {
+    "id": "fonts",
+    "file": "assets/fonts",
+    "source": "Nunito, Anton",
+    "license": "OFL (SIL Open Font License)",
+    "created_at": "2026-12-14T07:54:59+00:00"
+  }
+]

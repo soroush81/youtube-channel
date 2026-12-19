@@ -96,7 +96,13 @@ class Project:
         return rec
 
     def narrate(self, approve_cost: bool = False, tempo: float | None = None) -> Path:
-        script = load_script(self.approved_script())
+        approved = Path(self.approved_script())
+        versions = sorted((self.dir / "scripts").glob("script_v*.md"))
+        if versions and versions[-1].name != approved.name:
+            # 2026-12-13, video 9: a failed approve-script left v003 approved and narrate paid to re-record old text.
+            raise GateError(f"Newest script is {versions[-1].name} but the approved one is {approved.name}: approve "
+                            f"the new version first (no TTS spent).")
+        script = load_script(approved)
         tempo = tempo if tempo is not None else self.data.get("narration_tempo")
         manifest = generate_narration(script, self.dir / "audio", approve=approve_cost, tempo=tempo)
         self._audio_qc(json.loads(Path(manifest).read_text()))

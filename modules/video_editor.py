@@ -193,7 +193,7 @@ def build_ass(width: int, height: int, key_lines: list[tuple[float, float, str]]
     s = height / 1080 if not vertical else width / 1080
     key_size = int((78 if not vertical else 88) * s)
     cap_size = int((46 if not vertical else 62) * s)
-    cap_margin = int((70 if not vertical else 520) * s)
+    cap_margin = int((70 if not vertical else 440) * s)  # 9:16: lower, still above the Shorts title/buttons (owner, 2026-12-06)
     key_margin_v = int(height * (0.26 if not vertical else 0.22))
     # ASS colors are &HAABBGGRR. warm_light F2E6D8 -> D8E6F2 ; ink 14161A -> 1A1614
     head = f"""[Script Info]

@@ -1,0 +1,40 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T18:05:34+00:00",
+      "artifact": "data/projects/short-spotlight-animated/scripts/script_v001.md",
+      "sha256": "02a7ad500164327ee1bdc3bdc18a74d75cbc0f1d884f8709d5af3fdf05846f04",
+      "notes": "Owner watched the animated 720p preview and said: 'عالیه، تأیید میکنم' (great, I approve), Dec 13 2026. Verbatim excerpt of the owner-approved video 6 script (script_v003), narration reused at the approved x1.2 tempo."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T18:05:44+00:00",
+      "artifact": "data/projects/short-spotlight-animated/exports/short-spotlight-animated_final_9x16.mp4",
+      "sha256": "6820c4cd35f3b6bd60e7b3454971cbcdddc363b7bb8585bfd852821f034d08f4",
+      "notes": "Owner watched the 720p preview and said: 'عالیه، تأیید میکنم', Dec 13 2026"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T18:05:34+00:00",
+      "artifact": "data/projects/short-spotlight-animated/scripts/script_v001.md",
+      "sha256": "02a7ad500164327ee1bdc3bdc18a74d75cbc0f1d884f8709d5af3fdf05846f04",
+      "notes": "Owner watched the animated 720p preview and said: 'عالیه، تأیید میکنم' (great, I approve), Dec 13 2026. Verbatim excerpt of the owner-approved video 6 script (script_v003), narration reused at the approved x1.2 tempo.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-13T18:05:44+00:00",
+      "artifact": "data/projects/short-spotlight-animated/exports/short-spotlight-animated_final_9x16.mp4",
+      "sha256": "6820c4cd35f3b6bd60e7b3454971cbcdddc363b7bb8585bfd852821f034d08f4",
+      "notes": "Owner watched the 720p preview and said: 'عالیه، تأیید میکنم', Dec 13 2026",
+      "event": "approved"
+    }
+  ]
+}
