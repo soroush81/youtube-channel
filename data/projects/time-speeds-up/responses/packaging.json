@@ -75,5 +75,19 @@
   "click": "Exact search words (~31k/mo); universal December feeling; a question title.",
   "watch": "Soft loop (the one week), mid twist (slow days, fast years), recurring character Lena, three tips shown working.",
   "share": "'Do you have ten minutes?' ending; January timing (new-year plans)."
+ },
+ "thumbnail_choice": {
+  "main": {
+   "file": "thumbnails/ai/metaphor_thumb_v1.png",
+   "format": "metaphor",
+   "text": "WHERE DID / 2026 GO?"
+  },
+  "test": {
+   "file": "thumbnails/ai/emotion_thumb_v2.png",
+   "format": "emotion",
+   "text": "WAIT... IT'S / DECEMBER?"
+  },
+  "approved_by": "Channel owner (chat, 2026-12-19: \"خوبه\")",
+  "source": "Cloudflare FLUX klein-4b (free), text overlaid in code; non-realistic illustration"
  }
 }

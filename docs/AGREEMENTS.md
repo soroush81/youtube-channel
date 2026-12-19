@@ -100,3 +100,4 @@ Open items first. When one is done, move it to "Done" with the date.
   ledger `data/usage/cloudflare_neurons.json`, cap 8,000/day). time-speeds-up: 3 concepts made (character, metaphor,
   emotion), 943 Neurons used today incl. tests. Proposed main = metaphor "WHERE DID / 2026 GO?", test = emotion.
   Rule added to CLAUDE.md.
+- 2026-12-19: owner approved main = metaphor, test = emotion ("خوبه"); recorded in packaging.json `thumbnail_choice`.
