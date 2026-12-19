@@ -138,6 +138,43 @@
       "units": 40,
       "unit_name": "credits",
       "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T21:30:00+00:00",
+      "kind": "approval",
+      "service": "elevenlabs",
+      "description": "ADHD Short closing line C, up to ~210 credits (owner: 'همون سی خوبه، تأیید، ضبطش کن')",
+      "approved_by": "Channel owner (chat)"
+    },
+    {
+      "ts": "2026-12-19T21:31:00+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short closing line take 1 (Annie)",
+      "units": 50,
+      "unit_name": "credits",
+      "usd": 0.011,
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T21:31:00+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short closing line take 2 (Annie)",
+      "units": 50,
+      "unit_name": "credits",
+      "usd": 0.011,
+      "estimated_price": true
+    },
+    {
+      "ts": "2026-12-19T21:31:00+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "ADHD Short closing line take 3 (Annie)",
+      "units": 50,
+      "unit_name": "credits",
+      "usd": 0.011,
+      "estimated_price": true
     }
   ],
   "budget_usd": 5.0

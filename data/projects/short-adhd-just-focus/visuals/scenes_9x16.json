@@ -184,7 +184,7 @@
     "paragraph": 12,
     "section": "CONCLUSION",
     "start": 59.095,
-    "end": 63.855,
+    "end": 63.868,
     "direction": "illustration: illustrations/send.png",
     "motif": "illustration",
     "seed": 0,
@@ -198,15 +198,15 @@
     "index": 13,
     "paragraph": 13,
     "section": "CONCLUSION",
-    "start": 63.855,
-    "end": 70.118,
+    "start": 63.868,
+    "end": 70.021,
     "direction": "illustration: illustrations/send.png",
     "motif": "illustration",
     "seed": 0,
     "motion": "drift_right",
     "key_text": null,
-    "key_start": null,
-    "key_end": null,
+    "key_start": 64.118,
+    "key_end": 66.687,
     "asset": "/home/user/youtube-channel/data/projects/short-adhd-just-focus/visuals/bg_9x16_013_illus_send.png"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T21:13:57+00:00",
+  "checked_at": "2026-12-19T22:24:09+00:00",
   "video": "/home/user/youtube-channel/data/projects/short-adhd-just-focus/exports/short-adhd-just-focus_final_9x16.mp4",
   "aspect": "9:16",
   "mode": "final",
@@ -8,7 +8,7 @@
     {
       "severity": "minor",
       "area": "audio",
-      "message": "Pace is 157.6 words/min (expected 160–185)."
+      "message": "Pace is 157.4 words/min (expected 160–185)."
     },
     {
       "severity": "minor",
@@ -26,6 +26,12 @@
       "severity": "minor",
       "cue": 30,
       "message": "cue 30: reading speed 20.4 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 32,
+      "message": "cue 32: reading speed 22.6 chars/s",
       "area": "subtitles"
     },
     {
@@ -55,7 +61,7 @@
     }
   ],
   "video_facts": {
-    "duration": 70.118,
+    "duration": 70.033333,
     "width": 1080,
     "height": 1920,
     "fps": "30/1",
@@ -64,13 +70,13 @@
     "black_segments": []
   },
   "audio": {
-    "duration": 70.118,
-    "lufs": -16.86,
+    "duration": 70.021,
+    "lufs": -16.84,
     "peak": -1.496533,
     "passed": true
   },
   "estimated_duration_min": 1.17,
-  "production_cost_usd": 0.076,
+  "production_cost_usd": 0.109,
   "assets": [
     {
       "id": "bg_9x16_000_illus_hook",

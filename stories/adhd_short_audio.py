@@ -4,7 +4,7 @@ Audio only: excerpt of the approved video-8 narration (tempo 1.25, no research p
 lines in their own voices (takes recorded 2026-12-19, 346 credits incl. candidates) and the story-tied follow line.
 No new TTS here: every take already exists in data/projects/short-adhd-just-focus/voices/.
 
-Run:  python stories/adhd_short_audio.py   -> audio/narration.wav + manifest.json + scripts/script_v001.md
+Run:  python stories/adhd_short_audio.py   -> audio/narration.wav + manifest.json + scripts/script_v003_text.md
 """
 from __future__ import annotations
 
@@ -23,8 +23,10 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "projects" / "adhd-just-focus"
 DST = ROOT / "data" / "projects" / "short-adhd-just-focus"
 VOICES = DST / "voices"
+SCRIPT_TEXT = "script_v003_text.md"   # v001 = first closing line (follow); text-only base, image directives -> script_v003.md
 TITLE = "It Was a Five-Minute Email. It Took All Day."
 CHAR_TEMPO = 1.1     # dialogue a little slower than the 1.25 narration; Ellie's long line 0.9 (measured ~229 wpm at 1.1)
+WATCH_TEMPO = 1.2   # take 1 measured ~146 wpm raw -> ~175 at 1.2, like the narration
 FOLLOW_TEMPO = 1.0   # measured: at 1.2 the line ran ~215 wpm vs ~180 narration (rule: re-recorded lines not >10% faster)
 
 # take name -> (wav file, display text, tempo, speaker)
@@ -33,7 +35,8 @@ TAKES = {
     "ellie_i_know": ("ellie_sarah_i_know.wav", "\"I know.\"", CHAR_TEMPO, "ellie"),
     "ellie_starting": ("ellie_sarah_starting.wav", "\"I wasn't avoiding it. I was trying to start it all day. Starting is the hard part.\"", 0.9, "ellie"),
     "ben_first_line": ("ben_will_first_line.wav", "\"Read me the first line.\"", CHAR_TEMPO, "ben"),
-    "follow": ("narrator_annie_follow.wav", "If you've ever lost a whole day to one small task, this channel is for you. Follow.", FOLLOW_TEMPO, "narrator"),
+    # v2 closing line (owner chose option C, 2026-12-19: "همون سی خوبه، تأیید، ضبطش کن"): points to the long video
+    "follow": ("narrator_annie_watch_t1.wav", "What actually helped her? It's in the full story, linked below. If this felt familiar, follow.", WATCH_TEMPO, "narrator"),
 }
 
 # (source paragraph, first word, end word (exclusive) or None, section[, take dir])
@@ -84,7 +87,7 @@ def build() -> float:
     m = read_json(DST / "audio" / "manifest.json")
     m["narrator"] = {"voice_id": "XW70ikSsadUbinwLMZ5w", "model_id": "eleven_v3", "tempo": 1.25,
                      "source": "excerpt of adhd-just-focus/audio/narration.mp3 (approved, tempo 1.25) + character takes "
-                               "(Ellie = Sarah, Ben = Will, tempo 1.1) + follow line (Annie, tempo 1.2)"}
+                               "(Ellie = Sarah, Ben = Will, tempo 1.1) + closing line (Annie, take 1, tempo 1.2)"}
     m["created_at"] = now_iso()
     write_json(DST / "audio" / "manifest.json", m)
     p = texts
@@ -92,7 +95,7 @@ def build() -> float:
 title: "{TITLE}"
 format: short
 video_id: short-adhd-just-focus
-source: "Excerpt of the approved video 8 script (adhd-just-focus, script_v005) without research paragraphs; Ben and Ellie in their own voices; story-tied follow line. Owner approved the pitch 2026-12-19."
+source: "Excerpt of the approved video 8 script (adhd-just-focus, script_v005) without research paragraphs; Ben and Ellie in their own voices; closing line points to the full video (owner chose it 2026-12-19). Owner approved the pitch 2026-12-19."
 ---
 
 ## HOOK
@@ -126,7 +129,7 @@ source: "Excerpt of the approved video 8 script (adhd-just-focus, script_v005) w
 
 {p[13]}
 """
-    atomic_write_text(DST / "scripts" / "script_v001.md", script)
+    atomic_write_text(DST / "scripts" / SCRIPT_TEXT, script)
     return m["duration"]
 
 

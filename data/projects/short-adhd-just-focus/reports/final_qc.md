@@ -1,15 +1,16 @@
 # Final QC — PASS
 
 - Video: `/home/user/youtube-channel/data/projects/short-adhd-just-focus/exports/short-adhd-just-focus_final_9x16.mp4` (9:16, final)
-- Duration: 1.17 min · Production cost: $0.08
+- Duration: 1.17 min · Production cost: $0.11
 - Approval: awaiting human approval
 
 ## Issues
 
-- **minor** [audio] Pace is 157.6 words/min (expected 160–185).
+- **minor** [audio] Pace is 157.4 words/min (expected 160–185).
 - **minor** [subtitles] cue 1: reading speed 22.6 chars/s
 - **minor** [subtitles] cue 5: reading speed 21.0 chars/s
 - **minor** [subtitles] cue 30: reading speed 20.4 chars/s
+- **minor** [subtitles] cue 32: reading speed 22.6 chars/s
 - **minor** [metadata] Only 17 tags / 254 chars: use 15-25 tags, ~350-480 chars (main keyword + variants, method/research terms, problem words, broad topic, channel)
 - **minor** [thumbnail] Use 2–4 words.
 - **minor** [thumbnail] Low contrast (2.49:1, want ≥ 4.5:1).

@@ -1,14 +1,14 @@
 {
-  "created_at": "2026-12-19T20:48:46+00:00",
+  "created_at": "2026-12-19T22:19:19+00:00",
   "script_title": "It Was a Five-Minute Email. It Took All Day.",
   "format": "short",
   "narrator": {
     "voice_id": "XW70ikSsadUbinwLMZ5w",
     "model_id": "eleven_v3",
     "tempo": 1.25,
-    "source": "excerpt of adhd-just-focus/audio/narration.mp3 (approved, tempo 1.25) + character takes (Ellie = Sarah, Ben = Will, tempo 1.1) + follow line (Annie, tempo 1.2)"
+    "source": "excerpt of adhd-just-focus/audio/narration.mp3 (approved, tempo 1.25) + character takes (Ellie = Sarah, Ben = Will, tempo 1.1) + closing line (Annie, take 1, tempo 1.2)"
   },
-  "duration": 70.118,
+  "duration": 70.021,
   "audio": "/home/user/youtube-channel/data/projects/short-adhd-just-focus/audio/narration.wav",
   "segments": [
     {
@@ -144,11 +144,11 @@
     {
       "index": 13,
       "section": "CONCLUSION",
-      "start": 64.105,
-      "end": 69.806,
+      "start": 64.118,
+      "end": 69.422,
       "pause_after": 0.0,
-      "display_text": "If you've ever lost a whole day to one small task, this channel is for you. Follow.",
-      "tts_text": "If you've ever lost a whole day to one small task, this channel is for you. Follow.",
+      "display_text": "What actually helped her? It's in the full story, linked below. If this felt familiar, follow.",
+      "tts_text": "What actually helped her? It's in the full story, linked below. If this felt familiar, follow.",
       "key": "excerpt:0:0:None"
     }
   ],
@@ -1138,105 +1138,99 @@
       "paragraph": 12
     },
     {
+      "text": "What",
+      "start": 64.118,
+      "end": 64.153,
+      "paragraph": 13
+    },
+    {
+      "text": "actually",
+      "start": 64.198,
+      "end": 64.553,
+      "paragraph": 13
+    },
+    {
+      "text": "helped",
+      "start": 64.592,
+      "end": 64.82,
+      "paragraph": 13
+    },
+    {
+      "text": "her?",
+      "start": 64.87,
+      "end": 65.087,
+      "paragraph": 13
+    },
+    {
+      "text": "It's",
+      "start": 65.264,
+      "end": 65.621,
+      "paragraph": 13
+    },
+    {
+      "text": "in",
+      "start": 65.664,
+      "end": 65.753,
+      "paragraph": 13
+    },
+    {
+      "text": "the",
+      "start": 65.77,
+      "end": 65.82,
+      "paragraph": 13
+    },
+    {
+      "text": "full",
+      "start": 65.86,
+      "end": 66.02,
+      "paragraph": 13
+    },
+    {
+      "text": "story,",
+      "start": 66.087,
+      "end": 66.553,
+      "paragraph": 13
+    },
+    {
+      "text": "linked",
+      "start": 66.592,
+      "end": 66.82,
+      "paragraph": 13
+    },
+    {
+      "text": "below.",
+      "start": 66.876,
+      "end": 67.22,
+      "paragraph": 13
+    },
+    {
       "text": "If",
-      "start": 64.105,
-      "end": 64.126,
-      "paragraph": 13
-    },
-    {
-      "text": "you've",
-      "start": 64.146,
-      "end": 64.366,
-      "paragraph": 13
-    },
-    {
-      "text": "ever",
-      "start": 64.398,
-      "end": 64.526,
-      "paragraph": 13
-    },
-    {
-      "text": "lost",
-      "start": 64.606,
-      "end": 64.926,
-      "paragraph": 13
-    },
-    {
-      "text": "a",
-      "start": 65.006,
-      "end": 65.086,
-      "paragraph": 13
-    },
-    {
-      "text": "whole",
-      "start": 65.139,
-      "end": 65.406,
-      "paragraph": 13
-    },
-    {
-      "text": "day",
-      "start": 65.486,
-      "end": 65.726,
-      "paragraph": 13
-    },
-    {
-      "text": "to",
-      "start": 65.806,
-      "end": 65.966,
-      "paragraph": 13
-    },
-    {
-      "text": "one",
-      "start": 66.026,
-      "end": 66.206,
-      "paragraph": 13
-    },
-    {
-      "text": "small",
-      "start": 66.273,
-      "end": 66.606,
-      "paragraph": 13
-    },
-    {
-      "text": "task,",
-      "start": 66.702,
-      "end": 67.486,
+      "start": 67.94,
+      "end": 67.955,
       "paragraph": 13
     },
     {
       "text": "this",
-      "start": 67.534,
-      "end": 67.726,
+      "start": 67.982,
+      "end": 68.088,
       "paragraph": 13
     },
     {
-      "text": "channel",
-      "start": 67.776,
-      "end": 68.126,
+      "text": "felt",
+      "start": 68.128,
+      "end": 68.288,
       "paragraph": 13
     },
     {
-      "text": "is",
-      "start": 68.179,
-      "end": 68.286,
+      "text": "familiar,",
+      "start": 68.34,
+      "end": 68.955,
       "paragraph": 13
     },
     {
-      "text": "for",
-      "start": 68.326,
-      "end": 68.446,
-      "paragraph": 13
-    },
-    {
-      "text": "you.",
-      "start": 68.506,
-      "end": 69.246,
-      "paragraph": 13
-    },
-    {
-      "text": "Follow.",
-      "start": 69.303,
-      "end": 69.806,
+      "text": "follow.",
+      "start": 69.013,
+      "end": 69.422,
       "paragraph": 13
     }
   ]

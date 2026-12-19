@@ -9,7 +9,7 @@ Run:  python stories/adhd_short_audio.py              -> audio + script (no TTS:
       python stories/adhd_short.py stills [scene ...]  -> contact sheet of mid frames
       python stories/adhd_short.py sample              -> first ~16 s as one mp4 for the owner
       python stories/adhd_short.py [scene ...]         -> <scene>.anim.mp4 next to visuals/illustrations/<scene>.png
-      python stories/adhd_short.py directives          -> script_v002 = v001 + image directives
+      python stories/adhd_short.py directives          -> script_v003 = script_v003_text + image directives (v002 = first closing line)
 """
 from __future__ import annotations
 
@@ -428,9 +428,9 @@ def stills(names=None) -> Path:
 
 
 def directives() -> Path:
-    """script_v002 = v001 text unchanged + one image directive per scene (at its first paragraph)."""
+    """script_v003 = script_v003_text text unchanged + one image directive per scene (at its first paragraph)."""
     from modules.common import atomic_write_text
-    src = (PRJ / "scripts" / "script_v001.md").read_text()
+    src = (PRJ / "scripts" / "script_v003_text.md").read_text()
     head, body = src.split("---\n", 2)[1], src.split("---\n", 2)[2]
     paras = [p for p in body.split("\n\n")]
     first = {SCENES[n][1]: n for n in ORDER}
@@ -444,7 +444,7 @@ def directives() -> Path:
         if textual:
             idx += 1
         out.append("\n".join(lines))
-    dst = PRJ / "scripts" / "script_v002.md"
+    dst = PRJ / "scripts" / "script_v003.md"
     atomic_write_text(dst, "---\n" + head + "---\n" + "\n\n".join(out))
     return dst
 
