@@ -197,6 +197,7 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   level of detail across characters and environments, the same outline weight and shape language, and calm
   backgrounds that support the characters; judge every change in a side-by-side with v4 at full size and phone size,
   and only keep it if the whole frame looks better, not just the part that changed.
+  The big-head "chibi" look (dark vignette, huge heads) was tested and rejected (owner, 2026-12-19: "خیلی بد شد").
 - **Keep agreements** (owner, 2026-12-16: "بعضی چیزا رو فراموش میکنی"): every agreement goes into
   `docs/AGREEMENTS.md` the same day; read it at the start of every session and before building anything.
 - **Shorts are pure story, no research block** (owner, 2026-12-16: "قرار دادن تحقیق تو شورت خیلی بورینگش میکنه ...

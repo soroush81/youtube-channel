@@ -191,3 +191,4 @@ Open items first. When one is done, move it to "Done" with the date.
 
 - 2026-12-19 · Long-video cadence: owner ("الان که فقط شورتا دیده میشه پ بانگا نه بهتر نیست کلا ویدیوی لانگو هفته ای یه بار بیشتر نذاریم؟" → "آره ثبتش کن"): at most one long video a week, only from a winning Short (stayed to watch ≥ 60% or subscribers); no winner → no long video that week. Current candidate: Short k.
 - 2026-12-19 · ADHD Short (S8-anim) final approved ("آره ثبتش کن، پکیج شورت هم بساز"); upload package built; proposed Mon 2027-01-04 19:30 NL, Related video = video 8.
+- 2026-12-19 · Big-head ("chibi") style test from an owner-sent Short screenshot (`stories/chibi_style_test.py`): rejected ("نمیخواد بابا خیلی بد شد"). Rig v4 + current environments stay the standard; don't propose this look again.
