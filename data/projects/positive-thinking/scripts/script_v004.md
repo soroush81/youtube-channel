@@ -187,4 +187,4 @@ She still dreams about the bakery at night. But now the dream ends with "If."
 
 <!-- visual: end screen: "Revenge Bedtime Procrastination: Why We Stay Up Late" -->
 <!-- image: illustrations/end_card.png -->
-And if your nights are where your plans go to hide, that story is right here.
+If you've ever lived a whole dream in your head, this channel is for you. Follow. And if your nights are where your plans go to hide, that story is right here.
