@@ -11,6 +11,8 @@ core:                      # the brand colours (not the only colours allowed; co
   soft_blue: "#83B5D2"
   warm_brown: "#765640"
   dark_outline: "#342B27"
+  golden_yellow: "#E6B75A"   # accent (owner master prompt 2026-12-19)
+  deep_blue: "#243A43"       # accent (owner master prompt 2026-12-19)
 
 # Recurring characters keep ONE clothing colour in every video.
 cast_colours:

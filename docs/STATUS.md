@@ -22,6 +22,7 @@ Owner (2026-12-05): all videos before video 7 are already uploaded/scheduled ("�
 | 8 | adhd-just-focus | Why "Just Focus" Doesn't Work (ADHD) | Approved 2026-12-05 ("خوبه"), re-approved 2026-12-09 at tempo 1.25 (6:16, "خوبه"); 24 tags; library folder exports/library/08_adhd-just-focus; proposed Sat 2027-01-02 19:00 NL (to confirm); thumbnail B (NOT LAZY.) main, A (ALL DAY.) test |
 | 9 | positive-thinking | Why Positive Thinking Doesn't Work (And What Does) | Animated refresh approved 2026-12-19 (\"خوبه\"): 5:03, tempo 1.25, character voices; replaces the old upload (owner deletes old, uploads new); library exports/library/09_positive-thinking; proposed Sat 2027-01-09 19:00 NL; thumbnail G main, I test |
 | Sk | short-k | When He Replies "k" (Short) | Final approved 2026-12-16 ("خوبه"); first animated story Short (new channel model); upload package ready; proposed Fri 2026-12-18 19:30 NL; Related video: video 2 now, video 7 once public |
+| 10 | time-speeds-up | Why Time Speeds Up as You Get Older | Final approved 2026-12-19 ("برای این انیمیش تا همین حد کیفیت خوبه"): 4:49, first video in the new art direction (rig v4 + WARM CINEMATIC MODERN, 2x render); library exports/library/10_time-speeds-up; proposed Sat 2026-12-26 19:00 NL (video 7 would move a week, owner to confirm); thumbnail metaphor main, emotion test |
 | 4 | why-we-dont-reach-out | Why We Don't Reach Out to Old Friends | Approved 2026-11-29; proposed Tue 2026-12-08 19:00 NL (to confirm); thumbnail A (before/after, THEY'D LOVE IT.) main, B (SEND IT.) for A/B test |
 
 ## Next

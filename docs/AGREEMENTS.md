@@ -146,3 +146,13 @@ Open items first. When one is done, move it to "Done" with the date.
   through the same char()/walker() calls, lunch/viewers/tip2/fuller use the rebuilt scenes, every frame goes through
   brand() with a light mood per scene (`MOOD` in `stories/time_speeds_up_anim.py`), 2x supersampled render.
   Old renders kept in `visuals/illustrations/anim_v1_oldchars/` and `exports/time-speeds-up_final_16x9_v1_oldchars.mp4`.
+
+## 2026-12-19: time-speeds-up final approved + animation master prompt for the NEXT animations
+- Owner: "برای این انیمیش تا همین حد کیفیت خوبه ولی از انیمیشن بعدی میخوام اینا رو رعایت کنی" + pasted "MASTER PROMPT:
+  PROFESSIONAL AI-ASSISTED 2D ANIMATION UPGRADE" (saved verbatim: `docs/style/ANIMATION_MASTER_PROMPT.md`).
+- time-speeds-up: approve-final recorded with that quote; upload package + UPLOAD_GUIDE + library `10_time-speeds-up`.
+  Proposed Sat 2026-12-26 19:00 NL (topic fits year-end; video 7 would move a week: owner to confirm).
+- Master prompt: palette gets accents Golden Yellow #E6B75A and Deep Blue #243A43 (`config/palette.yaml`);
+  `modules/color_palette.py` added. Next: inspection + implementation plan sent to the owner; prototype (reference
+  sheet, environment, conversation, infographic, emotional scene, short animated sequence) only after the plan is OK;
+  nothing applied globally before the prototype is approved.

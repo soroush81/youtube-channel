@@ -172,6 +172,12 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   through `modules/style.brand(svg, mood)` with the official palette in `config/palette.yaml` (Lena lavender, Jess coral,
   stranger sage, Nora soft blue; never soft blue/sage flat against sky/grass). Guide: `docs/style/VISUAL_STYLE_GUIDE.md`.
   Animation renders at 2x supersampling to native 1920x1080 30 fps (`svg_anim.render_animation`, `ANIM_SS`).
+- **Animation master prompt from the next animation** (owner, 2026-12-19: "از انیمیشن بعدی میخوام اینا رو رعایت کنی"):
+  `docs/style/ANIMATION_MASTER_PROMPT.md`: premium minimal 2D (not primitive shapes), a main-character reference sheet
+  (front / side / 3/4, expressions, gestures) that never changes randomly, free AI visual development (Cloudflare FLUX,
+  never paid without approval, never shown as if it were the animation), reconstruction into animatable SVG parts,
+  layered environments, art-directed infographics, colours only from `modules/color_palette.py` / `config/palette.yaml`,
+  native 1080p 30 fps H.264 yuv420p. Prototype first; global changes only after the owner approves it.
 - **Keep agreements** (owner, 2026-12-16: "بعضی چیزا رو فراموش میکنی"): every agreement goes into
   `docs/AGREEMENTS.md` the same day; read it at the start of every session and before building anything.
 - **Shorts are pure story, no research block** (owner, 2026-12-16: "قرار دادن تحقیق تو شورت خیلی بورینگش میکنه ...

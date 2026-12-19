@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/time-speeds-up/scripts/script_v002.md",
       "sha256": "359635bc378f6ce9a83aee7c8272cc2fb292d9378448154703cb13925ea6484e",
       "notes": "v002 = v001 + 32 animation image directives only; spoken text unchanged. Owner: 'اوکیه، ویدیوی نهایی رو رندر کن' (2026-12-19)."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T17:05:07+00:00",
+      "artifact": "data/projects/time-speeds-up/exports/time-speeds-up_final_16x9.mp4",
+      "sha256": "b7efaec769f355b80bcdccaca8a396b47a43ca545e8dadfd60c2cd59e483c9a5",
+      "notes": "Owner: 'برای این انیمیش تا همین حد کیفیت خوبه' (final v2: rig v4 + Warm Cinematic Modern, 2x render)"
     }
   },
   "log": [
@@ -26,6 +34,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/time-speeds-up/scripts/script_v002.md",
       "sha256": "359635bc378f6ce9a83aee7c8272cc2fb292d9378448154703cb13925ea6484e",
       "notes": "v002 = v001 + 32 animation image directives only; spoken text unchanged. Owner: 'اوکیه، ویدیوی نهایی رو رندر کن' (2026-12-19).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T17:05:07+00:00",
+      "artifact": "data/projects/time-speeds-up/exports/time-speeds-up_final_16x9.mp4",
+      "sha256": "b7efaec769f355b80bcdccaca8a396b47a43ca545e8dadfd60c2cd59e483c9a5",
+      "notes": "Owner: 'برای این انیمیش تا همین حد کیفیت خوبه' (final v2: rig v4 + Warm Cinematic Modern, 2x render)",
       "event": "approved"
     }
   ]
