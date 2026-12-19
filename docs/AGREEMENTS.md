@@ -71,3 +71,6 @@ Open items first. When one is done, move it to "Done" with the date.
   no age claims in the script until read.
 - Script v001 (Lena, video 5's character; Jess; stranger): QC READY, compliance PASS, retention OK; ~4.5 min; ~2,210 credits
   estimated. Lena's voice = Arabella for now (same as Nora): owner to confirm. Waiting for owner OK.
+- 2026-12-19 time-speeds-up: owner chose tempo 1.2 ("۱.۲"). Rule (owner): every character gets their own voice
+  automatically, never shared between characters (Lena was on Nora's voice → to be re-voiced; Short "Wrong Tab": Maria
+  was on Nora's voice and Daniel on the stranger's → new voices before recording). Real narration cost: see KPI/costs.

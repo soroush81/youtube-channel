@@ -198,6 +198,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - Character voices for dialogue (owner, 2026-12-19, video 9 test): Nora = Arabella (2 dB quieter: "یه کم بلند"),
   Jess = Jessica ("شاید همون a"), stranger = Chris; `config/characters.yaml`. In a script: `{jess}"Line."`
   (`modules/narration.py` speaks it in that voice; braces never show in subtitles). Narrator stays Annie K.
+  **Every character has their own voice, without being asked** (owner, 2026-12-19: "آدمای مختلفو با صدای مختلف ضبط
+  میکنی دیگه. دیگه لازم نیست بگم که؟"): all dialogue in a character voice; never one voice for two characters, also
+  across videos (recurring characters keep theirs); a new character gets a new voice from short samples first.
 - Visuals: original flat illustrations drawn with `modules/illustration_kit.py` (one `stories/<video>.py` per
   video, rendered with headless Chromium). In-video text: Nunito. Thumbnails: Anton, warm orange background,
   heavy dark outline, accent word in #E0552B (see `stories/why_we_say_im_fine_thumbnail.py`). Keep this style
