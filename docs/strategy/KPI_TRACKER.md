@@ -73,3 +73,4 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   brought subscribers (S6: 0 from ~1,200). Differences: standalone animated story with a twist, story-tied spoken
   follow line ("If you've ever read a whole story into one text, this channel is for you. Follow."). Still to get:
   stayed-to-watch %. Strongest candidate so far for the next long video (channel model).
+  Update (owner): stayed to watch 67% (target ≥60% met; best so far vs S6 61%, S3 45%).
