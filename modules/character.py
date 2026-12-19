@@ -139,7 +139,7 @@ def _shade(hexcol: str, k: float) -> str:
 
 
 # ----------------------------------------------------------------------------------------------------- face
-def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0) -> str:
+def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0) -> str:
     skin, hair = p["skin"], p["hair"]
     fx = look * 7 * s                                    # features shift a little when the head turns
     out = [f'<ellipse cx="{hx + fx - 36 * s}" cy="{hy + 22 * s}" rx="{11 * s}" ry="{7 * s}" fill="#e8907e" opacity="0.38"/>',
@@ -158,8 +158,8 @@ def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0) -> str:
             cid = f"e{abs(hash((round(ex, 1), round(ey, 1)))) % 10 ** 8}"
             out.append(f'<clipPath id="{cid}"><ellipse cx="{ex}" cy="{ey}" rx="{9.6 * s}" ry="{ry}"/></clipPath>'
                        f'<ellipse cx="{ex}" cy="{ey}" rx="{9.6 * s}" ry="{ry}" fill="#ffffff"/>'
-                       f'<g clip-path="url(#{cid})"><circle cx="{ex + look * 3.2 * s}" cy="{ey + 1.2 * s}" r="{pr}" fill="{DARK}"/>'
-                       f'<circle cx="{ex + look * 3.2 * s - 1.8 * s}" cy="{ey - 1.6 * s}" r="{1.9 * s}" fill="#ffffff"/></g>'
+                       f'<g clip-path="url(#{cid})"><circle cx="{ex + look * 3.2 * s}" cy="{ey + 1.2 * s + gaze_y * 3.5 * s}" r="{pr}" fill="{DARK}"/>'
+                       f'<circle cx="{ex + look * 3.2 * s - 1.8 * s}" cy="{ey - 1.6 * s + gaze_y * 3.5 * s}" r="{1.9 * s}" fill="#ffffff"/></g>'
                        f'<path d="M{ex - 10 * s},{ey - ry * 0.35} Q{ex},{ey - ry - 1.5 * s} {ex + 10 * s},{ey - ry * 0.35}" '
                        f'stroke="{DARK}" stroke-width="{2.6 * s}" fill="none" stroke-linecap="round"/>')
         # brows: inner end at the nose side
@@ -225,8 +225,8 @@ def hair_front(hx, hy, s, p) -> str:
             f'stroke-width="{4.5 * s}" fill="none" stroke-linecap="round" opacity="0.7"/>')
 
 
-def head(x, y, s, p, prm, *, look=0.0, tilt=0.0, blink=0.0, open_extra=0.0) -> str:
-    hx, hy = x + look * 3 * s, y - 92 * s
+def head(x, y, s, p, prm, *, look=0.0, tilt=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0, dy=0.0) -> str:
+    hx, hy = x + look * 3 * s, y - 92 * s + dy
     skin = p["skin"]
     sh = _shade(skin, -0.12)
     g = [f'<g transform="rotate({tilt:.2f} {x} {y - 30 * s})">', hair_back(hx, hy, s, p)]
@@ -236,7 +236,7 @@ def head(x, y, s, p, prm, *, look=0.0, tilt=0.0, blink=0.0, open_extra=0.0) -> s
              f'C{hx + 62 * s},{hy + 44 * s} {hx + 34 * s},{hy + 64 * s} {hx},{hy + 64 * s} '
              f'C{hx - 34 * s},{hy + 64 * s} {hx - 62 * s},{hy + 44 * s} {hx - 63 * s},{hy + 2 * s} '
              f'C{hx - 64 * s},{hy - 38 * s} {hx - 40 * s},{hy - 66 * s} {hx},{hy - 66 * s} Z" fill="{skin}"/>')
-    g.append(face(hx, hy, s, p, prm, look=look, blink=blink, open_extra=open_extra))
+    g.append(face(hx, hy, s, p, prm, look=look, blink=blink, open_extra=open_extra, gaze_y=gaze_y))
     g.append(hair_front(hx, hy, s, p))
     g.append("</g>")
     return "".join(g)
@@ -248,16 +248,64 @@ def _limb(pts, col, w) -> str:
     return f'<path d="{d}" stroke="{col}" stroke-width="{w:.1f}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
 
 
-def _hand(x, y, s, skin, ang=0.0) -> str:
-    return (f'<g transform="rotate({ang:.1f} {x:.1f} {y:.1f})"><ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{17 * s}" ry="{19 * s}" fill="{skin}"/>'
-            f'<ellipse cx="{x - 13 * s:.1f}" cy="{y - 6 * s:.1f}" rx="{6 * s}" ry="{10 * s}" fill="{skin}" transform="rotate(-25 {x - 13 * s:.1f} {y - 6 * s:.1f})"/></g>')
+def _hand(x, y, s, skin, ang=0.0, thumb=1) -> str:
+    """Mitten hand pointing along `ang` (degrees, 0 = down) with the thumb on side `thumb` (+1 / -1)."""
+    sh = _shade(skin, -0.1)
+    return (f'<g transform="rotate({ang:.1f} {x:.1f} {y:.1f})">'
+            f'<path d="M{x - 15 * s:.1f},{y - 12 * s:.1f} C{x - 18 * s:.1f},{y + 10 * s:.1f} {x - 12 * s:.1f},{y + 22 * s:.1f} {x:.1f},{y + 22 * s:.1f} '
+            f'C{x + 12 * s:.1f},{y + 22 * s:.1f} {x + 18 * s:.1f},{y + 10 * s:.1f} {x + 15 * s:.1f},{y - 12 * s:.1f} Z" fill="{skin}"/>'
+            f'<ellipse cx="{x + thumb * 15 * s:.1f}" cy="{y - 2 * s:.1f}" rx="{5.5 * s}" ry="{10 * s}" fill="{skin}" '
+            f'transform="rotate({-thumb * 28} {x + thumb * 15 * s:.1f} {y - 2 * s:.1f})"/>'
+            f'<path d="M{x - 5 * s:.1f},{y + 8 * s:.1f} L{x - 5 * s:.1f},{y + 17 * s:.1f} M{x + 4 * s:.1f},{y + 8 * s:.1f} L{x + 4 * s:.1f},{y + 17 * s:.1f}" '
+            f'stroke="{sh}" stroke-width="{2 * s}" stroke-linecap="round"/></g>')
 
 
 def _arm(sx, sy, ex, ey, hx, hy, s, sleeve, skin) -> str:
-    return _limb([(sx, sy), (ex, ey), (hx, hy)], sleeve, 40 * s) + _hand(hx, hy + 6 * s, s, skin)
+    ang = math.degrees(math.atan2(hy - ey, hx - ex)) - 90       # hand continues the forearm
+    thumb = 1 if hx < sx else -1                                 # thumb toward the body's centre line
+    cuff = (hx - (hx - ex) * 0.14, hy - (hy - ey) * 0.14)
+    return (_limb([(sx, sy), (ex, ey), cuff], sleeve, 40 * s)
+            + _hand(hx, hy, s, skin, ang, thumb)
+            + f'<circle cx="{cuff[0]:.1f}" cy="{cuff[1]:.1f}" r="{19 * s}" fill="{_shade(sleeve, 0.07)}"/>')
 
 
-def torso(x, y, s, p, breath=0.0, uid="t") -> str:
+def bubble(x, y, text, k, *, tail_to=None, size=40, maxw=760, font="Nunito") -> str:
+    """Speech bubble centred at (x, y), fades + scales in/out with k (0..1); the tail points at tail_to (the
+    speaker's mouth). Text wraps to maxw; Nunito 800, dark ink on warm white, soft shadow."""
+    if k <= 0.01:
+        return ""
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        trial = (cur + " " + w).strip()
+        if len(trial) * size * 0.53 > maxw and cur:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = trial
+    lines.append(cur)
+    tw = max(len(line) for line in lines) * size * 0.53
+    bw, bh = tw + 2.0 * size, len(lines) * size * 1.22 + 1.1 * size
+    tail = ""
+    if tail_to:
+        tx, ty = tail_to
+        bx = max(x - bw / 2 + bh * 0.5, min(x + bw / 2 - bh * 0.5, x + (tx - x) * 0.35))
+        base = y + bh / 2 - 2
+        dx = tx - bx
+        tip = (bx + dx * 0.4, base + min(46, (ty - base) * 0.4))
+        tail = (f'<path d="M{bx - 18},{base} Q{bx - 6 + dx * 0.2},{base + 22} {tip[0]:.1f},{tip[1]:.1f} '
+                f'Q{bx + 10 + dx * 0.15},{base + 16} {bx + 20},{base} Z" fill="#fffaf3"/>')
+    body = (f'<g filter="url(#bsh)"><rect x="{x - bw / 2:.1f}" y="{y - bh / 2:.1f}" width="{bw:.1f}" height="{bh:.1f}" '
+            f'rx="{min(bh / 2, size * 1.1):.1f}" fill="#fffaf3"/>{tail}</g>')
+    ty0 = y - (len(lines) - 1) * size * 0.61 + size * 0.36
+    txt = "".join(f'<text x="{x}" y="{ty0 + i * size * 1.22:.1f}" text-anchor="middle" font-family="{font}" font-weight="800" '
+                  f'font-size="{size}" fill="#2a2233">{line}</text>' for i, line in enumerate(lines))
+    kk = 0.85 + 0.15 * ease(k)
+    return (f'<defs><filter id="bsh" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="9" '
+            f'flood-color="#3a2a1e" flood-opacity="0.22"/></filter></defs>'
+            f'<g opacity="{ease(k):.3f}" transform="translate({x},{y + 8 * (1 - ease(k)):.1f}) scale({kk:.3f}) translate({-x},{-y})">{body}{txt}</g>')
+
+
+def torso(x, y, s, p, breath=0.0, uid="t", light=0) -> str:
     shirt = p["shirt"]
     sy = y - breath * 2.5 * s                             # shoulders rise a little when breathing in
     path = (f'M{x - 106 * s},{sy + 40 * s} C{x - 108 * s},{sy + 6 * s} {x - 82 * s},{sy - 8 * s} {x - 40 * s},{sy - 8 * s} '
@@ -266,7 +314,9 @@ def torso(x, y, s, p, breath=0.0, uid="t") -> str:
     cid = f"tc{uid}"
     return (f'<clipPath id="{cid}"><path d="{path}"/></clipPath><path d="{path}" fill="{shirt}"/>'
             f'<g clip-path="url(#{cid})"><rect x="{x - 120 * s}" y="{sy - 20 * s}" width="{46 * s}" height="{380 * s}" fill="#000" opacity="0.09"/>'
-            f'<ellipse cx="{x}" cy="{sy - 2 * s}" rx="{44 * s}" ry="{22 * s}" fill="#000" opacity="0.10"/></g>'
+            f'<ellipse cx="{x}" cy="{sy - 2 * s}" rx="{44 * s}" ry="{22 * s}" fill="#000" opacity="0.10"/>'
+            + (f'<rect x="{x + light * 112 * s - (46 * s if light > 0 else 0)}" y="{sy - 20 * s}" width="{46 * s}" height="{380 * s}" '
+               f'fill="#fff4dc" opacity="0.13"/>' if light else '') + '</g>'
             f'<rect x="{x - 17 * s}" y="{sy - 46 * s}" width="{34 * s}" height="{46 * s}" rx="{8 * s}" fill="{p["skin"]}"/>'
             f'<rect x="{x - 17 * s}" y="{sy - 46 * s}" width="{34 * s}" height="{16 * s}" fill="#000" opacity="0.10"/>'
             f'<path d="M{x - 30 * s},{sy - 8 * s} Q{x},{sy + 26 * s} {x + 30 * s},{sy - 8 * s} Z" fill="{p["skin"]}"/>'
@@ -274,24 +324,71 @@ def torso(x, y, s, p, breath=0.0, uid="t") -> str:
             f'stroke-width="{6 * s}" fill="none" stroke-linecap="round"/>')
 
 
-def arms_for(pose: str, x, y, s, t=0.0, swing=0.0):
-    """Shoulder, elbow and hand points for a pose. Returns [(shoulder, elbow, hand), ...] left then right."""
-    L, R = [], []
-    if pose == "table":                     # forearms resting on a table at y + 170 s
-        for d, acc in ((-1, L), (1, R)):
-            acc += [(x + d * 92 * s, y + 34 * s), (x + d * 124 * s, y + 132 * s), (x + d * 58 * s, y + 140 * s)]
-    elif pose == "chin":                    # right hand under the chin, left on the table
-        L += [(x - 92 * s, y + 34 * s), (x - 124 * s, y + 132 * s), (x - 58 * s, y + 140 * s)]
-        R += [(x + 92 * s, y + 34 * s), (x + 118 * s, y + 150 * s), (x + 26 * s, y - 34 * s)]
-    elif pose == "wave":
-        L += [(x - 92 * s, y + 34 * s), (x - 118 * s, y + 170 * s), (x - 112 * s, y + 296 * s)]
+def _side(kind, d, x, y, s, t):
+    """(shoulder, elbow, hand) for one arm; d = -1 screen-left arm, +1 screen-right arm."""
+    S = (x + d * 92 * s, y + 34 * s)
+    if kind == "table":                       # forearm resting on a table top at about y + 150 s
+        return S, (x + d * 124 * s, y + 132 * s), (x + d * 58 * s, y + 140 * s)
+    if kind == "chin":                        # elbow on the table, hand under the chin
+        return S, (x + d * 116 * s, y + 132 * s), (x + d * 16 * s, y - 20 * s)
+    if kind == "explain":                     # forearm up, open hand beside the chest (talking gesture)
+        return S, (x + d * 134 * s, y + 136 * s), (x + d * 150 * s, y + 40 * s)
+    if kind == "open":                        # palms up in front of the chest
+        return S, (x + d * 132 * s, y + 138 * s), (x + d * 168 * s, y + 92 * s)
+    if kind == "shrug":
+        return (x + d * 92 * s, y + 22 * s), (x + d * 142 * s, y + 110 * s), (x + d * 168 * s, y + 58 * s)
+    if kind == "wave":
         a = math.sin(t * 7) * 12
-        R += [(x + 92 * s, y + 34 * s), (x + 160 * s, y - 20 * s), (x + 170 * s + a * s, y - 140 * s)]
-    else:                                   # "down": arms hang, optional walk swing (-1..1)
-        for d, acc in ((-1, L), (1, R)):
+        return S, (x + d * 160 * s, y - 20 * s), (x + d * 170 * s + a * s, y - 140 * s)
+    return (x + d * 96 * s, y + 34 * s), (x + d * 112 * s, y + 170 * s), (x + d * 108 * s, y + 296 * s)   # down
+
+
+def arms_for(pose: str, x, y, s, t=0.0, swing=0.0, rest="table"):
+    """Pose name: table | down | open | shrug | <gesture>_l / <gesture>_r (one arm gestures, the other rests).
+    Returns [(shoulder, elbow, hand) screen-left arm, (...) screen-right arm]."""
+    if pose in ("table", "down", "open", "shrug"):
+        kinds = (pose, pose)
+    elif pose.endswith(("_l", "_r")):
+        g = pose[:-2]
+        kinds = (g, rest) if pose.endswith("_l") else (rest, g)
+    elif pose == "wave":
+        kinds = ("down", "wave")
+    elif pose == "chin":
+        kinds = (rest, "chin")
+    else:
+        kinds = ("down", "down")
+    out = []
+    for d, k in zip((-1, 1), kinds):
+        sh, el, ha = _side(k, d, x, y, s, t)
+        if k == "down" and swing:
             sw = swing * d * 36 * s
-            acc += [(x + d * 96 * s, y + 34 * s), (x + d * 112 * s - sw * 0.5, y + 170 * s), (x + d * 108 * s - sw, y + 296 * s)]
-    return [tuple(L), tuple(R)]
+            el, ha = (el[0] - sw * 0.5, el[1]), (ha[0] - sw, ha[1])
+        out.append((sh, el, ha))
+    return out
+
+
+def _mix_pts(A, B, k):
+    return [tuple((a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k) for a, b in zip(pa, pb)) for pa, pb in zip(A, B)]
+
+
+def pose_points(t, pose, x, y, s, swing=0.0, rest="table", blend=0.55):
+    """Arm points for a pose or a keyframed pose list [(time, pose), ...]; changes ease over `blend` s (arcing
+    slightly upward in the middle of the move, like a real arm)."""
+    if not isinstance(pose, (list, tuple)):
+        return arms_for(pose, x, y, s, t, swing, rest)
+    cur = arms_for(pose[0][1], x, y, s, t, swing, rest)
+    for k_t, name in pose[1:]:
+        if t < k_t:
+            break
+        nxt = arms_for(name, x, y, s, t, swing, rest)
+        if t < k_t + blend:
+            u = ease_io((t - k_t) / blend)
+            m = _mix_pts(cur, nxt, u)
+            lift = math.sin(math.pi * u) * 14 * s           # arc instead of a straight slide
+            cur = [(sh, (el[0], el[1] - lift * 0.5), (ha[0], ha[1] - lift)) for sh, el, ha in m]
+        else:
+            cur = nxt
+    return cur
 
 
 def legs(x, y, s, p, phase=None) -> str:
@@ -316,33 +413,45 @@ def legs(x, y, s, p, phase=None) -> str:
 
 # ----------------------------------------------------------------------------------------------------- public API
 def character(p, x, y, s, t, *, expr="calm", talk=None, words=None, look=0.0, tilt=0.0, pose="down",
-              full=False, walk=False, cadence=1.7, breathe=True, seed=None, shadow=True) -> str:
-    """One character at time t. expr / look / tilt may be keyframe lists [(time, value), ...] (blended smoothly).
-    full=True draws legs (feet at y + 760 s); walk=True animates a walk cycle (x stays as given: move x yourself)."""
+              full=False, walk=False, cadence=1.7, breathe=True, seed=None, shadow=True, lean=0.0, gaze_y=0.0,
+              head_dy=0.0, light=0, gesture=0.0, rest="table") -> str:
+    """One character at time t. expr / look / tilt / pose / lean / gaze_y / head_dy may be keyframe lists
+    [(time, value), ...]; every change is eased. full=True draws legs (feet at y + 760 s); walk=True animates a walk
+    cycle (move x yourself). lean = degrees the upper body tips (+ = toward screen-right) around the hips.
+    gesture = 0..1 how much the raised hand moves with the speech rhythm. light = +1 window on the right, -1 left."""
     seed = seed or f'{p.get("shirt")}{p.get("hair")}'
     prm = _params(keyed(t, expr))
-    lk, tl = keyed(t, look), keyed(t, tilt)
+    lk, tl, ln_ = keyed(t, look, 0.4), keyed(t, tilt, 0.5), keyed(t, lean, 0.8)
+    gy, hdy = keyed(t, gaze_y, 0.3), keyed(t, head_dy, 0.4)
     br = math.sin(t * 2 * math.pi / 3.8 + len(seed)) if breathe else 0.0
     ph = t * cadence * 2 * math.pi if walk else None
     bobv = -abs(math.cos(ph)) * 7 * s if walk else 0.0
     sway = (math.sin(ph) * 1.5) if walk else math.sin(t * 0.9 + len(seed)) * 0.8
+    mo = mouth_open(t, talk, words, seed)
+    # slow speech envelope (for nods and hand beats): average mouth opening over the last ~0.3 s
+    env = sum(mouth_open(t - k * 0.06, talk, words, seed) for k in range(6)) / 6 if talk else 0.0
     out = [f'<g transform="translate(0,{bobv:.2f})">']
     if shadow and full:
         out.append(f'<ellipse cx="{x}" cy="{y + 770 * s - bobv}" rx="{150 * s}" ry="{22 * s}" fill="#000" opacity="0.13"/>')
     if full:
         out.append(legs(x, y, s, p, ph))
-    out.append(torso(x, y, s, p, br, uid=f"{abs(hash(seed)) % 10 ** 6}{int(x)}"))
+    out.append(f'<g transform="rotate({ln_:.3f} {x} {y + 300 * s})">')
+    out.append(torso(x, y, s, p, br, uid=f"{abs(hash(seed)) % 10 ** 6}{int(x)}", light=light))
     sleeve, skin = _shade(p["shirt"], -0.06), p["skin"]
     swing = math.sin(ph) if walk else 0.0
-    arm_pts = arms_for(pose, x, y - br * 2.5 * s, s, t, swing)
-    behind = arm_pts if pose not in ("chin",) else [arm_pts[0]]
-    for sh, el, ha in behind:
-        out.append(_arm(*sh, *el, *ha, s, sleeve, skin))
+    pts = pose_points(t, pose, x, y - br * 2.5 * s, s, swing, rest)
+    if gesture and talk:
+        beat = env * gesture
+        pts = [(sh, el, (ha[0], ha[1] - beat * 16 * s)) if ha[1] < y + 100 * s else (sh, el, ha) for sh, el, ha in pts]
+    front = [a for a in pts if a[2][1] < y + 4 * s]
+    for sh, el, ha in pts:
+        if (sh, el, ha) not in front:
+            out.append(_arm(*sh, *el, *ha, s, sleeve, skin))
     blink = blink_amount(t, seed)
-    out.append(head(x, y - br * 1.5 * s, s, p, prm, look=lk, tilt=tl + sway, blink=blink,
-                    open_extra=mouth_open(t, talk, words, seed) * 0.8))
-    if pose == "chin":
-        sh, el, ha = arm_pts[1]
+    nod = env * 3.0 * s
+    out.append(head(x, y - br * 1.5 * s, s, p, prm, look=lk, tilt=tl + sway, blink=blink, open_extra=mo * 0.8,
+                    gaze_y=gy, dy=hdy * s + nod))
+    for sh, el, ha in front:
         out.append(_arm(*sh, *el, *ha, s, sleeve, skin))
-    out.append("</g>")
+    out.append("</g></g>")
     return "".join(out)

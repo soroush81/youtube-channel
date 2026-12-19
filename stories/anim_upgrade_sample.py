@@ -47,10 +47,9 @@ def lunch_room2(t: float) -> str:
             # framed picture + plant
             '<rect x="150" y="150" width="320" height="220" rx="8" fill="#7a5f4c"/><rect x="166" y="166" width="288" height="188" rx="3" fill="#c9736b"/>'
             '<path d="M166,354 L250,270 L318,322 L454,212 L454,354 Z" fill="#f2d9b0"/><circle cx="400" cy="220" r="20" fill="#f6e3b8"/>'
-            '<path d="M1795,700 L1835,700 L1828,760 L1802,760 Z" fill="#c9736b"/>'
-            + "".join(f'<ellipse cx="{1815 + 26 * math.cos(a)}" cy="{690 - 30 * abs(math.sin(a))}" rx="12" ry="30" fill="#6b8f71" '
-                      f'transform="rotate({math.degrees(a) - 90 + 2 * math.sin(t * 1.3 + a)} {1815 + 26 * math.cos(a)} {690 - 30 * abs(math.sin(a))})"/>'
-                      for a in (0.5, 1.2, 1.9, 2.6)))
+            '<path d="M1790,702 L1840,702 L1832,768 L1798,768 Z" fill="#c9736b"/><rect x="1786" y="696" width="58" height="12" rx="4" fill="#b5625a"/>'
+            + "".join(f'<ellipse cx="1815" cy="650" rx="11" ry="44" fill="{c}" transform="rotate({a + 2 * math.sin(t * 1.3 + a / 20):.2f} 1815 696)"/>'
+                      for a, c in ((-58, "#5f8466"), (-30, "#6b8f71"), (0, "#77a07c"), (28, "#6b8f71"), (56, "#5f8466"))))
 
 
 def table2(t: float) -> str:
