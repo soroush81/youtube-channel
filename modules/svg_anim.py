@@ -87,7 +87,7 @@ def _page_html(w: int, h: int) -> str:
     faces = [("Nunito", wt, f"Nunito-{wt}.ttf") for wt in (700, 800, 900)] + [("Anton", 400, "Anton-400.ttf")]
     fonts = "".join(f"@font-face{{font-family:'{fam}';font-weight:{wt};src:url('{(FONTS / f).as_uri()}')}}"
                     for fam, wt, f in faces if (FONTS / f).exists())
-    return (f"<html><head><style>{fonts} body{{margin:0;overflow:hidden;background:#000}} svg{{display:block;width:{w}px;"
+    return (f"<html><head><style>{fonts} body{{margin:0;overflow:hidden;background:#000}} svg{{display:block;shape-rendering:geometricPrecision;text-rendering:geometricPrecision;width:{w}px;"
             f"height:{h}px}}</style></head><body><div id='s'></div></body></html>")
 
 
@@ -100,7 +100,7 @@ def render_animation(frame: Callable[[float], str], t0: float, t1: float, png: P
     out = png.with_suffix(".anim.mp4")
     n = max(1, round((t1 - t0) * fps))
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(fps), "-i", "-",
-                           "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", str(out)],
+                           "-c:v", "libx264", "-preset", "medium", "-tune", "animation", "-crf", "14", "-pix_fmt", "yuv420p", str(out)],
                           stdin=subprocess.PIPE)
     tmp_html = png.with_suffix(".anim.html")
     tmp_html.write_text(_page_html(w, h), encoding="utf-8")
@@ -114,7 +114,7 @@ def render_animation(frame: Callable[[float], str], t0: float, t1: float, png: P
             for k in range(n):
                 t = t0 + k / fps
                 page.evaluate("s => document.getElementById('s').innerHTML = s", frame(t))
-                img = page.screenshot(type="jpeg", quality=93)
+                img = page.screenshot(type="jpeg", quality=100)   # q100: mean error 0.5/255 vs PNG, 4x faster (q93 rang at edges)
                 if k == min(n - 1, round(n * 0.6)):
                     png.write_bytes(page.screenshot(type="png"))      # poster frame for storyboards/contact sheets
                 ff.stdin.write(img)

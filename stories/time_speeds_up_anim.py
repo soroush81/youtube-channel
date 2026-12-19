@@ -477,6 +477,10 @@ def s_clocks(t):
     body.append(scaled(text(620, 840, "WHILE YOU'RE IN IT", 46, "#f2e6d8", weight=900), 620, 820, k1))
     body.append(scaled(stopwatch(1380, 520, 110, t, speed=3.0), 1380, 520, k2))
     body.append(scaled(text(1380, 760, "LOOKING BACK", 46, "#f2e6d8", weight=900), 1380, 740, k2))
+    # QC 2026-12-19: the screen was empty for ~3.7 s before the clocks; open on a "THE TWIST" title that steps aside
+    tw = pop(t, a - 0.85, 0.35) * (1 - ramp(t, at("felt longer") - 0.7, at("felt longer") - 0.3))
+    if tw > 0.01:
+        body.append(f'<g opacity="{min(1.0, tw):.3f}">' + scaled(anton(960, 590, "THE TWIST", 190, YELLOW, sw=16), 960, 520, tw) + '</g>')
     body.append(scaled(anton(960, 170, "SLOW DAYS. FAST YEARS.", 100, YELLOW), 960, 140, pop(t, at("Slow days"), 0.3)))
     body.append(scaled(pill(960, 1000, "TWO CLOCKS", 46, RED), 960, 980, pop(t, at("It keeps two"), 0.3)))
     return doc("".join(body))

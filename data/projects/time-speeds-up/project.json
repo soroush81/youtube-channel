@@ -26,7 +26,7 @@
       "why-we-stay-up-late"
     ]
   },
-  "stage": "VISUALS",
+  "stage": "FINAL_QC",
   "created_at": "2026-12-19T14:43:45+00:00",
   "history": [
     {
@@ -124,6 +124,17 @@
       "stage": "VISUALS",
       "event": "32 scenes",
       "storyboard": "/home/user/youtube-channel/data/projects/time-speeds-up/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-12-19T15:46:12+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered time-speeds-up_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-19T15:46:44+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/time-speeds-up/exports/time-speeds-up_final_16x9.mp4"
     }
   ],
   "narration_tempo": 1.2

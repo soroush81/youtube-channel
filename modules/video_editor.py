@@ -46,7 +46,7 @@ def profile(aspect: str, preview: bool) -> RenderProfile:
     w, h = (1920, 1080) if aspect == "16:9" else (1080, 1920)
     if preview:
         return RenderProfile("preview", w // 2, h // 2, 30, "veryfast", "128k")
-    return RenderProfile("final", w, h, 19, "medium", "192k")
+    return RenderProfile("final", w, h, 18, "medium", "192k")
 
 
 def _run(args: list[str]) -> None:
@@ -76,8 +76,8 @@ def render_scene_clip(image: Path, out: Path, motion: str, dur: float, prof: Ren
     """Intermediate clip: fast preset at high quality (the final encode sets delivery quality)."""
     if motion.startswith("anim:"):  # pre-rendered animation: cut [offset, offset + dur], hold the last frame if short
         tmp = out.with_name(out.stem + ".partial.mp4")
-        vf = (f"scale={prof.width}:{prof.height},tpad=stop_mode=clone:stop_duration={dur:.3f},"
-              f"noise=alls=6:allf=t+u,vignette=angle=PI/5,format=yuv420p")
+        # animations already carry their own vignette; film grain on flat vector art only costs bitrate and blurs edges
+        vf = (f"scale={prof.width}:{prof.height}:flags=lanczos,tpad=stop_mode=clone:stop_duration={dur:.3f},format=yuv420p")
         _run(["-ss", motion[5:], "-i", str(image), "-t", f"{dur:.3f}", "-vf", vf, "-r", str(FPS),
               "-c:v", "libx264", "-preset", "veryfast", "-crf", str(max(12, prof.crf - 6)), "-pix_fmt", "yuv420p",
               "-threads", "2", "-an", str(tmp)])
