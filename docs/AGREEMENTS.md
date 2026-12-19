@@ -175,3 +175,5 @@ Open items first. When one is done, move it to "Done" with the date.
   line are skipped; key lines avoid the bottom; new scenes keep the bottom ~15% free of drawn text. Test v3 sent.
 - 2026-12-19 · Owner: "الان این ویدبو که فرستادی که همون مسکلو داره؟" (v3 still overlapped an in-animation label) → captions
   are now skipped while the scene's own writing is in the caption band (checked on the rendered frame). Test v4 sent.
+- 2026-12-19 · Owner on caption test v4 + "burn on long videos too?": "خوبه" → word captions burned in by default on Shorts
+  AND long videos from the next render (`produce` default). Already approved videos are not re-rendered unless asked.

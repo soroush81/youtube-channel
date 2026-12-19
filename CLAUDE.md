@@ -156,7 +156,7 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   captions show only what is said at that moment, 1–3 words (never across a sentence end), bold rounded Nunito, white
   with a dark outline, the word being spoken in yellow, a tiny pop on each new group (`video_editor.word_caption_events`;
   `produce(burn_captions=...)` passes the narration word timings). Shorts: lower third (margin 440); long videos:
-  bottom centre (test sent; whether long videos burn them by default awaits the owner's OK). The SRT stays as well.
+  bottom centre, burned in by default on both (owner approved test v4: "خوبه"). The SRT stays as well.
   No overlap (owner, 2026-12-19: "زیرنویس ها با نوشته های قبلی رو هم بیفتن بد نیست؟"): a caption group whose words are
   already on screen as a key line is skipped; key lines move away from the bottom when captions are burned
   (`avoid_bottom`); when the rendered scene shows its own writing in the caption band at that moment (sampled from

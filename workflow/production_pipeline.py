@@ -134,7 +134,7 @@ class Project:
         scenes, storyboard = build_visuals(script, manifest, self.dir / "visuals", aspect)
         self.checkpoint("VISUALS", f"{len(scenes)} scenes", storyboard=str(storyboard))
         # Assembly
-        burn = (aspect == "9:16") if burn_captions is None else burn_captions
+        burn = True if burn_captions is None else burn_captions   # word captions on Shorts and long videos (owner, 2026-12-19)
         tag = f"{'final' if final else 'preview'}_{aspect.replace(':', 'x')}"
         video = render_video(scenes, Path(manifest["audio"]), self.dir / "exports" / f"{self.id}_{tag}.mp4", aspect,
                              preview=not final, captions=manifest["words"] if burn else None,

@@ -8,8 +8,7 @@ Pipeline:
 4. Narration (+ optional licensed music, ducked under the voice) is muxed; loudness mastered.
 
 Modes: preview (half resolution, fast) and final (1080p, high quality). Aspects 16:9 and 9:16.
-Long-form uploads keep captions as a separate SRT (better for viewers and search);
-Shorts burn captions in by default.
+Shorts and long videos burn 1-3 word captions in by default (owner, 2026-12-19); the SRT is still written.
 """
 from __future__ import annotations
 
