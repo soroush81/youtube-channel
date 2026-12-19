@@ -240,7 +240,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         return re.sub(r"[^a-z0-9]", "", t.lower())
 
     if captions and isinstance(captions[0], dict):          # word timings -> 1-3 word captions
-        ev += word_caption_events(captions)
+        ev += word_caption_events(captions, key_lines)
         captions = []
     for c in captions or []:
         # a caption that repeats an on-screen key line is redundant: the key line carries it
@@ -272,14 +272,23 @@ def word_groups(words: list[dict], max_words: int = 3, max_chars: int = 18) -> l
     return groups
 
 
-def word_caption_events(words: list[dict]) -> list[str]:
+def _norm_txt(t: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"\\N|\{[^}]*\}", " ", t).lower())
+
+
+def word_caption_events(words: list[dict], key_lines: list | None = None) -> list[str]:
     """Burned-in captions (owner, 2026-12-19, reference screenshots): what is said at that moment, 1-3 words, bold
     rounded white with a dark outline, the word being spoken in yellow, a tiny pop when a new group starts."""
     ev = []
     groups = word_groups(words)
+    keys = [(k[0], k[1], _norm_txt(k[2])) for k in key_lines or []]
     for gi, g in enumerate(groups):
         nxt = groups[gi + 1][0]["start"] if gi + 1 < len(groups) else g[-1]["end"] + 0.6
         g_end = min(nxt, g[-1]["end"] + 0.6)
+        gt = _norm_txt(" ".join(x["text"] for x in g))
+        # the same words are already on screen as a key line: don't say them twice (owner, 2026-12-19)
+        if gt and any(gt in kt and g[0]["start"] < k1 and g_end > k0 for k0, k1, kt in keys):
+            continue
         for wi, w in enumerate(g):
             st = w["start"]
             en = g[wi + 1]["start"] if wi + 1 < len(g) else g_end

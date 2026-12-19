@@ -35,3 +35,7 @@ Tests: `stories/consistency_test.py`, `stories/color_test.py` (images in `export
   or a darker element (bench, wall, tree trunk) between. Lavender and coral read well everywhere.
 - Character rig v3: head ×1.12, tapered limbs, shaped sweater (waist, ribbed hem, collar, folds), hips, knee creases,
   trouser hems, shoes with soles.
+
+## Caption band (2026-12-19)
+Burned-in word captions sit at the bottom centre (16:9) or the lower third (9:16). Keep the bottom ~15% of every scene
+free of drawn text, labels and numbers, so captions never sit on top of in-picture writing.

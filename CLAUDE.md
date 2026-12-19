@@ -157,6 +157,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   with a dark outline, the word being spoken in yellow, a tiny pop on each new group (`video_editor.word_caption_events`;
   `produce(burn_captions=...)` passes the narration word timings). Shorts: lower third (margin 440); long videos:
   bottom centre (test sent; whether long videos burn them by default awaits the owner's OK). The SRT stays as well.
+  No overlap (owner, 2026-12-19: "زیرنویس ها با نوشته های قبلی رو هم بیفتن بد نیست؟"): a caption group whose words are
+  already on screen as a key line is skipped; key lines move away from the bottom when captions are burned
+  (`avoid_bottom`); new scenes keep the bottom ~15% free of drawn text and labels (caption band).
 - **Shorts keep the original full-screen look** (owner, 2026-12-16, after the bright "framed card" test,
   `modules/short_style_v2.py`: "این قاب داره رو خوشم نمیاد ... همین فرمت ویدیوی متحرک ... S5 و S6 که خوب ویو خورد"):
   full-screen moving illustrations as in S5/S6 (normal `produce(aspect="9:16")`). Don't use the framed style.

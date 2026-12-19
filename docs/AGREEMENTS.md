@@ -171,3 +171,5 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-19 · Captions: owner, with two reference screenshots: "نه ا تا سه هر چی میگه اون احظه با همبن فرمت" → 1–3 spoken
   words at a time, bold rounded white with dark outline, current word yellow. Built (`video_editor.word_caption_events`),
   tests `exports/previews/caption_test_{16x9,9x16}_v2.mp4` sent. Long videos burning them by default: awaiting OK.
+- 2026-12-19 · Owner: "این که زیرنویس ها با نوشته های قبلی رو هم بیفتن بد نیست؟" → captions that repeat an on-screen key
+  line are skipped; key lines avoid the bottom; new scenes keep the bottom ~15% free of drawn text. Test v3 sent.
