@@ -510,6 +510,8 @@ def _side(kind, d, x, y, s, t):
         return S, (x + d * 116 * s, y + 132 * s), (x + d * 16 * s, y - 20 * s)
     if kind == "phone":                       # hand in front of the chest, holding a phone (phone drawn by the scene)
         return S, (x + d * 118 * s, y + 150 * s), (x + d * 30 * s, y + 126 * s)
+    if kind == "reach":                       # arm reaching down and out (e.g. to a phone on the couch cushion)
+        return S, (x + d * 150 * s, y + 150 * s), (x + d * 232 * s, y + 252 * s)
     if kind == "explain":                     # forearm up, open hand beside the chest (talking gesture)
         return S, (x + d * 134 * s, y + 136 * s), (x + d * 150 * s, y + 40 * s)
     if kind == "open":                        # palms up in front of the chest

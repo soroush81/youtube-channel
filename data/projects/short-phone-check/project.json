@@ -23,7 +23,7 @@
     "similar_to": [],
     "pillar": "working-against-ourselves"
   },
-  "stage": "AUDIO_QC",
+  "stage": "VISUALS",
   "created_at": "2026-12-20T13:08:34+00:00",
   "history": [
     {
@@ -140,6 +140,29 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 64.137
+    },
+    {
+      "ts": "2026-12-20T16:11:12+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-20T16:12:21+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-20T16:12:21+00:00",
+      "stage": "SUBTITLES",
+      "event": "29 cues, 4 issues"
+    },
+    {
+      "ts": "2026-12-20T16:12:25+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
     }
   ],
   "narration_tempo": 1.2

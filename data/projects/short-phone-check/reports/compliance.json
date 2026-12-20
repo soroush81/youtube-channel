@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T14:35:59+00:00",
+  "checked_at": "2026-12-20T16:11:12+00:00",
   "result": "PASS",
   "issues": [
     {
@@ -7,6 +7,18 @@
       "area": "medical_claims",
       "message": "“diagnosis” … \"ional story about a very common habit. It isn't a diagnosis. If your phone use worries you, talking to a prof\"",
       "where": "description"
+    },
+    {
+      "severity": "major",
+      "area": "trademark",
+      "message": "Brand/franchise name “instagram” (avoid in titles/thumbnails/tags and artwork)",
+      "where": "narration"
+    },
+    {
+      "severity": "major",
+      "area": "people",
+      "message": "“Opens Instagram” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
+      "where": "narration"
     }
   ],
   "checked_places": [

@@ -1,17 +1,5 @@
 [
   {
-    "id": "bg_9x16_000_illus_hook",
-    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_000_illus_hook.png",
-    "source": "illustration hook.png (modules/illustration_kit.py)",
-    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
-    "scene": 0,
-    "duration": 4.776,
-    "resolution": "1242x2208",
-    "aspect_ratio": "9:16",
-    "motif": "illustration",
-    "created_at": "2026-12-20T13:22:30+00:00"
-  },
-  {
     "id": "bg_9x16_001_illus_microwave",
     "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_001_illus_microwave.png",
     "source": "illustration microwave.png (modules/illustration_kit.py)",
@@ -132,15 +120,147 @@
     "created_at": "2026-12-20T13:22:32+00:00"
   },
   {
+    "id": "bg_9x16_000_illus_hook",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_000_illus_hook.png",
+    "source": "illustration hook.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 0,
+    "duration": 2.433,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:21+00:00"
+  },
+  {
+    "id": "bg_9x16_001_illus_hook",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_001_illus_hook.png",
+    "source": "illustration hook.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 1,
+    "duration": 3.893,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:22+00:00"
+  },
+  {
+    "id": "bg_9x16_002_illus_meet",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_002_illus_meet.png",
+    "source": "illustration meet.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 2,
+    "duration": 4.193,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:22+00:00"
+  },
+  {
+    "id": "bg_9x16_003_illus_feed",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_003_illus_feed.png",
+    "source": "illustration feed.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 3,
+    "duration": 5.118,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:22+00:00"
+  },
+  {
+    "id": "bg_9x16_004_illus_again",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_004_illus_again.png",
+    "source": "illustration again.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 4,
+    "duration": 5.859,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:22+00:00"
+  },
+  {
+    "id": "bg_9x16_005_illus_brain",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_005_illus_brain.png",
+    "source": "illustration brain.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 5,
+    "duration": 8.051,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:23+00:00"
+  },
+  {
+    "id": "bg_9x16_006_illus_ad",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_006_illus_ad.png",
+    "source": "illustration ad.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 6,
+    "duration": 3.928,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:23+00:00"
+  },
+  {
+    "id": "bg_9x16_007_illus_study",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_007_illus_study.png",
+    "source": "illustration study.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 7,
+    "duration": 10.115,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:23+00:00"
+  },
+  {
+    "id": "bg_9x16_008_illus_habit",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_008_illus_habit.png",
+    "source": "illustration habit.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 8,
+    "duration": 5.07,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:23+00:00"
+  },
+  {
+    "id": "bg_9x16_009_illus_pause",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_009_illus_pause.png",
+    "source": "illustration pause.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 9,
+    "duration": 4.565,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:24+00:00"
+  },
+  {
+    "id": "bg_9x16_010_illus_quiet",
+    "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_010_illus_quiet.png",
+    "source": "illustration quiet.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 10,
+    "duration": 5.479,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-20T16:12:24+00:00"
+  },
+  {
     "id": "bg_9x16_011_illus_end",
     "file": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/bg_9x16_011_illus_end.png",
     "source": "illustration end.png (modules/illustration_kit.py)",
     "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
     "scene": 11,
-    "duration": 5.564,
+    "duration": 5.433,
     "resolution": "1242x2208",
     "aspect_ratio": "9:16",
     "motif": "illustration",
-    "created_at": "2026-12-20T13:22:32+00:00"
+    "created_at": "2026-12-20T16:12:24+00:00"
   }
 ]
