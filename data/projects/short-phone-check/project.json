@@ -23,7 +23,7 @@
     "similar_to": [],
     "pillar": "working-against-ourselves"
   },
-  "stage": "ENGLISH_QC",
+  "stage": "AUDIO_QC",
   "created_at": "2026-12-20T13:08:34+00:00",
   "history": [
     {
@@ -42,6 +42,29 @@
       "stage": "ENGLISH_QC",
       "event": "READY_FOR_HUMAN_APPROVAL",
       "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-20T13:11:07+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-20T13:11:07+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: 'خوبه' — script v001, follow line, ~440 credits)",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-20T13:11:37+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 59.562
+    },
+    {
+      "ts": "2026-12-20T13:12:01+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 60.403
     }
   ],
   "narration_tempo": 1.2
