@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T13:23:57+00:00",
+  "checked_at": "2026-12-20T16:23:49+00:00",
   "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4",
   "aspect": "9:16",
   "mode": "final",
@@ -7,45 +7,51 @@
   "issues": [
     {
       "severity": "minor",
-      "area": "audio",
-      "message": "Pace is 141.1 words/min (expected 160–185)."
-    },
-    {
-      "severity": "minor",
       "cue": 1,
-      "message": "cue 1: reading speed 23.8 chars/s",
+      "message": "cue 1: reading speed 24.1 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 19,
-      "message": "cue 19: reading speed 28.8 chars/s",
+      "cue": 12,
+      "message": "cue 12: reading speed 26.1 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
-      "cue": 26,
-      "message": "cue 26: reading speed 23.0 chars/s",
+      "cue": 27,
+      "message": "cue 27: reading speed 20.7 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 28,
+      "message": "cue 28: reading speed 20.1 chars/s",
       "area": "subtitles"
     },
     {
       "severity": "minor",
       "area": "thumbnail",
-      "message": "Use 2–4 words."
-    },
-    {
-      "severity": "minor",
-      "area": "thumbnail",
-      "message": "Low contrast (2.61:1, want ≥ 4.5:1)."
+      "message": "Low contrast (2.78:1, want ≥ 4.5:1)."
     },
     {
       "severity": "major",
       "area": "compliance:medical_claims",
       "message": "“diagnosis” … \"ional story about a very common habit. It isn't a diagnosis. If your phone use worries you, talking to a prof\""
+    },
+    {
+      "severity": "major",
+      "area": "compliance:trademark",
+      "message": "Brand/franchise name “instagram” (avoid in titles/thumbnails/tags and artwork)"
+    },
+    {
+      "severity": "major",
+      "area": "compliance:people",
+      "message": "“Opens Instagram” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character"
     }
   ],
   "video_facts": {
-    "duration": 60.433333,
+    "duration": 64.137,
     "width": 1080,
     "height": 1920,
     "fps": "30/1",
@@ -54,18 +60,14 @@
     "black_segments": []
   },
   "audio": {
-    "duration": 60.403,
-    "lufs": -16.37,
-    "peak": -1.487405,
+    "duration": 64.137,
+    "lufs": -15.93,
+    "peak": -1.492755,
     "passed": true
   },
-  "estimated_duration_min": 1.01,
-  "production_cost_usd": 0.0839,
+  "estimated_duration_min": 1.07,
+  "production_cost_usd": 0.1829,
   "assets": [
-    {
-      "id": "bg_9x16_000_illus_hook",
-      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
-    },
     {
       "id": "bg_9x16_001_illus_microwave",
       "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
@@ -104,6 +106,50 @@
     },
     {
       "id": "bg_9x16_010_illus_end",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_000_illus_hook",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_001_illus_hook",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_002_illus_meet",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_003_illus_feed",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_004_illus_again",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_005_illus_brain",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_006_illus_ad",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_007_illus_study",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_008_illus_habit",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_009_illus_pause",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_010_illus_quiet",
       "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
     },
     {

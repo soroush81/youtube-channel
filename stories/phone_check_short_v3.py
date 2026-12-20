@@ -19,7 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from modules.character import character as rig  # noqa: E402
+from modules.character import character as rig, pose_points  # noqa: E402
 from modules.style import P  # noqa: E402
 from modules.svg_anim import ease, pop, ramp, render_animation, scaled, words_between  # noqa: E402
 from stories.adhd_short import anton, cam, doc, floor_lamp, pill, room, txt  # noqa: E402
@@ -106,6 +106,20 @@ def cushion_phone(k_visible: float) -> str:
             f'transform="rotate(-6 880 1190)"/></g>')
 
 
+def phone_follow(t, pose, glow=1.0) -> str:
+    """Phone drawn in Alex's right hand wherever the (keyframed) pose puts it, so it travels with the hand."""
+    hx, hy = pose_points(t, pose, AX, AY, AS)[1][2]
+    k = min(1.0, max(0.0, (hy - (AY + 126 * AS)) / (170 * AS)))      # 0 at the chest -> 1 when the hand is down
+    if k >= 0.99:
+        return ""
+    return f'<g opacity="{1 - k:.2f}">' + phone(hx - 30 * AS, hy - 126 * AS, AS, glow=glow * (1 - k)) + "</g>"
+
+
+def phone_down_k(t, pose) -> float:
+    hy = pose_points(t, pose, AX, AY, AS)[1][2][1]
+    return min(1.0, max(0.0, (hy - (AY + 126 * AS)) / (170 * AS)))
+
+
 def held(t, a, b) -> float:
     """1 while the phone is in his hands (between a and b)."""
     return 1.0 if a <= t < b else 0.0
@@ -124,14 +138,12 @@ def s_hook(t):
     a = seg(0)[0]
     t_new, t_why, t_again, t_30 = at("Nothing new."), seg(1)[0], at("again,"), at("thirty seconds later?")
     pose = [(0, "phone"), (t_new + 0.6, "down"), (t_again - 0.3, "phone")]
-    holding = t < t_new + 0.7 or t > t_again - 0.1
+    holding = t < t_new + 1.05 or t > t_again + 0.15
     gaze = [(0, 0.8), (t_new + 0.6, 0.0), (t_again - 0.2, 0.8)]
     over = [phone_card(250, 430, t, pop(t, a + 0.1, 0.3) * (1 - ramp(t, t_new + 0.6, t_new + 0.9)), "empty", clock="9:12"),
             scaled(pill(540, 300, "30 SECONDS LATER", 52, P["accent"]), 540, 270, pop(t, t_30, 0.3))]
     body = [living(t), alex(t, [(0, "calm"), (t_new, "tired"), (t_why, "calm")], pose, look=-0.1, gaze_y=gaze),
-            cushion_phone(0.0 if holding else 1.0)]
-    if holding:
-        body.append(phone(AX, AY, AS, glow=1.0))
+            cushion_phone(phone_down_k(t, pose)), phone_follow(t, pose, 1.0)]
     return doc(acam("".join(body), 1.04 + 0.04 * ramp(t, a, seg(1)[1]), cx=640, cy=1000) + "".join(over))
 
 
@@ -166,13 +178,11 @@ def s_again(t):
     a, b = seg(4)
     t_down, t_later, t_notice = a + 0.3, at("A few seconds later,"), at("And he doesn't")
     t_reach = at("he does it again.")
-    holding = t < t_down + 0.4 or t > t_reach
+    holding = t < t_down + 0.5 or t > t_reach - 0.1
     pose = [(a, "phone"), (t_down, "down"), (t_reach - 0.4, "phone")]
     body = [living(t), alex(t, [(a, "tired"), (t_notice, "calm")], pose, look=[(a, -0.2), (t_down + 0.4, -0.8), (t_notice, -0.8)],
                             gaze_y=[(a, 0.8), (t_down + 0.4, 0.0), (t_reach, 0.8), (t_notice, 0.0)]),
-            cushion_phone(0.0 if holding else 1.0)]
-    if holding:
-        body.append(phone(AX, AY, AS, glow=0.8))
+            cushion_phone(phone_down_k(t, pose)), phone_follow(t, pose, 0.8)]
     # his hand moves "on its own": a small dotted arc from the cushion to his hands
     k = ramp(t, t_reach - 0.6, t_reach + 0.2) * (1 - ramp(t, t_notice + 0.6, t_notice + 1.0))
     over = []

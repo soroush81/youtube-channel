@@ -3,17 +3,19 @@
 ## Title options
 
 - Why You Keep Checking Your Phone for No Reason
-- She Wasn't Waiting for Anything
+- Why You Check Your Phone Without Thinking
 - Why Your Hand Reaches for Your Phone
 
 ## Description
 
-Nora checks her phone. Nothing. Ten seconds later, she checks it again. The microwave, the elevator, the coffee line... until Jess asks one simple question: "Are you waiting for something?"
+You just checked your phone. Nothing new. So why are you reaching for it again, thirty seconds later?
+
+Alex is watching TV. His hand reaches for his phone. Nothing interesting. He puts it down... and a few seconds later, he does it again.
 
 A fictional story about a very common habit. It isn't a diagnosis. If your phone use worries you, talking to a professional can help.
 
-The idea behind the story
-In studies of smartphone users, researchers described a "checking habit": short, repeated looks at the phone. In a diary study, these habits clustered in "empty" moments with little else to do, like lectures, commuting or quiet time at home.
+The research behind it
+Researchers described a "checking habit": short, repeated looks at the phone, often triggered by boredom, a quiet moment or just seeing the phone. In one small field study, people whose phones got live updates about friends started checking more than twice as often.
 
 Source
 [S1] Oulasvirta, A., Rattenbury, T., Ma, L., & Raita, E. (2012). Habits make smartphone use more pervasive. Personal and Ubiquitous Computing, 16, 105-114. https://doi.org/10.1007/s00779-011-0412-2
@@ -30,12 +32,12 @@ checking phone for no reason, why do i keep checking my phone, why can't i stop 
 
 ## Thumbnail
 
-Concept: Not needed for Shorts; first frame = Nora with the phone + NOTHING.
-Text: NOTHING.
+Concept: Not needed for Shorts; first frame = Alex on the couch with his phone, 'No notifications'.
+Text: NOTHING NEW.
 
 ## Pinned comment
 
-Be honest: where do you check your phone the most without thinking? Elevator, microwave, or somewhere else?
+Be honest: how many times did you reach for your phone during this Short?
 
 ## Validation
 

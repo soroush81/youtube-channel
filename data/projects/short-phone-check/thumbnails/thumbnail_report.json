@@ -1,14 +1,13 @@
 {
   "file": "/home/user/youtube-channel/data/projects/short-phone-check/thumbnails/thumbnail.jpg",
   "small_preview": "/home/user/youtube-channel/data/projects/short-phone-check/thumbnails/thumbnail_small.png",
-  "text": "NOTHING.",
-  "words": 1,
-  "contrast_ratio": 2.61,
-  "bytes": 52633,
-  "text_height_px_at_168w": 17.2,
+  "text": "NOTHING NEW.",
+  "words": 2,
+  "contrast_ratio": 2.78,
+  "bytes": 56998,
+  "text_height_px_at_168w": 15.2,
   "issues": [
-    "Use 2–4 words.",
-    "Low contrast (2.61:1, want ≥ 4.5:1)."
+    "Low contrast (2.78:1, want ≥ 4.5:1)."
   ],
   "passed": false
 }

@@ -23,7 +23,7 @@
     "similar_to": [],
     "pillar": "working-against-ourselves"
   },
-  "stage": "VISUALS",
+  "stage": "FINAL_QC",
   "created_at": "2026-12-20T13:08:34+00:00",
   "history": [
     {
@@ -163,6 +163,83 @@
       "stage": "VISUALS",
       "event": "12 scenes",
       "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-20T16:13:48+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:13:51+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:15:35+00:00",
+      "stage": "SUBTITLES",
+      "event": "29 cues, 4 issues"
+    },
+    {
+      "ts": "2026-12-20T16:15:38+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-20T16:17:15+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:17:20+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:18:59+00:00",
+      "stage": "SUBTITLES",
+      "event": "29 cues, 4 issues"
+    },
+    {
+      "ts": "2026-12-20T16:19:02+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-20T16:20:46+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:20:51+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:22:09+00:00",
+      "stage": "SUBTITLES",
+      "event": "29 cues, 4 issues"
+    },
+    {
+      "ts": "2026-12-20T16:22:13+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-20T16:23:45+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:23:49+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4"
     }
   ],
   "narration_tempo": 1.2
