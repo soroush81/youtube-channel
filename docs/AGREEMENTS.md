@@ -222,4 +222,8 @@ Open items first. When one is done, move it to "Done" with the date.
   Rule + check added (CLAUDE.md "Description format"); applied to the not-yet-public videos 7, 8, 9, 10 and Shorts S6-anim,
   S7-anim, S8-anim, Sk, Sp (old texts in responses/metadata_pre_2026-12-20.json). vidIQ analysis approved ("آره با vidiq
   بررسی کن ... قشنگ با کیفیت کار کن"), 15 credits (daily free): docs/strategy/COMPETITOR_PSYCHTOONS_2026-12-20.md.
+- 2026-12-20: Owner OK'd ONE test long video from the PsychToons analysis ("اوکیه"): big identity topic (vidIQ volume checked),
+  ~8–10 min, simpler visuals, thumbnail A ours / B plain-white minimal; a one-off exception to "long videos only from a winning
+  Short". Pitch first (3 candidates with search numbers), no work before the owner picks. Owner's note on the analysis:
+  "73k" is not "only" for us (our videos get ~10 views): compare competitors' numbers to their own channel, and say so.
 
