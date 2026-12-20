@@ -216,3 +216,10 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-19 · ADHD Short (S8-anim) final approved ("آره ثبتش کن، پکیج شورت هم بساز"); upload package built; proposed Mon 2027-01-04 19:30 NL, Related video = video 8.
 - 2026-12-19 · Big-head ("chibi") style test from an owner-sent Short screenshot (`stories/chibi_style_test.py`): rejected ("نمیخواد بابا خیلی بد شد"). Rig v4 + current environments stay the standard; don't propose this look again.
 - 2026-12-20: Short phone-check v3 (Alex) final approved ("خوبه") after preview v3; narration v3 approved ("اوکیه"). Animation lesson: one consistent framing for the whole Short (Alex always seated, full body), and props move with the hands (the phone crossfades from hand to cushion), never pop in or out.
+- 2026-12-20: Owner shared PsychToons (@psychtoonshq: "خیلی شبیه مال منه ولی پر بیننده اس ... همه اش لانگه ... متحرکم نیست") and a
+  description of theirs ("به نظرت میتونه مشکل از دیسکریپشنمون باشه"). Answer: the description is a small factor; new format agreed
+  ("ارجاع doi ... محقق و ایده": I read it as keep the DOI Sources AND add researcher + idea lines; owner to correct if not).
+  Rule + check added (CLAUDE.md "Description format"); applied to the not-yet-public videos 7, 8, 9, 10 and Shorts S6-anim,
+  S7-anim, S8-anim, Sk, Sp (old texts in responses/metadata_pre_2026-12-20.json). vidIQ analysis approved ("آره با vidiq
+  بررسی کن ... قشنگ با کیفیت کار کن"), 15 credits (daily free): docs/strategy/COMPETITOR_PSYCHTOONS_2026-12-20.md.
+

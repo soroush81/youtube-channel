@@ -94,6 +94,13 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   main keyword + search variants, the method/research terms (and the cited researcher), the viewer's problem words,
   broad topic (self improvement, psychology), channel. Still only relevant terms; no other creators, no spam.
   Metadata validation flags fewer (`modules/youtube_metadata.py`, `TAGS_MIN`).
+- **Description format** (owner, 2026-12-20, after comparing a PsychToons description: "ارجاع doi ... محقق و ایده"):
+  1) the first sentence names the topic in the viewer's search words (it shows in search and under the video), then the
+  story; 2) one specific question for the comments; 3) "Research behind this video": one line per paper, researchers'
+  names + the idea in plain words (only verified claims); 4) the full Sources with DOI stay below; 5) 3–5 hashtags.
+  Disclaimer + AI disclosure as before. Researcher names are fine in the description (not in the narration).
+  Checked by `youtube_metadata.description_format_issues` (part of metadata validation). Competitor notes:
+  `docs/strategy/COMPETITOR_PSYCHTOONS_2026-12-20.md`.
 - **Believable story details:** the problem in the story must feel real, not silly (a "two-line email" sounded absurd;
   a "five-minute email" works). Avoid confusing number pairs; one clear number beats two.
 - **Plain story English:** natural spoken American English, short sentences; casual forms are fine in dialogue.

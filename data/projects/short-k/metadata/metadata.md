@@ -8,9 +8,11 @@
 
 ## Description
 
-She writes him three paragraphs. He sends back one letter: "k." And her whole day falls apart... in her head.
+Ever caught yourself overthinking texts? She writes him three paragraphs. He sends back one letter: "k." And her whole day falls apart... in her head.
 
 When a message is short, our mind fills the empty space, often with the worst story it can find. Most of the time, that story was never written.
+
+What's the shortest text that ever ruined your day? Tell me in the comments.
 
 A short animated story from The Human Side: everyday psychology, one moment at a time.
 

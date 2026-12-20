@@ -144,6 +144,36 @@ def validate_metadata(meta: dict, full_description: str, chapters: list[dict], f
         issues.append({"severity": "minor", "message": "No valid chapters (need ≥3 sections of ≥10 s)"})
     if DISCLOSURE not in full_description:
         issues.append({"severity": "major", "message": "AI narration disclosure missing"})
+    issues += description_format_issues(meta)
+    return issues
+
+
+_STOP = {"the", "a", "an", "of", "for", "to", "and", "you", "your", "why", "do", "i", "we", "is", "are", "in", "on", "my"}
+
+
+def description_format_issues(meta: dict) -> list[dict]:
+    """Owner, 2026-12-20 (after comparing PsychToons' descriptions): the first sentence names the topic in the viewer's
+    search words (it shows under the video and in search), then the story; a comment question; 3-5 hashtags; and a
+    'Research behind this video' list (researcher + the idea in one line) before the full Sources with DOI."""
+    issues, d = [], (meta.get("description") or "").strip()
+    first = re.split(r"(?<=[.?!])\s", d, maxsplit=1)[0].lower() if d else ""
+    kws = [k for k in (meta.get("keywords") or []) if k.strip()]
+    if kws:
+        def hit(k):
+            ws = [w for w in re.findall(r"[a-z']+", k.lower()) if w not in _STOP]
+            return ws and sum(w in first for w in ws) >= max(1, round(len(ws) * 0.6))
+        if not any(hit(k) for k in kws[:3]):
+            issues.append({"severity": "minor", "message": f"Description: the first sentence should name the topic in "
+                           f"search words (e.g. {kws[0]!r}); the story comes after"})
+    tags = re.findall(r"(?<![\w/])#\w+", d)
+    if not 3 <= len(tags) <= 5:
+        issues.append({"severity": "minor", "message": f"Description: use 3-5 hashtags (has {len(tags)}); the first "
+                       "three show above the title"})
+    if not re.search(r"\?[^\n]*\b(comments?)\b|\b(comments?)\b[^\n]*\?", d, re.IGNORECASE):
+        issues.append({"severity": "minor", "message": "Description: add one specific question for the comments"})
+    if "doi.org" in d and "Research behind this video" not in d:
+        issues.append({"severity": "minor", "message": "Description: add 'Research behind this video' (researchers + "
+                       "the idea, one line each) before the Sources"})
     return issues
 
 

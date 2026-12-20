@@ -8,11 +8,16 @@
 
 ## Description
 
-Ellie opened a five-minute email at 9:14. At 4:40 it still says "Hi Mark." When Ben comes home, he says the line she's heard her whole life. That night, for the first time, she doesn't apologize. She explains.
+Why can't some people with ADHD just focus? Ellie opened a five-minute email at 9:14. At 4:40 it still says "Hi Mark." When Ben comes home, he says the line she's heard her whole life. That night, for the first time, she doesn't apologize. She explains.
+
+What's the one small task that always takes you way longer to start than to do? Tell me in the comments.
 
 Ellie has ADHD. This is a fictional story for general information, not medical advice and not a diagnosis. If you recognize yourself in it, talking to a professional can help.
 
 The full story, with the research behind it, is on the channel: Why Some People Can't "Just Focus" (Adult ADHD).
+
+Research behind this video
+• Danielle Beaton, Fuschia Sirois & Elizabeth Milne (2022): 162 adults with ADHD or strong ADHD traits described the criticism they get from people close to them; behaviours linked to inattention were criticised most.
 
 Source (full video)
 [S1] Beaton, D. M., Sirois, F., & Milne, E. (2022). Experiences of criticism in adults with ADHD: A qualitative study. PLOS ONE, 17(2), e0263366. https://doi.org/10.1371/journal.pone.0263366
