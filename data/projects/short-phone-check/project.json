@@ -1,0 +1,48 @@
+{
+  "video_id": "short-phone-check",
+  "format": "short",
+  "idea": {
+    "id": "short-phone-check",
+    "working_title": "Why You Keep Checking Your Phone for No Reason (Short)",
+    "topic": "checking habits: brief, automatic phone checks in empty moments",
+    "target_audience": "adults who unlock their phone without knowing why",
+    "viewer_problem": "I keep checking my phone even when nothing is there.",
+    "emotional_hook": "checking the phone again and again, finding nothing",
+    "main_takeaway": "Many checks aren't looking for something; they fill a few empty seconds.",
+    "storytelling_angle": "Nora checks her phone in every tiny wait (microwave, elevator, line); Jess asks what she's waiting for; she isn't waiting for anything",
+    "thumbnail_concept": "Not needed for Shorts.",
+    "format": "short",
+    "estimated_minutes": 0.9,
+    "research_requirements": [
+      "Oulasvirta, Rattenbury, Ma & Raita (2012), Pers Ubiquit Comput 16:105-114, doi 10.1007/s00779-011-0412-2 (read in full, PDF from owner 2026-12-20)"
+    ],
+    "originality_notes": "Standalone story Short; idea from the owner's list (2026-12-20). Not planned as a long video.",
+    "evergreen_score": 9,
+    "status": "next",
+    "created_at": "2026-12-20T13:00:00+00:00",
+    "similar_to": [],
+    "pillar": "working-against-ourselves"
+  },
+  "stage": "ENGLISH_QC",
+  "created_at": "2026-12-20T13:08:34+00:00",
+  "history": [
+    {
+      "ts": "2026-12-20T13:08:34+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-20T13:09:10+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-20T13:09:18+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v001.md"
+    }
+  ],
+  "narration_tempo": 1.2
+}
