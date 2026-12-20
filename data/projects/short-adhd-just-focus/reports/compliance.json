@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-19T22:24:09+00:00",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "major",
+      "area": "medical_claims",
+      "message": "“diagnosis” … 'general information, not medical advice and not a diagnosis. If you recognize yourself in it, talking to a pr'",
+      "where": "description"
+    },
+    {
+      "severity": "major",
+      "area": "people",
+      "message": "“Hi Mark” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
+      "where": "narration"
+    }
+  ],
+  "checked_places": [
+    "description",
+    "narration",
+    "pinned comment",
+    "tags",
+    "thumbnail text",
+    "title"
+  ],
+  "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
+}

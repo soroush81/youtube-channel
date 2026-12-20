@@ -1,0 +1,165 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/short-k/audio/narration.wav",
+  "checked_at": "2026-12-16T22:21:01+00:00",
+  "duration_s": 56.622,
+  "sample_rate": 44100,
+  "channels": 1,
+  "peak_dbfs": -1.491811,
+  "rms_dbfs": -16.720923,
+  "integrated_lufs": -16.1,
+  "true_peak_dbtp": -1.49,
+  "loudness_range_lu": 3.1,
+  "leading_silence_s": 0.0,
+  "trailing_silence_s": 0.0,
+  "internal_silences": [
+    {
+      "start": 1.37193,
+      "end": 1.76989,
+      "duration": 0.397959
+    },
+    {
+      "start": 2.88644,
+      "end": 3.79474,
+      "duration": 0.908299
+    },
+    {
+      "start": 4.15773,
+      "end": 4.76084,
+      "duration": 0.603107
+    },
+    {
+      "start": 6.18755,
+      "end": 6.5946,
+      "duration": 0.407052
+    },
+    {
+      "start": 7.96472,
+      "end": 8.47372,
+      "duration": 0.509002
+    },
+    {
+      "start": 10.1217,
+      "end": 10.7442,
+      "duration": 0.622585
+    },
+    {
+      "start": 12.3536,
+      "end": 13.2068,
+      "duration": 0.853175
+    },
+    {
+      "start": 15.3632,
+      "end": 15.834,
+      "duration": 0.470816
+    },
+    {
+      "start": 17.5651,
+      "end": 18.2723,
+      "duration": 0.707234
+    },
+    {
+      "start": 18.7867,
+      "end": 19.2646,
+      "duration": 0.477937
+    },
+    {
+      "start": 19.6604,
+      "end": 20.1294,
+      "duration": 0.469025
+    },
+    {
+      "start": 20.5118,
+      "end": 21.0281,
+      "duration": 0.516304
+    },
+    {
+      "start": 21.8869,
+      "end": 22.3284,
+      "duration": 0.441497
+    },
+    {
+      "start": 24.5628,
+      "end": 25.0756,
+      "duration": 0.512857
+    },
+    {
+      "start": 26.6638,
+      "end": 27.0276,
+      "duration": 0.363832
+    },
+    {
+      "start": 28.8323,
+      "end": 29.4623,
+      "duration": 0.629955
+    },
+    {
+      "start": 30.5712,
+      "end": 30.9698,
+      "duration": 0.398617
+    },
+    {
+      "start": 31.9115,
+      "end": 32.3454,
+      "duration": 0.433991
+    },
+    {
+      "start": 33.7744,
+      "end": 34.6477,
+      "duration": 0.873311
+    },
+    {
+      "start": 36.2635,
+      "end": 36.7316,
+      "duration": 0.468073
+    },
+    {
+      "start": 37.3905,
+      "end": 37.779,
+      "duration": 0.388503
+    },
+    {
+      "start": 38.2954,
+      "end": 38.7206,
+      "duration": 0.42517
+    },
+    {
+      "start": 41.2284,
+      "end": 41.9013,
+      "duration": 0.672971
+    },
+    {
+      "start": 43.1025,
+      "end": 43.6109,
+      "duration": 0.508458
+    },
+    {
+      "start": 45.4602,
+      "end": 45.9125,
+      "duration": 0.452268
+    },
+    {
+      "start": 46.5054,
+      "end": 46.9907,
+      "duration": 0.485261
+    },
+    {
+      "start": 48.1212,
+      "end": 48.5894,
+      "duration": 0.468231
+    },
+    {
+      "start": 51.4807,
+      "end": 51.9985,
+      "duration": 0.517846
+    },
+    {
+      "start": 55.572,
+      "end": 56.2131,
+      "duration": 0.641111
+    }
+  ],
+  "words": 155,
+  "words_per_minute": 164.2,
+  "passed": true,
+  "issues": []
+}

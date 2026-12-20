@@ -1,0 +1,13 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/adhd-just-focus/thumbnails/thumbnail.jpg",
+  "small_preview": "/home/user/youtube-channel/data/projects/adhd-just-focus/thumbnails/thumbnail_small.png",
+  "text": "Not lazy.",
+  "words": 2,
+  "contrast_ratio": 2.02,
+  "bytes": 56911,
+  "text_height_px_at_168w": 19.3,
+  "issues": [
+    "Low contrast (2.02:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
+}

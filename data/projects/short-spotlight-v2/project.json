@@ -1,0 +1,102 @@
+{
+  "video_id": "short-spotlight-v2",
+  "format": "short",
+  "idea": {
+    "id": "short-spotlight-v2",
+    "working_title": "She Was Sure Everyone Saw the Stain (Short)",
+    "topic": "the spotlight effect: overestimating how much others notice our appearance and mistakes",
+    "target_audience": "adults who replay small embarrassments",
+    "viewer_problem": "I made one mistake and I'm sure everyone saw it.",
+    "emotional_hook": "walking into a room in an embarrassing T-shirt; later, nobody remembers it",
+    "main_takeaway": "Others notice us far less than we think; the spotlight is mostly in our own head.",
+    "storytelling_angle": "one awkward morning seen from the inside and from the room",
+    "thumbnail_concept": "Character under a huge spotlight; others in the room looking at their phones. Text: NOBODY SAW.",
+    "format": "short",
+    "estimated_minutes": 1.0,
+    "research_requirements": [
+      "Gilovich, Medvec & Savitsky (2000), JPSP 78(2), 211-222: read the full text, verify designs and numbers"
+    ],
+    "originality_notes": "Cut-down of the long video; reuses its narration.",
+    "evergreen_score": 9,
+    "status": "next",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "similar_to": []
+  },
+  "stage": "FINAL_QC",
+  "created_at": "2026-12-07T20:48:58+00:00",
+  "source_video": "spotlight-effect",
+  "history": [
+    {
+      "ts": "2026-12-07T20:49:55+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-07T20:49:56+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-spotlight-v2/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T20:49:56+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-spotlight-v2/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T20:50:06+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-07T20:50:06+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Claude, on the owner's request (owner reviews the new opening in the preview before final approval)",
+      "script": "/home/user/youtube-channel/data/projects/short-spotlight-v2/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T20:53:08+00:00",
+      "stage": "SUBTITLES",
+      "event": "25 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-07T20:53:09+00:00",
+      "stage": "VISUALS",
+      "event": "10 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-spotlight-v2/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-07T20:55:57+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-spotlight-v2_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-07T20:56:03+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-spotlight-v2/exports/short-spotlight-v2_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-07T20:59:26+00:00",
+      "stage": "SUBTITLES",
+      "event": "25 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-07T20:59:28+00:00",
+      "stage": "VISUALS",
+      "event": "10 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-spotlight-v2/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-07T21:02:23+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-spotlight-v2_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-07T21:02:29+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-spotlight-v2/exports/short-spotlight-v2_final_9x16.mp4"
+    }
+  ]
+}

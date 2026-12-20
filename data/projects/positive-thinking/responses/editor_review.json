@@ -1,0 +1,6 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 96, "american": 100, "spoken": 98, "tone": 97},
+  "issues": [], "revised_paragraphs": [], "meaning_changes": "none",
+  "notes": "Script v007 (writing standard 2026-12-19). Repetitions flagged by the automatic check are deliberate rhythm (\"last night... the night before... every night\"; \"She names... She picks... She hears\"; \"phone\" in the Tuesday beat). Research claims checked against research_report.json: graduates followed two years, fewer applications/offers/less money [S1]; crush, exam, hip surgery [S1]; expectations vs fantasies [S1]; less energy, blood pressure drop in one study, perfect week = less done [S2]; MCII with high-school students, >60% more practice questions over the summer [S3]. No researcher names. Dialogue lines marked for character voices (Nora, Jess, stranger); display text identical to v006."
+}
