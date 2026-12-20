@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v004.md",
       "sha256": "125d076969c1b87b8c89373c3639c7305f45b019d9eb9c543df32f0afd0551b0",
       "notes": "script_v004 = approved v003 text unchanged + image directives for the Alex animation (owner 2026-12-20: 'اولی خوبه، ضبطش کن'; narration 'اوکیه')"
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: 'خوبه')",
+      "at": "2026-12-20T21:47:12+00:00",
+      "artifact": "data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4",
+      "sha256": "505fc935a714c6ee4fe1c5d52ffc1d590d0ed3ed4f3a51c5d58037474a52c6e8",
+      "notes": "v3 Alex animation; reviewed compliance majors: disclaimer 'diagnosis' fine, 'Instagram' spoken only (not in title/tags/artwork), people false positive"
     }
   },
   "log": [
@@ -44,6 +52,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v004.md",
       "sha256": "125d076969c1b87b8c89373c3639c7305f45b019d9eb9c543df32f0afd0551b0",
       "notes": "script_v004 = approved v003 text unchanged + image directives for the Alex animation (owner 2026-12-20: 'اولی خوبه، ضبطش کن'; narration 'اوکیه')",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: 'خوبه')",
+      "at": "2026-12-20T21:47:12+00:00",
+      "artifact": "data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4",
+      "sha256": "505fc935a714c6ee4fe1c5d52ffc1d590d0ed3ed4f3a51c5d58037474a52c6e8",
+      "notes": "v3 Alex animation; reviewed compliance majors: disclaimer 'diagnosis' fine, 'Instagram' spoken only (not in title/tags/artwork), people false positive",
       "event": "approved"
     }
   ]
