@@ -42,6 +42,19 @@ Open items first. When one is done, move it to "Done" with the date.
 ## Done
 - 2026-12-16: video 6 thumbnails (MAIN O ChatGPT, TEST N).
 
+### 2026-12-20 · Short "Phone check" (short-phone-check) + how to pitch Short ideas
+- Owner: Shorts don't have to come from long videos ("نه لازم نیست مال لانگ ویدیو ها بشه"), a topic we won't turn into a
+  long video, good for subscribers. Story/research-first pitches (Tap Test, Wrong Name, beautiful mess, doorway effect,
+  uncertainty attraction) were "not appealing enough"; owner preferred a "Why You..." list (viewer's own experience).
+  **Rule: pitch Short ideas as the viewer's everyday experience ("Why You Keep Checking Your Phone for No Reason"),
+  check them against covered topics, then find and read a source. Don't call ideas "funny" unless they are.**
+- Owner picked "Why You Check Your Phone Without Thinking". Search check (vidIQ, 5 credits, US): specific phrases <750/mo.
+- Source read in full (owner's PDF): Oulasvirta et al. 2012, doi 10.1007/s00779-011-0412-2. Checks cluster in "empty"
+  moments, mostly alone → story moved from a café with a friend to waits alone (microwave, elevator, coffee line).
+- Script v001 + follow line + cost approved ("خوبه"); narration 60.4 s (382 credits billed; line 2 slowed to 181 wpm, free).
+  Narration approved ("اوکیه، برو سراغ انیمیشن"). Animation `stories/phone_check_short.py` (Nora + Jess, rig v4; new arm
+  pose "phone" in modules/character.py). Final QC PASS; preview v1 sent; waiting for owner's final OK.
+
 ### 2026-12-19 · Video 9: hold line after the hook
 - Owner: "اونجایی که میگه why hasn't one single thing changed ... جای یه جمله خالیه که بیننده رو تا اخر ویدیو نگه داره ... طبیعیترینش".
 - Added (v009, one paragraph re-recorded): "And by the time Nora writes hers, you can write yours too." Owner: "اره ... خوبه".

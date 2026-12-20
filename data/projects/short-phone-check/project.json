@@ -23,7 +23,7 @@
     "similar_to": [],
     "pillar": "working-against-ourselves"
   },
-  "stage": "AUDIO_QC",
+  "stage": "FINAL_QC",
   "created_at": "2026-12-20T13:08:34+00:00",
   "history": [
     {
@@ -65,6 +65,40 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 60.403
+    },
+    {
+      "ts": "2026-12-20T13:18:24+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-20T13:18:24+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: 'خوبه' — script v001, follow line, ~440 credits)",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-20T13:22:29+00:00",
+      "stage": "SUBTITLES",
+      "event": "30 cues, 3 issues"
+    },
+    {
+      "ts": "2026-12-20T13:22:33+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-20T13:23:53+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T13:23:57+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4"
     }
   ],
   "narration_tempo": 1.2

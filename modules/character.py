@@ -508,6 +508,8 @@ def _side(kind, d, x, y, s, t):
         return S, (x + d * 124 * s, y + 132 * s), (x + d * 58 * s, y + 140 * s)
     if kind == "chin":                        # elbow on the table, hand under the chin
         return S, (x + d * 116 * s, y + 132 * s), (x + d * 16 * s, y - 20 * s)
+    if kind == "phone":                       # hand in front of the chest, holding a phone (phone drawn by the scene)
+        return S, (x + d * 118 * s, y + 150 * s), (x + d * 30 * s, y + 126 * s)
     if kind == "explain":                     # forearm up, open hand beside the chest (talking gesture)
         return S, (x + d * 134 * s, y + 136 * s), (x + d * 150 * s, y + 40 * s)
     if kind == "open":                        # palms up in front of the chest
@@ -532,6 +534,8 @@ def arms_for(pose: str, x, y, s, t=0.0, swing=0.0, rest="table"):
         kinds = ("down", "wave")
     elif pose == "chin":
         kinds = (rest, "chin")
+    elif pose == "phone":                     # both hands hold a phone in front of the chest
+        kinds = ("phone", "phone")
     else:
         kinds = ("down", "down")
     out = []

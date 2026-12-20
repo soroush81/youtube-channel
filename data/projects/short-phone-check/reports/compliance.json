@@ -1,9 +1,21 @@
 {
-  "checked_at": "2026-12-20T13:09:19+00:00",
+  "checked_at": "2026-12-20T13:23:57+00:00",
   "result": "PASS",
-  "issues": [],
+  "issues": [
+    {
+      "severity": "major",
+      "area": "medical_claims",
+      "message": "“diagnosis” … \"ional story about a very common habit. It isn't a diagnosis. If your phone use worries you, talking to a prof\"",
+      "where": "description"
+    }
+  ],
   "checked_places": [
-    "narration"
+    "description",
+    "narration",
+    "pinned comment",
+    "tags",
+    "thumbnail text",
+    "title"
   ],
   "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
 }

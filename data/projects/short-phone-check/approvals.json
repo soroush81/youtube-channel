@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat: 'خوبه' — script v001, follow line, ~440 credits)",
-      "at": "2026-12-20T13:11:07+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v001.md",
-      "sha256": "b44ee72aec2c3269ac3bdd494c243c5bb873fd0b8a5875b89661f5c20a375302",
-      "notes": ""
+      "at": "2026-12-20T13:18:24+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v002.md",
+      "sha256": "9e8b36bdc3fa0f411b2a876620de2126a78efaf69ef5e5f6d9014fab6bf1ead6",
+      "notes": "v002 = v001 text unchanged + image directives for the animation (owner: 'اوکیه، برو سراغ انیمیشن')"
     }
   },
   "log": [
@@ -17,6 +17,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v001.md",
       "sha256": "b44ee72aec2c3269ac3bdd494c243c5bb873fd0b8a5875b89661f5c20a375302",
       "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: 'خوبه' — script v001, follow line, ~440 credits)",
+      "at": "2026-12-20T13:18:24+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v002.md",
+      "sha256": "9e8b36bdc3fa0f411b2a876620de2126a78efaf69ef5e5f6d9014fab6bf1ead6",
+      "notes": "v002 = v001 text unchanged + image directives for the animation (owner: 'اوکیه، برو سراغ انیمیشن')",
       "event": "approved"
     }
   ]
