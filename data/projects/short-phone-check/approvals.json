@@ -2,11 +2,11 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (approved in chat: 'خوبه' — script v001, follow line, ~440 credits)",
-      "at": "2026-12-20T13:18:24+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v002.md",
-      "sha256": "9e8b36bdc3fa0f411b2a876620de2126a78efaf69ef5e5f6d9014fab6bf1ead6",
-      "notes": "v002 = v001 text unchanged + image directives for the animation (owner: 'اوکیه، برو سراغ انیمیشن')"
+      "approved_by": "Channel owner (approved in chat: 'اولی خوبه، ضبطش کن' — script v003 with follow line option A, ~475 credits)",
+      "at": "2026-12-20T14:36:05+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v003.md",
+      "sha256": "45ad569b4db38092e026c842848962582e1a824eabb580c2677e5e99c8452c59",
+      "notes": ""
     }
   },
   "log": [
@@ -26,6 +26,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v002.md",
       "sha256": "9e8b36bdc3fa0f411b2a876620de2126a78efaf69ef5e5f6d9014fab6bf1ead6",
       "notes": "v002 = v001 text unchanged + image directives for the animation (owner: 'اوکیه، برو سراغ انیمیشن')",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: 'اولی خوبه، ضبطش کن' — script v003 with follow line option A, ~475 credits)",
+      "at": "2026-12-20T14:36:05+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v003.md",
+      "sha256": "45ad569b4db38092e026c842848962582e1a824eabb580c2677e5e99c8452c59",
+      "notes": "",
       "event": "approved"
     }
   ]

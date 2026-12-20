@@ -32,4 +32,4 @@ So next time you unlock your phone without thinking, pause for a second.
 
 You might not be looking for anything. You might just be running from a quiet moment. [S1]
 
-If you've ever unlocked your phone and forgotten why, this channel is for you. Follow.
+If you reached for your phone even once during this video, this channel is for you. Follow.

@@ -1,17 +1,17 @@
 # English Quality Report — Why You Keep Checking Your Phone for No Reason
 
-- **Status:** `AWAITING_EDITOR_REVIEW`
-  - Automated checks passed. An editor review (LLM via script_review.py, or a human) is still required before human approval.
-- Checked: 2026-12-20T14:31:02+00:00
-- Words: 179 · Estimated narration: 1.3 min
-- Editor review: pending
+- **Status:** `READY_FOR_HUMAN_APPROVAL`
+  - All automated and editor checks passed. Waiting for explicit human approval.
+- Checked: 2026-12-20T14:35:58+00:00
+- Words: 181 · Estimated narration: 1.3 min
+- Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
 
 | Category | Score | Result |
 |---|---|---|
 | Grammar | 100.0 | PASS |
-| Naturalness (native fluency) | 97.0 | PASS |
+| Naturalness (native fluency) | 95.0 | PASS |
 | American English | 100.0 | PASS |
 | Spoken fluency | 100.0 | PASS |
 | Tone | 100.0 | PASS |
@@ -23,16 +23,16 @@
 
 - Paragraphs: 12
 - Sentences: 26
-- Avg sentence words: 6.9
+- Avg sentence words: 7.0
 - Longest sentence words: 20
-- Flesch reading ease: 82.6
+- Flesch reading ease: 83.4
 - Sections: ['HOOK', 'STORY', 'INSIGHT', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
 
 - Rule engine: 59 grammar/fluency patterns, 1472 British spellings, 55 pronunciation entries
 - LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only
-- Editor review (LLM or human): pending
+- Editor review (LLM or human): complete
 
 ## Issues — 0 critical · 0 major · 1 minor · 2 info
 

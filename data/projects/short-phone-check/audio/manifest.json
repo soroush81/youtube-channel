@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-20T13:11:59+00:00",
+  "created_at": "2026-12-20T14:36:42+00:00",
   "script_title": "Why You Keep Checking Your Phone for No Reason",
   "format": "short",
   "narrator": {
@@ -7,981 +7,1215 @@
     "model_id": "eleven_v3",
     "tempo": 1.2
   },
-  "duration": 60.403,
+  "duration": 64.137,
   "audio": "/home/user/youtube-channel/data/projects/short-phone-check/audio/narration.wav",
   "segments": [
     {
       "index": 0,
       "section": "HOOK",
       "start": 0.0,
-      "end": 4.551,
+      "end": 2.208,
       "pause_after": 0.0,
-      "display_text": "Nora checked her phone. Nothing. Ten seconds later, she checked it again.",
-      "tts_text": "Nora checked her phone. Nothing. Ten seconds later, she checked it again.",
-      "key": "8b57df3486bce80e"
+      "display_text": "You just checked your phone. Nothing new.",
+      "tts_text": "You just checked your phone. Nothing new.",
+      "key": "079fb8fcf8f96381"
     },
     {
       "index": 1,
-      "section": "STORY",
-      "start": 5.001,
-      "end": 8.988,
+      "section": "HOOK",
+      "start": 2.658,
+      "end": 6.101,
       "pause_after": 0.0,
-      "display_text": "The microwave says ninety seconds. Her thumb is already on the screen.",
-      "tts_text": "The microwave says ninety seconds. Her thumb is already on the screen.",
-      "key": "c8befeddba717e70"
+      "display_text": "So why are you reaching for it again, thirty seconds later?",
+      "tts_text": "So why are you reaching for it again, thirty seconds later?",
+      "key": "b5a39b357ebc5511"
     },
     {
       "index": 2,
       "section": "STORY",
-      "start": 9.438,
-      "end": 13.048,
+      "start": 6.551,
+      "end": 10.294,
       "pause_after": 0.0,
-      "display_text": "The elevator. Two floors. Phone out. Nothing new.",
-      "tts_text": "The elevator. Two floors. Phone out. Nothing new.",
-      "key": "28896611b9a6c9b3"
+      "display_text": "Meet Alex. He's watching TV when his hand reaches for his phone.",
+      "tts_text": "Meet Alex. He's watching TV when his hand reaches for his phone.",
+      "key": "73467792fe377eff"
     },
     {
       "index": 3,
       "section": "STORY",
-      "start": 13.498,
-      "end": 17.435,
+      "start": 10.744,
+      "end": 15.412,
       "pause_after": 0.0,
-      "display_text": "The coffee line. Scroll. Lock. Scroll.",
-      "tts_text": "The coffee line. Scroll. Lock. Scroll.",
-      "key": "5c445a334c49bbfd"
+      "display_text": "He unlocks it. Checks his messages. Opens Instagram. Nothing interesting.",
+      "tts_text": "He unlocks it. Checks his messages. Opens Instagram. Nothing interesting.",
+      "key": "c1baea10968914f8"
     },
     {
       "index": 4,
       "section": "STORY",
-      "start": 17.885,
-      "end": 23.152,
+      "start": 15.862,
+      "end": 21.271,
       "pause_after": 0.0,
-      "display_text": "That night, Jess pauses the movie to make popcorn. Nora's hand finds the phone on its own.",
-      "tts_text": "That night, Jess pauses the movie to make popcorn. Nora's hand finds the phone on its own.",
-      "key": "fd6fc637c2ced012"
+      "display_text": "He puts it down. A few seconds later, he does it again. And he doesn't even notice.",
+      "tts_text": "He puts it down. A few seconds later, he does it again. And he doesn't even notice.",
+      "key": "fed284cdb8b0f174"
     },
     {
       "index": 5,
-      "section": "STORY",
-      "start": 23.602,
-      "end": 25.469,
+      "section": "INSIGHT",
+      "start": 21.721,
+      "end": 29.322,
       "pause_after": 0.0,
-      "display_text": "\"Are you waiting for something?\"",
-      "tts_text": "{jess}\"[curious] Are you waiting for something?\"",
-      "key": "cd10faca190e7215"
+      "display_text": "Here's what's happening. Your brain links certain moments, like boredom, a quiet second, or just seeing your phone, with a quick little reward.",
+      "tts_text": "Here's what's happening. Your brain links certain moments, like boredom, a quiet second, or just seeing your phone, with a quick little reward.",
+      "key": "0b0ac5fa6aacd90b"
     },
     {
       "index": 6,
-      "section": "STORY",
-      "start": 25.919,
-      "end": 32.858,
+      "section": "INSIGHT",
+      "start": 29.772,
+      "end": 33.25,
       "pause_after": 0.0,
-      "display_text": "Nora almost says yes. Then she thinks back. The microwave. The elevator. The line.",
-      "tts_text": "Nora almost says yes. Then she thinks back. The microwave. The elevator. The line.",
-      "key": "04643471369dc298"
+      "display_text": "Alex's show goes to an ad. His hand is already moving.",
+      "tts_text": "Alex's show goes to an ad. His hand is already moving.",
+      "key": "6447f7483a1762f3"
     },
     {
       "index": 7,
-      "section": "STORY",
-      "start": 33.308,
-      "end": 38.05,
+      "section": "INSIGHT",
+      "start": 33.7,
+      "end": 43.365,
       "pause_after": 0.0,
-      "display_text": "Nothing was coming. Every time, it was just a moment with nothing in it.",
-      "tts_text": "[softly] Nothing was coming. Every time, it was just a moment with nothing in it.",
-      "key": "472e288ec73e1681"
+      "display_text": "Researchers have seen how strong that pull is. In one small study, they added live updates about friends to people's phones. Those people started checking more than twice as often.",
+      "tts_text": "Researchers have seen how strong that pull is. In one small study, they added live updates about friends to people's phones. Those people started checking more than twice as often.",
+      "key": "4db9a0eb72842473"
     },
     {
       "index": 8,
-      "section": "STORY",
-      "start": 38.5,
-      "end": 43.303,
+      "section": "INSIGHT",
+      "start": 43.815,
+      "end": 48.435,
       "pause_after": 0.0,
-      "display_text": "\"You're not looking for something. You're running from a minute of nothing.\"",
-      "tts_text": "{jess}\"[warmly] You're not looking for something. You're running from a minute of nothing.\"",
-      "key": "20f25f75837cac2c"
+      "display_text": "Over time, reaching for your phone stops being a decision. It becomes a habit.",
+      "tts_text": "Over time, reaching for your phone stops being a decision. It becomes a habit.",
+      "key": "ef6be57a80c71b5a"
     },
     {
       "index": 9,
       "section": "CONCLUSION",
-      "start": 43.753,
-      "end": 50.557,
+      "start": 48.885,
+      "end": 53.0,
       "pause_after": 0.0,
-      "display_text": "The next morning, the microwave says ninety seconds. Nora just watches the plate go around. It's weirdly fine.",
-      "tts_text": "The next morning, the microwave says ninety seconds. Nora just watches the plate go around. It's weirdly fine.",
-      "key": "aa1b0a53118061d7"
+      "display_text": "So next time you unlock your phone without thinking, pause for a second.",
+      "tts_text": "So next time you unlock your phone without thinking, pause for a second.",
+      "key": "fa52f9b0f02666fc"
     },
     {
       "index": 10,
       "section": "CONCLUSION",
-      "start": 51.007,
-      "end": 54.614,
+      "start": 53.45,
+      "end": 58.479,
       "pause_after": 0.0,
-      "display_text": "Tomorrow she'll probably check again. But today, she noticed.",
-      "tts_text": "Tomorrow she'll probably check again. But today, she noticed.",
-      "key": "97bac3a98614f076"
+      "display_text": "You might not be looking for anything. You might just be running from a quiet moment.",
+      "tts_text": "You might not be looking for anything. You might just be running from a quiet moment.",
+      "key": "b705850ac38a3253"
     },
     {
       "index": 11,
       "section": "CONCLUSION",
-      "start": 55.064,
-      "end": 60.403,
+      "start": 58.929,
+      "end": 64.137,
       "pause_after": 0.0,
-      "display_text": "If you've ever unlocked your phone and forgotten why, this channel is for you. Follow.",
-      "tts_text": "If you've ever unlocked your phone and forgotten why, this channel is for you. Follow.",
-      "key": "42114ebe6c6857aa"
+      "display_text": "If you reached for your phone even once during this video, this channel is for you. Follow.",
+      "tts_text": "If you reached for your phone even once during this video, this channel is for you. Follow.",
+      "key": "8cd8100ddd684037"
     }
   ],
   "words": [
     {
-      "text": "Nora",
+      "text": "You",
       "start": 0.0,
-      "end": 0.2,
+      "end": 0.07339449541284403,
+      "paragraph": 0
+    },
+    {
+      "text": "just",
+      "start": 0.11743119266055045,
+      "end": 0.2935779816513761,
       "paragraph": 0
     },
     {
       "text": "checked",
-      "start": 0.23333333333333336,
-      "end": 0.46666666666666673,
+      "start": 0.33027522935779813,
+      "end": 0.5871559633027522,
       "paragraph": 0
     },
     {
-      "text": "her",
-      "start": 0.48333333333333334,
-      "end": 0.5333333333333333,
+      "text": "your",
+      "start": 0.6165137614678899,
+      "end": 0.7339449541284403,
       "paragraph": 0
     },
     {
       "text": "phone.",
-      "start": 0.5775,
-      "end": 0.8666666666666667,
+      "start": 0.7825688073394494,
+      "end": 1.1009174311926604,
       "paragraph": 0
-    },
-    {
-      "text": "Nothing.",
-      "start": 1.0083333333333333,
-      "end": 2.066666666666667,
-      "paragraph": 0
-    },
-    {
-      "text": "Ten",
-      "start": 2.2833333333333337,
-      "end": 2.9333333333333336,
-      "paragraph": 0
-    },
-    {
-      "text": "seconds",
-      "start": 2.966666666666667,
-      "end": 3.2,
-      "paragraph": 0
-    },
-    {
-      "text": "later,",
-      "start": 3.2558333333333334,
-      "end": 3.666666666666667,
-      "paragraph": 0
-    },
-    {
-      "text": "she",
-      "start": 3.716666666666667,
-      "end": 3.8666666666666667,
-      "paragraph": 0
-    },
-    {
-      "text": "checked",
-      "start": 3.8916666666666666,
-      "end": 4.066666666666666,
-      "paragraph": 0
-    },
-    {
-      "text": "it",
-      "start": 4.089166666666667,
-      "end": 4.133333333333334,
-      "paragraph": 0
-    },
-    {
-      "text": "again.",
-      "start": 4.189166666666667,
-      "end": 4.533333333333334,
-      "paragraph": 0
-    },
-    {
-      "text": "The",
-      "start": 5.000884,
-      "end": 5.341309531914893,
-      "paragraph": 1
-    },
-    {
-      "text": "microwave",
-      "start": 5.375352085106383,
-      "end": 5.681735063829787,
-      "paragraph": 1
-    },
-    {
-      "text": "says",
-      "start": 5.732798893617021,
-      "end": 5.937054212765958,
-      "paragraph": 1
-    },
-    {
-      "text": "ninety",
-      "start": 5.9859903829787235,
-      "end": 6.277479744680852,
-      "paragraph": 1
-    },
-    {
-      "text": "seconds.",
-      "start": 6.3519478297872345,
-      "end": 6.958330808510639,
-      "paragraph": 1
-    },
-    {
-      "text": "Her",
-      "start": 7.085990382978723,
-      "end": 7.468969106382978,
-      "paragraph": 1
-    },
-    {
-      "text": "thumb",
-      "start": 7.51152229787234,
-      "end": 7.724288255319149,
-      "paragraph": 1
-    },
-    {
-      "text": "is",
-      "start": 7.780671234042554,
-      "end": 7.8945010212765965,
-      "paragraph": 1
-    },
-    {
-      "text": "already",
-      "start": 7.937054212765958,
-      "end": 8.234926553191489,
-      "paragraph": 1
-    },
-    {
-      "text": "on",
-      "start": 8.291309531914894,
-      "end": 8.405139319148937,
-      "paragraph": 1
-    },
-    {
-      "text": "the",
-      "start": 8.426415914893617,
-      "end": 8.490245702127659,
-      "paragraph": 1
-    },
-    {
-      "text": "screen.",
-      "start": 8.550884,
-      "end": 9.000884,
-      "paragraph": 1
-    },
-    {
-      "text": "The",
-      "start": 9.437687,
-      "end": 9.504353666666667,
-      "paragraph": 2
-    },
-    {
-      "text": "elevator.",
-      "start": 9.563520333333333,
-      "end": 10.104353666666666,
-      "paragraph": 2
-    },
-    {
-      "text": "Two",
-      "start": 10.237687000000001,
-      "end": 10.637687,
-      "paragraph": 2
-    },
-    {
-      "text": "floors.",
-      "start": 10.713520333333333,
-      "end": 11.304353666666668,
-      "paragraph": 2
-    },
-    {
-      "text": "Phone",
-      "start": 11.371020333333334,
-      "end": 11.704353666666668,
-      "paragraph": 2
-    },
-    {
-      "text": "out.",
-      "start": 11.771020333333334,
-      "end": 12.104353666666668,
-      "paragraph": 2
     },
     {
       "text": "Nothing",
-      "start": 12.171020333333335,
-      "end": 12.637687,
-      "paragraph": 2
+      "start": 1.201834862385321,
+      "end": 1.9082568807339448,
+      "paragraph": 0
     },
     {
       "text": "new.",
-      "start": 12.721020333333334,
-      "end": 13.037687000000002,
-      "paragraph": 2
+      "start": 1.963302752293578,
+      "end": 2.201834862385321,
+      "paragraph": 0
     },
     {
-      "text": "The",
-      "start": 13.497823,
-      "end": 13.564489666666667,
-      "paragraph": 3
+      "text": "So",
+      "start": 2.657778,
+      "end": 2.7442644864864865,
+      "paragraph": 1
     },
     {
-      "text": "coffee",
-      "start": 13.611989666666666,
-      "end": 13.897823,
-      "paragraph": 3
+      "text": "why",
+      "start": 2.7875077297297297,
+      "end": 2.9172374594594594,
+      "paragraph": 1
     },
     {
-      "text": "line.",
-      "start": 13.964489666666667,
-      "end": 14.764489666666668,
-      "paragraph": 3
-    },
-    {
-      "text": "Scroll.",
-      "start": 14.840323,
-      "end": 15.364489666666667,
-      "paragraph": 3
-    },
-    {
-      "text": "Lock.",
-      "start": 15.537823,
-      "end": 16.797823,
-      "paragraph": 3
-    },
-    {
-      "text": "Scroll.",
-      "start": 16.878656333333335,
-      "end": 17.431156333333334,
-      "paragraph": 3
-    },
-    {
-      "text": "That",
-      "start": 17.884603,
-      "end": 18.084602999999998,
-      "paragraph": 4
-    },
-    {
-      "text": "night,",
-      "start": 18.128769666666667,
-      "end": 18.484603,
-      "paragraph": 4
-    },
-    {
-      "text": "Jess",
-      "start": 18.53793633333333,
-      "end": 18.751269666666666,
-      "paragraph": 4
-    },
-    {
-      "text": "pauses",
-      "start": 18.808769666666667,
-      "end": 19.151269666666664,
-      "paragraph": 4
-    },
-    {
-      "text": "the",
-      "start": 19.167936333333333,
-      "end": 19.21793633333333,
-      "paragraph": 4
-    },
-    {
-      "text": "movie",
-      "start": 19.262103,
-      "end": 19.484603,
-      "paragraph": 4
-    },
-    {
-      "text": "to",
-      "start": 19.528769666666665,
-      "end": 19.617936333333333,
-      "paragraph": 4
-    },
-    {
-      "text": "make",
-      "start": 19.644603,
-      "end": 19.751269666666666,
-      "paragraph": 4
-    },
-    {
-      "text": "popcorn.",
-      "start": 19.809603,
-      "end": 20.351269666666667,
-      "paragraph": 4
-    },
-    {
-      "text": "Nora's",
-      "start": 20.53793633333333,
-      "end": 21.351269666666667,
-      "paragraph": 4
-    },
-    {
-      "text": "hand",
-      "start": 21.417936333333333,
-      "end": 21.684603,
-      "paragraph": 4
-    },
-    {
-      "text": "finds",
-      "start": 21.74043633333333,
-      "end": 22.01793633333333,
-      "paragraph": 4
-    },
-    {
-      "text": "the",
-      "start": 22.051269666666666,
-      "end": 22.151269666666664,
-      "paragraph": 4
-    },
-    {
-      "text": "phone",
-      "start": 22.207103,
-      "end": 22.484603,
-      "paragraph": 4
-    },
-    {
-      "text": "on",
-      "start": 22.528769666666665,
-      "end": 22.617936333333333,
-      "paragraph": 4
-    },
-    {
-      "text": "its",
-      "start": 22.651269666666664,
-      "end": 22.751269666666666,
-      "paragraph": 4
-    },
-    {
-      "text": "own.",
-      "start": 22.817936333333332,
-      "end": 23.151269666666664,
-      "paragraph": 4
-    },
-    {
-      "text": "\"Are",
-      "start": 23.764427,
-      "end": 23.801927,
-      "paragraph": 5
+      "text": "are",
+      "start": 2.9604807027027027,
+      "end": 3.0902104324324324,
+      "paragraph": 1
     },
     {
       "text": "you",
-      "start": 23.918593666666666,
-      "end": 24.268593666666668,
-      "paragraph": 5
+      "start": 3.1334536756756757,
+      "end": 3.2631834054054054,
+      "paragraph": 1
     },
     {
-      "text": "waiting",
-      "start": 24.326927,
-      "end": 24.735260333333333,
-      "paragraph": 5
+      "text": "reaching",
+      "start": 3.310750972972973,
+      "end": 3.6956158378378374,
+      "paragraph": 1
     },
     {
       "text": "for",
-      "start": 24.785260333333333,
-      "end": 24.935260333333332,
-      "paragraph": 5
-    },
-    {
-      "text": "something?\"",
-      "start": 24.981927,
-      "end": 25.468593666666667,
-      "paragraph": 5
-    },
-    {
-      "text": "Nora",
-      "start": 25.918865999999998,
-      "end": 26.185532666666663,
-      "paragraph": 6
-    },
-    {
-      "text": "almost",
-      "start": 26.25219933333333,
-      "end": 26.652199333333332,
-      "paragraph": 6
-    },
-    {
-      "text": "says",
-      "start": 26.705532666666663,
-      "end": 26.918865999999998,
-      "paragraph": 6
-    },
-    {
-      "text": "yes.",
-      "start": 27.00219933333333,
-      "end": 27.318865999999996,
-      "paragraph": 6
-    },
-    {
-      "text": "Then",
-      "start": 27.518866,
-      "end": 28.318865999999996,
-      "paragraph": 6
-    },
-    {
-      "text": "she",
-      "start": 28.35219933333333,
-      "end": 28.452199333333333,
-      "paragraph": 6
-    },
-    {
-      "text": "thinks",
-      "start": 28.490532666666663,
-      "end": 28.718866,
-      "paragraph": 6
-    },
-    {
-      "text": "back.",
-      "start": 28.772199333333333,
-      "end": 29.118865999999997,
-      "paragraph": 6
-    },
-    {
-      "text": "The",
-      "start": 29.268865999999996,
-      "end": 29.718866,
-      "paragraph": 6
-    },
-    {
-      "text": "microwave.",
-      "start": 29.778865999999997,
-      "end": 30.385532666666663,
-      "paragraph": 6
-    },
-    {
-      "text": "The",
-      "start": 30.485532666666664,
-      "end": 30.785532666666665,
-      "paragraph": 6
-    },
-    {
-      "text": "elevator.",
-      "start": 30.83719933333333,
-      "end": 31.385532666666663,
-      "paragraph": 6
-    },
-    {
-      "text": "The",
-      "start": 31.468866,
-      "end": 31.718866,
-      "paragraph": 6
-    },
-    {
-      "text": "line.",
-      "start": 31.798865999999997,
-      "end": 32.85219933333333,
-      "paragraph": 6
-    },
-    {
-      "text": "Nothing",
-      "start": 33.53133733333333,
-      "end": 33.57467066666666,
-      "paragraph": 7
-    },
-    {
-      "text": "was",
-      "start": 33.608003999999994,
-      "end": 33.708003999999995,
-      "paragraph": 7
-    },
-    {
-      "text": "coming.",
-      "start": 33.755503999999995,
-      "end": 34.108003999999994,
-      "paragraph": 7
-    },
-    {
-      "text": "Every",
-      "start": 34.230503999999996,
-      "end": 34.84133733333333,
-      "paragraph": 7
-    },
-    {
-      "text": "time,",
-      "start": 34.908004,
-      "end": 35.24133733333333,
-      "paragraph": 7
+      "start": 3.7604807027027025,
+      "end": 3.955075297297297,
+      "paragraph": 1
     },
     {
       "text": "it",
-      "start": 35.26383733333333,
-      "end": 35.308004,
-      "paragraph": 7
+      "start": 3.9842644864864862,
+      "end": 4.041561783783784,
+      "paragraph": 1
     },
     {
-      "text": "was",
-      "start": 35.34133733333333,
-      "end": 35.44133733333333,
-      "paragraph": 7
+      "text": "again,",
+      "start": 4.113994216216216,
+      "end": 4.733453675675675,
+      "paragraph": 1
     },
     {
-      "text": "just",
-      "start": 35.494670666666664,
-      "end": 35.708003999999995,
-      "paragraph": 7
+      "text": "thirty",
+      "start": 4.770210432432432,
+      "end": 4.992913135135135,
+      "paragraph": 1
     },
     {
-      "text": "a",
-      "start": 35.87467066666667,
-      "end": 36.04133733333333,
-      "paragraph": 7
+      "text": "seconds",
+      "start": 5.057778,
+      "end": 5.511832054054054,
+      "paragraph": 1
     },
     {
-      "text": "moment",
-      "start": 36.09883733333333,
-      "end": 36.44133733333333,
-      "paragraph": 7
+      "text": "later?",
+      "start": 5.569129351351352,
+      "end": 6.117237459459459,
+      "paragraph": 1
     },
     {
-      "text": "with",
-      "start": 36.48133733333333,
-      "end": 36.64133733333333,
-      "paragraph": 7
+      "text": "Meet",
+      "start": 6.551451,
+      "end": 6.751451,
+      "paragraph": 2
     },
     {
-      "text": "nothing",
-      "start": 36.69133733333333,
-      "end": 37.04133733333333,
-      "paragraph": 7
+      "text": "Alex.",
+      "start": 6.844784333333333,
+      "end": 7.2847843333333335,
+      "paragraph": 2
     },
     {
-      "text": "in",
-      "start": 37.085504,
-      "end": 37.174670666666664,
-      "paragraph": 7
+      "text": "He's",
+      "start": 7.418117666666667,
+      "end": 7.751451,
+      "paragraph": 2
+    },
+    {
+      "text": "watching",
+      "start": 7.7881176666666665,
+      "end": 8.084784333333333,
+      "paragraph": 2
+    },
+    {
+      "text": "TV",
+      "start": 8.218117666666666,
+      "end": 8.484784333333334,
+      "paragraph": 2
+    },
+    {
+      "text": "when",
+      "start": 8.538117666666666,
+      "end": 8.751451,
+      "paragraph": 2
+    },
+    {
+      "text": "his",
+      "start": 8.784784333333334,
+      "end": 8.884784333333334,
+      "paragraph": 2
+    },
+    {
+      "text": "hand",
+      "start": 8.938117666666667,
+      "end": 9.151451,
+      "paragraph": 2
+    },
+    {
+      "text": "reaches",
+      "start": 9.193117666666666,
+      "end": 9.484784333333334,
+      "paragraph": 2
+    },
+    {
+      "text": "for",
+      "start": 9.501451,
+      "end": 9.551451,
+      "paragraph": 2
+    },
+    {
+      "text": "his",
+      "start": 9.584784333333333,
+      "end": 9.684784333333333,
+      "paragraph": 2
+    },
+    {
+      "text": "phone.",
+      "start": 9.740617666666667,
+      "end": 10.284784333333334,
+      "paragraph": 2
+    },
+    {
+      "text": "He",
+      "start": 10.744195,
+      "end": 10.810861666666666,
+      "paragraph": 3
+    },
+    {
+      "text": "unlocks",
+      "start": 10.860861666666667,
+      "end": 11.210861666666666,
+      "paragraph": 3
     },
     {
       "text": "it.",
-      "start": 37.21883733333333,
-      "end": 38.04133733333333,
+      "start": 11.277528333333333,
+      "end": 11.777528333333333,
+      "paragraph": 3
+    },
+    {
+      "text": "Checks",
+      "start": 11.830028333333333,
+      "end": 12.144195,
+      "paragraph": 3
+    },
+    {
+      "text": "his",
+      "start": 12.160861666666666,
+      "end": 12.210861666666666,
+      "paragraph": 3
+    },
+    {
+      "text": "messages.",
+      "start": 12.270028333333332,
+      "end": 12.877528333333332,
+      "paragraph": 3
+    },
+    {
+      "text": "Opens",
+      "start": 12.966695,
+      "end": 13.410861666666666,
+      "paragraph": 3
+    },
+    {
+      "text": "Instagram.",
+      "start": 13.464195,
+      "end": 14.410861666666666,
+      "paragraph": 3
+    },
+    {
+      "text": "Nothing",
+      "start": 14.469195,
+      "end": 14.877528333333334,
+      "paragraph": 3
+    },
+    {
+      "text": "interesting.",
+      "start": 14.910861666666666,
+      "end": 15.410861666666666,
+      "paragraph": 3
+    },
+    {
+      "text": "He",
+      "start": 15.862312999999999,
+      "end": 15.928979666666665,
+      "paragraph": 4
+    },
+    {
+      "text": "puts",
+      "start": 15.968979666666666,
+      "end": 16.128979666666666,
+      "paragraph": 4
+    },
+    {
+      "text": "it",
+      "start": 16.151479666666667,
+      "end": 16.195646333333332,
+      "paragraph": 4
+    },
+    {
+      "text": "down.",
+      "start": 16.262313,
+      "end": 16.59564633333333,
+      "paragraph": 4
+    },
+    {
+      "text": "A",
+      "start": 16.962312999999998,
+      "end": 17.328979666666665,
+      "paragraph": 4
+    },
+    {
+      "text": "few",
+      "start": 17.362313,
+      "end": 17.462312999999998,
+      "paragraph": 4
+    },
+    {
+      "text": "seconds",
+      "start": 17.503979666666666,
+      "end": 17.79564633333333,
+      "paragraph": 4
+    },
+    {
+      "text": "later,",
+      "start": 17.839813,
+      "end": 18.128979666666666,
+      "paragraph": 4
+    },
+    {
+      "text": "he",
+      "start": 18.17314633333333,
+      "end": 18.262313,
+      "paragraph": 4
+    },
+    {
+      "text": "does",
+      "start": 18.288979666666666,
+      "end": 18.39564633333333,
+      "paragraph": 4
+    },
+    {
+      "text": "it",
+      "start": 18.418146333333333,
+      "end": 18.462312999999998,
+      "paragraph": 4
+    },
+    {
+      "text": "again.",
+      "start": 18.528979666666665,
+      "end": 18.928979666666667,
+      "paragraph": 4
+    },
+    {
+      "text": "And",
+      "start": 19.09564633333333,
+      "end": 19.59564633333333,
+      "paragraph": 4
+    },
+    {
+      "text": "he",
+      "start": 19.639813,
+      "end": 19.728979666666664,
+      "paragraph": 4
+    },
+    {
+      "text": "doesn't",
+      "start": 19.762313,
+      "end": 20.062313,
+      "paragraph": 4
+    },
+    {
+      "text": "even",
+      "start": 20.102313,
+      "end": 20.262313,
+      "paragraph": 4
+    },
+    {
+      "text": "notice.",
+      "start": 20.328979666666665,
+      "end": 21.262313,
+      "paragraph": 4
+    },
+    {
+      "text": "Here's",
+      "start": 21.720567,
+      "end": 21.920567,
+      "paragraph": 5
+    },
+    {
+      "text": "what's",
+      "start": 21.947233666666666,
+      "end": 22.253900333333334,
+      "paragraph": 5
+    },
+    {
+      "text": "happening.",
+      "start": 22.273900333333334,
+      "end": 22.520567,
+      "paragraph": 5
+    },
+    {
+      "text": "Your",
+      "start": 22.680567,
+      "end": 23.320567,
+      "paragraph": 5
+    },
+    {
+      "text": "brain",
+      "start": 23.376400333333333,
+      "end": 23.653900333333333,
+      "paragraph": 5
+    },
+    {
+      "text": "links",
+      "start": 23.709733666666665,
+      "end": 23.987233666666665,
+      "paragraph": 5
+    },
+    {
+      "text": "certain",
+      "start": 24.020567,
+      "end": 24.253900333333334,
+      "paragraph": 5
+    },
+    {
+      "text": "moments,",
+      "start": 24.312233666666664,
+      "end": 24.853900333333332,
+      "paragraph": 5
+    },
+    {
+      "text": "like",
+      "start": 24.89390033333333,
+      "end": 25.05390033333333,
+      "paragraph": 5
+    },
+    {
+      "text": "boredom,",
+      "start": 25.103900333333332,
+      "end": 25.653900333333333,
+      "paragraph": 5
+    },
+    {
+      "text": "a",
+      "start": 25.687233666666664,
+      "end": 25.720567,
+      "paragraph": 5
+    },
+    {
+      "text": "quiet",
+      "start": 25.77640033333333,
+      "end": 26.05390033333333,
+      "paragraph": 5
+    },
+    {
+      "text": "second,",
+      "start": 26.111400333333332,
+      "end": 26.520567,
+      "paragraph": 5
+    },
+    {
+      "text": "or",
+      "start": 26.564733666666665,
+      "end": 26.653900333333333,
+      "paragraph": 5
+    },
+    {
+      "text": "just",
+      "start": 26.720567,
+      "end": 26.98723366666667,
+      "paragraph": 5
+    },
+    {
+      "text": "seeing",
+      "start": 27.034733666666668,
+      "end": 27.320566999999997,
+      "paragraph": 5
+    },
+    {
+      "text": "your",
+      "start": 27.347233666666668,
+      "end": 27.453900333333333,
+      "paragraph": 5
+    },
+    {
+      "text": "phone,",
+      "start": 27.509733666666666,
+      "end": 28.120567,
+      "paragraph": 5
+    },
+    {
+      "text": "with",
+      "start": 28.147233666666665,
+      "end": 28.253900333333334,
+      "paragraph": 5
+    },
+    {
+      "text": "a",
+      "start": 28.287233666666665,
+      "end": 28.320567,
+      "paragraph": 5
+    },
+    {
+      "text": "quick",
+      "start": 28.364733666666666,
+      "end": 28.587233666666666,
+      "paragraph": 5
+    },
+    {
+      "text": "little",
+      "start": 28.615567,
+      "end": 28.787233666666665,
+      "paragraph": 5
+    },
+    {
+      "text": "reward.",
+      "start": 28.853900333333332,
+      "end": 29.320566999999997,
+      "paragraph": 5
+    },
+    {
+      "text": "Alex's",
+      "start": 29.771632999999998,
+      "end": 30.244539403940884,
+      "paragraph": 6
+    },
+    {
+      "text": "show",
+      "start": 30.291830044334972,
+      "end": 30.48099260591133,
+      "paragraph": 6
+    },
+    {
+      "text": "goes",
+      "start": 30.528283246305417,
+      "end": 30.71744580788177,
+      "paragraph": 6
+    },
+    {
+      "text": "to",
+      "start": 30.744046793103447,
+      "end": 30.79626354187192,
+      "paragraph": 6
+    },
+    {
+      "text": "an",
+      "start": 30.848480290640392,
+      "end": 30.953899009852215,
+      "paragraph": 6
+    },
+    {
+      "text": "ad.",
+      "start": 31.059317729064038,
+      "end": 31.584440881773396,
+      "paragraph": 6
+    },
+    {
+      "text": "His",
+      "start": 31.663258615763546,
+      "end": 31.899711817733987,
+      "paragraph": 6
+    },
+    {
+      "text": "hand",
+      "start": 31.962766004926106,
+      "end": 32.21498275369458,
+      "paragraph": 6
+    },
+    {
+      "text": "is",
+      "start": 32.241583738916255,
+      "end": 32.29380048768473,
+      "paragraph": 6
+    },
+    {
+      "text": "already",
+      "start": 32.34306157142857,
+      "end": 32.68788915763547,
+      "paragraph": 6
+    },
+    {
+      "text": "moving.",
+      "start": 32.75586945320197,
+      "end": 33.2396132955665,
+      "paragraph": 6
+    },
+    {
+      "text": "Researchers",
+      "start": 33.69966,
+      "end": 34.23299333333333,
       "paragraph": 7
     },
     {
-      "text": "\"You're",
-      "start": 38.58287933333334,
-      "end": 38.699546000000005,
+      "text": "have",
+      "start": 34.259660000000004,
+      "end": 34.366326666666666,
+      "paragraph": 7
+    },
+    {
+      "text": "seen",
+      "start": 34.406326666666665,
+      "end": 34.56632666666667,
+      "paragraph": 7
+    },
+    {
+      "text": "how",
+      "start": 34.59966,
+      "end": 34.69966,
+      "paragraph": 7
+    },
+    {
+      "text": "strong",
+      "start": 34.74716,
+      "end": 35.03299333333334,
+      "paragraph": 7
+    },
+    {
+      "text": "that",
+      "start": 35.05966,
+      "end": 35.16632666666667,
+      "paragraph": 7
+    },
+    {
+      "text": "pull",
+      "start": 35.219660000000005,
+      "end": 35.432993333333336,
+      "paragraph": 7
+    },
+    {
+      "text": "is.",
+      "start": 35.52216,
+      "end": 35.832993333333334,
+      "paragraph": 7
+    },
+    {
+      "text": "In",
+      "start": 36.05549333333334,
+      "end": 36.49966,
+      "paragraph": 7
+    },
+    {
+      "text": "one",
+      "start": 36.53299333333334,
+      "end": 36.63299333333333,
+      "paragraph": 7
+    },
+    {
+      "text": "small",
+      "start": 36.67716,
+      "end": 36.899660000000004,
+      "paragraph": 7
+    },
+    {
+      "text": "study,",
+      "start": 36.95549333333334,
+      "end": 37.63299333333333,
+      "paragraph": 7
+    },
+    {
+      "text": "they",
+      "start": 37.65966,
+      "end": 37.76632666666667,
+      "paragraph": 7
+    },
+    {
+      "text": "added",
+      "start": 37.79966,
+      "end": 37.96632666666667,
+      "paragraph": 7
+    },
+    {
+      "text": "live",
+      "start": 38.03299333333334,
+      "end": 38.29966,
+      "paragraph": 7
+    },
+    {
+      "text": "updates",
+      "start": 38.35799333333333,
+      "end": 38.76632666666667,
+      "paragraph": 7
+    },
+    {
+      "text": "about",
+      "start": 38.79966,
+      "end": 38.96632666666667,
+      "paragraph": 7
+    },
+    {
+      "text": "friends",
+      "start": 39.01632666666667,
+      "end": 39.366326666666666,
+      "paragraph": 7
+    },
+    {
+      "text": "to",
+      "start": 39.38882666666667,
+      "end": 39.432993333333336,
+      "paragraph": 7
+    },
+    {
+      "text": "people's",
+      "start": 39.461326666666665,
+      "end": 39.69966,
+      "paragraph": 7
+    },
+    {
+      "text": "phones.",
+      "start": 39.76632666666667,
+      "end": 40.23299333333333,
+      "paragraph": 7
+    },
+    {
+      "text": "Those",
+      "start": 40.37716,
+      "end": 41.09966,
+      "paragraph": 7
+    },
+    {
+      "text": "people",
+      "start": 41.137993333333334,
+      "end": 41.366326666666666,
+      "paragraph": 7
+    },
+    {
+      "text": "started",
+      "start": 41.41632666666667,
+      "end": 41.76632666666667,
+      "paragraph": 7
+    },
+    {
+      "text": "checking",
+      "start": 41.80299333333333,
+      "end": 42.09966,
+      "paragraph": 7
+    },
+    {
+      "text": "more",
+      "start": 42.12632666666667,
+      "end": 42.23299333333333,
+      "paragraph": 7
+    },
+    {
+      "text": "than",
+      "start": 42.259660000000004,
+      "end": 42.366326666666666,
+      "paragraph": 7
+    },
+    {
+      "text": "twice",
+      "start": 42.432993333333336,
+      "end": 42.76632666666667,
+      "paragraph": 7
+    },
+    {
+      "text": "as",
+      "start": 42.81049333333333,
+      "end": 42.89966,
+      "paragraph": 7
+    },
+    {
+      "text": "often.",
+      "start": 42.95549333333334,
+      "end": 43.366326666666666,
+      "paragraph": 7
+    },
+    {
+      "text": "Over",
+      "start": 43.81453500000001,
+      "end": 44.01453500000001,
       "paragraph": 8
     },
     {
-      "text": "not",
-      "start": 38.76621266666667,
-      "end": 38.96621266666667,
+      "text": "time,",
+      "start": 44.08120166666667,
+      "end": 44.48120166666667,
       "paragraph": 8
     },
     {
-      "text": "looking",
-      "start": 39.04121266666667,
-      "end": 39.56621266666667,
+      "text": "reaching",
+      "start": 44.51786833333334,
+      "end": 44.81453500000001,
       "paragraph": 8
     },
     {
       "text": "for",
-      "start": 39.649546,
-      "end": 39.899546,
+      "start": 44.84786833333334,
+      "end": 44.94786833333334,
       "paragraph": 8
     },
     {
-      "text": "something.",
-      "start": 39.952879333333335,
-      "end": 40.899546,
+      "text": "your",
+      "start": 44.974535,
+      "end": 45.08120166666667,
       "paragraph": 8
     },
     {
-      "text": "You're",
-      "start": 41.01621266666667,
-      "end": 41.43287933333333,
+      "text": "phone",
+      "start": 45.12536833333334,
+      "end": 45.34786833333334,
       "paragraph": 8
     },
     {
-      "text": "running",
-      "start": 41.474546000000004,
-      "end": 41.76621266666667,
+      "text": "stops",
+      "start": 45.41453500000001,
+      "end": 45.74786833333334,
       "paragraph": 8
     },
     {
-      "text": "from",
-      "start": 41.80621266666667,
-      "end": 41.96621266666667,
+      "text": "being",
+      "start": 45.781201666666675,
+      "end": 45.94786833333334,
       "paragraph": 8
     },
     {
       "text": "a",
-      "start": 42.032879333333334,
-      "end": 42.099546000000004,
+      "start": 45.98120166666667,
+      "end": 46.01453500000001,
       "paragraph": 8
     },
     {
-      "text": "minute",
-      "start": 42.147046,
-      "end": 42.43287933333333,
+      "text": "decision.",
+      "start": 46.06620166666667,
+      "end": 46.747868333333344,
       "paragraph": 8
     },
     {
-      "text": "of",
-      "start": 42.477046,
-      "end": 42.56621266666667,
+      "text": "It",
+      "start": 46.858701666666676,
+      "end": 47.08120166666667,
       "paragraph": 8
     },
     {
-      "text": "nothing.\"",
-      "start": 42.64121266666667,
-      "end": 43.299546,
+      "text": "becomes",
+      "start": 47.122868333333344,
+      "end": 47.41453500000001,
       "paragraph": 8
     },
     {
-      "text": "The",
-      "start": 43.75324200000001,
-      "end": 43.81990866666668,
+      "text": "a",
+      "start": 47.51453500000001,
+      "end": 47.614535000000004,
+      "paragraph": 8
+    },
+    {
+      "text": "habit.",
+      "start": 47.64786833333334,
+      "end": 48.41453500000001,
+      "paragraph": 8
+    },
+    {
+      "text": "So",
+      "start": 48.88517000000001,
+      "end": 48.971284101184075,
       "paragraph": 9
     },
     {
       "text": "next",
-      "start": 43.873242000000005,
-      "end": 44.08657533333334,
+      "start": 49.04017538213133,
+      "end": 49.31574050592035,
       "paragraph": 9
     },
     {
-      "text": "morning,",
-      "start": 44.12824200000001,
-      "end": 44.553242000000004,
+      "text": "time",
+      "start": 49.3674089666308,
+      "end": 49.57408280947256,
       "paragraph": 9
     },
     {
-      "text": "the",
-      "start": 44.56990866666668,
-      "end": 44.619908666666674,
+      "text": "you",
+      "start": 49.6171398600646,
+      "end": 49.746311011840696,
       "paragraph": 9
     },
     {
-      "text": "microwave",
-      "start": 44.66657533333334,
-      "end": 45.08657533333334,
+      "text": "unlock",
+      "start": 49.80766730893435,
+      "end": 50.17688151776104,
       "paragraph": 9
     },
     {
-      "text": "says",
-      "start": 45.13990866666667,
-      "end": 45.35324200000001,
+      "text": "your",
+      "start": 50.19410433799786,
+      "end": 50.26299561894511,
       "paragraph": 9
     },
     {
-      "text": "ninety",
-      "start": 45.410742000000006,
-      "end": 45.75324200000001,
+      "text": "phone",
+      "start": 50.320046210979555,
+      "end": 50.60745202368139,
       "paragraph": 9
     },
     {
-      "text": "seconds.",
-      "start": 45.81157533333334,
-      "end": 46.35324200000001,
+      "text": "without",
+      "start": 50.65050907427342,
+      "end": 50.95190842841766,
       "paragraph": 9
     },
     {
-      "text": "Nora",
-      "start": 46.473242000000006,
-      "end": 46.95324200000001,
+      "text": "thinking,",
+      "start": 51.00895902045211,
+      "end": 52.07139174381056,
       "paragraph": 9
+    },
+    {
+      "text": "pause",
+      "start": 52.128442335845,
+      "end": 52.415848148546836,
+      "paragraph": 9
+    },
+    {
+      "text": "for",
+      "start": 52.45890519913887,
+      "end": 52.588076350914974,
+      "paragraph": 9
+    },
+    {
+      "text": "a",
+      "start": 52.63113340150701,
+      "end": 52.67419045209904,
+      "paragraph": 9
+    },
+    {
+      "text": "second.",
+      "start": 52.735546749192686,
+      "end": 53.19087505920346,
+      "paragraph": 9
+    },
+    {
+      "text": "You",
+      "start": 53.44959200000001,
+      "end": 53.532322093071365,
+      "paragraph": 10
+    },
+    {
+      "text": "might",
+      "start": 53.57368713960704,
+      "end": 53.78051237228543,
+      "paragraph": 10
+    },
+    {
+      "text": "not",
+      "start": 53.8218774188211,
+      "end": 53.94597255842814,
+      "paragraph": 10
+    },
+    {
+      "text": "be",
+      "start": 54.02870265149949,
+      "end": 54.1941628376422,
+      "paragraph": 10
+    },
+    {
+      "text": "looking",
+      "start": 54.245869145811795,
+      "end": 54.60781330299898,
+      "paragraph": 10
+    },
+    {
+      "text": "for",
+      "start": 54.64917834953465,
+      "end": 54.77327348914169,
+      "paragraph": 10
+    },
+    {
+      "text": "anything.",
+      "start": 54.837389311271984,
+      "end": 55.435114233712525,
+      "paragraph": 10
+    },
+    {
+      "text": "You",
+      "start": 55.62125694312307,
+      "end": 56.17968507135472,
+      "paragraph": 10
+    },
+    {
+      "text": "might",
+      "start": 56.2076064777663,
+      "end": 56.34514525749742,
+      "paragraph": 10
     },
     {
       "text": "just",
-      "start": 47.00657533333334,
-      "end": 47.219908666666676,
-      "paragraph": 9
-    },
-    {
-      "text": "watches",
-      "start": 47.278242000000006,
-      "end": 47.68657533333334,
-      "paragraph": 9
-    },
-    {
-      "text": "the",
-      "start": 47.70324200000001,
-      "end": 47.75324200000001,
-      "paragraph": 9
-    },
-    {
-      "text": "plate",
-      "start": 47.797408666666676,
-      "end": 48.01990866666667,
-      "paragraph": 9
-    },
-    {
-      "text": "go",
-      "start": 48.06407533333334,
-      "end": 48.153242000000006,
-      "paragraph": 9
-    },
-    {
-      "text": "around.",
-      "start": 48.200742000000005,
-      "end": 48.619908666666674,
-      "paragraph": 9
-    },
-    {
-      "text": "It's",
-      "start": 48.81990866666668,
-      "end": 49.28657533333334,
-      "paragraph": 9
-    },
-    {
-      "text": "weirdly",
-      "start": 49.33074200000001,
-      "end": 49.68657533333334,
-      "paragraph": 9
-    },
-    {
-      "text": "fine.",
-      "start": 49.793242000000006,
-      "end": 50.55324200000001,
-      "paragraph": 9
-    },
-    {
-      "text": "Tomorrow",
-      "start": 51.006825000000006,
-      "end": 51.34015833333334,
+      "start": 56.394783313340234,
+      "end": 56.593335536711486,
       "paragraph": 10
     },
     {
-      "text": "she'll",
-      "start": 51.37349166666667,
-      "end": 51.54015833333334,
+      "text": "be",
+      "start": 56.64814422337126,
+      "end": 56.758795722854195,
       "paragraph": 10
     },
     {
-      "text": "probably",
-      "start": 51.57682500000001,
-      "end": 51.87349166666667,
+      "text": "running",
+      "start": 56.810502031023795,
+      "end": 57.17244618821097,
       "paragraph": 10
     },
     {
-      "text": "check",
-      "start": 51.906825000000005,
-      "end": 52.073491666666676,
+      "text": "from",
+      "start": 57.20553822543951,
+      "end": 57.33790637435368,
       "paragraph": 10
     },
     {
-      "text": "again.",
-      "start": 52.12932500000001,
-      "end": 52.473491666666675,
+      "text": "a",
+      "start": 57.37927142088936,
+      "end": 57.420636467425034,
       "paragraph": 10
     },
     {
-      "text": "But",
-      "start": 52.656825000000005,
-      "end": 53.20682500000001,
+      "text": "quiet",
+      "start": 57.489922920372294,
+      "end": 57.83428693278181,
       "paragraph": 10
     },
     {
-      "text": "today,",
-      "start": 53.26265833333334,
-      "end": 53.87349166666667,
-      "paragraph": 10
-    },
-    {
-      "text": "she",
-      "start": 53.92349166666667,
-      "end": 54.073491666666676,
-      "paragraph": 10
-    },
-    {
-      "text": "noticed.",
-      "start": 54.12349166666667,
-      "end": 54.60682500000001,
+      "text": "moment.",
+      "start": 57.91701702585316,
+      "end": 58.496127677352646,
       "paragraph": 10
     },
     {
       "text": "If",
-      "start": 55.06383200000001,
-      "end": 55.197165333333345,
+      "start": 58.92861700000001,
+      "end": 58.99528366666668,
       "paragraph": 11
     },
     {
-      "text": "you've",
-      "start": 55.230498666666676,
-      "end": 55.39716533333335,
+      "text": "you",
+      "start": 59.02861700000001,
+      "end": 59.12861700000001,
       "paragraph": 11
     },
     {
-      "text": "ever",
-      "start": 55.43716533333335,
-      "end": 55.59716533333334,
-      "paragraph": 11
-    },
-    {
-      "text": "unlocked",
-      "start": 55.64133200000001,
-      "end": 55.99716533333334,
-      "paragraph": 11
-    },
-    {
-      "text": "your",
-      "start": 56.02383200000001,
-      "end": 56.13049866666668,
-      "paragraph": 11
-    },
-    {
-      "text": "phone",
-      "start": 56.186332000000014,
-      "end": 56.46383200000001,
-      "paragraph": 11
-    },
-    {
-      "text": "and",
-      "start": 56.513832000000015,
-      "end": 56.66383200000001,
-      "paragraph": 11
-    },
-    {
-      "text": "forgotten",
-      "start": 56.70383200000001,
-      "end": 57.06383200000001,
-      "paragraph": 11
-    },
-    {
-      "text": "why,",
-      "start": 57.14716533333335,
-      "end": 57.93049866666668,
-      "paragraph": 11
-    },
-    {
-      "text": "this",
-      "start": 57.97049866666668,
-      "end": 58.13049866666668,
-      "paragraph": 11
-    },
-    {
-      "text": "channel",
-      "start": 58.172165333333346,
-      "end": 58.46383200000001,
-      "paragraph": 11
-    },
-    {
-      "text": "is",
-      "start": 58.50799866666668,
-      "end": 58.59716533333334,
+      "text": "reached",
+      "start": 59.17028366666668,
+      "end": 59.46195033333334,
       "paragraph": 11
     },
     {
       "text": "for",
-      "start": 58.63049866666668,
-      "end": 58.730498666666676,
+      "start": 59.47861700000001,
+      "end": 59.52861700000001,
+      "paragraph": 11
+    },
+    {
+      "text": "your",
+      "start": 59.555283666666675,
+      "end": 59.661950333333344,
+      "paragraph": 11
+    },
+    {
+      "text": "phone",
+      "start": 59.717783666666676,
+      "end": 59.99528366666668,
+      "paragraph": 11
+    },
+    {
+      "text": "even",
+      "start": 60.06195033333334,
+      "end": 60.32861700000001,
+      "paragraph": 11
+    },
+    {
+      "text": "once",
+      "start": 60.39528366666668,
+      "end": 60.661950333333344,
+      "paragraph": 11
+    },
+    {
+      "text": "during",
+      "start": 60.69028366666667,
+      "end": 60.86195033333334,
+      "paragraph": 11
+    },
+    {
+      "text": "this",
+      "start": 60.88861700000001,
+      "end": 60.99528366666668,
+      "paragraph": 11
+    },
+    {
+      "text": "video,",
+      "start": 61.06195033333334,
+      "end": 61.72861700000001,
+      "paragraph": 11
+    },
+    {
+      "text": "this",
+      "start": 61.768617000000006,
+      "end": 61.92861700000001,
+      "paragraph": 11
+    },
+    {
+      "text": "channel",
+      "start": 61.970283666666674,
+      "end": 62.261950333333345,
+      "paragraph": 11
+    },
+    {
+      "text": "is",
+      "start": 62.32861700000001,
+      "end": 62.46195033333334,
+      "paragraph": 11
+    },
+    {
+      "text": "for",
+      "start": 62.49528366666668,
+      "end": 62.595283666666674,
       "paragraph": 11
     },
     {
       "text": "you.",
-      "start": 58.797165333333346,
-      "end": 59.56383200000001,
+      "start": 62.661950333333344,
+      "end": 62.86195033333334,
       "paragraph": 11
     },
     {
       "text": "Follow.",
-      "start": 59.64466533333334,
-      "end": 60.39716533333335,
+      "start": 63.004450333333345,
+      "end": 64.128617,
       "paragraph": 11
     }
   ]

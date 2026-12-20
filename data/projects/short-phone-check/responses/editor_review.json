@@ -1,8 +1,14 @@
 {
- "verdict": "pass",
- "scores": {"grammar": 100, "naturalness": 95, "american": 100, "spoken": 100, "tone": 100},
- "issues": [],
- "revised_paragraphs": [],
- "meaning_changes": "none",
- "notes": "Opens on the action itself (check, nothing, check again). Repetition of 'phone', 'nothing' and 'The microwave. The elevator. The line.' is deliberate rhythm (the montage and its recall). 'minute' = MIN-it from context. No research claims in the narration: the insight is said by Jess and paraphrases the source (empty moments, escaping boredom/lack of stimuli; Oulasvirta et al. 2012, read in full). No 'addiction' wording, no cure promised ('Tomorrow she'll probably check again'). No brands. Nora and Jess keep their voices (narrator Annie K, Jess = Jessica); Nora has no spoken line, so no new voice is needed. Follow line is story-tied; wording to be agreed with the owner."
+  "verdict": "pass",
+  "scores": {
+    "grammar": 100,
+    "naturalness": 95,
+    "american": 100,
+    "spoken": 100,
+    "tone": 100
+  },
+  "issues": [],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "v003 (owner's ChatGPT draft, adapted): second-person hook; Alex has no spoken line (narrator only). Claims checked against Oulasvirta et al. 2012 (read in full): cues such as boredom/lack of stimulation and the phone itself (p. 3); quick rewards; field experiment 'touching' checks 5.4 -> 12.1 per day = 'more than twice as often', labelled 'one small study' (9 people); habit = automatic behavior (p. 2); 'running from a quiet moment' paraphrases empty moments / avoiding boredom. 'Unpredictable reward' claim from the draft removed (not in the source). No researcher names. 'Instagram' spoken only (brand rule covers title/tags/thumbnail/artwork; owner OK), no logo drawn. 'live' = adjective (LIVE), 'does' = verb (DUZ). Follow line chosen by the owner (option A)."
 }

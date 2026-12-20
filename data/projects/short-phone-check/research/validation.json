@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "severity": "minor",
+    "message": "¶8: mentions research; confirm it is framed as interpretation — “Researchers have seen how strong that pull is.”"
+  },
+  {
+    "severity": "minor",
+    "message": "¶8: mentions research; confirm it is framed as interpretation — “In one small study, they added live updates about friends to people's phones.”"
+  }
+]
