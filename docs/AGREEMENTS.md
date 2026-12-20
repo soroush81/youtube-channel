@@ -55,6 +55,16 @@ Open items first. When one is done, move it to "Done" with the date.
   Narration approved ("اوکیه، برو سراغ انیمیشن"). Animation `stories/phone_check_short.py` (Nora + Jess, rig v4; new arm
   pose "phone" in modules/character.py). Final QC PASS; preview v1 sent; waiting for owner's final OK.
 
+- Owner found the finished v1 video weak (Nora suddenly gets legs between scenes; elevator doors close behind her; script
+  not interesting enough). Owner asked ChatGPT with a neutral prompt (topic + Short only) and liked its draft.
+- Owner: "مقاله دیگه رو ول کن" (no extra source) and "اون قانون خودم که تحقیق بورینگش میکنه رو فراموش کن ... مطمین شو
+  تحقیقش بورینگ نکنتش" → **the "no research in Shorts" rule is lifted** (CLAUDE.md updated); research must not make it boring.
+- Brand rule question: it is our channel rule (titles, tags, thumbnails, artwork), not a YouTube rule; saying a brand in
+  narration is allowed by both, so "Instagram" stays spoken, no logo drawn.
+- Script v003 = ChatGPT draft adapted: "uncertainty/unpredictable reward" claim removed (not in the paper we read),
+  replaced by the paper's field experiment (live updates → checks more than doubled, small study); generic follow line
+  replaced by the story-tied one. Waiting for owner OK + recording cost (~475 credits est.).
+
 ### 2026-12-19 · Video 9: hold line after the hook
 - Owner: "اونجایی که میگه why hasn't one single thing changed ... جای یه جمله خالیه که بیننده رو تا اخر ویدیو نگه داره ... طبیعیترینش".
 - Added (v009, one paragraph re-recorded): "And by the time Nora writes hers, you can write yours too." Owner: "اره ... خوبه".

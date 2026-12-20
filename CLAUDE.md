@@ -200,7 +200,10 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   The big-head "chibi" look (dark vignette, huge heads) was tested and rejected (owner, 2026-12-19: "خیلی بد شد").
 - **Keep agreements** (owner, 2026-12-16: "بعضی چیزا رو فراموش میکنی"): every agreement goes into
   `docs/AGREEMENTS.md` the same day; read it at the start of every session and before building anything.
-- **Shorts are pure story, no research block** (owner, 2026-12-16: "قرار دادن تحقیق تو شورت خیلی بورینگش میکنه ...
+- **LIFTED 2026-12-20** (owner: "اون قانون خودم که تحقیق بورینگش میکنه رو فراموش کن ... مطمین شو تحقیقش بورینگ نکنتش"): Shorts MAY
+  include research again, as long as it never makes them boring (one or two surprising lines, a character beat inside,
+  no researcher names, claims only from sources read in full). Old rule kept below for history.
+  **Shorts are pure story, no research block** (owner, 2026-12-16: "قرار دادن تحقیق تو شورت خیلی بورینگش میکنه ...
   کلا داستانی و نکته تو داستان گفته بشه"): no studies, numbers, researchers or charts in a Short. The insight is said
   inside the story, ideally by a character ("Everyone's too busy replaying their own."), and a twist proves it. The
   source can stay in the description. Shorts may be new standalone stories (~45–60 s, new narration, cost approved
