@@ -1,0 +1,14 @@
+# Character voices for dialogue (owner, 2026-12-19, video 9 voice test). The narrator stays Annie K (narrator.yaml).
+# In a script, put {name} right before a quoted line: Jess leans in. {jess}"Did you call about the shop?"
+# The braces are stripped from subtitles; the line is spoken in that character's voice.
+# gain_db: loudness relative to the narrator (raw Annie segments measure ~ -17 LUFS).
+narrator_lufs: -17.0
+characters:
+  nora:     {voice_id: Z3R5wn05IrDiVCyEkUrK, voice_name: Arabella, gain_db: -2.0, note: "owner: 'زنده‌تر ... یه کم بلند' -> 2 dB quieter"}
+  jess:     {voice_id: cgSgspJ2msm6clMCkdW9, voice_name: Jessica, gain_db: 0.0, note: "owner: 'شاید همون a' (not fully happy)"}
+  stranger: {voice_id: iP95p4xoKVk53GoZ742B, voice_name: Chris, gain_db: 0.0, note: "owner chose A"}
+  maria:    {voice_id: Z3R5wn05IrDiVCyEkUrK, voice_name: Arabella, gain_db: -2.0, note: "Short wrong-tab; same voice as Nora"}
+  daniel:   {voice_id: iP95p4xoKVk53GoZ742B, voice_name: Chris, gain_db: 0.0, note: "Short wrong-tab; same voice as the stranger"}
+  lena:     {voice_id: FVQMzxJGPUBtfz1Azdoy, voice_name: Danielle, gain_db: 0.0, note: "owner chose sample 3 (2026-12-19)"}
+  ellie:    {voice_id: EXAVITQu4vr4xnSDxMaL, voice_name: Sarah, gain_db: 0.0, note: "Short ADHD; owner: 'Ellie برای Sarah' (2026-12-19)"}
+  ben:      {voice_id: bIHbv24MWmeRgasZH58o, voice_name: Will, gain_db: 0.0, note: "Short ADHD; owner: 'Ben برای Will' (2026-12-19)"}

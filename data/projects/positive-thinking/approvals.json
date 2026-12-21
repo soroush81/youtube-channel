@@ -1,0 +1,94 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T11:19:01+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v009.md",
+      "sha256": "8d87debbfadf387066fe814663d94f21a7c0ff97641862652ade4db59b81e0c5",
+      "notes": "v009 = v008 + one hold line after 'It starts with \"If.\"': 'And by the time Nora writes hers, you can write yours too.' Owner: 'اره And by the time Nora writes hers, you can write yours too خوبه' (cost ~176 credits quoted)"
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T11:47:20+00:00",
+      "artifact": "data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4",
+      "sha256": "634f5604388b6bd3000b4ec400fd29df9cc572e2b6ad7c106846b65cdcf9b3e0",
+      "notes": "Animated refresh v009 (5:03, tempo 1.25, character voices, hold line). Owner after preview v2: 'خوبه'"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\", script_v002 and narration cost ~2,788 credits)",
+      "at": "2026-12-07T22:36:49+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v002.md",
+      "sha256": "ea4bf7bde9e7da91f18afa31cde8694a8322bd13f0c032b7a4273c33ca4f1fb4",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (script text approved in chat: \"خوبه\"; v003 only adds image directives, text identical to v002)",
+      "at": "2026-12-07T22:54:41+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v003.md",
+      "sha256": "56a6a5dc6b99563e63aaaecab206692f0a9956bcb1481e0ba0ca8d038b9d49fd",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\" after the 720p preview and thumbnail recommendation G main / I test)",
+      "at": "2026-12-07T23:22:22+00:00",
+      "artifact": "data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4",
+      "sha256": "1496ac5507f0ed2bbe1e339c8178f91f050858cee8ba73d0581db2faaf4da5ad",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat: \"خوبه\" after the 720p preview of the tempo-1.15 re-render, 5:59; replaces the 6:50 tempo-1.0 version, kept in approved_v1_tempo1.0/)",
+      "at": "2026-12-08T18:18:22+00:00",
+      "artifact": "data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4",
+      "sha256": "450b113c3a074772d34667bd7b2ecc53cdf74d79c1251e05e9019727e6c07fdb",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T10:16:50+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v007.md",
+      "sha256": "e723394f6f4a63bdf16a6d51c2d9d778efa417ee7f46eabcb7751215f549f81c",
+      "notes": "v007: writing-standard rewrite with character voices. Owner: 1-min voices test approved ('اوکیه، تست رو بساز'), then 'اوکیه، بقیه‌شو ضبط کن' (full recording ~1,900 credits quoted). Refresh requested 2026-12-17/19 ('بکنش الان ... قسمت تحقیقشو کم کنی ... اسم محققا نیاد', 'اسکریپت نویسیتم باید تغییر بدی'). Old approved version kept in approved_v2_tempo1.15/.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T10:39:12+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v008.md",
+      "sha256": "a95107169c1a4ef12eeaa28133f4445c6a12db7477e120c4c923dab69959c5e2",
+      "notes": "v008 = v007 text unchanged + 55 animated scene directives (stories/positive_thinking_anim.py). Owner: '۱.۲۵ خوبه، انیمیشنو بساز'.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T11:19:01+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/positive-thinking/scripts/script_v009.md",
+      "sha256": "8d87debbfadf387066fe814663d94f21a7c0ff97641862652ade4db59b81e0c5",
+      "notes": "v009 = v008 + one hold line after 'It starts with \"If.\"': 'And by the time Nora writes hers, you can write yours too.' Owner: 'اره And by the time Nora writes hers, you can write yours too خوبه' (cost ~176 credits quoted)",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T11:47:20+00:00",
+      "artifact": "data/projects/positive-thinking/exports/positive-thinking_final_16x9.mp4",
+      "sha256": "634f5604388b6bd3000b4ec400fd29df9cc572e2b6ad7c106846b65cdcf9b3e0",
+      "notes": "Animated refresh v009 (5:03, tempo 1.25, character voices, hold line). Owner after preview v2: 'خوبه'",
+      "event": "approved"
+    }
+  ]
+}

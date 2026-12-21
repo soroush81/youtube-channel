@@ -1,0 +1,163 @@
+[
+  {
+    "id": "motion_00_s_hook",
+    "file": "stories/reach_out_short.py",
+    "scene": 0,
+    "source": "animated scene s_hook (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 3.271,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_01_s_aisle_type",
+    "file": "stories/reach_out_short.py",
+    "scene": 1,
+    "source": "animated scene s_aisle_type (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 5.857,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_02_s_delete",
+    "file": "stories/reach_out_short.py",
+    "scene": 2,
+    "source": "animated scene s_delete (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 3.927,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_03_s_cant_see",
+    "file": "stories/reach_out_short.py",
+    "scene": 3,
+    "source": "animated scene s_cant_see (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 2.635,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_04_s_maya",
+    "file": "stories/reach_out_short.py",
+    "scene": 4,
+    "source": "animated scene s_maya (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 10.558,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_05_s_close",
+    "file": "stories/reach_out_short.py",
+    "scene": 5,
+    "source": "animated scene s_close (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 1.795,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_06_s_split",
+    "file": "stories/reach_out_short.py",
+    "scene": 6,
+    "source": "animated scene s_split (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 4.282,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_07_s_tested",
+    "file": "stories/reach_out_short.py",
+    "scene": 7,
+    "source": "animated scene s_tested (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 4.818,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_08_s_hearts",
+    "file": "stories/reach_out_short.py",
+    "scene": 8,
+    "source": "animated scene s_hearts (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 3.8,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_09_s_drift",
+    "file": "stories/reach_out_short.py",
+    "scene": 9,
+    "source": "animated scene s_drift (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 11.774,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_10_s_other_side",
+    "file": "stories/reach_out_short.py",
+    "scene": 10,
+    "source": "animated scene s_other_side (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 10.554,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_11_s_send",
+    "file": "stories/reach_out_short.py",
+    "scene": 11,
+    "source": "animated scene s_send (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 3.231,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_12_s_reply",
+    "file": "stories/reach_out_short.py",
+    "scene": 12,
+    "source": "animated scene s_reply (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 3.053,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "motion_13_s_end",
+    "file": "stories/reach_out_short.py",
+    "scene": 13,
+    "source": "animated scene s_end (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 7.791,
+    "aspect_ratio": "9:16",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "music_bed",
+    "file": "modules/motion_short.py#music_bed",
+    "source": "procedurally generated piano/pad bed",
+    "license": "Original work of The Human Side, generated in code; no third-party material.",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "sound_effects",
+    "file": "modules/motion_short.py#sfx",
+    "source": "synthesized sound effects",
+    "license": "Original work of The Human Side, generated in code; no third-party material.",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  },
+  {
+    "id": "fonts",
+    "file": "assets/fonts",
+    "source": "Nunito, Anton",
+    "license": "OFL (SIL Open Font License)",
+    "created_at": "2026-12-13T15:48:20+00:00"
+  }
+]

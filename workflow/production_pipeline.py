@@ -96,7 +96,13 @@ class Project:
         return rec
 
     def narrate(self, approve_cost: bool = False, tempo: float | None = None) -> Path:
-        script = load_script(self.approved_script())
+        approved = Path(self.approved_script())
+        versions = sorted((self.dir / "scripts").glob("script_v*.md"))
+        if versions and versions[-1].name != approved.name:
+            # 2026-12-13, video 9: a failed approve-script left v003 approved and narrate paid to re-record old text.
+            raise GateError(f"Newest script is {versions[-1].name} but the approved one is {approved.name}: approve "
+                            f"the new version first (no TTS spent).")
+        script = load_script(approved)
         tempo = tempo if tempo is not None else self.data.get("narration_tempo")
         manifest = generate_narration(script, self.dir / "audio", approve=approve_cost, tempo=tempo)
         self._audio_qc(json.loads(Path(manifest).read_text()))
@@ -134,10 +140,10 @@ class Project:
         scenes, storyboard = build_visuals(script, manifest, self.dir / "visuals", aspect)
         self.checkpoint("VISUALS", f"{len(scenes)} scenes", storyboard=str(storyboard))
         # Assembly
-        burn = (aspect == "9:16") if burn_captions is None else burn_captions
+        burn = True if burn_captions is None else burn_captions   # word captions on Shorts and long videos (owner, 2026-12-19)
         tag = f"{'final' if final else 'preview'}_{aspect.replace(':', 'x')}"
         video = render_video(scenes, Path(manifest["audio"]), self.dir / "exports" / f"{self.id}_{tag}.mp4", aspect,
-                             preview=not final, captions=cues if burn else None,
+                             preview=not final, captions=manifest["words"] if burn else None,
                              work_dir=self.dir / "exports" / f"_work_{tag}")
         # scene clips are kept as a cache (exports/_work_*) so later fixes only re-render what changed
         self.checkpoint("ASSEMBLY", f"rendered {video.name}")

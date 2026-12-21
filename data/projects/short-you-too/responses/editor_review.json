@@ -1,0 +1,6 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 97, "naturalness": 96, "american": 100, "spoken": 97, "tone": 96},
+  "issues": [], "revised_paragraphs": [], "meaning_changes": "none",
+  "notes": "Short sentences, natural spoken American English. 'busy with their own' leaves 'spotlight' implied (fine in speech). Research claim: Study 1 of Gilovich, Medvec & Savitsky (2000), estimate 46% vs 23% actual, said as 'about half' / 'about a quarter'; no researcher names by owner's request, source in the description. Opens on the awkward line (dialogue)."
+}

@@ -49,17 +49,23 @@ def request_script(video_id: str, provider_name: str | None = None) -> Path | No
     fmt = proj["format"]
     template = (CONFIG_DIR / "templates" / ("short.md" if fmt == "short" else "long_form.md")).read_text(encoding="utf-8")
     guide = (CONFIG_DIR / "american_english_style_guide.md").read_text(encoding="utf-8")
+    standard = (CONFIG_DIR / "templates" / "writing_standard.md").read_text(encoding="utf-8")
     research = (d / "research" / "research_report.json")
     research_txt = research.read_text(encoding="utf-8") if research.exists() else "(no research report yet — write " \
                                                                                     "without research claims)"
-    system = ("You are the head writer of The Human Side. You write original, cinematic, emotionally honest "
-              "narration in natural American English. You never imitate another creator's style and never "
-              "invent facts.\n\nCHANNEL PROFILE:\n" + yaml.safe_dump(channel_profile(), sort_keys=False)
+    system = ("You are the head writer of The Human Side: an elite psychological storyteller and audience-retention "
+              "strategist. You write original, cinematic, emotionally honest narration in natural American English "
+              "that makes viewers recognise themselves and stay to the last second. You never imitate another "
+              "creator's style and never invent facts.\n\nWRITING STANDARD (every script must meet it):\n" + standard
+              + "\n\nCHANNEL PROFILE:\n" + yaml.safe_dump(channel_profile(), sort_keys=False)
               + "\n\nSTYLE GUIDE:\n" + guide)
     prompt = (template + "\n\n## The idea\n```json\n" + json.dumps(proj["idea"], indent=2) + "\n```\n\n"
               "## Research report (only these sources may be cited)\n```json\n" + research_txt + "\n```\n\n"
               f"Use `video_id: {video_id}` and `idea_id: {proj['idea']['id']}` in the front matter. "
-              "Return only the script in the required Markdown format.")
+              "First write the script brief (hooks, visuals, transitions, sound mood, duration, retention analysis, "
+              "titles) as described in the writing standard, critique the draft against its checklist and rewrite "
+              "weak sections. Return only the final script in the required Markdown format; save the brief to "
+              "responses/script_brief.md.")
     try:
         res = get_provider(provider_name).complete("script", system, prompt, d, "md")
     except PendingResponse as p:
