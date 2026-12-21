@@ -440,5 +440,32 @@
     "pillar": "working-against-ourselves",
     "created_at": "2026-12-20T13:00:00+00:00",
     "similar_to": []
+  },
+  {
+    "id": "psychology-of-overthinking",
+    "working_title": "Psychology of People Who Overthink",
+    "topic": "rumination: replaying 'why' questions when already feeling low; how vs why thinking",
+    "target_audience": "adults who replay conversations and decisions for hours",
+    "viewer_problem": "I can't stop replaying things in my head, and it never gives me an answer.",
+    "emotional_hook": "lying awake asking 'why did I say that?' again and again",
+    "main_takeaway": "Asking 'why' over and over in a low mood feels like solving the problem but usually isn't; a short break, then one concrete 'how / what's my next step' question works better.",
+    "storytelling_angle": "Lena replays one comment from a dinner; the more she asks why, the worse it looks; a short absorbing break, then one concrete next step",
+    "thumbnail_concept": "A ours (AI FLUX) + B plain minimal (PsychToons lesson test)",
+    "format": "long",
+    "estimated_minutes": 9,
+    "research_requirements": [
+      "Nolen-Hoeksema, Wisco & Lyubomirsky (2008) Perspect Psychol Sci 3(5):400-424 (read in full)",
+      "Lyubomirsky & Nolen-Hoeksema (1995) JPSP 69(1):176-190 (read in full)",
+      "Lyubomirsky, Kasri & Zehm (2003) Cogn Ther Res 27(3):309-330 (read in full)",
+      "Watkins (2008) Psychol Bull 134(2):163-206 (body text read)"
+    ],
+    "originality_notes": "One test long video (owner OK 2026-12-20, exception to 'long only from a winning Short'). Angle differs from video 7 (fake scenarios): replaying the past + why vs how.",
+    "evergreen_score": 9,
+    "status": "research",
+    "pillar": "working-against-ourselves",
+    "created_at": "2026-12-21T10:01:00+00:00",
+    "similar_to": [
+      "why-we-imagine-fake-scenarios"
+    ]
   }
 ]
