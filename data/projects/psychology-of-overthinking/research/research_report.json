@@ -10,7 +10,7 @@
    "publisher": "Psychological Bulletin 134(2), 163-206 (2008). Body text read on PMC2672052 (tables not read).",
    "authors": "Edward R. Watkins",
    "year": 2008,
-   "evidence_level": "review",
+   "evidence_level": "emerging",
    "notes": "Author calls it a preliminary framework; experiments are as described by the review. Narrate as 'researchers', no names.",
    "verified": true,
    "verified_by": "Claude (body text read, Dec 21 2026)"
@@ -23,7 +23,7 @@
    "publisher": "Perspectives on Psychological Science 3(5), 400-424 (2008). Full text read (PDF, author's site).",
    "authors": "Susan Nolen-Hoeksema, Blair E. Wisco, Sonja Lyubomirsky",
    "year": 2008,
-   "evidence_level": "review",
+   "evidence_level": "established",
    "notes": "Avoidance/'mountain of evidence' function is the authors' hypothesis: say 'researchers suggest'. Effects mostly in people already feeling low. No disorder lists in the narration; care line.",
    "verified": true,
    "verified_by": "Claude (full-text read, Dec 21 2026)"
@@ -36,7 +36,7 @@
    "publisher": "Journal of Personality and Social Psychology 69(1), 176-190 (1995). Full text read (scanned PDF, author's site).",
    "authors": "Sonja Lyubomirsky, Susan Nolen-Hoeksema",
    "year": 1995,
-   "evidence_level": "experimental",
+   "evidence_level": "established",
    "notes": "Mildly-moderately low-mood US students, not clinical. Say 'when you're already feeling low'.",
    "verified": true,
    "verified_by": "Claude (full-text read, Dec 21 2026)"
@@ -49,7 +49,7 @@
    "publisher": "Cognitive Therapy and Research 27(3), 309-330 (2003). Full text read (PDF, author's site).",
    "authors": "Sonja Lyubomirsky, Fazilet Kasri, Keri Zehm",
    "year": 2003,
-   "evidence_level": "experimental",
+   "evidence_level": "emerging",
    "notes": "Say 'in one study ... about a third of the time' (37%). Students, no time limits, not clinical.",
    "verified": true,
    "verified_by": "Claude (full-text read, Dec 21 2026)"
