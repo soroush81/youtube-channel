@@ -32,7 +32,7 @@
       "style": "AI FLUX navy night (thumbnail_concepts.json: character)",
       "text": "STILL REPLAYING?",
       "file": "data/projects/psychology-of-overthinking/thumbnails/ai/character_thumb_v1.png",
-      "role": "main (Claude's recommendation)",
+      "role": "test (Claude's suggestion as the A/B partner)",
       "concept": "Lena awake under a thought cloud replaying the dinner table on a loop; sailboat puzzle on the nightstand. True to the story."
     },
     {
@@ -42,7 +42,7 @@
       "style": "plain white minimal (PsychToons test, AGREEMENTS 2026-12-20)",
       "text": "WHY? WHY? WHY?",
       "file": "data/projects/psychology-of-overthinking/thumbnails/ai/white_thumb_v1.png",
-      "role": "test",
+      "role": "main (owner: '۴ از همه بهتره', 2026-12-24)",
       "concept": "One figure, a tangled scribble, the why loop. True."
     },
     {

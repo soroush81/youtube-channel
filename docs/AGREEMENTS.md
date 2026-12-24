@@ -231,3 +231,5 @@ Open items first. When one is done, move it to "Done" with the date.
   بده"); v003 merged 7 lines from an owner-supplied draft ("اوکی"); v004 from the owner's editing prompt ("اگه موافقی انجامش بده").
   Length ~8.5 min kept on purpose for this test ("اوکی همین خوبه", after I explained viewers watch ~2:10 whatever the length):
   compare watch time and % after release. Script v004 approved; mid-video CTA intentionally removed (owner's prompt).
+- 2026-12-24: Overthinking: narration approved ("اوکی"); thumbnails: owner picked the plain-white minimal one as best ("۴ از
+  همه بهتره") -> main; the AI navy "STILL REPLAYING?" is the Test & Compare partner. Data point for the PsychToons test.
