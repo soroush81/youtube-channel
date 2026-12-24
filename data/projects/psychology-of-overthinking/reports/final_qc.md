@@ -1,0 +1,117 @@
+# Final QC — PASS
+
+- Video: `/home/user/youtube-channel/data/projects/psychology-of-overthinking/exports/psychology-of-overthinking_final_16x9.mp4` (16:9, final)
+- Duration: 8.54 min · Production cost: $0.80
+- Approval: awaiting human approval
+
+## Issues
+
+- **minor** [subtitles] cue 7: reading speed 24.2 chars/s
+- **minor** [subtitles] cue 14: reading speed 22.7 chars/s
+- **minor** [subtitles] cue 16: reading speed 22.6 chars/s
+- **minor** [subtitles] cue 21: reading speed 20.5 chars/s
+- **minor** [subtitles] cue 23: reading speed 23.3 chars/s
+- **minor** [subtitles] cue 25: reading speed 20.9 chars/s
+- **minor** [subtitles] cue 37: reading speed 20.8 chars/s
+- **minor** [subtitles] cue 46: reading speed 23.6 chars/s
+- **minor** [subtitles] cue 47: reading speed 20.7 chars/s
+- **minor** [subtitles] cue 53: reading speed 20.2 chars/s
+- **minor** [subtitles] cue 54: reading speed 20.2 chars/s
+- **minor** [subtitles] cue 58: reading speed 23.7 chars/s
+- **minor** [subtitles] cue 63: reading speed 23.1 chars/s
+- **minor** [subtitles] cue 64: reading speed 21.3 chars/s
+- **minor** [subtitles] cue 66: reading speed 20.7 chars/s
+- **minor** [subtitles] cue 75: reading speed 24.1 chars/s
+- **minor** [subtitles] cue 94: reading speed 21.2 chars/s
+- **minor** [subtitles] cue 105: reading speed 20.0 chars/s
+- **minor** [subtitles] cue 107: reading speed 21.3 chars/s
+- **minor** [subtitles] cue 112: reading speed 21.9 chars/s
+- **minor** [subtitles] cue 114: reading speed 20.3 chars/s
+- **minor** [subtitles] cue 118: reading speed 25.3 chars/s
+- **minor** [subtitles] cue 125: reading speed 20.3 chars/s
+- **minor** [subtitles] cue 126: reading speed 21.1 chars/s
+- **minor** [subtitles] cue 147: reading speed 20.1 chars/s
+- **minor** [subtitles] cue 148: reading speed 20.2 chars/s
+- **minor** [subtitles] cue 187: reading speed 20.8 chars/s
+- **minor** [subtitles] cue 205: reading speed 25.6 chars/s
+- **minor** [subtitles] cue 212: reading speed 20.9 chars/s
+- **minor** [subtitles] cue 218: reading speed 21.4 chars/s
+- **minor** [subtitles] cue 221: reading speed 22.1 chars/s
+- **minor** [thumbnail] Low contrast (3.29:1, want ≥ 4.5:1).
+- **major** [compliance:medical_claims] “diagnosis” … "health professional can really help. That's not a diagnosis. Just a good next step.  That night, Lena is asle"
+- **major** [compliance:medical_claims] “diagnose” … "ot medical or mental health advice and it doesn't diagnose anyone. If repeating thoughts are taking over you"
+
+## Human checklist (not automated)
+
+- [ ] Watched the full video once without pausing — it is meaningful, not filler.
+- [ ] The story and insight are original; nothing imitates another creator.
+- [ ] Every research claim matches its source; nothing is overstated.
+- [ ] Narration pronunciation is correct throughout (names, terms, heteronyms).
+- [ ] Visuals support the emotion of each moment; nothing feels repetitive.
+- [ ] Title, thumbnail and description are honest about what the video delivers.
+- [ ] Decided on YouTube's 'altered or synthetic content' (AI use) setting.
+- [ ] Legal: every 'major' item in reports/compliance.md was reviewed and is fine in context (or fixed).
+- [ ] Legal: no real private person is identifiable; real people named are cited researchers, described accurately.
+- [ ] Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.
+- [ ] Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line.
+
+## Assets
+
+- bg_16x9_000_illus_hook: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_001_illus_rewind: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_002_illus_dinner: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_003_illus_comment: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_004_illus_halfsec: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_005_illus_viewers: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_006_illus_hold: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_007_illus_rounds: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_008_illus_rounds: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_009_illus_rounds: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_010_illus_wrong: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_011_illus_detective: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_012_illus_channels: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_013_illus_lab: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_014_illus_cards: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_015_illus_darker: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_016_illus_hopes: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_017_illus_onemore: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_018_illus_problems: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_019_illus_drafts: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_020_illus_drafts: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_021_illus_seven: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_022_illus_door: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_023_illus_trap: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_024_illus_odd: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_025_illus_tease: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_026_illus_morning: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_027_illus_focus: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_028_illus_desk: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_029_illus_ties: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_030_illus_boat: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_031_illus_lifted: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_032_illus_eight: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_033_illus_evening: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_034_illus_puzzle: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_035_illus_catch: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_036_illus_reset: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_037_illus_doors: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_038_illus_reflect: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_039_illus_planning: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_040_illus_step1: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_041_illus_step2: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_042_illus_step3: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_043_illus_boring: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_044_illus_typing: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_045_illus_send: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_046_illus_send: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_047_illus_reply: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_048_illus_gold: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_049_illus_honest: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_050_illus_tips: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_051_illus_tips: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_052_illus_tips: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_053_illus_care: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_054_illus_asleep: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_055_illus_story: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_056_illus_story: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_16x9_057_illus_follow: Original illustration drawn for The Human Side (SVG character kit); no third-party material.

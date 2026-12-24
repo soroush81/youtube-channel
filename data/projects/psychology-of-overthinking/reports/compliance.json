@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T22:16:22+00:00",
+  "checked_at": "2026-12-24T23:19:04+00:00",
   "result": "PASS",
   "issues": [
     {
@@ -7,10 +7,21 @@
       "area": "medical_claims",
       "message": "“diagnosis” … \"health professional can really help. That's not a diagnosis. Just a good next step.  That night, Lena is asle\"",
       "where": "narration"
+    },
+    {
+      "severity": "major",
+      "area": "medical_claims",
+      "message": "“diagnose” … \"ot medical or mental health advice and it doesn't diagnose anyone. If repeating thoughts are taking over you\"",
+      "where": "description"
     }
   ],
   "checked_places": [
-    "narration"
+    "description",
+    "narration",
+    "pinned comment",
+    "tags",
+    "thumbnail text",
+    "title"
   ],
   "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
 }
