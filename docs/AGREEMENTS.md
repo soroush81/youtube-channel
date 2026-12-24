@@ -227,3 +227,7 @@ Open items first. When one is done, move it to "Done" with the date.
   Short". Pitch first (3 candidates with search numbers), no work before the owner picks. Owner's note on the analysis:
   "73k" is not "only" for us (our videos get ~10 views): compare competitors' numbers to their own channel, and say so.
 
+- 2026-12-24: Overthinking test video (psychology-of-overthinking): owner OK'd the angle and asked for the script ("خوب اسکریپتو
+  بده"); v003 merged 7 lines from an owner-supplied draft ("اوکی"); v004 from the owner's editing prompt ("اگه موافقی انجامش بده").
+  Length ~8.5 min kept on purpose for this test ("اوکی همین خوبه", after I explained viewers watch ~2:10 whatever the length):
+  compare watch time and % after release. Script v004 approved; mid-video CTA intentionally removed (owner's prompt).

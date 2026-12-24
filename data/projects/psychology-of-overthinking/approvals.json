@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: 'اوکی همین خوبه', 2026-12-24, script_v004 incl. ~8.5 min length)",
+      "at": "2026-12-24T21:53:20+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md",
+      "sha256": "7242aa5122a684ea8714424b47713504f9169b7e609d7031513f1d9651d4855e",
+      "notes": ""
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: 'اوکی همین خوبه', 2026-12-24, script_v004 incl. ~8.5 min length)",
+      "at": "2026-12-24T21:53:20+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md",
+      "sha256": "7242aa5122a684ea8714424b47713504f9169b7e609d7031513f1d9651d4855e",
+      "notes": "",
+      "event": "approved"
+    }
+  ]
+}
