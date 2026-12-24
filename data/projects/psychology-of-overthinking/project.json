@@ -58,6 +58,18 @@
       "stage": "ENGLISH_QC",
       "event": "AWAITING_EDITOR_REVIEW",
       "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-24T21:46:49+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-24T21:47:26+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md"
     }
   ]
 }
