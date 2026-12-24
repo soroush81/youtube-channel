@@ -52,6 +52,12 @@
       "stage": "ENGLISH_QC",
       "event": "AWAITING_EDITOR_REVIEW",
       "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-24T21:43:17+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v003.md"
     }
   ]
 }

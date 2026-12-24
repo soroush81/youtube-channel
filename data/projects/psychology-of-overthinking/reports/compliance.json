@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-24T20:44:52+00:00",
+  "checked_at": "2026-12-24T21:43:18+00:00",
   "result": "PASS",
   "issues": [
     {
       "severity": "major",
       "area": "medical_claims",
-      "message": "“diagnosis” … \"g to a professional can really help. That's not a diagnosis. Just a good next step.  That night, Lena is asle\"",
+      "message": "“diagnosis” … \"health professional can really help. That's not a diagnosis. Just a good next step.  That night, Lena is asle\"",
       "where": "narration"
     }
   ],

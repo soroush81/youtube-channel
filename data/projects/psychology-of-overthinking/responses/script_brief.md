@@ -10,7 +10,7 @@
 "It hasn't yet." Hook 2 is used later as the line that names the half-second pause.
 
 ## 3. Script
-`scripts/script_v002.md` (~1,295 words incl. dialogue, ~7.4 min at the tempo-1.2 speed).
+`scripts/script_v003.md` (~1,390 words incl. dialogue, ~7.9 min; v002 + 7 lines from the owner-supplied draft at the tempo-1.2 speed).
 
 ## 4. Visual ideas per scene
 - Hook: dark bedroom, Lena with a replay bubble of the birthday dinner; sailboat puzzle on the nightstand (quiet plant).
