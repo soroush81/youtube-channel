@@ -234,5 +234,61 @@
     "seconds": 2.4
    }
   ]
+ },
+ "2026-12-24": {
+  "neurons_estimated": 625.2,
+  "images": 4,
+  "calls": [
+   {
+    "time": "2026-12-24T22:01:59+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/psychology-of-overthinking/thumbnails/ai/character_art_v1.png",
+    "ok": true,
+    "seconds": 2.8
+   },
+   {
+    "time": "2026-12-24T22:02:03+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/psychology-of-overthinking/thumbnails/ai/metaphor_art_v1.png",
+    "ok": true,
+    "seconds": 2.8
+   },
+   {
+    "time": "2026-12-24T22:02:06+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 0,
+    "out": "data/projects/psychology-of-overthinking/thumbnails/ai/emotion_art_v1.png",
+    "ok": false,
+    "error": "HTTP 400"
+   },
+   {
+    "time": "2026-12-24T22:02:17+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/psychology-of-overthinking/thumbnails/ai/emotion_art_v1.png",
+    "ok": true,
+    "seconds": 2.9
+   },
+   {
+    "time": "2026-12-24T22:02:51+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/psychology-of-overthinking/thumbnails/ai/white_art_v1.png",
+    "ok": true,
+    "seconds": 3.1
+   }
+  ]
  }
 }

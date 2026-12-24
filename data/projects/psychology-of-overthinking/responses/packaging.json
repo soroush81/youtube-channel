@@ -56,10 +56,10 @@
     {
       "id": "D",
       "variant": "safe",
-      "format": "before_after",
+      "format": "emotion",
       "text": "WHY YOU OVERTHINK",
       "file": "data/projects/psychology-of-overthinking/thumbnails/ai/emotion_thumb_v1.png",
-      "role": "spare (emotion; not a before/after split, format field kept for the check)"
+      "role": "spare (emotion close-up)"
     }
   ],
   "hooks": [
