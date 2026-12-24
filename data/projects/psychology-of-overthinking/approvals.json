@@ -2,10 +2,10 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (approved in chat: 'اوکی همین خوبه', 2026-12-24, script_v004 incl. ~8.5 min length)",
-      "at": "2026-12-24T21:53:20+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md",
-      "sha256": "7242aa5122a684ea8714424b47713504f9169b7e609d7031513f1d9651d4855e",
+      "approved_by": "Channel owner (script text approved in chat 'اوکی همین خوبه' 2026-12-24 as v004; v005 adds only image directives, text unchanged; animation go-ahead 'اوکی')",
+      "at": "2026-12-24T22:16:36+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v005.md",
+      "sha256": "f2656d4b6486a87f0c79846d4cbd1ad8fb1a160aedc0230e7b4a42a7edea021e",
       "notes": ""
     }
   },
@@ -16,6 +16,15 @@
       "at": "2026-12-24T21:53:20+00:00",
       "artifact": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md",
       "sha256": "7242aa5122a684ea8714424b47713504f9169b7e609d7031513f1d9651d4855e",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (script text approved in chat 'اوکی همین خوبه' 2026-12-24 as v004; v005 adds only image directives, text unchanged; animation go-ahead 'اوکی')",
+      "at": "2026-12-24T22:16:36+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v005.md",
+      "sha256": "f2656d4b6486a87f0c79846d4cbd1ad8fb1a160aedc0230e7b4a42a7edea021e",
       "notes": "",
       "event": "approved"
     }

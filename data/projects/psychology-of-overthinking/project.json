@@ -27,7 +27,7 @@
       "why-we-imagine-fake-scenarios"
     ]
   },
-  "stage": "AUDIO_QC",
+  "stage": "SCRIPT_APPROVED",
   "created_at": "2026-12-21T10:01:00+00:00",
   "history": [
     {
@@ -93,6 +93,29 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 511.329
+    },
+    {
+      "ts": "2026-12-24T22:16:23+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v005.md"
+    },
+    {
+      "ts": "2026-12-24T22:16:35+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v005.md"
+    },
+    {
+      "ts": "2026-12-24T22:16:35+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-24T22:16:36+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (script text approved in chat 'اوکی همین خوبه' 2026-12-24 as v004; v005 adds only image directives, text unchanged; animation go-ahead 'اوکی')",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v005.md"
     }
   ],
   "narration_tempo": 1.2
