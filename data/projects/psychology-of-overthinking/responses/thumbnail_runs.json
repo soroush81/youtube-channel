@@ -1,0 +1,47 @@
+[
+ {
+  "key": "character",
+  "type": "character-driven",
+  "art": "data/projects/psychology-of-overthinking/thumbnails/ai/character_art_v1.png",
+  "thumb": "data/projects/psychology-of-overthinking/thumbnails/ai/character_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.078,
+   "title_area_dark": true,
+   "title_area_busyness": 0.001,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: a young woman (a young woman with dark brown hair tied in a messy bun, a few loose strands, light skin, wearing a soft lavender sweater) lies awake in bed in a cozy dark navy bedroom at night, the blanket pulled up to her chin, eyes wide open, worried, looking up. A warm glowing bedside lamp at the far left edge. Above her a big soft purple thought cloud holds a tiny restaurant table with a birthday cake and two wine glasses, with a circular rewind arrow around it. On the nightstand a small half-finished jigsaw puzzle of a sailboat. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "metaphor",
+  "type": "symbolic metaphor",
+  "art": "data/projects/psychology-of-overthinking/thumbnails/ai/metaphor_art_v1.png",
+  "thumb": "data/projects/psychology-of-overthinking/thumbnails/ai/metaphor_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.148,
+   "title_area_dark": true,
+   "title_area_busyness": 0.001,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: In a dark navy night room lit by a warm lamp glow, a young woman (a young woman with dark brown hair tied in a messy bun, a few loose strands, light skin, wearing a soft lavender sweater) sits hugging her knees on the floor, looking tired and worried, inside a big loose tangled loop of glowing yellow thread that circles around her and twists into the shape of a huge question mark above her head. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "emotion",
+  "type": "emotion-driven",
+  "art": "data/projects/psychology-of-overthinking/thumbnails/ai/emotion_art_v1.png",
+  "thumb": "data/projects/psychology-of-overthinking/thumbnails/ai/emotion_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.071,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0009,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: Medium close-up, placed in the far LEFT third of the frame only, of a young woman (a young woman with dark brown hair tied in a messy bun, a few loose strands, light skin, wearing a soft lavender sweater) sitting in bed in a dark navy room at night, holding a phone with both hands, the screen light glowing on her anxious face, eyebrows raised, a small worried frown. A soft purple thought cloud behind her head holds several small crossed-out message bubbles. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ }
+]

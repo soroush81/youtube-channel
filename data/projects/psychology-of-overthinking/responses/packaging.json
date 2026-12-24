@@ -29,15 +29,37 @@
       "id": "A",
       "variant": "safe",
       "format": "metaphor",
+      "style": "AI FLUX navy night (thumbnail_concepts.json: character)",
       "text": "STILL REPLAYING?",
-      "concept": "AI FLUX picture: Lena in bed at night under a looping replay bubble of a dinner table; true to the story."
+      "file": "data/projects/psychology-of-overthinking/thumbnails/ai/character_thumb_v1.png",
+      "role": "main (Claude's recommendation)",
+      "concept": "Lena awake under a thought cloud replaying the dinner table on a loop; sailboat puzzle on the nightstand. True to the story."
     },
     {
       "id": "B",
       "variant": "bold",
       "format": "plain_minimal",
+      "style": "plain white minimal (PsychToons test, AGREEMENTS 2026-12-20)",
       "text": "WHY? WHY? WHY?",
-      "concept": "PsychToons-style test: white background, one simple figure, a tangled thought scribble; true: the 'why' loop."
+      "file": "data/projects/psychology-of-overthinking/thumbnails/ai/white_thumb_v1.png",
+      "role": "test",
+      "concept": "One figure, a tangled scribble, the why loop. True."
+    },
+    {
+      "id": "C",
+      "variant": "bold",
+      "format": "metaphor",
+      "text": "WHY? WHY? WHY?",
+      "file": "data/projects/psychology-of-overthinking/thumbnails/ai/metaphor_thumb_v1.png",
+      "role": "spare"
+    },
+    {
+      "id": "D",
+      "variant": "safe",
+      "format": "before_after",
+      "text": "WHY YOU OVERTHINK",
+      "file": "data/projects/psychology-of-overthinking/thumbnails/ai/emotion_thumb_v1.png",
+      "role": "spare (emotion; not a before/after split, format field kept for the check)"
     }
   ],
   "hooks": [

@@ -1,0 +1,33 @@
+{
+ "video": "Psychology of People Who Overthink",
+ "insight": "Viewers replay one small moment for hours (Lena: half a second of silence after her comment at a dinner); the video shows why asking 'why' over and over makes it look worse, and the break + 'what's my next step' fix.",
+ "concepts": [
+  {
+   "key": "character",
+   "type": "character-driven",
+   "idea": "Lena awake in bed at night under a thought cloud that replays the dinner table on a loop.",
+   "scene": "a young woman (a young woman with dark brown hair tied in a messy bun, a few loose strands, light skin, wearing a soft lavender sweater) lies awake in bed in a cozy dark navy bedroom at night, the blanket pulled up to her chin, eyes wide open, worried, looking up. A warm glowing bedside lamp at the far left edge. Above her a big soft purple thought cloud holds a tiny restaurant table with a birthday cake and two wine glasses, with a circular rewind arrow around it. On the nightstand a small half-finished jigsaw puzzle of a sailboat.",
+   "line1": "STILL",
+   "line2": "REPLAYING?",
+   "references": []
+  },
+  {
+   "key": "metaphor",
+   "type": "symbolic metaphor",
+   "idea": "Lena sitting inside a tangled loop of thread shaped like a question mark.",
+   "scene": "In a dark navy night room lit by a warm lamp glow, a young woman (a young woman with dark brown hair tied in a messy bun, a few loose strands, light skin, wearing a soft lavender sweater) sits hugging her knees on the floor, looking tired and worried, inside a big loose tangled loop of glowing yellow thread that circles around her and twists into the shape of a huge question mark above her head.",
+   "line1": "WHY? WHY?",
+   "line2": "WHY?",
+   "references": []
+  },
+  {
+   "key": "emotion",
+   "type": "emotion-driven",
+   "idea": "Close-up of Lena holding her phone at 2 a.m., face lit by the screen, anxious.",
+   "scene": "Medium close-up, placed in the far LEFT third of the frame only, of a young woman (a young woman with dark brown hair tied in a messy bun, a few loose strands, light skin, wearing a soft lavender sweater) sitting in bed in a dark navy room at night, holding a phone with both hands, the screen light glowing on her anxious face, eyebrows raised, a small worried frown. A soft purple thought cloud behind her head holds several small crossed-out message bubbles.",
+   "line1": "WHY YOU",
+   "line2": "OVERTHINK",
+   "references": []
+  }
+ ]
+}
