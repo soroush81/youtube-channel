@@ -254,7 +254,7 @@ def phone_big(x, y, s, msgs, k=1.0, typing=0.0, dots=0.0, sent=False, cross=()) 
            text(x - w / 2 + 140 * s, y - h / 2 + 90 * s, "Jess", 34 * s, INK, anchor="start", weight=900)]
     yy = y - h / 2 + 190 * s
     for i, (m, side) in enumerate(msgs):
-        lines = _wrap(m, 20)
+        lines = _wrap(m, 20) or [" "]
         bw = max(len(ln) for ln in lines) * 17 * s + 50 * s
         bh = len(lines) * 40 * s + 30 * s
         bx = x + w / 2 - 50 * s - bw if side == "me" else x - w / 2 + 50 * s
