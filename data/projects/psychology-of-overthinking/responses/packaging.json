@@ -1,0 +1,61 @@
+{
+  "concept": "Lena replays one sentence from a friend's birthday dinner all night; research shows that asking 'why' over and over while already low makes things look worse and blocks action, while a short absorbing break and one concrete 'how' question help.",
+  "pillar": "working-against-ourselves",
+  "viewer_promise": "Understand why replaying things in your head never gives you the answer, and the one question that gets you out of the loop.",
+  "search_check": {
+    "keyword": "psychology of overthinking",
+    "monthly_searches": 96000,
+    "competition": 41,
+    "trend": "-54%",
+    "source": "vidIQ keyword research, 2026-12-21 (also: overthinking ~2.1M comp 69; why do i overthink ~56k comp 39)"
+  },
+  "titles": [
+    {
+      "text": "Psychology of People Who Overthink",
+      "type": "search"
+    },
+    {
+      "text": "Why You Replay Conversations in Your Head (Overthinking)",
+      "type": "search"
+    },
+    {
+      "text": "Why Some People Can't Stop Overthinking",
+      "type": "browse"
+    }
+  ],
+  "chosen_title": "Psychology of People Who Overthink",
+  "thumbnails": [
+    {
+      "id": "A",
+      "variant": "safe",
+      "format": "metaphor",
+      "text": "STILL REPLAYING?",
+      "concept": "AI FLUX picture: Lena in bed at night under a looping replay bubble of a dinner table; true to the story."
+    },
+    {
+      "id": "B",
+      "variant": "bold",
+      "format": "plain_minimal",
+      "text": "WHY? WHY? WHY?",
+      "concept": "PsychToons-style test: white background, one simple figure, a tangled thought scribble; true: the 'why' loop."
+    }
+  ],
+  "hooks": [
+    "It's 1:14 a.m., and Lena is still at the dinner. The dinner ended five hours ago.",
+    "Half a second. Lena has been living inside it all night.",
+    "Lena said one sentence at dinner. She's said it in her head two hundred times since."
+  ],
+  "chosen_hook": 0,
+  "opening_scene": [
+    {
+      "t": "0:00-0:08",
+      "visual": "Lena awake in bed, replay bubble of a dinner",
+      "line": "It's 1:14 a.m., and Lena is still at the dinner.",
+      "job": "tension in the first line"
+    }
+  ],
+  "ctas": [
+    "If you've ever replayed one sentence all night, this channel is for you. Follow."
+  ],
+  "why_it_works": "Huge 'being seen' topic (overthinking ~2.1M searches); title in the low-competition phrase; the half-second pause is a concrete, drawable loop with a twist payoff."
+}
