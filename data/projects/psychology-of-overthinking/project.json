@@ -88,5 +88,6 @@
       "event": "approved by Channel owner (approved in chat: 'اوکی همین خوبه', 2026-12-24, script_v004 incl. ~8.5 min length)",
       "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md"
     }
-  ]
+  ],
+  "narration_tempo": 1.2
 }
