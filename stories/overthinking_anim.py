@@ -538,7 +538,8 @@ def s_problems(t):
     for i, (lb, v, col) in enumerate([("WHY", 0.42, RED), ("OTHERS", 0.62, "#7a8a96"), ("OTHERS", 0.64, "#7a8a96"), ("OTHERS", 0.65, "#7a8a96")]):
         x = 980 + i * 150
         hgt = 300 * v * gk
-        body.append(f'<rect x="{x}" y="{780 - hgt}" width="100" height="{hgt}" rx="10" fill="{col}"/>'
+        body.append(f'<rect x="{x}" y="{780 - 300 * v}" width="100" height="{300 * v}" rx="10" fill="none" stroke="#9aa8b4" stroke-width="5" stroke-dasharray="14 10"/>'
+                    f'<rect x="{x}" y="{780 - hgt}" width="100" height="{hgt}" rx="10" fill="{col}"/>'
                     + text(x + 50, 820, lb, 26, INK, weight=900))
     return doc(cam("".join(body), push(t, a, a + 10, 1.0, 1.03)))
 
@@ -779,7 +780,7 @@ def lena_at_puzzle(t, frac, expr="calm", bubble_k=1.0, dark=0.4, hands=True, ext
             '<rect x="560" y="800" width="560" height="26" rx="10" fill="#8a6d58"/><rect x="600" y="826" width="20" height="200" fill="#6b5240"/><rect x="1060" y="826" width="20" height="200" fill="#6b5240"/>',
             puzzle(840, 760, 0.9, frac), extra]
     if bubble_k > 0.01:
-        body.append(bubble(400, 220, 520 * bubble_k + 80, 320 * bubble_k + 50, t, dark=dark, pause=0.6, tail=(640, 380)))
+        body.append(bubble(480, 330, 480 * bubble_k + 80, 290 * bubble_k + 50, t, dark=dark, pause=0.6, tail=(640, 430)))
     return "".join(body)
 
 
