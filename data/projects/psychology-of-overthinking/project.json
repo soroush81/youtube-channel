@@ -27,7 +27,7 @@
       "why-we-imagine-fake-scenarios"
     ]
   },
-  "stage": "VISUALS",
+  "stage": "FINAL_APPROVED",
   "created_at": "2026-12-21T10:01:00+00:00",
   "history": [
     {
@@ -149,6 +149,22 @@
       "stage": "VISUALS",
       "event": "58 scenes",
       "storyboard": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-12-25T00:19:54+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered psychology-of-overthinking_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-25T00:20:33+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/exports/psychology-of-overthinking_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-25T00:20:50+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved preview v2 in chat 2026-12-25: 'اوکیه، دو تا نکته رو درست کن و بسته رو آماده کن'; the two fixes = puzzle-scene bubble framing + chart outlines, re-rendered, final QC PASS)"
     }
   ],
   "narration_tempo": 1.2

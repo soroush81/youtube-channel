@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v005.md",
       "sha256": "f2656d4b6486a87f0c79846d4cbd1ad8fb1a160aedc0230e7b4a42a7edea021e",
       "notes": ""
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved preview v2 in chat 2026-12-25: 'اوکیه، دو تا نکته رو درست کن و بسته رو آماده کن'; the two fixes = puzzle-scene bubble framing + chart outlines, re-rendered, final QC PASS)",
+      "at": "2026-12-25T00:20:49+00:00",
+      "artifact": "data/projects/psychology-of-overthinking/exports/psychology-of-overthinking_final_16x9.mp4",
+      "sha256": "49c096f26730ce8099a787a42aabd48d5ec89cad93225964447834220ec9ec14",
+      "notes": ""
     }
   },
   "log": [
@@ -25,6 +33,15 @@
       "at": "2026-12-24T22:16:36+00:00",
       "artifact": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v005.md",
       "sha256": "f2656d4b6486a87f0c79846d4cbd1ad8fb1a160aedc0230e7b4a42a7edea021e",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved preview v2 in chat 2026-12-25: 'اوکیه، دو تا نکته رو درست کن و بسته رو آماده کن'; the two fixes = puzzle-scene bubble framing + chart outlines, re-rendered, final QC PASS)",
+      "at": "2026-12-25T00:20:49+00:00",
+      "artifact": "data/projects/psychology-of-overthinking/exports/psychology-of-overthinking_final_16x9.mp4",
+      "sha256": "49c096f26730ce8099a787a42aabd48d5ec89cad93225964447834220ec9ec14",
       "notes": "",
       "event": "approved"
     }

@@ -233,3 +233,4 @@ Open items first. When one is done, move it to "Done" with the date.
   compare watch time and % after release. Script v004 approved; mid-video CTA intentionally removed (owner's prompt).
 - 2026-12-24: Overthinking: narration approved ("اوکی"); thumbnails: owner picked the plain-white minimal one as best ("۴ از
   همه بهتره") -> main; the AI navy "STILL REPLAYING?" is the Test & Compare partner. Data point for the PsychToons test.
+- 2026-12-25: Overthinking final approved ("اوکیه، دو تا نکته رو درست کن و بسته رو آماده کن"); real narration cost 3,625 credits (estimate 4,198); proposed release Sat 2027-01-16; evaluate the plain-white thumbnail and long identity topic after 7 days.

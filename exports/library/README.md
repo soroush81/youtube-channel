@@ -13,3 +13,4 @@ Nothing is uploaded automatically. Upload whenever you want; spacing them out is
 | 8 | [08_adhd-just-focus](08_adhd-just-focus/) | Why "Just Focus" Doesn't Work (ADHD) | Approved 2026-12-05, not uploaded yet |
 | 9 | [09_positive-thinking](09_positive-thinking/) | Why Positive Thinking Doesn't Work (And What Does) | Animated refresh approved 2026-12-19 (5:03, tempo 1.25; old 5:59 version in approved_v2_tempo1.15); replaces the old upload; proposed Sat 2027-01-09 |
 | 10 | [10_time-speeds-up](10_time-speeds-up/) | Why Time Speeds Up as You Get Older | Final approved 2026-12-19 (4:49, new art direction: rig v4 + Warm Cinematic Modern); proposed Sat 2026-12-26 19:00 NL; thumbnail metaphor main, emotion test |
+| 11 | [11_psychology-of-overthinking](11_psychology-of-overthinking/) | Psychology of People Who Overthink | Test video (PsychToons lesson). Final approved 2026-12-25 (8:33, tempo 1.2); proposed Sat 2027-01-16 19:00 NL; thumbnail plain-white main, AI navy test |

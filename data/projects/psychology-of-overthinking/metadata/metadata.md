@@ -34,18 +34,18 @@ Sources
 
 Chapters
 0:00 One sentence at dinner
-0:13 Why can't she let it go?
-0:37 Round one, five, twelve
-0:57 The half-second pause
+0:13 What she said at dinner
+0:37 If you overthink, you know this
+0:57 Round one, five, twelve
 1:41 What 8 minutes of 'why' does
-2:22 Seven drafts, zero sent
+2:22 Weaker answers, seven drafts
 2:51 Why overthinkers don't act
 3:37 The morning after
-3:47 Good mood, no harm
+3:47 Reading the same page twice
 4:23 The twist: a boat and a bus
-5:03 Why vs how
+5:03 The break isn't the fix: why vs how
 5:50 Lena tries three steps
-7:03 Three small things
+7:03 Honest limits, three small things
 8:00 It's the story you build
 
 Narration voice generated with ElevenLabs from an original script written for The Human Side. Illustrations are original artwork.
