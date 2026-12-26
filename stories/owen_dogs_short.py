@@ -661,7 +661,7 @@ def window_of(name: str) -> tuple[float, float]:
 
 
 def _render(name: str) -> str:
-    render_animation(SCENES[name][0], *window_of(name), DST / f"{name}.png")
+    render_animation(SCENES[name][0], *window_of(name), DST / f"{name}.png", clear_band=True)
     return name
 
 

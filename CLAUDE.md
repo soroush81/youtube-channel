@@ -189,6 +189,10 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **One thread per story** (owner, 2026-12-26: "قاطی کردم موضوع گیتار بود یا نقاشی"): one main character and one object from
   hook to ending; the viewer's own version gets one line, not a parallel story. A callback must make sense on its own:
   don't refer mid-video to a detail (the rusty knife) the viewer may have forgotten.
+- **Shorts start on the full picture** (2026-12-26, found while checking short-owen-dogs): no fade from black and no
+  fade-out in 9:16 (`video_editor._final_pass`); the first frame is already the hook picture. Scenes that keep the caption
+  band free of drawn writing render with `clear_band=True`, so captions are never skipped; check the frames for captions
+  before sending a preview (test: `tests/test_shorts_captions.py`).
 - **Shorts are animated, not still pictures** (owner, 2026-12-16, "مگه قرار نشد انیمیشن بشه"): characters blink, talk
   when they speak, move; objects move (water, road, bars grow). Engine `modules/svg_anim.py` (frame(t) -> SVG, piped to
   ffmpeg; `video_editor` uses `<scene>.anim.mp4` instead of a camera move). Characters stay normal size in a full

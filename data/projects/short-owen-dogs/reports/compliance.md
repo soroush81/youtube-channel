@@ -1,6 +1,6 @@
 # Compliance check: PASS
 
-Checked: narration
+Checked: description, narration, pinned comment, tags, thumbnail text, title
 
 - No issues found.
 

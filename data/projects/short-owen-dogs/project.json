@@ -26,7 +26,7 @@
       "why-starting-over-feels-so-hard"
     ]
   },
-  "stage": "SCRIPT_APPROVED",
+  "stage": "FINAL_QC",
   "created_at": "2026-12-26T21:47:57+00:00",
   "source_video": "why-we-avoid-what-we-love",
   "history": [
@@ -64,6 +64,50 @@
       "stage": "SCRIPT_APPROVED",
       "event": "approved by Channel owner (approved in chat)",
       "script": "/home/user/youtube-channel/data/projects/short-owen-dogs/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-26T22:10:27+00:00",
+      "stage": "SUBTITLES",
+      "event": "28 cues, 3 issues"
+    },
+    {
+      "ts": "2026-12-26T22:10:30+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-owen-dogs/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-26T22:12:40+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-owen-dogs_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-26T22:12:46+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-owen-dogs/exports/short-owen-dogs_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-26T22:14:29+00:00",
+      "stage": "SUBTITLES",
+      "event": "28 cues, 3 issues"
+    },
+    {
+      "ts": "2026-12-26T22:14:32+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-owen-dogs/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-26T22:16:01+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-owen-dogs_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-26T22:16:07+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-owen-dogs/exports/short-owen-dogs_final_9x16.mp4"
     }
   ]
 }

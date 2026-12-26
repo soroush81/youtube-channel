@@ -42,6 +42,11 @@ Open items first. When one is done, move it to "Done" with the date.
 ## Done
 - 2026-12-16: video 6 thumbnails (MAIN O ChatGPT, TEST N).
 
+### 2026-12-26 · Short owen-dogs: animation
+- Owner: "آره، انیمیشنشو شروع کن". 12 scenes (`stories/owen_dogs_short.py`), rig v4; new characters Owen (messy hair, denim
+  shirt, mustard rain jacket) and his friend. Running metaphor: a price tag lands on the dogs, does not stick to the purple one.
+- Final render QC PASS; preview `short-owen-dogs_preview_720p_v1.mp4` sent; waiting for the owner's final OK.
+
 ### 2026-12-20 · Short "Phone check" (short-phone-check) + how to pitch Short ideas
 - Owner: Shorts don't have to come from long videos ("نه لازم نیست مال لانگ ویدیو ها بشه"), a topic we won't turn into a
   long video, good for subscribers. Story/research-first pitches (Tap Test, Wrong Name, beautiful mess, doorway effect,

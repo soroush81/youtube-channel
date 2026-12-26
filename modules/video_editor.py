@@ -294,7 +294,9 @@ def text_lift(gray, cap_px: int, margin: int, height: int) -> int:
         return 0
     k = gray.shape[0] / height
     gy, gx = np.gradient(gray)
-    e = (np.hypot(gx, gy) > 14).astype(np.float32)
+    # writing has dense side edges; a floor line, table edge or shelf is only a horizontal line (2026-12-26: the floor
+    # line of vertical scenes switched off most captions of short-owen-dogs)
+    e = ((np.hypot(gx, gy) > 14) & (np.abs(gx) > 0.6 * np.abs(gy))).astype(np.float32)
     w = gray.shape[1]
     bottom = int((height - margin + cap_px * 0.35) * k)
     top = int((height - margin - cap_px * 1.25) * k)
@@ -409,11 +411,18 @@ def render_video(scenes: list, narration_wav: Path, out_path: Path, aspect: str 
     if captions and isinstance(captions[0], dict):          # word captions: lift them over drawn text (sampled frames)
         sc_ = prof.width / 1080 if vertical else prof.height / 1080
         cap_px, margin = int((92 if vertical else 66) * sc_), int((440 if vertical else 54) * sc_)
-        spans = [(get(sc, "start"), get(sc, "end"), clip) for sc, clip in zip(scenes, clips)]
+
+        def clear(sc) -> bool:                              # the animation says it keeps the caption band free of writing
+            js = Path(get(sc, "asset")).with_suffix(".anim.json")
+            return js.exists() and json.loads(js.read_text()).get("clear_band", False)
+
+        spans = [(get(sc, "start"), get(sc, "end"), None if clear(sc) else clip) for sc, clip in zip(scenes, clips)]
 
         def lift_at(t, spans=spans):
             for a, b, clip in spans:
                 if a <= t < b:
+                    if clip is None:
+                        return 0
                     lifts = [text_lift(frame_gray(clip, t - a + d), cap_px, margin, prof.height) for d in (0.05, 0.4)]
                     return max(lifts)
             return 0
@@ -436,7 +445,10 @@ def _final_pass(clips: list[Path], durations: list[float], narration: Path, out:
         offset += durations[i - 1]
         parts.append(f"{prev}[{i}:v]xfade=transition=fade:duration={XFADE}:offset={offset - XFADE / 2:.3f}[x{i}]")
         prev = f"[x{i}]"
-    parts.append(f"{prev}trim=duration={total:.3f},fade=in:st=0:d=0.6,fade=out:st={total - 1.0:.3f}:d=1.0,"
+    # Shorts start on the full picture, no fade from black: the first second decides if people stay (2026-12-26); no
+    # fade-out either, so the loop back to the start is clean
+    fades = "" if prof.height > prof.width else f"fade=in:st=0:d=0.6,fade=out:st={total - 1.0:.3f}:d=1.0,"
+    parts.append(f"{prev}trim=duration={total:.3f},{fades}"
                  f"ass={ass_file}:fontsdir={FONT_DIR},format=yuv420p[v]")
     if music:
         if not music.get("license") or not music.get("source"):
