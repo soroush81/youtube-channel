@@ -271,3 +271,6 @@ Open items first. When one is done, move it to "Done" with the date.
   Owen's friend = Mark (UgBBYS2sOqTuMpoF3BR0). The Short is on hold.
 - 2026-12-26: why-we-avoid-what-we-love recorded with Annie K: 2,533 credits. Overall tempo 1.15 (174 wpm, 6:12); lines that came out rushed (up to ~300 wpm) were
   slowed one by one and a 2 s silence was trimmed (free; originals in audio/segments/orig). Owner still has to approve the audio.
+- 2026-12-26: after the slow start of video 10, owner agreed ("آره"): the long video why-we-avoid-what-we-love pauses before animation (its audio is recorded, not yet approved);
+  first make the Owen Short (short-owen-dogs) from the same Annie K recording, no new audio. Make the long video if the Short holds (stayed to watch >= 60% or subscribers).
+  Short text and audio sent; waiting for approval before animating. The Christian-voice test Short stays open for later.
