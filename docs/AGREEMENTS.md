@@ -260,3 +260,4 @@ Open items first. When one is done, move it to "Done" with the date.
   Brian nPczCjzI2devNBz1zQrb, Dallin alFofuDn3cOwyoz1i44T. Choice pending. The narration pipeline is only tested with eleven_v3; test v4 before a full recording.
 - 2026-12-26: male narrator, round 5: owner asked for "کرستینه که قبلا فرستادی" in v4, less storyteller-like. 641 credits: 17 = Christian podcast
   4hYOiGzu8fQKZ6tabJzy (v4), 18 = same with a casual cue, 19 = Christian therapist x6vtE4TgM6a0on8gvQac (v4). Choice pending.
+- 2026-12-26: for comparison the owner asked for the usual narrator too ("با صدای همیشگیمونم بساز مقایسه کنم"): 20 = Annie K usual setup (v3, tempo 1.2), 21 = Annie K in v4. Choice pending.
