@@ -58,6 +58,7 @@ def identify_claims(script: Script) -> list[dict]:
             if any(m in low for m in markers):
                 reasons.append("research marker")
             no_years = re.sub(r"\b(1[5-9]|20)\d\d\b", "", s)  # a year is a date, not a statistic
+            no_years = re.sub(r"\b([01]?\d|2[0-3]):[0-5]\d\b", "", no_years)  # a clock time (9:04 p.m.) isn't one either
             if re.search(r"\d+\s*(%|percent)|\b\d{2,}\b(?!\s*(?:years? old|am|pm))", no_years) or \
                     re.search(r"\b(percent|out of (ten|four|five|three)|half of|majority of)\b", s, re.IGNORECASE):
                 reasons.append("number/statistic")

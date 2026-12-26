@@ -264,3 +264,5 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-26: narrator decision for why-we-avoid-what-we-love: ANNIE K, usual setup (sample 20) ("آره موافقم، با Annie بسازیم"). This replaces the male-narrator request.
   Also agreed: try Christian casual (sample 18, 4hYOiGzu8fQKZ6tabJzy, eleven_v4, casual cue) as narrator of ONE test Short and compare stayed-to-watch.
   Still open before recording: read the S1 paper (PDF from the owner), and approval of the recording cost.
+- 2026-12-26: S1 paper (Schiffer & Roberts) read in full; script v008 corrects the two S1 paragraphs (average ratings, "more often" instead of "most of
+  their time", enjoyment mentioned). v007 was approved; the v008 wording change is sent to the owner and waits for approval.

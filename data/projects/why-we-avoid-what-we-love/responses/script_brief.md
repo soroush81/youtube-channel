@@ -1,7 +1,7 @@
-# Script brief: why-we-avoid-what-we-love (v007, not approved yet)
+# Script brief: why-we-avoid-what-we-love (v008, not approved yet)
 1. **Hooks considered:** A) the clock and the rusty knife; B) "You'll do your taxes, but not the thing you love"; C) "You own a guitar. You haven't touched it since spring."
 2. **Pick:** A (owner: "آره خوبه", 2026-12-26). Visual, funny, and the knife pays off in the ending ("rust comes off").
-3. **Script:** `scripts/script_v007.md`.
+3. **Script:** `scripts/script_v008.md`.
 4. **Visual idea:** the viewer's thing is never shown, only a shape under a jacket. It grows to the ceiling, then shrinks back. Owen's five-legged dog is the recurring joke. The phone ends up under the jacket.
 5. **Turns:** lazy? -> daunting -> Owen's compliment -> calendar fails -> no calendar fails -> rain -> five ways -> same evening, different ending.
 6. **Sound:** quiet room tone, soft plucked theme; silence before "It comes off." Original or licence-free only.
