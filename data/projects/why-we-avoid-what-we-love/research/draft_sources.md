@@ -5,3 +5,4 @@
 - v001 also used Sirois & Pychyl (2013); removed in v002 (it is mostly about unpleasant tasks).
 - S3 (v006, tip 2): Duckworth, Grant, Loew, Oettingen & Gollwitzer, doi 10.1080/01443410.2010.506003, verified for video 9 (positive-thinking S3). 66 students; the exercise combined mental contrasting with if-then plans, effects not separated. The script says "small study", "as part of a short exercise", "homework, not hobbies".
 - Tip 1 extends S1's advice to prepare materials ahead. Tips 3-5 are our own; "tie it to a moment" as the way out of the appointment/window trap is our reasoning, not tested in S2.
+- v007: the owner removed the spoken line saying which tips come from research. Say it in the description instead: only tip 2 cites a study; tips 1, 3, 4 and 5 are suggestions.

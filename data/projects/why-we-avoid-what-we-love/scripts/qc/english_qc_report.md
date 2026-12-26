@@ -1,9 +1,9 @@
 # English Quality Report — Why You Avoid the Things You Love (And How to Start Again)
 
 - **Status:** `NEEDS_REVISION`
-  - Below target (90): Spoken fluency 77.7; Pronunciation (100 = no risk) 73.0
-- Checked: 2026-12-26T18:52:44+00:00
-- Words: 1077 · Estimated narration: 8.0 min
+  - Below target (90): Spoken fluency 77.5; Pronunciation (100 = no risk) 73.0
+- Checked: 2026-12-26T18:54:45+00:00
+- Words: 1066 · Estimated narration: 8.0 min
 - Editor review: pending
 
 ## Scores (0–100, target ≥ 90)
@@ -13,7 +13,7 @@
 | Grammar | 100.0 | PASS |
 | Naturalness (native fluency) | 100.0 | PASS |
 | American English | 100.0 | PASS |
-| Spoken fluency | 77.7 | BELOW TARGET |
+| Spoken fluency | 77.5 | BELOW TARGET |
 | Tone | 98.6 | PASS |
 | Pronunciation (100 = no risk) | 73.0 | BELOW TARGET |
 
@@ -22,10 +22,10 @@
 ## Statistics
 
 - Paragraphs: 47
-- Sentences: 166
+- Sentences: 164
 - Avg sentence words: 6.4
 - Longest sentence words: 23
-- Flesch reading ease: 95.9
+- Flesch reading ease: 96.0
 - Sections: ['HOOK', 'QUESTION', 'SITUATION', 'INSIGHT', 'STORY', 'SHIFT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
