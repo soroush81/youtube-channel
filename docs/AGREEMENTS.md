@@ -258,3 +258,5 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-26: male narrator, round 4: owner rejected round 3 ("همه بدن صداهای پاییولار چی"). Popular voices, model eleven_v4 (new to us), natural speed 154-171 wpm,
   6 x 209 = 1,254 credits: Jon MFZUKuGQUsGJPQjTS4wC, Mark UgBBYS2sOqTuMpoF3BR0, Andrew gUABw7pXQjhjt0kNFBTF, Ryan rU18Fk3uSDhmg5Xh41o4,
   Brian nPczCjzI2devNBz1zQrb, Dallin alFofuDn3cOwyoz1i44T. Choice pending. The narration pipeline is only tested with eleven_v3; test v4 before a full recording.
+- 2026-12-26: male narrator, round 5: owner asked for "کرستینه که قبلا فرستادی" in v4, less storyteller-like. 641 credits: 17 = Christian podcast
+  4hYOiGzu8fQKZ6tabJzy (v4), 18 = same with a casual cue, 19 = Christian therapist x6vtE4TgM6a0on8gvQac (v4). Choice pending.
