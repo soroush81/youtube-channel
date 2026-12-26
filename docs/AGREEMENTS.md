@@ -261,3 +261,6 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-26: male narrator, round 5: owner asked for "کرستینه که قبلا فرستادی" in v4, less storyteller-like. 641 credits: 17 = Christian podcast
   4hYOiGzu8fQKZ6tabJzy (v4), 18 = same with a casual cue, 19 = Christian therapist x6vtE4TgM6a0on8gvQac (v4). Choice pending.
 - 2026-12-26: for comparison the owner asked for the usual narrator too ("با صدای همیشگیمونم بساز مقایسه کنم"): 20 = Annie K usual setup (v3, tempo 1.2), 21 = Annie K in v4. Choice pending.
+- 2026-12-26: narrator decision for why-we-avoid-what-we-love: ANNIE K, usual setup (sample 20) ("آره موافقم، با Annie بسازیم"). This replaces the male-narrator request.
+  Also agreed: try Christian casual (sample 18, 4hYOiGzu8fQKZ6tabJzy, eleven_v4, casual cue) as narrator of ONE test Short and compare stayed-to-watch.
+  Still open before recording: read the S1 paper (PDF from the owner), and approval of the recording cost.
