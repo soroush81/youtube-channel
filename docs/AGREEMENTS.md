@@ -251,3 +251,7 @@ Open items first. When one is done, move it to "Done" with the date.
   video only; Annie K stays the default). Voice samples: cost to be approved first.
 - 2026-12-26: male narrator samples for why-we-avoid-what-we-love: owner approved ~900 credits ("اره"); 836 used (4 x 209, eleven_v3): Roger CwhRBWXzGAHq8TQ4Fs17,
   Brad Dslrhjl3ZpzrctukrQSN, James EkK5I93UQWFDigLMpZcX, Michael uju3wxzG5OhpWcoi3SMy; all evened to ~172 wpm. Choice pending.
+- 2026-12-26: male narrator, round 2-3: owner rejected Roger/Brad/James/Michael ("صدایی که به یه محتوای سایکولپژی بخوره") and the free previews of Christian
+  (therapist)/EJ/Dylan/Tim/Mario; wants a native AMERICAN voice only, and said not to worry about credits for the search ("نگران اعتلار نباش بازم بگرد ولی درست بگرد").
+  Round 3 (6 x 209 = 1,254 credits, ~160 wpm): Collin P8dns5xtvcolgwsr50mm, Evan 6xJnYOrWZ7uTtvYFXwLo, Nate Ifu36BnEjjIY932etsqk, Brian gPPH6SLdL8XSX6GNJ40G,
+  Christian podcast 4hYOiGzu8fQKZ6tabJzy, Nick 7jynqzOvnVP89nA7TB0m. Choice pending. The full recording still needs its own cost approval.
