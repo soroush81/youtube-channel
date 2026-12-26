@@ -17,5 +17,4 @@ Updated: 2026-12-26T19:28:45+00:00
 
 ## Validation
 
-- **minor** ¶10: mentions research; confirm it is framed as interpretation — “[curious] Researchers once asked nearly three hundred people about activities like making ”
-- **minor** ¶27: mentions research; confirm it is framed as interpretation — “The coffee study saw that coming, too.”
+- OK

@@ -332,7 +332,16 @@ def hair_front(hx, hy, s, p) -> str:
         return "".join(f'<circle cx="{hx + 62 * s * math.cos(a)}" cy="{hy - 4 * s + 64 * s * math.sin(a)}" r="{21 * s}" fill="{hair}"/>'
                        for a in [math.pi * (1.0 + k / 8) for k in range(9)]) + \
             f'<ellipse cx="{hx}" cy="{hy - 52 * s}" rx="{48 * s}" ry="{22 * s}" fill="{hair}"/>'
-    if st == "short":
+    if st == "messy":                       # short sides, three soft tufts falling to one side (Owen, 2026-12-26)
+        cap = (f'M{hx - 65 * s},{hy + 4 * s} C{hx - 76 * s},{hy - 40 * s} {hx - 62 * s},{hy - 70 * s} {hx - 34 * s},{hy - 78 * s} '
+               f'C{hx - 30 * s},{hy - 92 * s} {hx - 8 * s},{hy - 100 * s} {hx + 8 * s},{hy - 90 * s} '
+               f'C{hx + 26 * s},{hy - 102 * s} {hx + 48 * s},{hy - 90 * s} {hx + 48 * s},{hy - 74 * s} '
+               f'C{hx + 72 * s},{hy - 62 * s} {hx + 72 * s},{hy - 24 * s} {hx + 65 * s},{hy + 4 * s} '
+               f'C{hx + 60 * s},{hy - 16 * s} {hx + 52 * s},{hy - 30 * s} {hx + 40 * s},{hy - 38 * s} '
+               f'C{hx + 30 * s},{hy - 26 * s} {hx + 16 * s},{hy - 24 * s} {hx + 6 * s},{hy - 36 * s} '
+               f'C{hx - 6 * s},{hy - 22 * s} {hx - 24 * s},{hy - 20 * s} {hx - 34 * s},{hy - 34 * s} '
+               f'C{hx - 48 * s},{hy - 26 * s} {hx - 60 * s},{hy - 14 * s} {hx - 65 * s},{hy + 4 * s} Z')
+    elif st == "short":
         cap = (f'M{hx - 65 * s},{hy + 2 * s} C{hx - 70 * s},{hy - 58 * s} {hx - 32 * s},{hy - 74 * s} {hx},{hy - 73 * s} '
                f'C{hx + 36 * s},{hy - 74 * s} {hx + 70 * s},{hy - 56 * s} {hx + 65 * s},{hy + 2 * s} '
                f'C{hx + 58 * s},{hy - 22 * s} {hx + 44 * s},{hy - 34 * s} {hx + 18 * s},{hy - 38 * s} '
@@ -518,6 +527,8 @@ def _side(kind, d, x, y, s, t):
         return S, (x + d * 132 * s, y + 138 * s), (x + d * 168 * s, y + 92 * s)
     if kind == "shrug":
         return (x + d * 92 * s, y + 22 * s), (x + d * 142 * s, y + 110 * s), (x + d * 168 * s, y + 58 * s)
+    if kind == "paint":                       # arm out to the side at chest height, holding a brush up to a canvas
+        return S, (x + d * 150 * s, y + 128 * s), (x + d * 236 * s, y + 52 * s)
     if kind == "wave":
         a = math.sin(t * 7) * 12
         return S, (x + d * 160 * s, y - 20 * s), (x + d * 170 * s + a * s, y - 140 * s)
