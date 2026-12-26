@@ -242,3 +242,6 @@ Open items first. When one is done, move it to "Done" with the date.
   question for the comments, (2) "send this to someone who..." naming one kind of person, echoing a line from the story, (3) a plain
   "Subscribe, and I'll see you in the next one." Never hide the follow inside the story (the v003 Lena line was "واقعا چرته").
   Owner approved the wording for why-we-avoid-what-we-love v004 ("آره این خوبه"); the full script is not approved yet.
+- 2026-12-26: Owner, comparing with the PsychToons transcript: videos should be viewer-centred, not third person ("به جای شخص سوم مخاطب محور").
+  Applied in why-we-avoid-what-we-love v005: "you" carries hook, problem, attempts and ending; the character (Owen) is one short example
+  that comes back once; the viewer's own object is never named, so two hobbies can't get mixed up. Script not approved yet.
