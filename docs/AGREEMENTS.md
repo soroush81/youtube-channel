@@ -46,7 +46,7 @@ Open items first. When one is done, move it to "Done" with the date.
 - Owner on the finished dog Short: the problem is at the root; put the story on painting for himself → a friend's praise →
   classes and perfectionism → one day he sees he hasn't painted for ages. Dog version is kept, not uploaded.
 - New script v001 + ~425 credits approved ("آره عالی"). Recorded: 428 credits (Annie K + Mark as the friend). Rushed lines slowed
-  for free; 70.4 s, tempo 1.2. Audio v1 sent, waiting for OK; then the animation (warm close-ups, colours cool and return).
+  for free; 70.4 s, tempo 1.2. Audio v1 approved ("عالی"). Animation: `stories/owen_paints_short.py` (colours cool as he gets serious and return; a tangle of thoughts over his head goes quiet when he paints for himself). Preview v1 sent, waiting for final OK.
 - Ends on a question, no subscribe line. If it wins, align Owen's part in `why-we-avoid-what-we-love` with this story.
 
 ### 2026-12-26 · Short owen-dogs: animation
