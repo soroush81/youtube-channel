@@ -249,3 +249,5 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-26: why-we-avoid-what-we-love: script v007 approved by the owner in chat ("آره") after removing one line. Condition stated to the owner: the first
   research block (S1) stays provisional until its full paper is read; no recording before that. Owner wants a MALE narrator "این سری" (read as: this
   video only; Annie K stays the default). Voice samples: cost to be approved first.
+- 2026-12-26: male narrator samples for why-we-avoid-what-we-love: owner approved ~900 credits ("اره"); 836 used (4 x 209, eleven_v3): Roger CwhRBWXzGAHq8TQ4Fs17,
+  Brad Dslrhjl3ZpzrctukrQSN, James EkK5I93UQWFDigLMpZcX, Michael uju3wxzG5OhpWcoi3SMy; all evened to ~172 wpm. Choice pending.
