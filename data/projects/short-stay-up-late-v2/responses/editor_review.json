@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 96, "american": 100, "spoken": 96, "tone": 97},
+  "issues": [
+    {"paragraph": 6, "category": "naturalness", "severity": "minor", "excerpt": "One woman put it simply",
+     "suggestion": "keep", "message": "Context ('17 interviews', Nauts et al. 2019) is shown on screen since the setup sentence isn't in the excerpt."}
+  ],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "Verbatim excerpt of the owner-approved long-video script (script_v002) and its narration; no new words. Claims: definition [S1], two short attributed interview quotes [S4]. The 'dramatic name' line is framed as interpretation, not a claim about the term's origin."
+}

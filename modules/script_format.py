@@ -25,6 +25,7 @@ Rules:
 * ``<!-- image: file.png -->`` / ``<!-- image: file.png | from: phrase -->`` shows an illustration
   for the paragraph, optionally starting when ``phrase`` is spoken (several per paragraph allowed).
 * ``<!-- text: ... -->`` is an on-screen key line for that paragraph (typography overlay).
+* ``{jess}"Line."`` speaks that quoted line in the character's voice (config/characters.yaml).
 * ``[softly]``-style lowercase tags are ElevenLabs v3 delivery cues: sent to the TTS engine,
   stripped from subtitles, on-screen text, and English QC.
 """
@@ -44,6 +45,8 @@ SECTION_RE = re.compile(r"^##\s+(.+?)\s*$")
 CUE_RE = re.compile(r"\s*\[(?!S\d)([a-z][a-z ,'-]{1,30})\]")
 IMAGE_RE = re.compile(r"<!--\s*image:\s*(.*?)\s*-->", re.IGNORECASE | re.DOTALL)
 KEYTEXT_RE = re.compile(r"<!--\s*text:\s*(.*?)\s*-->", re.IGNORECASE | re.DOTALL)
+# {nora}"line" = a quoted line spoken in a character's voice (config/characters.yaml). Stripped from display text.
+SPEAKER_RE = re.compile(r"\{([a-z]+)\}(?=\")")
 
 
 @dataclass
@@ -60,7 +63,8 @@ class Paragraph:
     @property
     def text(self) -> str:
         """Display/subtitle text: no source tags, no delivery cues, normalized whitespace."""
-        t = CUE_RE.sub("", SOURCE_TAG_RE.sub("", self.raw))
+        t = CUE_RE.sub("", SOURCE_TAG_RE.sub("", SPEAKER_RE.sub("", self.raw)))
+        t = re.sub(r'(^|\s)"\s+', r'\1"', t)  # a cue right after an opening quote: '"[tired] Not' -> '"Not'
         return re.sub(r"\s+", " ", t).strip()
 
     @property

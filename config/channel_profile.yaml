@@ -49,6 +49,24 @@ visual_identity:
   illustration_style: Flat, warm cartoon illustrations drawn for each story (modules/illustration_kit.py)
   look: Natural light, shallow depth of field, quiet everyday moments, soft film grain, slow camera movement.
 
+# Strategy v1 (2026-12-01). Full plan: docs/strategy/GROWTH_PLAN.md
+positioning: >
+  Illustrated stories about the small moments everyone has and nobody talks about, and the
+  peer-reviewed research showing our minds misjudge them (usually in our favor). One story,
+  real science with honest limits, a warm ending.
+viewer_persona: >
+  "The quiet overthinker", 22-40, US-first: replays conversations, hides how they feel, is "the strong
+  one", stays up too late. Not looking for therapy or hacks; wants to feel understood and a little lighter.
+
+content_pillars:   # every idea in data/ideas/ideas.json carries one of these ids
+  misjudging-others:        {share: 0.5, label: "They don't think what you think", examples: [asking for help, liking gap, reaching out, spotlight effect]}
+  what-we-dont-say:         {share: 0.2, label: "Hidden feelings", examples: ["I'm fine", vulnerability, envy, guilt]}
+  working-against-ourselves: {share: 0.2, label: "Why we do the thing we don't want to", examples: [bedtime procrastination, avoiding what we love, "just focus"]}
+  connection-and-change:    {share: 0.1, label: "Connection over time", examples: [old friends, strangers, starting over]}
+
 schedule:
-  long_form_per_week: 1
-  shorts_per_week: 3
+  long_form_per_week: 1          # one flagship story; consistency beats volume
+  long_form_slot: "Saturday 19:00 Europe/Amsterdam (13:00 ET)"   # December backlog may use Tuesday too
+  shorts_per_week: 3             # cut from the flagship (zero TTS cost)
+  shorts_slots: ["Monday 19:30", "Wednesday 19:30", "Friday 19:30"]
+  compilation: "monthly, from month 2 (see GROWTH_PLAN.md, format D)"

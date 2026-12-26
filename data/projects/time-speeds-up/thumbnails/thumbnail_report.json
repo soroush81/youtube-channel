@@ -1,0 +1,13 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/time-speeds-up/thumbnails/thumbnail.jpg",
+  "small_preview": "/home/user/youtube-channel/data/projects/time-speeds-up/thumbnails/thumbnail_small.png",
+  "text": "WHERE DID 2026 GO?",
+  "words": 4,
+  "contrast_ratio": 2.25,
+  "bytes": 77051,
+  "text_height_px_at_168w": 16.9,
+  "issues": [
+    "Low contrast (2.25:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
+}

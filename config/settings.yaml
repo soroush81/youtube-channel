@@ -21,8 +21,8 @@ llm:
 
 script:
   words_per_minute: 135          # approved narrator (Annie K, v3) after 0.92 tempo
-  long_form: {min_minutes: 8, max_minutes: 12}
-  short: {min_seconds: 30, max_seconds: 60}
+  long_form: {min_minutes: 4.5, max_minutes: 6.8}  # owner 2026-12-17: shorter videos
+  short: {min_seconds: 30, max_seconds: 70}
 
 english_qc:
   target_score: 90               # every applicable category must reach this
@@ -70,7 +70,7 @@ audio_qc:
   lufs_tolerance: 3.0
   max_internal_silence_s: 1.8
   silence_threshold_db: -45
-  wpm_range: [120, 175]
+  wpm_range: [160, 185]   # owner liked ~176-177 wpm (videos 5 and 8, 2026-12-11); pick tempo per video to land here
 
 budget:
   max_usd_per_video: 5.00         # hard stop; override with THS_MAX_BUDGET_USD

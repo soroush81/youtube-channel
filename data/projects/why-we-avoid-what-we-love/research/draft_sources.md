@@ -1,0 +1,5 @@
+# Sources for script_v002 (draft, not yet a research report)
+- S1 Schiffer & Roberts (2018), J Positive Psychology 13(3), 252-259, doi 10.1080/17439760.2017.1279209. **Full text NOT read.** Claims come from the BPS Research Digest summary (Jarrett, 9 Feb 2017, read). Needs the full paper before approval; anything it doesn't support comes out.
+- S2 Tonietto & Malkoc (2016), J Marketing Research 53, 922-936 (business.rutgers.edu; Studies 6a, 6b and general discussion read). Study 6b: 148 tickets, 54 redeemed; exact time 33/67 (49.3%) vs window 21/81 (25.9%); enjoyment 6.48 vs 7.57 out of 9. Self-selection possible (authors). Put the small sample in the description. "Feels like work" was measured in their other studies, not in the coffee study.
+- Owen is fictional. The "promotion" idea, "effort vs daunting" wording and the three tips are our interpretation; S1's authors suggest preparing materials ahead but say this still needs testing.
+- v001 also used Sirois & Pychyl (2013); removed in v002 (it is mostly about unpleasant tasks).

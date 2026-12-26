@@ -1,0 +1,1021 @@
+{
+  "created_at": "2026-12-16T09:09:05+00:00",
+  "script_title": "Why You Feel Like Everyone Is Watching You",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 0.95,
+    "source": "excerpt of spotlight-effect/audio/narration.wav"
+  },
+  "duration": 70.116,
+  "audio": "/home/user/youtube-channel/data/projects/short-spotlight-3/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.076,
+      "end": 10.114,
+      "pause_after": 0.0,
+      "display_text": "Your voice cracks halfway through a sentence. You wave at someone who was waving at the person behind you. You send a message with a typo to the whole group.",
+      "tts_text": "Your voice cracks halfway through a sentence. You wave at someone who was waving at the person behind you. You send a message with a typo to the whole group.",
+      "key": "excerpt:3:5:None"
+    },
+    {
+      "index": 1,
+      "section": "HOOK",
+      "start": 10.9,
+      "end": 15.195,
+      "pause_after": 0.0,
+      "display_text": "And it feels like a spotlight just switched on, pointed right at you.",
+      "tts_text": "And it feels like a spotlight just switched on, pointed right at you.",
+      "key": "excerpt:4:0:None"
+    },
+    {
+      "index": 2,
+      "section": "STORY",
+      "start": 15.989,
+      "end": 34.178,
+      "pause_after": 0.0,
+      "display_text": "She looks around the table. Priya is writing something down. Writing what? Dev, three seats away, is looking at his laptop. Is he texting someone about her? Her manager smiles. A polite smile. A sorry-for-you smile?",
+      "tts_text": "She looks around the table. Priya is writing something down. Writing what? Dev, three seats away, is looking at his laptop. Is he texting someone about her? Her manager smiles. A polite smile. A sorry-for-you smile?",
+      "key": "excerpt:7:0:None"
+    },
+    {
+      "index": 3,
+      "section": "INSIGHT",
+      "start": 35.048,
+      "end": 43.217,
+      "pause_after": 0.0,
+      "display_text": "In 2000, psychologists Thomas Gilovich, Victoria Medvec and Kenneth Savitsky put this exact feeling to the test.",
+      "tts_text": "In 2000, psychologists Thomas Gilovich, Victoria Medvec and Kenneth Savitsky put this exact feeling to the test.",
+      "key": "excerpt:11:0:17"
+    },
+    {
+      "index": 4,
+      "section": "INSIGHT",
+      "start": 43.774,
+      "end": 52.738,
+      "pause_after": 0.0,
+      "display_text": "students wore a shirt with someone they were proud to wear. They guessed that almost half the room would notice. Fewer than one in ten did.",
+      "tts_text": "students wore a shirt with someone they were proud to wear. They guessed that almost half the room would notice. Fewer than one in ten did.",
+      "key": "excerpt:20:11:None"
+    },
+    {
+      "index": 5,
+      "section": "CONCLUSION",
+      "start": 53.524,
+      "end": 59.166,
+      "pause_after": 0.0,
+      "display_text": "A week later, Maya spills a little coffee again. On her sleeve this time.",
+      "tts_text": "A week later, Maya spills a little coffee again. On her sleeve this time.",
+      "key": "excerpt:35:0:None"
+    },
+    {
+      "index": 6,
+      "section": "CONCLUSION",
+      "start": 59.955,
+      "end": 63.323,
+      "pause_after": 0.0,
+      "display_text": "She looks at it, shrugs, and walks into the meeting.",
+      "tts_text": "She looks at it, shrugs, and walks into the meeting.",
+      "key": "excerpt:36:0:None"
+    },
+    {
+      "index": 7,
+      "section": "CONCLUSION",
+      "start": 64.193,
+      "end": 68.897,
+      "pause_after": 0.0,
+      "display_text": "Nobody noticed. And this time, neither did she.",
+      "tts_text": "Nobody noticed. And this time, neither did she.",
+      "key": "excerpt:37:0:None"
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.076,
+      "end": 0.682,
+      "paragraph": 0
+    },
+    {
+      "text": "voice",
+      "start": 0.724,
+      "end": 0.935,
+      "paragraph": 0
+    },
+    {
+      "text": "cracks",
+      "start": 1.007,
+      "end": 1.44,
+      "paragraph": 0
+    },
+    {
+      "text": "halfway",
+      "start": 1.482,
+      "end": 1.777,
+      "paragraph": 0
+    },
+    {
+      "text": "through",
+      "start": 1.798,
+      "end": 1.945,
+      "paragraph": 0
+    },
+    {
+      "text": "a",
+      "start": 1.987,
+      "end": 2.029,
+      "paragraph": 0
+    },
+    {
+      "text": "sentence.",
+      "start": 2.104,
+      "end": 2.787,
+      "paragraph": 0
+    },
+    {
+      "text": "You",
+      "start": 2.998,
+      "end": 3.629,
+      "paragraph": 0
+    },
+    {
+      "text": "wave",
+      "start": 3.68,
+      "end": 3.882,
+      "paragraph": 0
+    },
+    {
+      "text": "at",
+      "start": 3.938,
+      "end": 4.051,
+      "paragraph": 0
+    },
+    {
+      "text": "someone",
+      "start": 4.103,
+      "end": 4.472,
+      "paragraph": 0
+    },
+    {
+      "text": "who",
+      "start": 4.514,
+      "end": 4.64,
+      "paragraph": 0
+    },
+    {
+      "text": "was",
+      "start": 4.682,
+      "end": 4.808,
+      "paragraph": 0
+    },
+    {
+      "text": "waving",
+      "start": 4.857,
+      "end": 5.145,
+      "paragraph": 0
+    },
+    {
+      "text": "at",
+      "start": 5.174,
+      "end": 5.229,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 5.251,
+      "end": 5.314,
+      "paragraph": 0
+    },
+    {
+      "text": "person",
+      "start": 5.362,
+      "end": 5.651,
+      "paragraph": 0
+    },
+    {
+      "text": "behind",
+      "start": 5.711,
+      "end": 6.072,
+      "paragraph": 0
+    },
+    {
+      "text": "you.",
+      "start": 6.135,
+      "end": 6.408,
+      "paragraph": 0
+    },
+    {
+      "text": "You",
+      "start": 6.64,
+      "end": 7.335,
+      "paragraph": 0
+    },
+    {
+      "text": "send",
+      "start": 7.385,
+      "end": 7.587,
+      "paragraph": 0
+    },
+    {
+      "text": "a",
+      "start": 7.629,
+      "end": 7.672,
+      "paragraph": 0
+    },
+    {
+      "text": "message",
+      "start": 7.735,
+      "end": 8.177,
+      "paragraph": 0
+    },
+    {
+      "text": "with",
+      "start": 8.194,
+      "end": 8.261,
+      "paragraph": 0
+    },
+    {
+      "text": "a",
+      "start": 8.345,
+      "end": 8.429,
+      "paragraph": 0
+    },
+    {
+      "text": "typo",
+      "start": 8.514,
+      "end": 8.851,
+      "paragraph": 0
+    },
+    {
+      "text": "to",
+      "start": 8.935,
+      "end": 9.103,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 9.124,
+      "end": 9.187,
+      "paragraph": 0
+    },
+    {
+      "text": "whole",
+      "start": 9.243,
+      "end": 9.524,
+      "paragraph": 0
+    },
+    {
+      "text": "group.",
+      "start": 9.608,
+      "end": 10.114,
+      "paragraph": 0
+    },
+    {
+      "text": "And",
+      "start": 10.9,
+      "end": 10.984,
+      "paragraph": 1
+    },
+    {
+      "text": "it",
+      "start": 11.04,
+      "end": 11.153,
+      "paragraph": 1
+    },
+    {
+      "text": "feels",
+      "start": 11.209,
+      "end": 11.49,
+      "paragraph": 1
+    },
+    {
+      "text": "like",
+      "start": 11.507,
+      "end": 11.574,
+      "paragraph": 1
+    },
+    {
+      "text": "a",
+      "start": 11.658,
+      "end": 11.742,
+      "paragraph": 1
+    },
+    {
+      "text": "spotlight",
+      "start": 11.801,
+      "end": 12.332,
+      "paragraph": 1
+    },
+    {
+      "text": "just",
+      "start": 12.399,
+      "end": 12.669,
+      "paragraph": 1
+    },
+    {
+      "text": "switched",
+      "start": 12.715,
+      "end": 13.09,
+      "paragraph": 1
+    },
+    {
+      "text": "on,",
+      "start": 13.202,
+      "end": 13.848,
+      "paragraph": 1
+    },
+    {
+      "text": "pointed",
+      "start": 13.89,
+      "end": 14.184,
+      "paragraph": 1
+    },
+    {
+      "text": "right",
+      "start": 14.255,
+      "end": 14.605,
+      "paragraph": 1
+    },
+    {
+      "text": "at",
+      "start": 14.69,
+      "end": 14.858,
+      "paragraph": 1
+    },
+    {
+      "text": "you.",
+      "start": 14.921,
+      "end": 15.195,
+      "paragraph": 1
+    },
+    {
+      "text": "She",
+      "start": 15.989,
+      "end": 16.073,
+      "paragraph": 2
+    },
+    {
+      "text": "looks",
+      "start": 16.115,
+      "end": 16.326,
+      "paragraph": 2
+    },
+    {
+      "text": "around",
+      "start": 16.361,
+      "end": 16.578,
+      "paragraph": 2
+    },
+    {
+      "text": "the",
+      "start": 16.599,
+      "end": 16.663,
+      "paragraph": 2
+    },
+    {
+      "text": "table.",
+      "start": 16.747,
+      "end": 17.252,
+      "paragraph": 2
+    },
+    {
+      "text": "Priya",
+      "start": 17.441,
+      "end": 18.094,
+      "paragraph": 2
+    },
+    {
+      "text": "is",
+      "start": 18.15,
+      "end": 18.263,
+      "paragraph": 2
+    },
+    {
+      "text": "writing",
+      "start": 18.305,
+      "end": 18.599,
+      "paragraph": 2
+    },
+    {
+      "text": "something",
+      "start": 18.641,
+      "end": 19.02,
+      "paragraph": 2
+    },
+    {
+      "text": "down.",
+      "start": 19.105,
+      "end": 19.526,
+      "paragraph": 2
+    },
+    {
+      "text": "Writing",
+      "start": 19.663,
+      "end": 20.62,
+      "paragraph": 2
+    },
+    {
+      "text": "what?",
+      "start": 20.721,
+      "end": 21.21,
+      "paragraph": 2
+    },
+    {
+      "text": "Dev,",
+      "start": 21.505,
+      "end": 22.473,
+      "paragraph": 2
+    },
+    {
+      "text": "three",
+      "start": 22.515,
+      "end": 22.726,
+      "paragraph": 2
+    },
+    {
+      "text": "seats",
+      "start": 22.781,
+      "end": 23.063,
+      "paragraph": 2
+    },
+    {
+      "text": "away,",
+      "start": 23.147,
+      "end": 23.568,
+      "paragraph": 2
+    },
+    {
+      "text": "is",
+      "start": 23.624,
+      "end": 23.736,
+      "paragraph": 2
+    },
+    {
+      "text": "looking",
+      "start": 23.768,
+      "end": 23.989,
+      "paragraph": 2
+    },
+    {
+      "text": "at",
+      "start": 24.017,
+      "end": 24.073,
+      "paragraph": 2
+    },
+    {
+      "text": "his",
+      "start": 24.115,
+      "end": 24.241,
+      "paragraph": 2
+    },
+    {
+      "text": "laptop.",
+      "start": 24.337,
+      "end": 24.999,
+      "paragraph": 2
+    },
+    {
+      "text": "Is",
+      "start": 25.28,
+      "end": 25.841,
+      "paragraph": 2
+    },
+    {
+      "text": "he",
+      "start": 25.897,
+      "end": 26.01,
+      "paragraph": 2
+    },
+    {
+      "text": "texting",
+      "start": 26.073,
+      "end": 26.515,
+      "paragraph": 2
+    },
+    {
+      "text": "someone",
+      "start": 26.557,
+      "end": 26.852,
+      "paragraph": 2
+    },
+    {
+      "text": "about",
+      "start": 26.908,
+      "end": 27.189,
+      "paragraph": 2
+    },
+    {
+      "text": "her?",
+      "start": 27.231,
+      "end": 27.441,
+      "paragraph": 2
+    },
+    {
+      "text": "Her",
+      "start": 27.757,
+      "end": 28.705,
+      "paragraph": 2
+    },
+    {
+      "text": "manager",
+      "start": 28.757,
+      "end": 29.126,
+      "paragraph": 2
+    },
+    {
+      "text": "smiles.",
+      "start": 29.234,
+      "end": 29.968,
+      "paragraph": 2
+    },
+    {
+      "text": "A",
+      "start": 30.22,
+      "end": 30.473,
+      "paragraph": 2
+    },
+    {
+      "text": "polite",
+      "start": 30.533,
+      "end": 30.894,
+      "paragraph": 2
+    },
+    {
+      "text": "smile.",
+      "start": 30.965,
+      "end": 31.399,
+      "paragraph": 2
+    },
+    {
+      "text": "A",
+      "start": 31.863,
+      "end": 32.326,
+      "paragraph": 2
+    },
+    {
+      "text": "sorry-for-you",
+      "start": 32.424,
+      "end": 33.505,
+      "paragraph": 2
+    },
+    {
+      "text": "smile?",
+      "start": 33.603,
+      "end": 34.178,
+      "paragraph": 2
+    },
+    {
+      "text": "In",
+      "start": 35.048,
+      "end": 35.217,
+      "paragraph": 3
+    },
+    {
+      "text": "2000,",
+      "start": 35.301,
+      "end": 36.143,
+      "paragraph": 3
+    },
+    {
+      "text": "psychologists",
+      "start": 36.203,
+      "end": 36.985,
+      "paragraph": 3
+    },
+    {
+      "text": "Thomas",
+      "start": 37.045,
+      "end": 37.406,
+      "paragraph": 3
+    },
+    {
+      "text": "Gilovich,",
+      "start": 37.469,
+      "end": 38.248,
+      "paragraph": 3
+    },
+    {
+      "text": "Victoria",
+      "start": 38.304,
+      "end": 38.754,
+      "paragraph": 3
+    },
+    {
+      "text": "Medvec",
+      "start": 38.838,
+      "end": 39.427,
+      "paragraph": 3
+    },
+    {
+      "text": "and",
+      "start": 39.511,
+      "end": 39.764,
+      "paragraph": 3
+    },
+    {
+      "text": "Kenneth",
+      "start": 39.796,
+      "end": 40.017,
+      "paragraph": 3
+    },
+    {
+      "text": "Savitsky",
+      "start": 40.08,
+      "end": 40.775,
+      "paragraph": 3
+    },
+    {
+      "text": "put",
+      "start": 40.88,
+      "end": 41.196,
+      "paragraph": 3
+    },
+    {
+      "text": "this",
+      "start": 41.229,
+      "end": 41.364,
+      "paragraph": 3
+    },
+    {
+      "text": "exact",
+      "start": 41.462,
+      "end": 41.954,
+      "paragraph": 3
+    },
+    {
+      "text": "feeling",
+      "start": 42.006,
+      "end": 42.375,
+      "paragraph": 3
+    },
+    {
+      "text": "to",
+      "start": 42.403,
+      "end": 42.459,
+      "paragraph": 3
+    },
+    {
+      "text": "the",
+      "start": 42.501,
+      "end": 42.627,
+      "paragraph": 3
+    },
+    {
+      "text": "test.",
+      "start": 42.711,
+      "end": 43.217,
+      "paragraph": 3
+    },
+    {
+      "text": "students",
+      "start": 43.774,
+      "end": 44.149,
+      "paragraph": 4
+    },
+    {
+      "text": "wore",
+      "start": 44.199,
+      "end": 44.401,
+      "paragraph": 4
+    },
+    {
+      "text": "a",
+      "start": 44.444,
+      "end": 44.486,
+      "paragraph": 4
+    },
+    {
+      "text": "shirt",
+      "start": 44.541,
+      "end": 44.823,
+      "paragraph": 4
+    },
+    {
+      "text": "with",
+      "start": 44.856,
+      "end": 44.991,
+      "paragraph": 4
+    },
+    {
+      "text": "someone",
+      "start": 45.033,
+      "end": 45.328,
+      "paragraph": 4
+    },
+    {
+      "text": "they",
+      "start": 45.361,
+      "end": 45.496,
+      "paragraph": 4
+    },
+    {
+      "text": "were",
+      "start": 45.53,
+      "end": 45.665,
+      "paragraph": 4
+    },
+    {
+      "text": "proud",
+      "start": 45.749,
+      "end": 46.17,
+      "paragraph": 4
+    },
+    {
+      "text": "to",
+      "start": 46.198,
+      "end": 46.254,
+      "paragraph": 4
+    },
+    {
+      "text": "wear.",
+      "start": 46.338,
+      "end": 46.759,
+      "paragraph": 4
+    },
+    {
+      "text": "They",
+      "start": 46.928,
+      "end": 47.601,
+      "paragraph": 4
+    },
+    {
+      "text": "guessed",
+      "start": 47.633,
+      "end": 47.854,
+      "paragraph": 4
+    },
+    {
+      "text": "that",
+      "start": 47.888,
+      "end": 48.023,
+      "paragraph": 4
+    },
+    {
+      "text": "almost",
+      "start": 48.071,
+      "end": 48.359,
+      "paragraph": 4
+    },
+    {
+      "text": "half",
+      "start": 48.427,
+      "end": 48.696,
+      "paragraph": 4
+    },
+    {
+      "text": "the",
+      "start": 48.717,
+      "end": 48.78,
+      "paragraph": 4
+    },
+    {
+      "text": "room",
+      "start": 48.831,
+      "end": 49.033,
+      "paragraph": 4
+    },
+    {
+      "text": "would",
+      "start": 49.061,
+      "end": 49.201,
+      "paragraph": 4
+    },
+    {
+      "text": "notice.",
+      "start": 49.274,
+      "end": 49.791,
+      "paragraph": 4
+    },
+    {
+      "text": "Fewer",
+      "start": 50.086,
+      "end": 51.054,
+      "paragraph": 4
+    },
+    {
+      "text": "than",
+      "start": 51.105,
+      "end": 51.307,
+      "paragraph": 4
+    },
+    {
+      "text": "one",
+      "start": 51.37,
+      "end": 51.559,
+      "paragraph": 4
+    },
+    {
+      "text": "in",
+      "start": 51.644,
+      "end": 51.812,
+      "paragraph": 4
+    },
+    {
+      "text": "ten",
+      "start": 51.896,
+      "end": 52.149,
+      "paragraph": 4
+    },
+    {
+      "text": "did.",
+      "start": 52.254,
+      "end": 52.738,
+      "paragraph": 4
+    },
+    {
+      "text": "A",
+      "start": 53.524,
+      "end": 53.608,
+      "paragraph": 5
+    },
+    {
+      "text": "week",
+      "start": 53.659,
+      "end": 53.861,
+      "paragraph": 5
+    },
+    {
+      "text": "later,",
+      "start": 53.932,
+      "end": 54.703,
+      "paragraph": 5
+    },
+    {
+      "text": "Maya",
+      "start": 54.771,
+      "end": 55.04,
+      "paragraph": 5
+    },
+    {
+      "text": "spills",
+      "start": 55.088,
+      "end": 55.377,
+      "paragraph": 5
+    },
+    {
+      "text": "a",
+      "start": 55.419,
+      "end": 55.461,
+      "paragraph": 5
+    },
+    {
+      "text": "little",
+      "start": 55.485,
+      "end": 55.63,
+      "paragraph": 5
+    },
+    {
+      "text": "coffee",
+      "start": 55.714,
+      "end": 56.219,
+      "paragraph": 5
+    },
+    {
+      "text": "again.",
+      "start": 56.332,
+      "end": 56.977,
+      "paragraph": 5
+    },
+    {
+      "text": "On",
+      "start": 57.285,
+      "end": 57.903,
+      "paragraph": 5
+    },
+    {
+      "text": "her",
+      "start": 57.945,
+      "end": 58.072,
+      "paragraph": 5
+    },
+    {
+      "text": "sleeve",
+      "start": 58.132,
+      "end": 58.493,
+      "paragraph": 5
+    },
+    {
+      "text": "this",
+      "start": 58.543,
+      "end": 58.745,
+      "paragraph": 5
+    },
+    {
+      "text": "time.",
+      "start": 58.83,
+      "end": 59.166,
+      "paragraph": 5
+    },
+    {
+      "text": "She",
+      "start": 59.955,
+      "end": 60.123,
+      "paragraph": 6
+    },
+    {
+      "text": "looks",
+      "start": 60.165,
+      "end": 60.376,
+      "paragraph": 6
+    },
+    {
+      "text": "at",
+      "start": 60.431,
+      "end": 60.544,
+      "paragraph": 6
+    },
+    {
+      "text": "it,",
+      "start": 60.6,
+      "end": 61.134,
+      "paragraph": 6
+    },
+    {
+      "text": "shrugs,",
+      "start": 61.176,
+      "end": 61.976,
+      "paragraph": 6
+    },
+    {
+      "text": "and",
+      "start": 61.997,
+      "end": 62.06,
+      "paragraph": 6
+    },
+    {
+      "text": "walks",
+      "start": 62.116,
+      "end": 62.397,
+      "paragraph": 6
+    },
+    {
+      "text": "into",
+      "start": 62.447,
+      "end": 62.649,
+      "paragraph": 6
+    },
+    {
+      "text": "the",
+      "start": 62.67,
+      "end": 62.734,
+      "paragraph": 6
+    },
+    {
+      "text": "meeting.",
+      "start": 62.786,
+      "end": 63.323,
+      "paragraph": 6
+    },
+    {
+      "text": "Nobody",
+      "start": 64.193,
+      "end": 64.266,
+      "paragraph": 7
+    },
+    {
+      "text": "noticed.",
+      "start": 64.35,
+      "end": 65.024,
+      "paragraph": 7
+    },
+    {
+      "text": "And",
+      "start": 65.339,
+      "end": 66.287,
+      "paragraph": 7
+    },
+    {
+      "text": "this",
+      "start": 66.337,
+      "end": 66.539,
+      "paragraph": 7
+    },
+    {
+      "text": "time,",
+      "start": 66.624,
+      "end": 66.96,
+      "paragraph": 7
+    },
+    {
+      "text": "neither",
+      "start": 67.118,
+      "end": 68.224,
+      "paragraph": 7
+    },
+    {
+      "text": "did",
+      "start": 68.287,
+      "end": 68.476,
+      "paragraph": 7
+    },
+    {
+      "text": "she.",
+      "start": 68.56,
+      "end": 68.897,
+      "paragraph": 7
+    }
+  ]
+}

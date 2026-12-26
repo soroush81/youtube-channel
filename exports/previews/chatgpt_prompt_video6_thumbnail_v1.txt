@@ -1,0 +1,20 @@
+Create a YouTube thumbnail, 16:9 (1280x720), for a psychology storytelling video about the "spotlight effect":
+we are sure everyone noticed our embarrassing moment, but far fewer people noticed than we think.
+
+STYLE (premium 2D animated illustration, clearly non-realistic, NOT generic AI art)
+- High-end 2D cartoon illustration, like a frame from a polished animated short: clean shapes, soft cel shading,
+  cinematic lighting with a strong warm key light and a cool rim light, rich but controlled colours.
+- Character: a young woman in her twenties, long dark-brown hair with a centre parting, light skin, light-blue shirt.
+  Big expressive eyes with highlights, raised worried eyebrows, tense mouth, a small cartoon sweat drop.
+  She is big in the frame (head and shoulders, centre), with a thin white outline that separates her from the background.
+- Strong subject/background separation; one focal point; nothing important near the edges.
+
+SCENE
+- A dark purple stage/meeting room. A huge warm spotlight beam falls from above onto her.
+- A brown coffee stain in the middle of her shirt, with a hand-drawn red circle around it and a red arrow pointing to it.
+- Around her, in the dark, 3-4 silhouetted people looking down at their own glowing phones (nobody is looking at her).
+
+TEXT (spelled exactly, very bold condensed font like Anton, all caps, thick black outline)
+- "EVERYONE" in white across the top, "SAW?" in bright yellow, slightly tilted, on the right. Nothing else.
+
+No logos, no brands, no real people, no extra text. Make 2 variations of the pose/expression.

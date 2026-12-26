@@ -1,0 +1,40 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-12-06T19:41:11+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-im-fine-2/scripts/script_v001.md",
+      "sha256": "f1a0885cc13d06a2b430b72062bad89bd3b6632ed722c9bee758704dbcf2374e",
+      "notes": "Owner asked: 'آره شورت دوم رو بساز برای دوشنبه'. Words and narration unchanged from the approved long video (script_v003)."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-06T19:56:32+00:00",
+      "artifact": "data/projects/short-im-fine-2/exports/short-im-fine-2_final_9x16.mp4",
+      "sha256": "4383b86e5b6068fc4193570b90bcfb615e3d205cc84b83a72c231e51b2d20775",
+      "notes": "Owner said: 'والا تغییر زیادی نکردا ولی اگه تو‌میگی خوبه اوکیه!!' (preview v2, captions at 440 px)"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-12-06T19:41:11+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-im-fine-2/scripts/script_v001.md",
+      "sha256": "f1a0885cc13d06a2b430b72062bad89bd3b6632ed722c9bee758704dbcf2374e",
+      "notes": "Owner asked: 'آره شورت دوم رو بساز برای دوشنبه'. Words and narration unchanged from the approved long video (script_v003).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-06T19:56:32+00:00",
+      "artifact": "data/projects/short-im-fine-2/exports/short-im-fine-2_final_9x16.mp4",
+      "sha256": "4383b86e5b6068fc4193570b90bcfb615e3d205cc84b83a72c231e51b2d20775",
+      "notes": "Owner said: 'والا تغییر زیادی نکردا ولی اگه تو‌میگی خوبه اوکیه!!' (preview v2, captions at 440 px)",
+      "event": "approved"
+    }
+  ]
+}

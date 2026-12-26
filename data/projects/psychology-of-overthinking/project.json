@@ -1,0 +1,171 @@
+{
+  "video_id": "psychology-of-overthinking",
+  "format": "long",
+  "idea": {
+    "id": "psychology-of-overthinking",
+    "working_title": "Psychology of People Who Overthink",
+    "topic": "rumination: replaying 'why' questions when already feeling low; how vs why thinking",
+    "target_audience": "adults who replay conversations and decisions for hours",
+    "viewer_problem": "I can't stop replaying things in my head, and it never gives me an answer.",
+    "emotional_hook": "lying awake asking 'why did I say that?' again and again",
+    "main_takeaway": "Asking 'why' over and over in a low mood feels like solving the problem but usually isn't; a short break, then one concrete 'how / what's my next step' question works better.",
+    "storytelling_angle": "Lena replays one comment from a dinner; the more she asks why, the worse it looks; a short absorbing break, then one concrete next step",
+    "thumbnail_concept": "A ours (AI FLUX) + B plain minimal (PsychToons lesson test)",
+    "format": "long",
+    "estimated_minutes": 9.0,
+    "research_requirements": [
+      "Nolen-Hoeksema, Wisco & Lyubomirsky (2008) Perspect Psychol Sci 3(5):400-424 (read in full)",
+      "Lyubomirsky & Nolen-Hoeksema (1995) JPSP 69(1):176-190 (read in full)",
+      "Lyubomirsky, Kasri & Zehm (2003) Cogn Ther Res 27(3):309-330 (read in full)",
+      "Watkins (2008) Psychol Bull 134(2):163-206 (body text read)"
+    ],
+    "originality_notes": "One test long video (owner OK 2026-12-20, exception to 'long only from a winning Short'). Angle differs from video 7 (fake scenarios): replaying the past + why vs how.",
+    "evergreen_score": 9,
+    "status": "research",
+    "created_at": "2026-12-21T10:01:00+00:00",
+    "similar_to": [
+      "why-we-imagine-fake-scenarios"
+    ]
+  },
+  "stage": "FINAL_APPROVED",
+  "created_at": "2026-12-21T10:01:00+00:00",
+  "history": [
+    {
+      "ts": "2026-12-21T10:01:00+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-24T20:43:21+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-24T20:44:23+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-24T20:44:52+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-24T21:43:17+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-24T21:46:49+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-24T21:47:26+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-24T21:53:05+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-24T21:53:10+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-24T21:53:20+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: 'اوکی همین خوبه', 2026-12-24, script_v004 incl. ~8.5 min length)",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-24T21:57:39+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 511.329
+    },
+    {
+      "ts": "2026-12-24T22:16:23+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v005.md"
+    },
+    {
+      "ts": "2026-12-24T22:16:35+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v005.md"
+    },
+    {
+      "ts": "2026-12-24T22:16:35+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-24T22:16:36+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (script text approved in chat 'اوکی همین خوبه' 2026-12-24 as v004; v005 adds only image directives, text unchanged; animation go-ahead 'اوکی')",
+      "script": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/scripts/script_v005.md"
+    },
+    {
+      "ts": "2026-12-24T23:03:18+00:00",
+      "stage": "SUBTITLES",
+      "event": "223 cues, 31 issues"
+    },
+    {
+      "ts": "2026-12-24T23:03:34+00:00",
+      "stage": "VISUALS",
+      "event": "58 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-12-24T23:18:21+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered psychology-of-overthinking_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-24T23:19:05+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/exports/psychology-of-overthinking_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-25T00:04:25+00:00",
+      "stage": "SUBTITLES",
+      "event": "223 cues, 31 issues"
+    },
+    {
+      "ts": "2026-12-25T00:04:48+00:00",
+      "stage": "VISUALS",
+      "event": "58 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/visuals/storyboard_16x9.png"
+    },
+    {
+      "ts": "2026-12-25T00:19:54+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered psychology-of-overthinking_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-25T00:20:33+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/psychology-of-overthinking/exports/psychology-of-overthinking_final_16x9.mp4"
+    },
+    {
+      "ts": "2026-12-25T00:20:50+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved preview v2 in chat 2026-12-25: 'اوکیه، دو تا نکته رو درست کن و بسته رو آماده کن'; the two fixes = puzzle-scene bubble framing + chart outlines, re-rendered, final QC PASS)"
+    }
+  ],
+  "narration_tempo": 1.2
+}

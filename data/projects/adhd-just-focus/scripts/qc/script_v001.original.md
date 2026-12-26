@@ -1,0 +1,121 @@
+---
+title: Why "Just Focus" Doesn't Work for Her
+format: long
+video_id: adhd-just-focus
+idea_id: adhd-just-focus
+---
+
+## HOOK
+<!-- visual: Ellie at her laptop, an email that only says "Hi Mark," and a clock at 4:40 -->
+[calm] It's a five-minute email. Ellie opened it at nine fourteen this morning. It's now four forty. And it still says, "Hi Mark."
+
+[PAUSE 1.0]
+
+[softly] She hasn't been lazy. She's been trying all day. And tonight, someone she loves will call her lazy anyway.
+
+## QUESTION
+<!-- visual: key text "Why can't she just focus?" -->
+So why can't she just focus? Ellie has ADHD. She was diagnosed two years ago. And when researchers asked adults with ADHD what other people criticize them for, one word kept showing up. [S1] We'll get to it.
+
+## SITUATION
+<!-- visual: the viewer's moments: a to-do list with one item, a phone face down, a cold mug -->
+Maybe you know someone like Ellie. Maybe you are someone like Ellie. The task is small. You know exactly what to write. And still, somehow, the whole day slides past it.
+
+## STORY
+<!-- visual: 9:14 a.m., Ellie opens the email, coffee steaming -->
+Nine fourteen. Ellie opens a new email to Mark, a client. All she needs to do is confirm Thursday and attach one file. She types, "Hi Mark."
+
+<!-- visual: a notification bubble, then a browser with many tabs -->
+A notification pops up. She checks it, just for a second. That leads to a link, which leads to a tab, which leads to eleven more tabs. When she comes back, the coffee is cold.
+
+<!-- visual: Ellie writing "Hi Mark, just wanted to" on a sticky note, crossing it out -->
+She's not ignoring the email. She thinks about it constantly. She starts the first line four times. Each time, her attention slips off it, like a hand off a wet glass.
+
+[PAUSE 0.8]
+
+<!-- visual: a wall clock jumping from 11:00 to 2:00 -->
+She looks up at eleven. The next time she looks up, it's two. Where did those three hours go? She honestly doesn't know.
+
+## INSIGHT
+<!-- visual: key text "Time" with a stretched clock, a small stack of nine papers -->
+That feeling about time is something many adults with ADHD describe. [S2] A 2023 review looked for studies on how adults with ADHD perceive time, and found only nine in ten years. [S2] Some of them found clear problems with judging and managing time. Others didn't. [S2] So the research is still thin. But people with ADHD often report trouble with time management, like running late. [S2]
+
+<!-- visual: a small study card: "54 students, Netherlands" -->
+And in a small study with fifty-four university students in the Netherlands, those who reported more problems with attention also reported putting things off more in daily life. [S3] The researchers called it an early finding. [S3]
+
+## STORY
+<!-- visual: 4:40 p.m., the email still says "Hi Mark," Ellie's head in her hands -->
+Back to four forty. The email still says, "Hi Mark." Ellie feels sick about it. She's been "working" all day, and she has nothing to show for it. That's the part nobody sees: it's exhausting to fail at something this small.
+
+<!-- visual: the front door, Ben coming home with a grocery bag -->
+At six, her boyfriend Ben comes home. He sees the laptop, the same email. He's tired too.
+
+<!-- visual: Ben in the kitchen doorway, Ellie on the couch -->
+[frustrated] "You were home all day. It's one email. If you really cared, you'd just do it."
+
+[PAUSE 1.0]
+
+<!-- visual: Ellie, small, a thought bubble with old words: "messy", "careless", "lazy" -->
+[softly] Ellie says, "I know." She's heard versions of this her whole life. Messy. Careless. Lazy.
+
+## INSIGHT
+<!-- visual: key text "162 adults" with many small speech bubbles -->
+Here's that word. In a study from the University of Sheffield, a hundred sixty-two adults with ADHD or strong ADHD traits wrote about criticism from the people closest to them. [S1] The things they said were criticized most were about attention: being disorganized, running late, forgetting, losing focus. [S1] And the words people used for them included "messy," "careless" and "lazy." [S1]
+
+<!-- visual: a quote card with a short participant quote -->
+One person wrote that their mother would get angry, "implying that it is an easy task and if I really cared about getting it done I would." [S1] Almost exactly what Ben just said.
+
+<!-- visual: a person behind a big smiling mask, working late -->
+Many said the criticism stung deeply and changed how they saw themselves. [S1] Some hid their ADHD. Some worked twice as hard just to avoid it. [S1]
+
+If you've ever been the Ellie or the Ben in this story, stay with me, because the next part surprised me.
+
+## SHIFT
+<!-- visual: night, Ellie and Ben on the couch, the laptop between them -->
+Later that night, Ellie does something she's never done. She doesn't apologize. She explains.
+
+She shows Ben her day. The eleven tabs. The four crossed-out first lines. The cold coffee. "I wasn't avoiding it," she says. "I was trying to start it all day. Starting is the hard part."
+
+[PAUSE 1.0]
+
+<!-- visual: Ben's face changing, a lightbulb-soft glow -->
+Ben is quiet for a moment. He had always read it as "she doesn't care." It had never crossed his mind that she cared so much it hurt.
+
+<!-- visual: next morning, Ben sitting beside Ellie with two mugs -->
+The next morning, he doesn't say "just focus." He sits down next to her with two coffees and says, "Read me the first line."
+
+<!-- visual: the email being sent, a small checkmark, a clock at 9:22 -->
+She sends the email at nine twenty two. It took eight minutes.
+
+## INSIGHT
+<!-- visual: key text "Understanding" with two speech bubbles side by side -->
+The same study found this too. Understanding seemed to change things. [S1] One participant wrote about a partner who used to call them lazy: "The criticism has vanished entirely now that we both understand why I struggle." [S1] The researchers concluded that understanding someone's ADHD encourages more support in place of criticism. [S1]
+
+<!-- visual: a short list on screen: "self-report", "small samples", "few studies" -->
+Now, a few honest limits. The Sheffield study collected written answers online, from people who chose to take part, and it describes how criticism felt to them, not how often it happens. [S1] The student study was small, mostly women, and wasn't about people with a diagnosis. [S3] And the time research is still scarce and mixed. [S2] Ellie's story is one example, not everyone's.
+
+## REFLECTION
+<!-- visual: "Three small things" with Ellie and Ben at the table -->
+So what can we take from Ellie and Ben? Three small things.
+
+<!-- visual: a speech bubble changing from "Just focus" to "What would help you start?" -->
+First, swap "just focus" for a question: "What would help you start?" It sounds small, but it turns blame into teamwork.
+
+<!-- visual: a giant task shrinking into one small step: "first line" -->
+Second, make the first step tiny. Not "write the email." Just "write the first line." For a lot of people, starting is the wall. Lower the wall.
+
+<!-- visual: two labels pulling apart: "forgot" and "doesn't care" -->
+Third, separate the behavior from the person. "She forgot" is not the same as "she doesn't care." And if you're the one who struggles, that goes for how you talk to yourself, too.
+
+And if you recognize yourself in Ellie, that isn't a diagnosis. But talking to a professional can help you understand what's going on, and what might make things easier.
+
+## CONCLUSION
+<!-- visual: Friday, Ellie at her laptop, a new email, Ben's sticky note: "first line?" -->
+On Friday, Ellie opens a new email. Her attention starts to drift. Then she sees the sticky note Ben left on her laptop: "First line?"
+
+[PAUSE 0.8]
+
+She smiles, and types it.
+
+<!-- visual: end screen: "Revenge Bedtime Procrastination: Why We Stay Up Late" -->
+Some nights, the hardest part isn't starting the day. It's ending it. That story is right here.

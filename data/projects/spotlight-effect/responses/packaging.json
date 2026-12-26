@@ -1,0 +1,129 @@
+{
+  "concept": "Maya is sure the whole meeting saw the coffee stain and heard her voice crack. The next day she learns almost nobody noticed, because everyone was busy in their own spotlight.",
+  "pillar": "misjudging-others",
+  "viewer_promise": "Understand why one small mistake feels like everyone saw it, what research found when it measured who actually noticed, and how to turn the spotlight down.",
+  "titles": [
+    {
+      "text": "Nobody Noticed As Much As You Think",
+      "type": "browse"
+    },
+    {
+      "text": "Why You Think Everyone Noticed (The Spotlight Effect)",
+      "type": "search"
+    },
+    {
+      "text": "The Psychology of People Who Replay Every Mistake",
+      "type": "browse"
+    },
+    {
+      "text": "Everyone Saw It. (They Didn't.)",
+      "type": "browse"
+    }
+  ],
+  "chosen_title": "Why You Think Everyone Saw Your Mistake (Spotlight Effect)",
+  "thumbnails": [
+    {
+      "id": "A",
+      "variant": "safe",
+      "text": "EVERYONE SAW?",
+      "concept": "Maya at the front of a meeting under a huge stage spotlight, coffee stain on her shirt; the colleagues around the table look at their own phones and notes. Warm orange background.",
+      "format": "legacy (v1, before the metaphor/before_after rule)"
+    },
+    {
+      "id": "B",
+      "variant": "bold",
+      "text": "MOST DIDN'T NOTICE.",
+      "concept": "One big close-up: Maya's face frozen in embarrassment, hand over the coffee stain, spotlight beam from above. 'MOST DIDN'T' in white, 'NOTICE.' in #E0552B. Verified: in Study 1 about three in four observers could not say what was on the shirt (S1). Changed from 'NOBODY SAW.' (overclaim: about a quarter did notice).",
+      "format": "legacy (v1, before the metaphor/before_after rule)"
+    },
+    {
+      "id": "C",
+      "variant": "bold",
+      "format": "metaphor",
+      "text": "EVERYONE SAW?",
+      "concept": "Refresh 2026-12-13 (thumb_kit): Maya, worried, caught in ONE huge stage spotlight, coffee stain on her sweater; lots of warm empty space; 'SAW?' in #E0552B. File thumbnails/thumbnail_C_metaphor.png (stories/spotlight_effect_thumbnail_v2.py). Superseded the same day by the bright J/K (owner: 'قرار بود رنگا شاد باشه')."
+    },
+    {
+      "id": "D",
+      "variant": "safe",
+      "format": "before_after",
+      "text": "MOST DIDN'T NOTICE.",
+      "concept": "Refresh 2026-12-13 (thumb_kit): left grey, Maya worried with the stain while big eyes stare (how it felt); right warm, Maya relaxed, only a tiny stain (the ending). Verified: Study 1, about three in four observers could not say what was on the shirt. File thumbnails/thumbnail_D_before_after.png. Superseded the same day by the bright J/K (owner: 'قرار بود رنگا شاد باشه')."
+    },
+    {
+      "id": "J",
+      "variant": "bold",
+      "format": "metaphor",
+      "style": "bright (hot red-orange)",
+      "text": "EVERYONE SAW?",
+      "concept": "Bright style (like videos 3-5): Maya as a white-outlined sticker, worried, under ONE huge stage spotlight with a yellow beam on a hot red-orange background; red ring + arrow on the coffee stain; yellow tilted Anton. thumbnails/thumbnail_J_bright_metaphor.png. Test & Compare (title already says 'everyone saw')."
+    },
+    {
+      "id": "K",
+      "variant": "safe",
+      "format": "before_after",
+      "style": "bright (cold blue vs hot orange split)",
+      "text": "MOST DIDN'T NOTICE.",
+      "concept": "Bright diagonal split: cold blue, Maya worried with the stain while big eyes stare vs hot orange, Maya happy. Verified: Study 1, ~3 in 4 observers could not say what was on the shirt. thumbnails/thumbnail_K_bright_before_after.png. Recommended MAIN: answers the title's question."
+    }
+  ],
+  "hooks": [
+    "Thirty seconds before her first big presentation, Maya spills coffee down her shirt. A brown stain, right in the middle. She walks in anyway. And for the next ten minutes, she's sure that stain is the only thing anyone in that room can see.",
+    "You know that moment. Your voice cracks, you lose your place, you have something on your shirt, and you're certain everyone saw. You'll replay it tonight. But here's the thing: they probably won't.",
+    "Maya was sure the whole room saw the coffee stain. Dev, sitting three seats away, was sure the whole room saw his haircut. Neither of them noticed the other."
+  ],
+  "chosen_hook": 0,
+  "opening_scene": [
+    {
+      "t": "0:00-0:03",
+      "visual": "Close-up: coffee cup tipping, splash on a light blue shirt",
+      "line": "Thirty seconds before her first big presentation, Maya spills coffee down her shirt.",
+      "job": "stop the scroll: a specific, relatable disaster"
+    },
+    {
+      "t": "0:03-0:08",
+      "visual": "Maya looks down at the stain, frozen; the meeting-room door behind her",
+      "line": "A brown stain, right in the middle. She walks in anyway.",
+      "job": "tension + stakes"
+    },
+    {
+      "t": "0:08-0:15",
+      "visual": "Maya at the front; a stage spotlight beam on her; the stain glowing",
+      "line": "And for the next ten minutes, she's sure that stain is the only thing anyone can see.",
+      "job": "the feeling, made visible (spotlight metaphor = title)"
+    },
+    {
+      "t": "0:15-0:30",
+      "visual": "Key text on screen: 'Did anyone notice?'; then the room: everyone looking at their own laptops",
+      "line": "QUESTION section: the promise and the hint that the answer is surprising",
+      "job": "confirm the title's promise in 30 s"
+    }
+  ],
+  "ctas": {
+    "soft_subscribe_at": "right after the research reveal (~5:30): 'If this changes how you'll walk into tomorrow, this channel is all stories like this one.'",
+    "pinned_comment": "When was the last time you were sure everyone noticed something, and nobody did?",
+    "end_screen": "They Probably Liked You More Than You Think (same pillar, same 'we misjudge others' payoff)"
+  },
+  "why_it_works": {
+    "click": "Universal, slightly embarrassing feeling every viewer has had this week; the title promises relief ('nobody noticed') plus a curiosity gap ('as much as you think' — so how much?).",
+    "watch": "A ticking story (will anyone mention the stain?), a prediction prompt before the research reveal, and a two-heads twist (Dev was worried about his own haircut). The viewer stays to find out what Dev says.",
+    "evidence": "vidIQ outliers 2026-12-01: small-channel videos with 'Nobody is thinking about you as much as you think' and 'Nobody cares about you (and that's your advantage)' broke out; title shape 'X As Much As You Think' is proven in the niche."
+  },
+  "risks": [
+    "Research verified 2026-12-01 (full text). Never present 'nobody notices' as the finding; 'Nobody' appears only in Maya's story and in the title as 'nobody noticed AS MUCH AS you think'.",
+    "Don't overclaim: the finding is that people overestimate how much others notice, not that nobody ever notices.",
+    "Avoid making it about social anxiety disorder (no diagnosis); add a gentle line about professional help only if the script touches on persistent fear."
+  ],
+  "search_check": {
+    "keyword": "spotlight effect",
+    "monthly_searches": 328243,
+    "competition": 58,
+    "source": "vidIQ keyword research 2026-12-13 (related: 'spotlight effect psychology' 19,320/mo +51%; 'fear of judgment' 43,968/mo)"
+  },
+  "refresh_title_options": [
+    "Why You Feel Like Everyone Noticed (The Spotlight Effect)",
+    "Why You Think Everyone Is Watching You (The Spotlight Effect)",
+    "Psychology of People Who Replay Every Embarrassing Moment"
+  ],
+  "title_note": "Refresh 2026-12-13: owner 'اگه عنوان جذاب تری داری آره' -> viewer title with the searched keyword (vidIQ: spotlight effect ~328k/mo). Old title 'Nobody Noticed As Much As You Think'."
+}

@@ -1,0 +1,11 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 95, "american": 100, "spoken": 96, "tone": 97},
+  "issues": [
+    {"paragraph": 8, "category": "naturalness", "severity": "minor", "excerpt": "The friends appreciated the notes",
+     "suggestion": "keep", "message": "'the notes' refers to the study's short notes; the animation shows a note flying from a writer to a friend, and the paper card (Liu, Rim, Min & Min 2023) is on screen just before."}
+  ],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "Verbatim excerpt of the owner-approved long-video script (script_v002) and its narration; no new words, order kept. Research claims [S1]: appreciated more than writers expected (Exp 2), bigger misjudgment for weak ties (Exp 7). On-screen text adds only verified facts from S1 (journal, year, authors, 13 studies, nearly 6,000 people) and lines from the approved script (Claire/Maya messages)."
+}

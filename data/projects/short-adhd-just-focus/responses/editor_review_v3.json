@@ -1,0 +1,14 @@
+{
+  "verdict": "pass",
+  "scores": {
+    "grammar": 98,
+    "naturalness": 95,
+    "american": 100,
+    "spoken": 96,
+    "tone": 96
+  },
+  "issues": [],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "v3 = v002 with only the closing line changed to point to the full video (owner chose option C, 2026-12-19). Honest: the long video shows what helped. 'Linked below' = the Related video link on the Short."
+}

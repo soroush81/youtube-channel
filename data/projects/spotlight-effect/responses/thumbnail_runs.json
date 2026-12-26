@@ -1,0 +1,47 @@
+[
+ {
+  "key": "character",
+  "type": "character-driven",
+  "art": "data/projects/spotlight-effect/thumbnails/ai/character_art_v1.png",
+  "thumb": "data/projects/spotlight-effect/thumbnails/ai/character_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.102,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0018,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: An office meeting room in the evening with dark navy walls and a warm lamp at the far left edge of the frame. A young woman (a young woman with long dark brown hair, light skin, wearing a light blue blouse) with a big brown coffee stain on the front of her blouse stands frozen and embarrassed, cheeks red, under a bright round yellow spotlight from above. Around a table behind her, two coworkers sit looking down at their own laptops and phones, lit by their screens, not looking at her at all. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "metaphor",
+  "type": "symbolic metaphor",
+  "art": "data/projects/spotlight-effect/thumbnails/ai/metaphor_art_v1.png",
+  "thumb": "data/projects/spotlight-effect/thumbnails/ai/metaphor_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.101,
+   "title_area_dark": true,
+   "title_area_busyness": 0.001,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: A small dark theatre at night with dark navy seats. A young woman (a young woman with long dark brown hair, light skin, wearing a light blue blouse) stands alone on a wooden stage in a huge bright yellow spotlight, covering a brown coffee stain on her blouse with both hands, eyes wide with embarrassment. In the dark audience seats in front of the stage, several simple people sit looking down at their own glowing phones, their faces lit by the screens, nobody looking at the stage. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "emotion",
+  "type": "emotion-driven",
+  "art": "data/projects/spotlight-effect/thumbnails/ai/emotion_art_v1.png",
+  "thumb": "data/projects/spotlight-effect/thumbnails/ai/emotion_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.09,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0011,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: Medium close-up, placed in the far LEFT third of the frame only, of a young woman (a young woman with long dark brown hair, light skin, wearing a light blue blouse) in a dark navy room at night, warm lamp glow on her face. She looks down at a big brown coffee stain on the front of her blouse, mortified, cheeks bright red, eyebrows raised, holding an empty coffee cup in one hand. A soft spotlight glow falls on her from above. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ }
+]

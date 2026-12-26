@@ -1,0 +1,15 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 99, "naturalness": 97, "american": 100, "spoken": 97, "tone": 97},
+  "issues": [
+    {"paragraph": 0, "category": "tone", "severity": "minor", "excerpt": "everyone, never, nobody",
+     "suggestion": "keep", "message": "Absolutes are Maya's feelings inside the story ('sure everyone saw', 'Nobody noticed') and are deliberate. Every research sentence is qualified ('about a quarter', 'far more people notice than actually do'), and the limits paragraph states explicitly that the finding is not 'nobody notices'."},
+    {"paragraph": 11, "category": "pronunciation", "severity": "minor", "excerpt": "in a minute",
+     "suggestion": "keep", "message": "'minute' here is the time noun (MIN-it); listen in the narration."},
+    {"paragraph": 12, "category": "naturalness", "severity": "minor", "excerpt": "a big picture of a singer",
+     "suggestion": "keep", "message": "Celebrity on the shirt deliberately not named (real person; channel rule)."}
+  ],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "S1 (Gilovich, Medvec & Savitsky 2000, JPSP 78(2), full text read from the owner's PDF): Study 1 embarrassing shirt, estimate 46% vs actual 23% ('about half' vs 'about a quarter', 'twice as high'); Study 2 flattering shirt, 48% vs 8% ('almost half' vs 'fewer than one in ten'); Study 3 group discussions, all six dimensions overestimated, positive and negative; Study 5 immediate 51% vs 15-minute delay 37% ('about half' vs 'closer to a third'); explanation presented as the researchers' (anchoring + insufficient adjustment); limits: small US college samples, lab, brief exposure, some did notice, estimates tracked reality; regret point paraphrased from the general discussion. No celebrity names. Listen for: Gilovich (GIL-o-vich), Medvec (MED-vek), Savitsky (sa-VIT-skee)."
+}

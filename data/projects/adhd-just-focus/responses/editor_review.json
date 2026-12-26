@@ -1,0 +1,8 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 98, "naturalness": 95, "american": 99, "spoken": 97, "tone": 95},
+  "issues": [],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "Editor pass by Claude with the owner's no-boring rule and ADHD rules. Story always moving: hook with open loop ('someone she loves will call her lazy'), second loop ('one word kept showing up', paid at ~3:40), research blocks under ~45 s each followed by a story beat, mid-video twist (she explains, Ben changes), callback ending (sticky note 'First line?', cold coffee). ADHD rules: Ellie has a diagnosis; viewers never diagnosed ('that isn't a diagnosis'); no symptom list, no treatment/medication; professional-help line; no mocking. Tone score is lowered only by the necessary term 'ADHD' (used precisely, never as a label). Claims checked against research_report.json: S1 162 adults, open question about criticism, inattention behaviours most criticised (organisation, time, forgetting, focus), adjectives messy/careless/lazy, two participant quotes under 25 words and attributed as participants, authors' conclusion on understanding; S2 nine studies in ten years, most found problems, a few didn't, thin research; S3 54 Dutch students, inattention linked with self-reported general procrastination, preliminary. Limits named for all three."
+}

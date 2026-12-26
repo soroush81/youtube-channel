@@ -8,12 +8,12 @@ Pipeline:
 4. Narration (+ optional licensed music, ducked under the voice) is muxed; loudness mastered.
 
 Modes: preview (half resolution, fast) and final (1080p, high quality). Aspects 16:9 and 9:16.
-Long-form uploads keep captions as a separate SRT (better for viewers and search);
-Shorts burn captions in by default.
+Shorts and long videos burn 1-3 word captions in by default (owner, 2026-12-19); the SRT is still written.
 """
 from __future__ import annotations
 
 import hashlib
+import json
 import re
 import subprocess
 from dataclasses import dataclass
@@ -45,7 +45,7 @@ def profile(aspect: str, preview: bool) -> RenderProfile:
     w, h = (1920, 1080) if aspect == "16:9" else (1080, 1920)
     if preview:
         return RenderProfile("preview", w // 2, h // 2, 30, "veryfast", "128k")
-    return RenderProfile("final", w, h, 19, "medium", "192k")
+    return RenderProfile("final", w, h, 16, "slow", "192k")   # owner 2026-12-19: no unnecessary compression
 
 
 def _run(args: list[str]) -> None:
@@ -73,11 +73,20 @@ def _motion_filter(motion: str, w: int, h: int, dur: float) -> str:
 
 def render_scene_clip(image: Path, out: Path, motion: str, dur: float, prof: RenderProfile) -> Path:
     """Intermediate clip: fast preset at high quality (the final encode sets delivery quality)."""
+    if motion.startswith("anim:"):  # pre-rendered animation: cut [offset, offset + dur], hold the last frame if short
+        tmp = out.with_name(out.stem + ".partial.mp4")
+        # animations already carry their own vignette; film grain on flat vector art only costs bitrate and blurs edges
+        vf = (f"scale={prof.width}:{prof.height}:flags=lanczos,tpad=stop_mode=clone:stop_duration={dur:.3f},format=yuv420p")
+        _run(["-ss", motion[5:], "-i", str(image), "-t", f"{dur:.3f}", "-vf", vf, "-r", str(FPS),
+              "-c:v", "libx264", "-preset", "fast", "-crf", str(max(10, prof.crf - 6)), "-pix_fmt", "yuv420p",
+              "-threads", "2", "-an", str(tmp)])
+        tmp.replace(out)
+        return out
     vf = (f"{_motion_filter(motion, prof.width, prof.height, dur)},"
           f"noise=alls=6:allf=t+u,vignette=angle=PI/5,format=yuv420p")
     tmp = out.with_name(out.stem + ".partial.mp4")  # only a complete clip ever gets the cached name
     _run(["-loop", "1", "-framerate", str(FPS), "-i", str(image), "-t", f"{dur:.3f}", "-vf", vf,
-          "-c:v", "libx264", "-preset", "veryfast", "-crf", str(max(12, prof.crf - 6)), "-pix_fmt", "yuv420p",
+          "-c:v", "libx264", "-preset", "fast", "-crf", str(max(10, prof.crf - 6)), "-pix_fmt", "yuv420p",
           "-threads", "2", "-an", str(tmp)])
     tmp.replace(out)
     return out
@@ -187,14 +196,17 @@ def _ass_escape(text: str) -> str:
 
 
 def build_ass(width: int, height: int, key_lines: list[tuple[float, float, str]], captions: list[Cue] | None,
-              vertical: bool) -> str:
+              vertical: bool, lift_at=None) -> str:
     """Key lines: large, light, centered on a soft dark box (legible over any image, incl. white phone screens).
     Captions: readable box at the bottom (or lower third for 9:16)."""
     s = height / 1080 if not vertical else width / 1080
     key_size = int((78 if not vertical else 88) * s)
     cap_size = int((46 if not vertical else 62) * s)
-    cap_margin = int((70 if not vertical else 520) * s)
+    cap_margin = int((70 if not vertical else 440) * s)  # 9:16: lower, still above the Shorts title/buttons (owner, 2026-12-06)
     key_margin_v = int(height * (0.26 if not vertical else 0.22))
+    word_size = int((66 if not vertical else 92) * s)      # word captions (owner 2026-12-19): 1-3 spoken words
+    word_ol = 6 if not vertical else 8
+    word_margin = int((54 if not vertical else 440) * s)
     # ASS colors are &HAABBGGRR. warm_light F2E6D8 -> D8E6F2 ; ink 14161A -> 1A1614
     head = f"""[Script Info]
 ScriptType: v4.00+
@@ -207,6 +219,7 @@ ScaledBorderAndShadow: yes
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Key,Nunito,{key_size},&H00D8E6F2,&H00D8E6F2,&H5A1A1614,&H5A1A1614,-1,0,0,0,100,100,0,0,3,{max(8, int(22 * s))},0,8,{int(120 * s)},{int(120 * s)},{key_margin_v},1
 Style: Caption,Inter Medium,{cap_size},&H00FFFFFF,&H00FFFFFF,&H501A1614,&H501A1614,0,0,0,0,100,100,0,0,3,{max(2, int(10 * s))},0,2,{int(160 * s)},{int(160 * s)},{cap_margin},1
+Style: Word,Nunito,{word_size},&H00FFFFFF,&H00FFFFFF,&H00221A16,&H8C000000,-1,0,0,0,100,100,1,0,1,{max(3, int(word_ol * s))},{max(1, int(3 * s))},2,{int(120 * s)},{int(120 * s)},{word_margin},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -225,12 +238,102 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     def _n(t: str) -> str:
         return re.sub(r"[^a-z0-9]", "", t.lower())
 
+    if captions and isinstance(captions[0], dict):          # word timings -> 1-3 word captions
+        ev += word_caption_events(captions, key_lines, lift_at, width, height, word_margin)
+        captions = []
     for c in captions or []:
         # a caption that repeats an on-screen key line is redundant: the key line carries it
         if any(_n(c.text) and _n(c.text) in _n(k[2]) and c.start < k[1] and c.end > k[0] for k in key_lines):
             continue
         ev.append(f"Dialogue: 0,{_ass_time(c.start)},{_ass_time(c.end)},Caption,,0,0,0,,{_ass_escape(c.text)}")
     return head + "\n".join(ev) + "\n"
+
+
+WORD_YELLOW = "&H003BC3F5&"          # #F5C33B (ASS is BGR)
+
+
+def word_groups(words: list[dict], max_words: int = 3, max_chars: int = 18) -> list[list[dict]]:
+    """Groups of 1-3 spoken words; never across a sentence end or a paragraph."""
+    groups, cur = [], []
+    for w in words:
+        if not w.get("text", "").strip():
+            continue
+        if cur and (len(cur) == max_words or len(" ".join(x["text"] for x in cur + [w])) > max_chars
+                    or w.get("paragraph") != cur[-1].get("paragraph")):
+            groups.append(cur)
+            cur = []
+        cur.append(w)
+        if re.search(r"[.?!:;,]\W*$", w["text"].strip()):
+            groups.append(cur)
+            cur = []
+    if cur:
+        groups.append(cur)
+    return groups
+
+
+def _norm_txt(t: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"\\N|\{[^}]*\}", " ", t).lower())
+
+
+def frame_gray(video: Path, t: float, w: int = 480, h: int = 270):
+    """One grayscale frame (downscaled) of a clip at time t, as a float array."""
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0.0, t):.3f}", "-i", str(video), "-frames:v", "1",
+                          "-vf", f"scale={w}:{h}", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+    if len(raw) < w * h:
+        return None
+    return np.frombuffer(raw[:w * h], np.uint8).reshape(h, w).astype(np.float32)
+
+
+def text_lift(gray, cap_px: int, margin: int, height: int) -> int:
+    """Minimal lift (output px) so a caption clears drawn text/labels in the caption band of this frame.
+    Dense edges = writing; sparse outlines (a body, a table edge) are fine under a caption. 0 if the band is clear or
+    clearing it would push the caption too high (then it stays where viewers expect it)."""
+    import numpy as np
+    if gray is None:
+        return 0
+    k = gray.shape[0] / height
+    gy, gx = np.gradient(gray)
+    e = (np.hypot(gx, gy) > 14).astype(np.float32)
+    w = gray.shape[1]
+    bottom = int((height - margin + cap_px * 0.35) * k)
+    top = int((height - margin - cap_px * 1.25) * k)
+    band = e[max(0, top):bottom, int(w * 0.25):int(w * 0.75)]
+    rows = band.mean(axis=1) > 0.06
+    if not rows.any():
+        return 0
+    y_top = (max(0, top) + int(np.argmax(rows))) / k            # highest written row in the band (output px)
+    lift = int(height - margin - y_top + cap_px * 0.25)
+    return lift if lift <= cap_px * 2.4 else 0
+
+
+def word_caption_events(words: list[dict], key_lines: list | None = None, lift_at=None, width: int = 1920,
+                        height: int = 1080, margin: int = 54) -> list[str]:
+    """Burned-in captions (owner, 2026-12-19, reference screenshots): what is said at that moment, 1-3 words, bold
+    rounded white with a dark outline, the word being spoken in yellow, a tiny pop when a new group starts."""
+    ev = []
+    groups = word_groups(words)
+    keys = [(k[0], k[1], _norm_txt(k[2])) for k in key_lines or []]
+    for gi, g in enumerate(groups):
+        nxt = groups[gi + 1][0]["start"] if gi + 1 < len(groups) else g[-1]["end"] + 0.6
+        g_end = min(nxt, g[-1]["end"] + 0.6)
+        gt = _norm_txt(" ".join(x["text"] for x in g))
+        # the scene itself shows writing in the caption band right then (a label, a pill): no caption on top of it
+        if lift_at and lift_at(g[0]["start"]) > 0:
+            continue
+        # the same words are already on screen as a key line: don't say them twice (owner, 2026-12-19)
+        if gt and any(gt in kt and g[0]["start"] < k1 and g_end > k0 for k0, k1, kt in keys):
+            continue
+        for wi, w in enumerate(g):
+            st = w["start"]
+            en = g[wi + 1]["start"] if wi + 1 < len(g) else g_end
+            if en - st < 0.02:
+                continue
+            parts = [(f"{{\\c{WORD_YELLOW}}}{_ass_escape(x['text'])}{{\\c&H00FFFFFF&}}" if wj == wi else _ass_escape(x["text"]))
+                     for wj, x in enumerate(g)]
+            pop = "{\\fscx108\\fscy108\\t(0,90,\\fscx100\\fscy100)}" if wi == 0 else ""
+            ev.append(f"Dialogue: 0,{_ass_time(st)},{_ass_time(en)},Word,,0,0,0,,{pop}{' '.join(parts)}")
+    return ev
 
 
 def finalize(video: Path, narration: Path, out: Path, prof: RenderProfile, ass_file: Path | None,
@@ -277,6 +380,14 @@ def render_video(scenes: list, narration_wav: Path, out_path: Path, aspect: str 
         # cache key: same image + motion + length + profile -> reuse the clip (fast re-renders after small fixes)
         key = hashlib.md5(f"{asset.resolve()}|{asset.stat().st_mtime_ns}|{get(sc, 'motion')}|{durations[i] + extra:.3f}|"
                           f"{prof.width}x{prof.height}|{prof.crf}".encode()).hexdigest()[:12]
+        anim = asset.with_suffix(".anim.mp4")       # a real animation (modules/svg_anim.py) replaces the camera move
+        if anim.exists() and asset.with_suffix(".anim.json").exists():
+            t0 = json.loads(asset.with_suffix(".anim.json").read_text())["t0"]
+            offset = max(0.0, get(sc, "start") - (XFADE / 2 if i else 0) - t0)
+            key = hashlib.md5(f"{anim.resolve()}|{anim.stat().st_mtime_ns}|{offset:.3f}|{durations[i] + extra:.3f}|"
+                              f"{prof.width}x{prof.height}|{prof.crf}".encode()).hexdigest()[:12]
+            jobs.append((anim, work / f"anim_{key}.mp4", f"anim:{offset:.3f}", durations[i] + extra))
+            continue
         jobs.append((asset, work / f"scene_{key}.mp4", get(sc, "motion"), durations[i] + extra))
 
     def _clip(job):
@@ -294,8 +405,21 @@ def render_video(scenes: list, narration_wav: Path, out_path: Path, aspect: str 
         pos = choose_text_position(Path(get(sc, "asset")), prof.width, prof.height, txt, key_px,
                                    avoid_bottom=bool(captions))
         keys.append((get(sc, "key_start"), get(sc, "key_end"), txt, pos))
+    lift_at = None
+    if captions and isinstance(captions[0], dict):          # word captions: lift them over drawn text (sampled frames)
+        sc_ = prof.width / 1080 if vertical else prof.height / 1080
+        cap_px, margin = int((92 if vertical else 66) * sc_), int((440 if vertical else 54) * sc_)
+        spans = [(get(sc, "start"), get(sc, "end"), clip) for sc, clip in zip(scenes, clips)]
+
+        def lift_at(t, spans=spans):
+            for a, b, clip in spans:
+                if a <= t < b:
+                    lifts = [text_lift(frame_gray(clip, t - a + d), cap_px, margin, prof.height) for d in (0.05, 0.4)]
+                    return max(lifts)
+            return 0
     ass = work / "overlay.ass"
-    ass.write_text(build_ass(prof.width, prof.height, keys, captions, vertical=(aspect == "9:16")), encoding="utf-8")
+    ass.write_text(build_ass(prof.width, prof.height, keys, captions, vertical=(aspect == "9:16"), lift_at=lift_at),
+                   encoding="utf-8")
     return _final_pass(clips, durations, Path(narration_wav), out_path, prof, ass, music)
 
 

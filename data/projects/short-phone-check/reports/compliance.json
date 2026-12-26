@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-20T22:46:36+00:00",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "major",
+      "area": "medical_claims",
+      "message": "“diagnosis” … \"ional story about a very common habit. It isn't a diagnosis. If your phone use worries you, talking to a prof\"",
+      "where": "description"
+    },
+    {
+      "severity": "major",
+      "area": "trademark",
+      "message": "Brand/franchise name “instagram” (avoid in titles/thumbnails/tags and artwork)",
+      "where": "narration"
+    },
+    {
+      "severity": "major",
+      "area": "people",
+      "message": "“Opens Instagram” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
+      "where": "narration"
+    }
+  ],
+  "checked_places": [
+    "description",
+    "narration",
+    "pinned comment",
+    "tags",
+    "thumbnail text",
+    "title"
+  ],
+  "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
+}

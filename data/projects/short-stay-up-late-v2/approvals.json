@@ -1,0 +1,32 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (owner reviews the new opening in the preview before final approval)",
+      "at": "2026-12-07T21:03:44+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/scripts/script_v001.md",
+      "sha256": "cf2b134945f08262a549a1099a5af62102fa4a750b15e29e7f335eaa0e569b47",
+      "notes": "Owner asked: 'اره انجامش بده ولی هزینه صدام مهم تیست'. New cold-open line newly narrated (~42 credits); rest verbatim from the approved Short v1. Cold-open image changed to one_more.png (text overlap)."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (owner reviews the new opening in the preview before final approval)",
+      "at": "2026-12-07T20:50:06+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/scripts/script_v001.md",
+      "sha256": "2d7fcd1be3eabb7357c2a4c2ed00fca2f3137cf1b66a9512d2a7396a0b42c37c",
+      "notes": "Owner asked: 'اره انجامش بده ولی هزینه صدام مهم تیست'. New cold-open line newly narrated (~42 credits); rest verbatim from the approved Short v1.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (owner reviews the new opening in the preview before final approval)",
+      "at": "2026-12-07T21:03:44+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/scripts/script_v001.md",
+      "sha256": "cf2b134945f08262a549a1099a5af62102fa4a750b15e29e7f335eaa0e569b47",
+      "notes": "Owner asked: 'اره انجامش بده ولی هزینه صدام مهم تیست'. New cold-open line newly narrated (~42 credits); rest verbatim from the approved Short v1. Cold-open image changed to one_more.png (text overlap).",
+      "event": "approved"
+    }
+  ]
+}

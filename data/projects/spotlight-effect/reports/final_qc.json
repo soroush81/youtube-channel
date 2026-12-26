@@ -1,0 +1,394 @@
+{
+  "checked_at": "2026-12-13T17:40:50+00:00",
+  "video": "data/projects/spotlight-effect/exports/spotlight-effect_animated_v1_16x9.mp4",
+  "aspect": "16:9",
+  "mode": "final",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "major",
+      "area": "sync",
+      "message": "Video 384.77s vs narration 383.54s"
+    },
+    {
+      "severity": "minor",
+      "cue": 10,
+      "message": "cue 10: reading speed 20.5 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 11,
+      "message": "cue 11: reading speed 23.2 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 13,
+      "message": "cue 13: reading speed 20.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 17,
+      "message": "cue 17: reading speed 22.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 25,
+      "message": "cue 25: reading speed 23.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 33,
+      "message": "cue 33: reading speed 23.2 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 36,
+      "message": "cue 36: reading speed 21.7 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 45,
+      "message": "cue 45: reading speed 20.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 46,
+      "message": "cue 46: reading speed 21.5 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 53,
+      "message": "cue 53: reading speed 20.9 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 57,
+      "message": "cue 57: reading speed 20.7 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 68,
+      "message": "cue 68: reading speed 20.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 71,
+      "message": "cue 71: reading speed 20.2 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 72,
+      "message": "cue 72: reading speed 21.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 74,
+      "message": "cue 74: reading speed 20.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 82,
+      "message": "cue 82: reading speed 20.5 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 93,
+      "message": "cue 93: reading speed 20.7 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 95,
+      "message": "cue 95: reading speed 21.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 103,
+      "message": "cue 103: reading speed 21.8 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 114,
+      "message": "cue 114: reading speed 20.5 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 117,
+      "message": "cue 117: reading speed 21.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 122,
+      "message": "cue 122: reading speed 20.6 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 124,
+      "message": "cue 124: reading speed 20.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 127,
+      "message": "cue 127: reading speed 21.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 136,
+      "message": "cue 136: reading speed 21.8 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 139,
+      "message": "cue 139: reading speed 23.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 140,
+      "message": "cue 140: reading speed 20.4 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 141,
+      "message": "cue 141: reading speed 21.6 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 148,
+      "message": "cue 148: reading speed 21.9 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "area": "thumbnail",
+      "message": "Low contrast (2.39:1, want ≥ 4.5:1)."
+    }
+  ],
+  "video_facts": {
+    "duration": 384.766667,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "black_segments": []
+  },
+  "audio": {
+    "duration": 383.558,
+    "lufs": -16.35,
+    "peak": -1.735673,
+    "passed": true
+  },
+  "estimated_duration_min": 6.39,
+  "production_cost_usd": 0.6091,
+  "assets": [
+    {
+      "id": "motion_00_s00_spill",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_01_s01_walk",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_02_s02_question",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_03_s03_moments",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_04_s04_spot_you",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_05_s05_present",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_06_s06_slide4",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_07_s07_scan",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_08_s08_ends",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_09_s09_day",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_10_s10_cant_see",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_11_s11_study",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_12_s12_ask",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_13_s13_guess",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_14_s14_result1",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_15_s15_coffee",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_16_s16_sorry",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_17_s17_what",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_18_s18_haircut",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_19_s19_never",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_20_s20_study2",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_21_s21_study3",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_22_s22_loud",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_23_s23_anchor",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_24_s24_wait",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_25_s25_inside",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_26_s26_room_spots",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_27_s27_limits",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_28_s28_regret",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_29_s29_cta",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_30_s30_three",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_31_s31_tip1",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_32_s32_tip2",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_33_s33_tip3",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_34_s34_pro",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_35_s35_week",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_36_s36_shrug",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_37_s37_nobody",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_38_s38_end",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "music_bed",
+      "license": "Original work of The Human Side, generated in code; no third-party material."
+    },
+    {
+      "id": "sound_effects",
+      "license": "Original work of The Human Side, generated in code; no third-party material."
+    },
+    {
+      "id": "fonts",
+      "license": "OFL (SIL Open Font License)"
+    }
+  ],
+  "human_checklist": [
+    "Watched the full video once without pausing — it is meaningful, not filler.",
+    "The story and insight are original; nothing imitates another creator.",
+    "Every research claim matches its source; nothing is overstated.",
+    "Narration pronunciation is correct throughout (names, terms, heteronyms).",
+    "Visuals support the emotion of each moment; nothing feels repetitive.",
+    "Title, thumbnail and description are honest about what the video delivers.",
+    "Decided on YouTube's 'altered or synthetic content' (AI use) setting.",
+    "Legal: every 'major' item in reports/compliance.md was reviewed and is fine in context (or fixed).",
+    "Legal: no real private person is identifiable; real people named are cited researchers, described accurately.",
+    "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
+    "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line."
+  ],
+  "approval_status": "FINAL approved"
+}

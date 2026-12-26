@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-26T18:14:33+00:00",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "major",
+      "area": "violence_mentions",
+      "message": "“knife” … \"st.  10:58. You're watching a man restore a rusty knife. The guitar is four feet away.  You don't own a k\"",
+      "where": "narration"
+    }
+  ],
+  "checked_places": [
+    "narration"
+  ],
+  "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
+}

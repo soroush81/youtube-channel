@@ -1,0 +1,318 @@
+{
+  "checked_at": "2026-12-13T19:01:07+00:00",
+  "video": "/home/user/youtube-channel/data/projects/why-we-imagine-fake-scenarios/exports/why-we-imagine-fake-scenarios_animated_v1_16x9.mp4",
+  "aspect": "16:9",
+  "mode": "final",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "major",
+      "area": "sync",
+      "message": "Video 393.27s vs narration 392.06s"
+    },
+    {
+      "severity": "minor",
+      "cue": 14,
+      "message": "cue 14: reading speed 23.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 18,
+      "message": "cue 18: reading speed 21.5 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 25,
+      "message": "cue 25: reading speed 20.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 45,
+      "message": "cue 45: reading speed 23.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 51,
+      "message": "cue 51: reading speed 20.5 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 61,
+      "message": "cue 61: reading speed 20.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 68,
+      "message": "cue 68: reading speed 20.6 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 78,
+      "message": "cue 78: reading speed 20.5 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 92,
+      "message": "cue 92: reading speed 24.4 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 93,
+      "message": "cue 93: reading speed 21.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 115,
+      "message": "cue 115: reading speed 23.9 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 117,
+      "message": "cue 117: reading speed 21.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 118,
+      "message": "cue 118: reading speed 20.4 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 123,
+      "message": "cue 123: reading speed 23.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 137,
+      "message": "cue 137: reading speed 23.4 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 138,
+      "message": "cue 138: reading speed 25.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "message": "Thumbnail text should be 2–4 words (has 5)",
+      "area": "metadata"
+    },
+    {
+      "severity": "minor",
+      "area": "thumbnail",
+      "message": "Use 2–4 words."
+    },
+    {
+      "severity": "minor",
+      "area": "thumbnail",
+      "message": "Low contrast (2.06:1, want ≥ 4.5:1)."
+    }
+  ],
+  "video_facts": {
+    "duration": 393.266667,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "black_segments": []
+  },
+  "audio": {
+    "duration": 392.06,
+    "lufs": -16.39,
+    "peak": -1.724673,
+    "passed": true
+  },
+  "estimated_duration_min": 6.53,
+  "production_cost_usd": 0.6188,
+  "assets": [
+    {
+      "id": "motion_00_s00_shower",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_01_s01_never",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_02_s02_why",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_03_s03_you",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_04_s04_dramatic",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_05_s05_invite",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_06_s06_two",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_07_s07_train",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_08_s08_night",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_09_s09_away",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_10_s10_name",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_11_s11_rehearsal",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_12_s12_versions",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_13_s13_roommate",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_14_s14_email",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_15_s15_belgium",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_16_s16_planning",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_17_s17_lines",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_18_s18_talking",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_19_s19_loop",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_20_s20_friday",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_21_s21_first",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_22_s22_nonefit",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_23_s23_truth",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_24_s24_talk",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_25_s25_worries",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_26_s26_nine",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_27_s27_cta",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_28_s28_limits",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_29_s29_three",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_30_s30_tip1",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_31_s31_tip2",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_32_s32_tip3",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_33_s33_pro",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_34_s34_saturday",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_35_s35_kinder",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_36_s36_end",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "music_bed",
+      "license": "Original work of The Human Side, generated in code; no third-party material."
+    },
+    {
+      "id": "sound_effects",
+      "license": "Original work of The Human Side, generated in code; no third-party material."
+    },
+    {
+      "id": "fonts",
+      "license": "OFL (SIL Open Font License)"
+    }
+  ],
+  "human_checklist": [
+    "Watched the full video once without pausing — it is meaningful, not filler.",
+    "The story and insight are original; nothing imitates another creator.",
+    "Every research claim matches its source; nothing is overstated.",
+    "Narration pronunciation is correct throughout (names, terms, heteronyms).",
+    "Visuals support the emotion of each moment; nothing feels repetitive.",
+    "Title, thumbnail and description are honest about what the video delivers.",
+    "Decided on YouTube's 'altered or synthetic content' (AI use) setting.",
+    "Legal: every 'major' item in reports/compliance.md was reviewed and is fine in context (or fixed).",
+    "Legal: no real private person is identifiable; real people named are cited researchers, described accurately.",
+    "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
+    "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line."
+  ],
+  "approval_status": "FINAL approved"
+}
