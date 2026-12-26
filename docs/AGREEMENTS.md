@@ -42,6 +42,13 @@ Open items first. When one is done, move it to "Done" with the date.
 ## Done
 - 2026-12-16: video 6 thumbnails (MAIN O ChatGPT, TEST N).
 
+### 2026-12-26 · Short owen-dogs dropped, new Short "Why You Stopped Doing What You Loved" (short-owen-paints)
+- Owner on the finished dog Short: the problem is at the root; put the story on painting for himself → a friend's praise →
+  classes and perfectionism → one day he sees he hasn't painted for ages. Dog version is kept, not uploaded.
+- New script v001 + ~425 credits approved ("آره عالی"). Recorded: 428 credits (Annie K + Mark as the friend). Rushed lines slowed
+  for free; 70.4 s, tempo 1.2. Audio v1 sent, waiting for OK; then the animation (warm close-ups, colours cool and return).
+- Ends on a question, no subscribe line. If it wins, align Owen's part in `why-we-avoid-what-we-love` with this story.
+
 ### 2026-12-26 · Short owen-dogs: animation
 - Owner: "آره، انیمیشنشو شروع کن". 12 scenes (`stories/owen_dogs_short.py`), rig v4; new characters Owen (messy hair, denim
   shirt, mustard rain jacket) and his friend. Running metaphor: a price tag lands on the dogs, does not stick to the purple one.

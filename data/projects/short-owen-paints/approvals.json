@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-26T22:54:30+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v001.md",
+      "sha256": "fae9b12b8698e7d7b7d53a5905a2771442a083b4764c5387536537ccc4026ac0",
+      "notes": "Owner: \"آره عالی\" (2026-12-26) to the full text and ~425 credits, Annie K + friend voice."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-26T22:54:30+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v001.md",
+      "sha256": "fae9b12b8698e7d7b7d53a5905a2771442a083b4764c5387536537ccc4026ac0",
+      "notes": "Owner: \"آره عالی\" (2026-12-26) to the full text and ~425 credits, Annie K + friend voice.",
+      "event": "approved"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "video_id": "short-owen-paints",
+  "format": "short",
+  "idea": {
+    "id": "short-owen-paints",
+    "working_title": "Why You Stopped Doing What You Loved (Short)",
+    "topic": "how trying to be good at a hobby takes the joy out of it",
+    "target_audience": "adults who stopped doing something they loved",
+    "viewer_problem": "I used to love this. I haven't done it in years and I don't know why.",
+    "emotional_hook": "He painted every night, until someone told him he was good at it.",
+    "main_takeaway": "You may not have lost the love; you may have stopped letting yourself be bad at it.",
+    "storytelling_angle": "Owen paints his window for nobody; a compliment makes him serious; classes, fixing, waiting; an old painting with a date two years back",
+    "thumbnail_concept": "Not needed for Shorts.",
+    "format": "short",
+    "estimated_minutes": 0.9,
+    "research_requirements": [],
+    "originality_notes": "Owner's own story idea (2026-12-26); replaces the dog version short-owen-dogs. No research claims.",
+    "evergreen_score": 9,
+    "status": "next",
+    "created_at": "2026-12-20T13:00:00+00:00",
+    "similar_to": []
+  },
+  "stage": "AUDIO_QC",
+  "created_at": "2026-12-26T22:54:20+00:00",
+  "history": [
+    {
+      "ts": "2026-12-26T22:54:20+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-26T22:54:21+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-26T22:54:22+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-26T22:54:30+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-26T22:54:30+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-26T22:54:57+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 68.358
+    },
+    {
+      "ts": "2026-12-26T22:55:26+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 70.393
+    }
+  ],
+  "narration_tempo": 1.2
+}
