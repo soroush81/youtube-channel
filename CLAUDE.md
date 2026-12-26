@@ -183,8 +183,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   **Long videos too** (owner, 2026-12-19, video 9: "اخرش فالو نداره"): the last paragraph has one story-tied follow
   line ("If you've ever..., this channel is for you. Follow.") before the end-screen hand-off.
   **No stock follow line** (owner, 2026-12-26: "جمله فالوه اخر خیلی فرمتش چرت تو اکراریه"): don't reuse the "If you've
-  ever..., this channel is for you" format in new videos or Shorts; write the follow line fresh from this story (e.g. it
-  leads into the next character). `pipeline retention` warns (`stock_cta`).
+  ever..., this channel is for you" format in new videos or Shorts; long videos end like this instead (owner, 2026-12-26,
+  "آره این خوبه"): one specific comment question, "send this to someone who..." echoing the story, then a plain "Subscribe,
+  and I'll see you in the next one." Don't disguise the follow as story. `pipeline retention` warns (`stock_cta`).
 - **One thread per story** (owner, 2026-12-26: "قاطی کردم موضوع گیتار بود یا نقاشی"): one main character and one object from
   hook to ending; the viewer's own version gets one line, not a parallel story. A callback must make sense on its own:
   don't refer mid-video to a detail (the rusty knife) the viewer may have forgotten.

@@ -238,3 +238,7 @@ Open items first. When one is done, move it to "Done" with the date.
   a stock repeat, and the mid-video knife callback unclear. v003: only Owen and painting, knife only in the hook, new ending. Rules
   "No stock follow line" and "One thread per story" added to CLAUDE.md; check `stock_cta` added. The topic has no Short yet, so
   the "long videos only from a winning Short" rule is still open for it (Claude suggested a Short first; owner to decide).
+- 2026-12-26: Ending pattern for long videos (learned from a PsychToons transcript the owner shared): after the story lands, (1) one specific
+  question for the comments, (2) "send this to someone who..." naming one kind of person, echoing a line from the story, (3) a plain
+  "Subscribe, and I'll see you in the next one." Never hide the follow inside the story (the v003 Lena line was "واقعا چرته").
+  Owner approved the wording for why-we-avoid-what-we-love v004 ("آره این خوبه"); the full script is not approved yet.
