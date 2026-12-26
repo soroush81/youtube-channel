@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -686,7 +687,7 @@ def stills(names=None, per=5, cw=250, out=None) -> Path:
     tmp.mkdir(parents=True, exist_ok=True)
     ch = round(cw * H / W)
     sheet = Image.new("RGB", (per * (cw + 6), len(names) * (ch + 6)), "white")
-    html = tmp / "p.html"
+    html = tmp / f"p{os.getpid()}.html"
     html.write_text(_page_html(W, H))
     with sync_playwright() as p:
         b_ = p.chromium.launch(executable_path=_chrome(), args=["--no-sandbox"])

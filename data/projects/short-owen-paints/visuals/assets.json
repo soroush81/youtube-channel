@@ -1,0 +1,122 @@
+[
+  {
+    "id": "bg_9x16_000_illus_hook",
+    "file": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_000_illus_hook.png",
+    "source": "illustration hook.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 0,
+    "duration": 5.751,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-26T23:11:34+00:00"
+  },
+  {
+    "id": "bg_9x16_001_illus_nobody",
+    "file": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_001_illus_nobody.png",
+    "source": "illustration nobody.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 1,
+    "duration": 13.332,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-26T23:11:34+00:00"
+  },
+  {
+    "id": "bg_9x16_002_illus_friend",
+    "file": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_002_illus_friend.png",
+    "source": "illustration friend.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 2,
+    "duration": 6.109,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-26T23:11:34+00:00"
+  },
+  {
+    "id": "bg_9x16_003_illus_class",
+    "file": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_003_illus_class.png",
+    "source": "illustration class.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 3,
+    "duration": 8.046,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-26T23:11:34+00:00"
+  },
+  {
+    "id": "bg_9x16_004_illus_fixing",
+    "file": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_004_illus_fixing.png",
+    "source": "illustration fixing.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 4,
+    "duration": 7.128,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-26T23:11:35+00:00"
+  },
+  {
+    "id": "bg_9x16_005_illus_find",
+    "file": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_005_illus_find.png",
+    "source": "illustration find.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 5,
+    "duration": 9.862,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-26T23:11:35+00:00"
+  },
+  {
+    "id": "bg_9x16_006_illus_date",
+    "file": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_006_illus_date.png",
+    "source": "illustration date.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 6,
+    "duration": 3.657,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-26T23:11:35+00:00"
+  },
+  {
+    "id": "bg_9x16_007_illus_quit",
+    "file": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_007_illus_quit.png",
+    "source": "illustration quit.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 7,
+    "duration": 5.485,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-26T23:11:35+00:00"
+  },
+  {
+    "id": "bg_9x16_008_illus_again",
+    "file": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_008_illus_again.png",
+    "source": "illustration again.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 8,
+    "duration": 6.995,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-26T23:11:35+00:00"
+  },
+  {
+    "id": "bg_9x16_009_illus_you",
+    "file": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_009_illus_you.png",
+    "source": "illustration you.png (modules/illustration_kit.py)",
+    "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material.",
+    "scene": 9,
+    "duration": 4.028,
+    "resolution": "1242x2208",
+    "aspect_ratio": "9:16",
+    "motif": "illustration",
+    "created_at": "2026-12-26T23:11:36+00:00"
+  }
+]
