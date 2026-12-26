@@ -255,3 +255,6 @@ Open items first. When one is done, move it to "Done" with the date.
   (therapist)/EJ/Dylan/Tim/Mario; wants a native AMERICAN voice only, and said not to worry about credits for the search ("نگران اعتلار نباش بازم بگرد ولی درست بگرد").
   Round 3 (6 x 209 = 1,254 credits, ~160 wpm): Collin P8dns5xtvcolgwsr50mm, Evan 6xJnYOrWZ7uTtvYFXwLo, Nate Ifu36BnEjjIY932etsqk, Brian gPPH6SLdL8XSX6GNJ40G,
   Christian podcast 4hYOiGzu8fQKZ6tabJzy, Nick 7jynqzOvnVP89nA7TB0m. Choice pending. The full recording still needs its own cost approval.
+- 2026-12-26: male narrator, round 4: owner rejected round 3 ("همه بدن صداهای پاییولار چی"). Popular voices, model eleven_v4 (new to us), natural speed 154-171 wpm,
+  6 x 209 = 1,254 credits: Jon MFZUKuGQUsGJPQjTS4wC, Mark UgBBYS2sOqTuMpoF3BR0, Andrew gUABw7pXQjhjt0kNFBTF, Ryan rU18Fk3uSDhmg5Xh41o4,
+  Brian nPczCjzI2devNBz1zQrb, Dallin alFofuDn3cOwyoz1i44T. Choice pending. The narration pipeline is only tested with eleven_v3; test v4 before a full recording.
