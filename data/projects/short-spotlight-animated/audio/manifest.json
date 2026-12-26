@@ -1,0 +1,1251 @@
+{
+  "created_at": "2026-12-13T17:54:08+00:00",
+  "script_title": "She Was Sure Everyone Saw the Stain",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 1.14,
+    "source": "excerpt of spotlight-effect/audio/narration_t120.wav (approved narration, atempo 1.2)"
+  },
+  "duration": 69.187,
+  "audio": "/home/user/youtube-channel/data/projects/short-spotlight-animated/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.087,
+      "end": 7.421,
+      "pause_after": 0.0,
+      "display_text": "Thirty seconds before her first big presentation, Maya spills coffee down her shirt. A brown stain, right in the middle.",
+      "tts_text": "Thirty seconds before her first big presentation, Maya spills coffee down her shirt. A brown stain, right in the middle.",
+      "key": "excerpt:0:0:None"
+    },
+    {
+      "index": 1,
+      "section": "HOOK",
+      "start": 8.004,
+      "end": 13.688,
+      "pause_after": 0.0,
+      "display_text": "She walks in anyway. And for the next ten minutes, she's sure that stain is the only thing anyone can see.",
+      "tts_text": "She walks in anyway. And for the next ten minutes, she's sure that stain is the only thing anyone can see.",
+      "key": "excerpt:1:0:None"
+    },
+    {
+      "index": 2,
+      "section": "CURIOSITY",
+      "start": 14.388,
+      "end": 20.143,
+      "pause_after": 0.0,
+      "display_text": "So, did they notice? When we're sure everyone saw our mistake, how many people actually did?",
+      "tts_text": "So, did they notice? When we're sure everyone saw our mistake, how many people actually did?",
+      "key": "excerpt:2:0:16"
+    },
+    {
+      "index": 3,
+      "section": "CURIOSITY",
+      "start": 20.587,
+      "end": 28.025,
+      "pause_after": 0.0,
+      "display_text": "She decides to just say it. \"Sorry about yesterday. The coffee stain. Very professional.\"",
+      "tts_text": "She decides to just say it. \"Sorry about yesterday. The coffee stain. Very professional.\"",
+      "key": "excerpt:16:0:None"
+    },
+    {
+      "index": 4,
+      "section": "CURIOSITY",
+      "start": 28.611,
+      "end": 30.997,
+      "pause_after": 0.0,
+      "display_text": "Dev looks at her, confused. \"What stain?\"",
+      "tts_text": "Dev looks at her, confused. \"What stain?\"",
+      "key": "excerpt:17:0:None"
+    },
+    {
+      "index": 5,
+      "section": "CURIOSITY",
+      "start": 31.697,
+      "end": 40.398,
+      "pause_after": 0.0,
+      "display_text": "Then he laughs, a little embarrassed himself. He got a haircut on Monday. Way too short, he says. He spent that whole meeting sure everyone was staring at it.",
+      "tts_text": "Then he laughs, a little embarrassed himself. He got a haircut on Monday. Way too short, he says. He spent that whole meeting sure everyone was staring at it.",
+      "key": "excerpt:18:0:29"
+    },
+    {
+      "index": 6,
+      "section": "REVELATION",
+      "start": 40.886,
+      "end": 42.57,
+      "pause_after": 0.0,
+      "display_text": "Maya hadn't noticed his haircut at all.",
+      "tts_text": "Maya hadn't noticed his haircut at all.",
+      "key": "excerpt:19:0:None"
+    },
+    {
+      "index": 7,
+      "section": "REVELATION [S1]",
+      "start": 43.151,
+      "end": 53.888,
+      "pause_after": 0.0,
+      "display_text": "In 2000, psychologists Thomas Gilovich, Victoria Medvec and Kenneth Savitsky put this exact feeling to the test. They asked college students to put on a T-shirt with a big picture of a singer.",
+      "tts_text": "In 2000, psychologists Thomas Gilovich, Victoria Medvec and Kenneth Savitsky put this exact feeling to the test. They asked college students to put on a T-shirt with a big picture of a singer.",
+      "key": "excerpt:11:0:33"
+    },
+    {
+      "index": 8,
+      "section": "REVELATION [S1]",
+      "start": 54.38,
+      "end": 60.695,
+      "pause_after": 0.0,
+      "display_text": "The students guessed about half. In reality, about a quarter could. Their guesses were twice as high as the truth.",
+      "tts_text": "The students guessed about half. In reality, about a quarter could. Their guesses were twice as high as the truth.",
+      "key": "excerpt:14:0:None"
+    },
+    {
+      "index": 9,
+      "section": "PAYOFF",
+      "start": 61.275,
+      "end": 67.732,
+      "pause_after": 0.0,
+      "display_text": "So the spotlight is real. It's just not where Maya thought it was. It's on the inside, and everyone carries their own.",
+      "tts_text": "So the spotlight is real. It's just not where Maya thought it was. It's on the inside, and everyone carries their own.",
+      "key": "excerpt:25:0:None"
+    }
+  ],
+  "words": [
+    {
+      "text": "Thirty",
+      "start": 0.087,
+      "end": 0.123,
+      "paragraph": 0
+    },
+    {
+      "text": "seconds",
+      "start": 0.185,
+      "end": 0.614,
+      "paragraph": 0
+    },
+    {
+      "text": "before",
+      "start": 0.655,
+      "end": 0.895,
+      "paragraph": 0
+    },
+    {
+      "text": "her",
+      "start": 0.965,
+      "end": 1.176,
+      "paragraph": 0
+    },
+    {
+      "text": "first",
+      "start": 1.222,
+      "end": 1.457,
+      "paragraph": 0
+    },
+    {
+      "text": "big",
+      "start": 1.527,
+      "end": 1.737,
+      "paragraph": 0
+    },
+    {
+      "text": "presentation,",
+      "start": 1.797,
+      "end": 2.86,
+      "paragraph": 0
+    },
+    {
+      "text": "Maya",
+      "start": 2.93,
+      "end": 3.211,
+      "paragraph": 0
+    },
+    {
+      "text": "spills",
+      "start": 3.261,
+      "end": 3.562,
+      "paragraph": 0
+    },
+    {
+      "text": "coffee",
+      "start": 3.632,
+      "end": 4.053,
+      "paragraph": 0
+    },
+    {
+      "text": "down",
+      "start": 4.095,
+      "end": 4.264,
+      "paragraph": 0
+    },
+    {
+      "text": "her",
+      "start": 4.316,
+      "end": 4.474,
+      "paragraph": 0
+    },
+    {
+      "text": "shirt.",
+      "start": 4.521,
+      "end": 4.825,
+      "paragraph": 0
+    },
+    {
+      "text": "A",
+      "start": 5.176,
+      "end": 5.527,
+      "paragraph": 0
+    },
+    {
+      "text": "brown",
+      "start": 5.586,
+      "end": 5.878,
+      "paragraph": 0
+    },
+    {
+      "text": "stain,",
+      "start": 5.948,
+      "end": 6.579,
+      "paragraph": 0
+    },
+    {
+      "text": "right",
+      "start": 6.626,
+      "end": 6.86,
+      "paragraph": 0
+    },
+    {
+      "text": "in",
+      "start": 6.884,
+      "end": 6.93,
+      "paragraph": 0
+    },
+    {
+      "text": "the",
+      "start": 6.948,
+      "end": 7.0,
+      "paragraph": 0
+    },
+    {
+      "text": "middle.",
+      "start": 7.041,
+      "end": 7.421,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 8.004,
+      "end": 8.145,
+      "paragraph": 1
+    },
+    {
+      "text": "walks",
+      "start": 8.18,
+      "end": 8.355,
+      "paragraph": 1
+    },
+    {
+      "text": "in",
+      "start": 8.402,
+      "end": 8.495,
+      "paragraph": 1
+    },
+    {
+      "text": "anyway.",
+      "start": 8.556,
+      "end": 9.197,
+      "paragraph": 1
+    },
+    {
+      "text": "And",
+      "start": 9.267,
+      "end": 9.478,
+      "paragraph": 1
+    },
+    {
+      "text": "for",
+      "start": 9.513,
+      "end": 9.618,
+      "paragraph": 1
+    },
+    {
+      "text": "the",
+      "start": 9.636,
+      "end": 9.688,
+      "paragraph": 1
+    },
+    {
+      "text": "next",
+      "start": 9.745,
+      "end": 9.969,
+      "paragraph": 1
+    },
+    {
+      "text": "ten",
+      "start": 10.022,
+      "end": 10.18,
+      "paragraph": 1
+    },
+    {
+      "text": "minutes,",
+      "start": 10.232,
+      "end": 10.741,
+      "paragraph": 1
+    },
+    {
+      "text": "she's",
+      "start": 10.776,
+      "end": 11.022,
+      "paragraph": 1
+    },
+    {
+      "text": "sure",
+      "start": 11.064,
+      "end": 11.232,
+      "paragraph": 1
+    },
+    {
+      "text": "that",
+      "start": 11.274,
+      "end": 11.443,
+      "paragraph": 1
+    },
+    {
+      "text": "stain",
+      "start": 11.513,
+      "end": 11.864,
+      "paragraph": 1
+    },
+    {
+      "text": "is",
+      "start": 11.91,
+      "end": 12.004,
+      "paragraph": 1
+    },
+    {
+      "text": "the",
+      "start": 12.022,
+      "end": 12.074,
+      "paragraph": 1
+    },
+    {
+      "text": "only",
+      "start": 12.145,
+      "end": 12.425,
+      "paragraph": 1
+    },
+    {
+      "text": "thing",
+      "start": 12.472,
+      "end": 12.706,
+      "paragraph": 1
+    },
+    {
+      "text": "anyone",
+      "start": 12.767,
+      "end": 13.127,
+      "paragraph": 1
+    },
+    {
+      "text": "can",
+      "start": 13.162,
+      "end": 13.267,
+      "paragraph": 1
+    },
+    {
+      "text": "see.",
+      "start": 13.355,
+      "end": 13.688,
+      "paragraph": 1
+    },
+    {
+      "text": "So,",
+      "start": 14.388,
+      "end": 14.669,
+      "paragraph": 2
+    },
+    {
+      "text": "did",
+      "start": 14.792,
+      "end": 15.16,
+      "paragraph": 2
+    },
+    {
+      "text": "they",
+      "start": 15.174,
+      "end": 15.231,
+      "paragraph": 2
+    },
+    {
+      "text": "notice?",
+      "start": 15.291,
+      "end": 15.722,
+      "paragraph": 2
+    },
+    {
+      "text": "When",
+      "start": 15.876,
+      "end": 16.494,
+      "paragraph": 2
+    },
+    {
+      "text": "we're",
+      "start": 16.54,
+      "end": 16.704,
+      "paragraph": 2
+    },
+    {
+      "text": "sure",
+      "start": 16.746,
+      "end": 16.915,
+      "paragraph": 2
+    },
+    {
+      "text": "everyone",
+      "start": 16.961,
+      "end": 17.336,
+      "paragraph": 2
+    },
+    {
+      "text": "saw",
+      "start": 17.424,
+      "end": 17.687,
+      "paragraph": 2
+    },
+    {
+      "text": "our",
+      "start": 17.722,
+      "end": 17.827,
+      "paragraph": 2
+    },
+    {
+      "text": "mistake,",
+      "start": 17.88,
+      "end": 18.669,
+      "paragraph": 2
+    },
+    {
+      "text": "how",
+      "start": 18.704,
+      "end": 18.81,
+      "paragraph": 2
+    },
+    {
+      "text": "many",
+      "start": 18.852,
+      "end": 19.02,
+      "paragraph": 2
+    },
+    {
+      "text": "people",
+      "start": 19.06,
+      "end": 19.301,
+      "paragraph": 2
+    },
+    {
+      "text": "actually",
+      "start": 19.347,
+      "end": 19.722,
+      "paragraph": 2
+    },
+    {
+      "text": "did?",
+      "start": 19.792,
+      "end": 20.143,
+      "paragraph": 2
+    },
+    {
+      "text": "She",
+      "start": 20.587,
+      "end": 20.727,
+      "paragraph": 3
+    },
+    {
+      "text": "decides",
+      "start": 20.771,
+      "end": 21.078,
+      "paragraph": 3
+    },
+    {
+      "text": "to",
+      "start": 21.124,
+      "end": 21.218,
+      "paragraph": 3
+    },
+    {
+      "text": "just",
+      "start": 21.246,
+      "end": 21.359,
+      "paragraph": 3
+    },
+    {
+      "text": "say",
+      "start": 21.411,
+      "end": 21.569,
+      "paragraph": 3
+    },
+    {
+      "text": "it.",
+      "start": 21.616,
+      "end": 21.78,
+      "paragraph": 3
+    },
+    {
+      "text": "\"Sorry",
+      "start": 23.078,
+      "end": 23.815,
+      "paragraph": 3
+    },
+    {
+      "text": "about",
+      "start": 23.874,
+      "end": 24.166,
+      "paragraph": 3
+    },
+    {
+      "text": "yesterday.",
+      "start": 24.229,
+      "end": 24.798,
+      "paragraph": 3
+    },
+    {
+      "text": "The",
+      "start": 24.973,
+      "end": 25.499,
+      "paragraph": 3
+    },
+    {
+      "text": "coffee",
+      "start": 25.549,
+      "end": 25.85,
+      "paragraph": 3
+    },
+    {
+      "text": "stain.",
+      "start": 25.909,
+      "end": 26.271,
+      "paragraph": 3
+    },
+    {
+      "text": "Very",
+      "start": 26.495,
+      "end": 27.394,
+      "paragraph": 3
+    },
+    {
+      "text": "professional.\"",
+      "start": 27.431,
+      "end": 28.025,
+      "paragraph": 3
+    },
+    {
+      "text": "Dev",
+      "start": 28.611,
+      "end": 28.821,
+      "paragraph": 4
+    },
+    {
+      "text": "looks",
+      "start": 28.845,
+      "end": 28.962,
+      "paragraph": 4
+    },
+    {
+      "text": "at",
+      "start": 29.008,
+      "end": 29.102,
+      "paragraph": 4
+    },
+    {
+      "text": "her,",
+      "start": 29.137,
+      "end": 29.312,
+      "paragraph": 4
+    },
+    {
+      "text": "confused.",
+      "start": 29.367,
+      "end": 29.874,
+      "paragraph": 4
+    },
+    {
+      "text": "\"What",
+      "start": 30.119,
+      "end": 30.505,
+      "paragraph": 4
+    },
+    {
+      "text": "stain?\"",
+      "start": 30.564,
+      "end": 30.997,
+      "paragraph": 4
+    },
+    {
+      "text": "Then",
+      "start": 31.697,
+      "end": 31.767,
+      "paragraph": 5
+    },
+    {
+      "text": "he",
+      "start": 31.813,
+      "end": 31.907,
+      "paragraph": 5
+    },
+    {
+      "text": "laughs,",
+      "start": 31.968,
+      "end": 32.469,
+      "paragraph": 5
+    },
+    {
+      "text": "a",
+      "start": 32.504,
+      "end": 32.539,
+      "paragraph": 5
+    },
+    {
+      "text": "little",
+      "start": 32.569,
+      "end": 32.749,
+      "paragraph": 5
+    },
+    {
+      "text": "embarrassed",
+      "start": 32.784,
+      "end": 33.17,
+      "paragraph": 5
+    },
+    {
+      "text": "himself.",
+      "start": 33.232,
+      "end": 33.802,
+      "paragraph": 5
+    },
+    {
+      "text": "He",
+      "start": 33.989,
+      "end": 34.363,
+      "paragraph": 5
+    },
+    {
+      "text": "got",
+      "start": 34.398,
+      "end": 34.504,
+      "paragraph": 5
+    },
+    {
+      "text": "a",
+      "start": 34.539,
+      "end": 34.574,
+      "paragraph": 5
+    },
+    {
+      "text": "haircut",
+      "start": 34.618,
+      "end": 34.925,
+      "paragraph": 5
+    },
+    {
+      "text": "on",
+      "start": 34.971,
+      "end": 35.065,
+      "paragraph": 5
+    },
+    {
+      "text": "Monday.",
+      "start": 35.115,
+      "end": 35.767,
+      "paragraph": 5
+    },
+    {
+      "text": "Way",
+      "start": 35.855,
+      "end": 36.118,
+      "paragraph": 5
+    },
+    {
+      "text": "too",
+      "start": 36.17,
+      "end": 36.328,
+      "paragraph": 5
+    },
+    {
+      "text": "short,",
+      "start": 36.387,
+      "end": 36.749,
+      "paragraph": 5
+    },
+    {
+      "text": "he",
+      "start": 36.773,
+      "end": 36.819,
+      "paragraph": 5
+    },
+    {
+      "text": "says.",
+      "start": 36.89,
+      "end": 37.381,
+      "paragraph": 5
+    },
+    {
+      "text": "He",
+      "start": 37.545,
+      "end": 37.872,
+      "paragraph": 5
+    },
+    {
+      "text": "spent",
+      "start": 37.896,
+      "end": 38.012,
+      "paragraph": 5
+    },
+    {
+      "text": "that",
+      "start": 38.041,
+      "end": 38.153,
+      "paragraph": 5
+    },
+    {
+      "text": "whole",
+      "start": 38.199,
+      "end": 38.433,
+      "paragraph": 5
+    },
+    {
+      "text": "meeting",
+      "start": 38.469,
+      "end": 38.714,
+      "paragraph": 5
+    },
+    {
+      "text": "sure",
+      "start": 38.784,
+      "end": 39.065,
+      "paragraph": 5
+    },
+    {
+      "text": "everyone",
+      "start": 39.104,
+      "end": 39.416,
+      "paragraph": 5
+    },
+    {
+      "text": "was",
+      "start": 39.469,
+      "end": 39.626,
+      "paragraph": 5
+    },
+    {
+      "text": "staring",
+      "start": 39.67,
+      "end": 39.977,
+      "paragraph": 5
+    },
+    {
+      "text": "at",
+      "start": 40.024,
+      "end": 40.118,
+      "paragraph": 5
+    },
+    {
+      "text": "it.",
+      "start": 40.164,
+      "end": 40.398,
+      "paragraph": 5
+    },
+    {
+      "text": "Maya",
+      "start": 40.886,
+      "end": 41.097,
+      "paragraph": 6
+    },
+    {
+      "text": "hadn't",
+      "start": 41.125,
+      "end": 41.307,
+      "paragraph": 6
+    },
+    {
+      "text": "noticed",
+      "start": 41.351,
+      "end": 41.658,
+      "paragraph": 6
+    },
+    {
+      "text": "his",
+      "start": 41.676,
+      "end": 41.728,
+      "paragraph": 6
+    },
+    {
+      "text": "haircut",
+      "start": 41.772,
+      "end": 42.079,
+      "paragraph": 6
+    },
+    {
+      "text": "at",
+      "start": 42.126,
+      "end": 42.219,
+      "paragraph": 6
+    },
+    {
+      "text": "all.",
+      "start": 42.29,
+      "end": 42.57,
+      "paragraph": 6
+    },
+    {
+      "text": "In",
+      "start": 43.151,
+      "end": 43.292,
+      "paragraph": 7
+    },
+    {
+      "text": "2000,",
+      "start": 43.362,
+      "end": 44.064,
+      "paragraph": 7
+    },
+    {
+      "text": "psychologists",
+      "start": 44.114,
+      "end": 44.766,
+      "paragraph": 7
+    },
+    {
+      "text": "Thomas",
+      "start": 44.816,
+      "end": 45.116,
+      "paragraph": 7
+    },
+    {
+      "text": "Gilovich,",
+      "start": 45.169,
+      "end": 45.818,
+      "paragraph": 7
+    },
+    {
+      "text": "Victoria",
+      "start": 45.865,
+      "end": 46.239,
+      "paragraph": 7
+    },
+    {
+      "text": "Medvec",
+      "start": 46.309,
+      "end": 46.801,
+      "paragraph": 7
+    },
+    {
+      "text": "and",
+      "start": 46.871,
+      "end": 47.081,
+      "paragraph": 7
+    },
+    {
+      "text": "Kenneth",
+      "start": 47.108,
+      "end": 47.292,
+      "paragraph": 7
+    },
+    {
+      "text": "Savitsky",
+      "start": 47.344,
+      "end": 47.923,
+      "paragraph": 7
+    },
+    {
+      "text": "put",
+      "start": 48.011,
+      "end": 48.274,
+      "paragraph": 7
+    },
+    {
+      "text": "this",
+      "start": 48.302,
+      "end": 48.415,
+      "paragraph": 7
+    },
+    {
+      "text": "exact",
+      "start": 48.496,
+      "end": 48.906,
+      "paragraph": 7
+    },
+    {
+      "text": "feeling",
+      "start": 48.95,
+      "end": 49.257,
+      "paragraph": 7
+    },
+    {
+      "text": "to",
+      "start": 49.28,
+      "end": 49.327,
+      "paragraph": 7
+    },
+    {
+      "text": "the",
+      "start": 49.362,
+      "end": 49.467,
+      "paragraph": 7
+    },
+    {
+      "text": "test.",
+      "start": 49.537,
+      "end": 49.959,
+      "paragraph": 7
+    },
+    {
+      "text": "They",
+      "start": 50.099,
+      "end": 50.66,
+      "paragraph": 7
+    },
+    {
+      "text": "asked",
+      "start": 50.695,
+      "end": 50.871,
+      "paragraph": 7
+    },
+    {
+      "text": "college",
+      "start": 50.915,
+      "end": 51.222,
+      "paragraph": 7
+    },
+    {
+      "text": "students",
+      "start": 51.26,
+      "end": 51.573,
+      "paragraph": 7
+    },
+    {
+      "text": "to",
+      "start": 51.619,
+      "end": 51.713,
+      "paragraph": 7
+    },
+    {
+      "text": "put",
+      "start": 51.73,
+      "end": 51.783,
+      "paragraph": 7
+    },
+    {
+      "text": "on",
+      "start": 51.83,
+      "end": 51.923,
+      "paragraph": 7
+    },
+    {
+      "text": "a",
+      "start": 51.994,
+      "end": 52.064,
+      "paragraph": 7
+    },
+    {
+      "text": "T-shirt",
+      "start": 52.134,
+      "end": 52.485,
+      "paragraph": 7
+    },
+    {
+      "text": "with",
+      "start": 52.513,
+      "end": 52.625,
+      "paragraph": 7
+    },
+    {
+      "text": "a",
+      "start": 52.66,
+      "end": 52.695,
+      "paragraph": 7
+    },
+    {
+      "text": "big",
+      "start": 52.783,
+      "end": 53.046,
+      "paragraph": 7
+    },
+    {
+      "text": "picture",
+      "start": 53.081,
+      "end": 53.327,
+      "paragraph": 7
+    },
+    {
+      "text": "of",
+      "start": 53.351,
+      "end": 53.397,
+      "paragraph": 7
+    },
+    {
+      "text": "a",
+      "start": 53.432,
+      "end": 53.467,
+      "paragraph": 7
+    },
+    {
+      "text": "singer.",
+      "start": 53.517,
+      "end": 53.888,
+      "paragraph": 7
+    },
+    {
+      "text": "The",
+      "start": 54.38,
+      "end": 54.45,
+      "paragraph": 8
+    },
+    {
+      "text": "students",
+      "start": 54.488,
+      "end": 54.801,
+      "paragraph": 8
+    },
+    {
+      "text": "guessed",
+      "start": 54.836,
+      "end": 55.081,
+      "paragraph": 8
+    },
+    {
+      "text": "about",
+      "start": 55.116,
+      "end": 55.292,
+      "paragraph": 8
+    },
+    {
+      "text": "half.",
+      "start": 55.362,
+      "end": 55.713,
+      "paragraph": 8
+    },
+    {
+      "text": "In",
+      "start": 55.947,
+      "end": 56.415,
+      "paragraph": 8
+    },
+    {
+      "text": "reality,",
+      "start": 56.467,
+      "end": 57.116,
+      "paragraph": 8
+    },
+    {
+      "text": "about",
+      "start": 57.151,
+      "end": 57.327,
+      "paragraph": 8
+    },
+    {
+      "text": "a",
+      "start": 57.362,
+      "end": 57.397,
+      "paragraph": 8
+    },
+    {
+      "text": "quarter",
+      "start": 57.441,
+      "end": 57.748,
+      "paragraph": 8
+    },
+    {
+      "text": "could.",
+      "start": 57.794,
+      "end": 58.169,
+      "paragraph": 8
+    },
+    {
+      "text": "Their",
+      "start": 58.286,
+      "end": 58.871,
+      "paragraph": 8
+    },
+    {
+      "text": "guesses",
+      "start": 58.906,
+      "end": 59.151,
+      "paragraph": 8
+    },
+    {
+      "text": "were",
+      "start": 59.194,
+      "end": 59.362,
+      "paragraph": 8
+    },
+    {
+      "text": "twice",
+      "start": 59.421,
+      "end": 59.713,
+      "paragraph": 8
+    },
+    {
+      "text": "as",
+      "start": 59.737,
+      "end": 59.783,
+      "paragraph": 8
+    },
+    {
+      "text": "high",
+      "start": 59.825,
+      "end": 59.994,
+      "paragraph": 8
+    },
+    {
+      "text": "as",
+      "start": 60.04,
+      "end": 60.134,
+      "paragraph": 8
+    },
+    {
+      "text": "the",
+      "start": 60.151,
+      "end": 60.204,
+      "paragraph": 8
+    },
+    {
+      "text": "truth.",
+      "start": 60.274,
+      "end": 60.695,
+      "paragraph": 8
+    },
+    {
+      "text": "So",
+      "start": 61.275,
+      "end": 61.346,
+      "paragraph": 9
+    },
+    {
+      "text": "the",
+      "start": 61.381,
+      "end": 61.486,
+      "paragraph": 9
+    },
+    {
+      "text": "spotlight",
+      "start": 61.528,
+      "end": 61.907,
+      "paragraph": 9
+    },
+    {
+      "text": "is",
+      "start": 61.953,
+      "end": 62.047,
+      "paragraph": 9
+    },
+    {
+      "text": "real.",
+      "start": 62.117,
+      "end": 62.468,
+      "paragraph": 9
+    },
+    {
+      "text": "It's",
+      "start": 62.632,
+      "end": 63.03,
+      "paragraph": 9
+    },
+    {
+      "text": "just",
+      "start": 63.086,
+      "end": 63.31,
+      "paragraph": 9
+    },
+    {
+      "text": "not",
+      "start": 63.416,
+      "end": 63.731,
+      "paragraph": 9
+    },
+    {
+      "text": "where",
+      "start": 63.743,
+      "end": 63.802,
+      "paragraph": 9
+    },
+    {
+      "text": "Maya",
+      "start": 63.858,
+      "end": 64.082,
+      "paragraph": 9
+    },
+    {
+      "text": "thought",
+      "start": 64.109,
+      "end": 64.293,
+      "paragraph": 9
+    },
+    {
+      "text": "it",
+      "start": 64.317,
+      "end": 64.363,
+      "paragraph": 9
+    },
+    {
+      "text": "was.",
+      "start": 64.451,
+      "end": 65.03,
+      "paragraph": 9
+    },
+    {
+      "text": "It's",
+      "start": 65.135,
+      "end": 65.347,
+      "paragraph": 9
+    },
+    {
+      "text": "on",
+      "start": 65.393,
+      "end": 65.487,
+      "paragraph": 9
+    },
+    {
+      "text": "the",
+      "start": 65.504,
+      "end": 65.557,
+      "paragraph": 9
+    },
+    {
+      "text": "inside,",
+      "start": 65.627,
+      "end": 66.399,
+      "paragraph": 9
+    },
+    {
+      "text": "and",
+      "start": 66.417,
+      "end": 66.469,
+      "paragraph": 9
+    },
+    {
+      "text": "everyone",
+      "start": 66.516,
+      "end": 66.89,
+      "paragraph": 9
+    },
+    {
+      "text": "carries",
+      "start": 66.934,
+      "end": 67.241,
+      "paragraph": 9
+    },
+    {
+      "text": "their",
+      "start": 67.265,
+      "end": 67.381,
+      "paragraph": 9
+    },
+    {
+      "text": "own.",
+      "start": 67.452,
+      "end": 67.732,
+      "paragraph": 9
+    }
+  ]
+}

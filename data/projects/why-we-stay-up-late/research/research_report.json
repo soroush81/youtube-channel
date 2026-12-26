@@ -53,6 +53,45 @@
       "notes": "Read in full (full text pasted by the channel owner in chat, Nov 30 2026; T&F site not reachable from the container). Qualitative, 17 people, one country: describes reasons, not how common each type is ('more research is needed... on the prevalence'). Interventions are proposals, not tested here. Authors (Wim Stut) inferred from the citation listing; T&F page text pasted did not include the author line, so name only 'researchers in the Netherlands' / 'Nauts and colleagues'.",
       "verified": true,
       "verified_by": "Claude (full-text read, supplied by owner, Nov 30 2026)"
+    },
+    {
+      "id": "S5",
+      "claim": "1,181 Chinese college students, two waves 12 months apart, cross-lagged model: problematic mobile phone use and bedtime procrastination predicted each other over time (bidirectional). Non-experimental, two waves; no causal claim.",
+      "source_title": "Longitudinal relationships among problematic mobile phone use, bedtime procrastination, sleep quality and depressive symptoms in Chinese college students: a cross-lagged panel analysis",
+      "authors": "Cui G, Yin Y, Li S, et al.",
+      "year": "2021",
+      "url": "https://doi.org/10.1186/s12888-021-03451-4",
+      "evidence_level": "emerging",
+      "verified_by": "full text read 2026-12-11 (PDF from owner)",
+      "notes": "PDF supplied by the channel owner; read in full.",
+      "verified": true,
+      "publisher": "BMC Psychiatry"
+    },
+    {
+      "id": "S6",
+      "claim": "313 adults aged 18-60, Spain, online survey: problematic smartphone use (Smartphone Addiction Scale-Short Version) positively associated with bedtime procrastination; PSU related to sleep quality only indirectly via bedtime procrastination. Cross-sectional, convenience sample, self-report.",
+      "source_title": "Relationship between Problematic Smartphone Use, Sleep Quality and Bedtime Procrastination: A Mediation Analysis",
+      "authors": "Correa-Iriarte S, Hidalgo-Fuentes S, Martí-Vilar M",
+      "year": "2023",
+      "url": "https://doi.org/10.3390/bs13100839",
+      "evidence_level": "emerging",
+      "verified_by": "full text read 2026-12-11 (PDF from owner)",
+      "notes": "PDF supplied by the channel owner; read in full.",
+      "verified": true,
+      "publisher": "Behavioral Sciences (MDPI)"
+    },
+    {
+      "id": "S7",
+      "claim": "245 adolescents 13-18, Erzurum, Turkey: problematic smartphone use positively associated with bedtime procrastination and poorer sleep; bedtime procrastination mediated PSU and sleep quality. Self-report, cross-sectional.",
+      "source_title": "The Association Between Bedtime Procrastination, Sleep Quality, and Problematic Smartphone Use in Adolescents: A Mediation Analysis",
+      "authors": "Bozkurt A, Yıldırım Demirdöğen E, Akıncı MA",
+      "year": "2024",
+      "url": "https://doi.org/10.5152/eurasianjmed.2024.23379",
+      "evidence_level": "emerging",
+      "verified_by": "full text read 2026-12-11 (PDF from owner)",
+      "notes": "PDF supplied by the channel owner; read in full.",
+      "verified": true,
+      "publisher": "Eurasian Journal of Medicine"
     }
   ],
   "removed_or_qualified": [
@@ -62,7 +101,8 @@
     "No sleep-health statistics (hours needed, disease risk): none read in a primary source. No medical advice; persistent sleep problems -> talk to a doctor.",
     "No percentages framed as 'X% of people do this' beyond the S1 sample facts; say 'in one survey of 177 adults'.",
     "'Me time' / 'revolting against obligations' is supported by S4 (6 of 17 interviewees), a small qualitative study: say 'in one small interview study, several people said...' and never 'most people'.",
-    "Strategic delay may signal insomnia (S4): mention gently with 'if you lie awake for a long time most nights, talk to a doctor'. No sleep-restriction therapy details."
+    "Strategic delay may signal insomnia (S4): mention gently with 'if you lie awake for a long time most nights, talk to a doctor'. No sleep-restriction therapy details.",
+    "Phones (S5-S7): say 'seem to play a part', 'linked', 'seemed to feed each other'; never 'phones cause it' or 'you are addicted' ('addiction' = questionnaire score, not a diagnosis)."
   ],
   "open_questions": [
     "All samples are online US-recruited (country not stated) or German employees; generalizability unclear.",

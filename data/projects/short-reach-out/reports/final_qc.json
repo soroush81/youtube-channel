@@ -1,0 +1,91 @@
+{
+  "checked_at": "2026-12-08T09:05:38+00:00",
+  "video": "/home/user/youtube-channel/data/projects/short-reach-out/exports/short-reach-out_final_9x16.mp4",
+  "aspect": "9:16",
+  "mode": "final",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "minor",
+      "area": "thumbnail",
+      "message": "Low contrast (1.92:1, want ≥ 4.5:1)."
+    }
+  ],
+  "video_facts": {
+    "duration": 69.166667,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "black_segments": []
+  },
+  "audio": {
+    "duration": 69.153,
+    "lufs": -16.16,
+    "peak": -1.732436,
+    "passed": true
+  },
+  "estimated_duration_min": 1.15,
+  "production_cost_usd": 0,
+  "assets": [
+    {
+      "id": "bg_9x16_000_illus_draft_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_001_illus_deleting_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_002_illus_maya_lunch_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_003_illus_old_photo_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_004_illus_maya_hesitates_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_005_illus_two_sides_claire_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_006_illus_two_sides_maya_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_007_illus_note_study_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_008_illus_gap_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_009_illus_sent_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_010_illus_reply_v",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    }
+  ],
+  "human_checklist": [
+    "Watched the full video once without pausing — it is meaningful, not filler.",
+    "The story and insight are original; nothing imitates another creator.",
+    "Every research claim matches its source; nothing is overstated.",
+    "Narration pronunciation is correct throughout (names, terms, heteronyms).",
+    "Visuals support the emotion of each moment; nothing feels repetitive.",
+    "Title, thumbnail and description are honest about what the video delivers.",
+    "Decided on YouTube's 'altered or synthetic content' (AI use) setting.",
+    "Legal: every 'major' item in reports/compliance.md was reviewed and is fine in context (or fixed).",
+    "Legal: no real private person is identifiable; real people named are cited researchers, described accurately.",
+    "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
+    "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line."
+  ],
+  "approval_status": "awaiting human approval"
+}

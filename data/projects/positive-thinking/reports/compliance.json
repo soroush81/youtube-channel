@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-20T22:46:35+00:00",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "major",
+      "area": "violence_mentions",
+      "message": "“blood” … 'uture walked away with less energy. In one, their blood pressure actually dropped. And those who pictured'",
+      "where": "narration"
+    }
+  ],
+  "checked_places": [
+    "description",
+    "narration",
+    "pinned comment",
+    "tags",
+    "thumbnail text",
+    "title"
+  ],
+  "note": "Automated safety net, not legal advice. 'major' items need a human decision in context."
+}

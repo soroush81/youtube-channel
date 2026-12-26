@@ -1,0 +1,128 @@
+{
+  "video_id": "short-stay-up-late-v2",
+  "format": "short",
+  "idea": {
+    "id": "short-stay-up-late-v2",
+    "working_title": "Why She's Still Awake at 1:14 A.M. (Short)",
+    "topic": "bedtime procrastination (online: 'revenge bedtime procrastination'): going to bed later than intended with nothing stopping you",
+    "target_audience": "busy adults who scroll or watch 'one more' at night although tired",
+    "viewer_problem": "I'm exhausted, I want to sleep, so why am I still up at 1 a.m.?",
+    "emotional_hook": "11:30 p.m.: 'just one more video'. 1:14 a.m.: still awake, the only hour of the day that felt like hers",
+    "main_takeaway": "It's usually not laziness: a draining day leaves little left for the hardest decision of the evening (stopping), and for night owls the clock itself works against them.",
+    "storytelling_angle": "one ordinary workday of a character, from a demanding day to the late-night phone glow",
+    "thumbnail_concept": "dark room, face lit by phone glow, clock 1:14 AM; text JUST ONE MORE.",
+    "format": "short",
+    "estimated_minutes": 1.0,
+    "research_requirements": [
+      "Kroese et al. 2014 Front Psychol 5:611 (read, PMC)",
+      "Kamphorst et al. 2018 Front Psychol 9:252 (read, PMC)",
+      "Kühnel, Syrek & Dreher 2018 Front Psychol 9:77 (read, PMC)",
+      "Nauts et al. 2019 Behav Sleep Med (not readable here; ask owner for PDF or leave out)"
+    ],
+    "originality_notes": "Cut-down of the long video; reuses its narration.",
+    "evergreen_score": 8,
+    "status": "in_production",
+    "created_at": "2026-11-30T14:47:39+00:00",
+    "similar_to": []
+  },
+  "stage": "FINAL_QC",
+  "created_at": "2026-12-07T20:48:58+00:00",
+  "source_video": "why-we-stay-up-late",
+  "history": [
+    {
+      "ts": "2026-12-07T20:49:53+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-07T20:49:54+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T20:49:54+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T20:50:06+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Claude, on the owner's request (owner reviews the new opening in the preview before final approval)",
+      "script": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T20:50:07+00:00",
+      "stage": "SUBTITLES",
+      "event": "22 cues, 1 issues"
+    },
+    {
+      "ts": "2026-12-07T20:50:10+00:00",
+      "stage": "VISUALS",
+      "event": "10 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-07T20:53:01+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-stay-up-late-v2_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-07T20:53:08+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/exports/short-stay-up-late-v2_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-07T20:56:25+00:00",
+      "stage": "SUBTITLES",
+      "event": "22 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-07T20:56:28+00:00",
+      "stage": "VISUALS",
+      "event": "10 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-07T20:59:20+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-stay-up-late-v2_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-07T20:59:26+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/exports/short-stay-up-late-v2_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-07T21:03:44+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Claude, on the owner's request (owner reviews the new opening in the preview before final approval)",
+      "script": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-07T21:03:44+00:00",
+      "stage": "SUBTITLES",
+      "event": "22 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-07T21:03:47+00:00",
+      "stage": "VISUALS",
+      "event": "10 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-07T21:06:38+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-stay-up-late-v2_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-07T21:06:45+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-stay-up-late-v2/exports/short-stay-up-late-v2_final_9x16.mp4"
+    }
+  ]
+}

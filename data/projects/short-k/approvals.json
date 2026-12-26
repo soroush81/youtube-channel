@@ -1,0 +1,67 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T22:20:53+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v007.md",
+      "sha256": "2244bea1f682d83febdad0cf5f2228ee06d59dcf61c0982d8401d9b4b5ae153e",
+      "notes": "v007 = v006 + spoken last line, owner chose option 2: 'آره دو خوبه'; replaces the visual follow card (owner: 'اون فالو رو اخرش بردار')"
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T22:30:56+00:00",
+      "artifact": "data/projects/short-k/exports/short-k_final_9x16_upload.mp4",
+      "sha256": "ab5a38560d8430938cbd79286e8136f3ccbddb80b6627521cb027318c17f7964",
+      "notes": "owner: 'خوبه' on preview v3 (spoken follow line, no card, 1.2 s tail)"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T20:21:05+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v004.md",
+      "sha256": "d14ed311ce3699d06ad00375a4dbc09dc48574c2a06f920f38dca08b83a13a7c",
+      "notes": "Owner: 'اوکیه، ضبطش کن' after reading script v004 and the ~372-credit estimate (2026-12-16).",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T20:31:17+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v005.md",
+      "sha256": "8c4106726066c7df50d9c4c8930ffb83506bdcdf3984512c0444e37279afafbb",
+      "notes": "v005 = v004 text unchanged + animated scene directives and one key line. Owner: 'اوکیه انیمیشنو بساز' (2026-12-16).",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T22:02:52+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v006.md",
+      "sha256": "6a723c3482133c1064bfc82b8edee7085d1feb94c54c052f6f75eade141b1c42",
+      "notes": "v006 = approved v004 text unchanged; only v2-style animated scene directives (owner approved the v2 look: 'خوبه')",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T22:20:53+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-k/scripts/script_v007.md",
+      "sha256": "2244bea1f682d83febdad0cf5f2228ee06d59dcf61c0982d8401d9b4b5ae153e",
+      "notes": "v007 = v006 + spoken last line, owner chose option 2: 'آره دو خوبه'; replaces the visual follow card (owner: 'اون فالو رو اخرش بردار')",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T22:30:56+00:00",
+      "artifact": "data/projects/short-k/exports/short-k_final_9x16_upload.mp4",
+      "sha256": "ab5a38560d8430938cbd79286e8136f3ccbddb80b6627521cb027318c17f7964",
+      "notes": "owner: 'خوبه' on preview v3 (spoken follow line, no card, 1.2 s tail)",
+      "event": "approved"
+    }
+  ]
+}

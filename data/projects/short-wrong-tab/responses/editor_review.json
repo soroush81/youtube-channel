@@ -1,0 +1,14 @@
+{
+ "verdict": "pass",
+ "scores": {
+  "grammar": 100,
+  "naturalness": 96,
+  "american": 100,
+  "spoken": 100,
+  "tone": 100
+ },
+ "issues": [],
+ "revised_paragraphs": [],
+ "meaning_changes": "none",
+ "notes": "Opens on the mistake itself ('Wrong tab.'): the tension is the two-word reveal; the retention warning is a heuristic (no dialogue/number in sentence 1) and judged fine. No research claims: insight is said by Daniel ('You were the one who felt real'), as the Shorts rule asks. Search phrases are fictional, no brand names (no search engine named). Follow line is story-tied ('If you've ever replayed one tiny mistake for a week...'); wording to be agreed with the owner. v002: 'So... that's my research.' is repeated on purpose (the replay at dinner); the owner asked to show her replaying the mistake."
+}

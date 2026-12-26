@@ -1,0 +1,24 @@
+{
+  "created": "2026-12-19T19:42:03+00:00",
+  "entries": [
+    {
+      "ts": "2026-12-19T19:42:03+00:00",
+      "kind": "approval",
+      "service": "elevenlabs",
+      "description": "Short 7 v2 follow line (63 chars, owner approved in chat)",
+      "usd": 0.0069,
+      "approved_by": "cli-flag"
+    },
+    {
+      "ts": "2026-12-19T19:42:04+00:00",
+      "kind": "actual",
+      "service": "elevenlabs",
+      "description": "Short 7 v2 follow line",
+      "usd": 0.0062,
+      "units": 28,
+      "unit_name": "credits",
+      "estimated_price": true
+    }
+  ],
+  "budget_usd": 5.0
+}

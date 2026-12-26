@@ -1,0 +1,118 @@
+{
+  "concept": "Ellie, who has ADHD, spends a whole day failing to start a five-minute email; her boyfriend Ben calls it not caring, until she shows him what her day really looked like and he swaps 'just focus' for 'read me the first line'.",
+  "pillar": "misjudging-others",
+  "viewer_promise": "Understand why a small task can eat a whole day for many people with ADHD, why 'lazy' is the word they keep hearing, and what helps more than 'just focus'.",
+  "titles": [
+    {
+      "text": "Why \"Just Focus\" Doesn't Work (ADHD)",
+      "type": "search"
+    },
+    {
+      "text": "It Was a 5-Minute Email. It Took All Day. (ADHD)",
+      "type": "browse"
+    },
+    {
+      "text": "She's Not Lazy: What \"Just Focus\" Misses About ADHD",
+      "type": "browse"
+    }
+  ],
+  "chosen_title": "Why Some People Can't \"Just Focus\" (Adult ADHD)",
+  "thumbnails": [
+    {
+      "id": "A",
+      "variant": "safe",
+      "text": "ALL DAY.",
+      "concept": "Ellie at her laptop, the email only says 'Hi Mark,', a wall clock at 4:40, a cold mug. Warm orange background. True: the hook.",
+      "format": "before_after",
+      "role": "legacy (warm style, pre-2026-12-13)"
+    },
+    {
+      "id": "B",
+      "variant": "bold",
+      "text": "NOT LAZY.",
+      "concept": "Ellie small on the couch, faded word bubbles 'lazy', 'messy', 'careless' around her. 'NOT' white, 'LAZY.' in #E0552B. True: the words come from the study and the story shows she was trying all day.",
+      "format": "metaphor",
+      "role": "legacy (warm style, pre-2026-12-13)"
+    },
+    {
+      "id": "N",
+      "variant": "bold",
+      "format": "metaphor",
+      "style": "bright (electric violet; sticker Ellie; huge brick wall with a tiny Send button on top; red ring + arrow)",
+      "text": "NOT LAZY.",
+      "file": "thumbnails/thumbnail_N_bright_metaphor.jpg",
+      "role": "main (owner, 2026-12-13: 'N اصلی باشه')",
+      "concept": "Ellie in front of one huge brick wall with a tiny Send button on top: the five-minute email that felt like a wall. True: she tried all day; 'lazy' is the word the story and the study push back on."
+    },
+    {
+      "id": "O",
+      "variant": "safe",
+      "format": "before_after",
+      "style": "bright (electric violet vs cold blue diagonal split; sticker characters; ring on 'Sent' + arrow)",
+      "text": "IT TOOK ONE LINE.",
+      "file": "thumbnails/thumbnail_O_bright_before_after.jpg",
+      "role": "test",
+      "concept": "Left: Ellie worried at 'Hi Mark.' with a LAZY label. Right: Ellie and Ben smiling, 'Sent'. True: 'Read me the first line.' got the email sent in five minutes."
+    }
+  ],
+  "hooks": [
+    "It's a five-minute email. Ellie opened it at nine fourteen this morning. It's now four forty. And it still says, 'Hi Mark.' She hasn't been lazy. She's been trying all day.",
+    "Ellie has started the same email four times today. Tonight, someone will call her lazy.",
+    "'If you really cared, you'd just do it.' Ellie has heard this her whole life."
+  ],
+  "chosen_hook": 0,
+  "opening_scene": [
+    {
+      "t": "0:00-0:10",
+      "visual": "Laptop, 'Hi Mark,', clock 4:40",
+      "line": "It's a five-minute email... it still says, 'Hi Mark.'",
+      "job": "stop the scroll: instantly relatable, a little absurd"
+    },
+    {
+      "t": "0:10-0:20",
+      "visual": "Ellie's face, tired",
+      "line": "She hasn't been lazy... someone she loves will call her lazy anyway.",
+      "job": "contradiction + open loop (who, and why)"
+    },
+    {
+      "t": "0:20-0:35",
+      "visual": "Key text 'Why can't she just focus?'",
+      "line": "So why can't she just focus? ... one word kept showing up.",
+      "job": "title promise + second open loop (the word)"
+    }
+  ],
+  "ctas": {
+    "soft_subscribe_at": "none spoken; 'stay with me' re-hook before the twist (~4:30)",
+    "pinned_comment": "What's one small task that always takes you way longer than it 'should'?",
+    "end_screen": "Revenge Bedtime Procrastination: Why We Stay Up Late",
+    "mid_video": "If this changed how you see someone in your life, this channel is full of stories like this one. (end of paragraph 27, ~4:56, animated Subscribe button)"
+  },
+  "why_it_works": {
+    "click": "'just focus' is the exact phrase viewers with ADHD (and their partners) hear; huge, evergreen search interest in ADHD",
+    "watch": "two open loops (who calls her lazy; the word), the 'If you really cared' line echoed by a real participant quote, a mid-video twist (she explains, he changes), and a callback ending (sticky note)",
+    "evidence": "ADHD content performs widely; our angle is the people around them, not symptoms"
+  },
+  "risks": [
+    "Never diagnose viewers; no symptom lists; no treatment/medication talk (owner rule).",
+    "Research partly read (S2, S3): only abstract/result-level claims used, framed as early and mixed.",
+    "Pillar: framed as misjudging others (Ben's reading of her) so it doesn't repeat video 7's pillar."
+  ],
+  "search_check": {
+    "keyword": "adult adhd",
+    "monthly_searches": 80163,
+    "competition": 52,
+    "source": "vidIQ keyword research 2026-12-13",
+    "related": {
+      "adhd in adults": 45379,
+      "adhd can't focus": "<750",
+      "how to adhd": 381107
+    }
+  },
+  "refresh_title_options": [
+    "Why Some People Can't \"Just Focus\" (Adult ADHD)",
+    "Why \"Just Focus\" Doesn't Work for Adults With ADHD",
+    "Why \"Just Focus\" Doesn't Work (Adult ADHD)",
+    "Why People With ADHD Get Called Lazy"
+  ],
+  "style": "bright (electric violet, video 8)"
+}

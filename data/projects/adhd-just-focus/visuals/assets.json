@@ -1,0 +1,393 @@
+[
+  {
+    "id": "motion_00_s00_email",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 0,
+    "source": "animated scene s00_email (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 8.982,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_01_s01_lazy",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 1,
+    "source": "animated scene s01_lazy (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 7.688,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_02_s02_why",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 2,
+    "source": "animated scene s02_why (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 16.652,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_03_s03_you",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 3,
+    "source": "animated scene s03_you (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 9.698,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_04_s04_start",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 4,
+    "source": "animated scene s04_start (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 9.654,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_05_s05_phone",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 5,
+    "source": "animated scene s05_phone (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 9.426,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_06_s06_slips",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 6,
+    "source": "animated scene s06_slips (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 10.786,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_07_s07_ben_text",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 7,
+    "source": "animated scene s07_ben_text (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 9.692,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_08_s08_hours",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 8,
+    "source": "animated scene s08_hours (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 7.355,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_09_s09_logo",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 9,
+    "source": "animated scene s09_logo (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 12.823,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_10_s10_time",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 10,
+    "source": "animated scene s10_time (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 21.965,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_11_s11_students",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 11,
+    "source": "animated scene s11_students (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 13.578,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_12_s12_list",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 12,
+    "source": "animated scene s12_list (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 10.87,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_13_s13_exhausted",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 13,
+    "source": "animated scene s13_exhausted (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 13.496,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_14_s14_ben_home",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 14,
+    "source": "animated scene s14_ben_home (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 5.65,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_15_s15_cared",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 15,
+    "source": "animated scene s15_cared (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 5.74,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_16_s16_words",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 16,
+    "source": "animated scene s16_words (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 7.992,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_17_s17_sheffield",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 17,
+    "source": "animated scene s17_sheffield (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 24.372,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_18_s18_quote",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 18,
+    "source": "animated scene s18_quote (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 10.302,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_19_s19_stung",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 19,
+    "source": "animated scene s19_stung (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 8.004,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_20_s20_stay",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 20,
+    "source": "animated scene s20_stay (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 6.22,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_21_s21_explains",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 21,
+    "source": "animated scene s21_explains (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 6.53,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_22_s22_shows",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 22,
+    "source": "animated scene s22_shows (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 13.418,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_23_s23_excuse",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 23,
+    "source": "animated scene s23_excuse (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 7.858,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_24_s24_hurt",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 24,
+    "source": "animated scene s24_hurt (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 5.429,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_25_s25_first_line",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 25,
+    "source": "animated scene s25_first_line (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 9.098,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_26_s26_sent",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 26,
+    "source": "animated scene s26_sent (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 4.621,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_27_s27_understanding",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 27,
+    "source": "animated scene s27_understanding (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 28.445,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_28_s28_limits",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 28,
+    "source": "animated scene s28_limits (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 20.755,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_29_s29_three",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 29,
+    "source": "animated scene s29_three (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 3.593,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_30_s30_tip1",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 30,
+    "source": "animated scene s30_tip1 (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 7.401,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_31_s31_tip2",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 31,
+    "source": "animated scene s31_tip2 (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 13.655,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_32_s32_tip3",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 32,
+    "source": "animated scene s32_tip3 (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 10.504,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_33_s33_pro",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 33,
+    "source": "animated scene s33_pro (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 7.937,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_34_s34_friday",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 34,
+    "source": "animated scene s34_friday (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 9.374,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_35_s35_smiles",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 35,
+    "source": "animated scene s35_smiles (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 1.864,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "motion_36_s36_end",
+    "file": "stories/adhd_just_focus_animated.py",
+    "scene": 36,
+    "source": "animated scene s36_end (modules/motion_short.py, illustration-kit characters)",
+    "license": "Original animated illustration drawn for The Human Side; no third-party material.",
+    "duration": 6.155,
+    "aspect_ratio": "16:9",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "music_bed",
+    "file": "modules/motion_short.py#music_bed",
+    "source": "procedurally generated piano/pad bed",
+    "license": "Original work of The Human Side, generated in code; no third-party material.",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "sound_effects",
+    "file": "modules/motion_short.py#sfx",
+    "source": "synthesized sound effects",
+    "license": "Original work of The Human Side, generated in code; no third-party material.",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  },
+  {
+    "id": "fonts",
+    "file": "assets/fonts",
+    "source": "Nunito, Anton",
+    "license": "OFL (SIL Open Font License)",
+    "created_at": "2026-12-13T19:39:19+00:00"
+  }
+]

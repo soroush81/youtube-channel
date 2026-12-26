@@ -1,0 +1,251 @@
+{
+  "video_id": "short-phone-check",
+  "format": "short",
+  "idea": {
+    "id": "short-phone-check",
+    "working_title": "Why You Keep Checking Your Phone for No Reason (Short)",
+    "topic": "checking habits: brief, automatic phone checks in empty moments",
+    "target_audience": "adults who unlock their phone without knowing why",
+    "viewer_problem": "I keep checking my phone even when nothing is there.",
+    "emotional_hook": "checking the phone again and again, finding nothing",
+    "main_takeaway": "Many checks aren't looking for something; they fill a few empty seconds.",
+    "storytelling_angle": "Nora checks her phone in every tiny wait (microwave, elevator, line); Jess asks what she's waiting for; she isn't waiting for anything",
+    "thumbnail_concept": "Not needed for Shorts.",
+    "format": "short",
+    "estimated_minutes": 0.9,
+    "research_requirements": [
+      "Oulasvirta, Rattenbury, Ma & Raita (2012), Pers Ubiquit Comput 16:105-114, doi 10.1007/s00779-011-0412-2 (read in full, PDF from owner 2026-12-20)"
+    ],
+    "originality_notes": "Standalone story Short; idea from the owner's list (2026-12-20). Not planned as a long video.",
+    "evergreen_score": 9,
+    "status": "next",
+    "created_at": "2026-12-20T13:00:00+00:00",
+    "similar_to": [],
+    "pillar": "working-against-ourselves"
+  },
+  "stage": "FINAL_APPROVED",
+  "created_at": "2026-12-20T13:08:34+00:00",
+  "history": [
+    {
+      "ts": "2026-12-20T13:08:34+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-20T13:09:10+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-20T13:09:18+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-20T13:11:07+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-20T13:11:07+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: 'خوبه' — script v001, follow line, ~440 credits)",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-20T13:11:37+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 59.562
+    },
+    {
+      "ts": "2026-12-20T13:12:01+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 60.403
+    },
+    {
+      "ts": "2026-12-20T13:18:24+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-20T13:18:24+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: 'خوبه' — script v001, follow line, ~440 credits)",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-20T13:22:29+00:00",
+      "stage": "SUBTITLES",
+      "event": "30 cues, 3 issues"
+    },
+    {
+      "ts": "2026-12-20T13:22:33+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-20T13:23:53+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T13:23:57+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T14:30:58+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-20T14:31:02+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-20T14:35:58+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-20T14:35:58+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-20T14:36:05+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat: 'اولی خوبه، ضبطش کن' — script v003 with follow line option A, ~475 credits)",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-20T14:36:30+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 60.738
+    },
+    {
+      "ts": "2026-12-20T14:36:43+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 64.137
+    },
+    {
+      "ts": "2026-12-20T16:11:12+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-20T16:12:21+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-phone-check/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-20T16:12:21+00:00",
+      "stage": "SUBTITLES",
+      "event": "29 cues, 4 issues"
+    },
+    {
+      "ts": "2026-12-20T16:12:25+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-20T16:13:48+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:13:51+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:15:35+00:00",
+      "stage": "SUBTITLES",
+      "event": "29 cues, 4 issues"
+    },
+    {
+      "ts": "2026-12-20T16:15:38+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-20T16:17:15+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:17:20+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:18:59+00:00",
+      "stage": "SUBTITLES",
+      "event": "29 cues, 4 issues"
+    },
+    {
+      "ts": "2026-12-20T16:19:02+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-20T16:20:46+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:20:51+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:22:09+00:00",
+      "stage": "SUBTITLES",
+      "event": "29 cues, 4 issues"
+    },
+    {
+      "ts": "2026-12-20T16:22:13+00:00",
+      "stage": "VISUALS",
+      "event": "12 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-phone-check/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-20T16:23:45+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T16:23:49+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-phone-check/exports/short-phone-check_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-20T21:47:13+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat: 'خوبه')"
+    }
+  ],
+  "narration_tempo": 1.2
+}

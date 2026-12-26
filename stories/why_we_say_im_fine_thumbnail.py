@@ -69,6 +69,31 @@ def before_after(with_text: bool = True) -> str:
     return _doc(defs + bg, left + right + divider, text)
 
 
+def thumbnail_d(with_text: bool = True) -> str:
+    """Thumbnail D (A/B test, 'bold but true'): Leah's forced smile with a tear, bubble "I'm fine!", title "SHE'S NOT."
+
+    True to the story: she says she's fine all evening, two weeks after losing her job, then cries in her car.
+    """
+    bg = '<rect width="1280" height="720" fill="url(#warm)"/><circle cx="420" cy="430" r="400" fill="url(#g)" opacity="0.55"/>'
+    s, x, y = 1.75, 430, 470
+    art = [up(LEAH, x, y, s, "strain")]
+    hx, hy = x, y - 92 * s                         # head centre
+    art.append(f'<path d="M{hx + 44 * s},{hy + 10 * s} q{-9 * s},{18 * s} 0,{26 * s} q{9 * s},{-8 * s} 0,{-26 * s} z" fill="#7fb7e0" stroke="{INK}" stroke-width="3"/>')
+    bx, by, bw, bh = 40, 40, 400, 130            # speech bubble
+    art.append(f'<rect x="{bx}" y="{by}" width="{bw}" height="{bh}" rx="60" fill="#ffffff" stroke="{INK}" stroke-width="8"/>'
+               f'<path d="M{bx + 260},{by + bh - 4} L{bx + 300},{by + bh + 60} L{bx + 320},{by + bh - 4} Z" fill="#ffffff" stroke="{INK}" stroke-width="8" stroke-linejoin="round"/>'
+               f'<rect x="{bx + 255}" y="{by + bh - 14}" width="70" height="14" fill="#ffffff"/>'
+               f'<text x="{bx + bw / 2}" y="{by + 88}" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="64" fill="{INK}">I\'m fine!</text>')
+    art.append('<rect width="1280" height="720" fill="url(#vig)"/>')
+    text = ""
+    if with_text:
+        style = ('font-family="Anton" font-weight="400" font-size="200" stroke="#14161a" stroke-width="18" '
+                 'stroke-linejoin="round" style="paint-order:stroke"')
+        text = (f'<text x="1240" y="320" text-anchor="end" {style} fill="#ffffff">SHE\'S</text>'
+                f'<text x="1240" y="560" text-anchor="end" {style} fill="#E0552B">NOT.</text>')
+    return _doc(bg, "".join(art), text)
+
+
 if __name__ == "__main__":
     out = Path(__file__).resolve().parent.parent / "data" / "projects" / "why-we-say-im-fine" / "thumbnails"
     out.mkdir(parents=True, exist_ok=True)

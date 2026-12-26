@@ -1,0 +1,59 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T19:31:59+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v005.md",
+      "sha256": "3e65df787b2b5ee5648c2eb5ddb1c69b827de777557954fdf9840fb1eb1a6b30",
+      "notes": "v005 removes the spoken follow line. Owner: 'اون قسمت اخر فالو فور مور استوریش که خیلی تابلو و بد بود' (2026-12-16). 0 credits (cached segments)."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T09:26:54+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v001.md",
+      "sha256": "40d3054cb9935f25493d4e18cdd28ee9b73300212967191d98789416e00742f8",
+      "notes": "Owner: 'Approve and record' after reading the full script and the ~440-credit estimate (2026-12-16). Story approved earlier: 'اوکیه، متنشو بنویس ولی لازم نیست اسم محقق بیاری'.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T10:40:59+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v002.md",
+      "sha256": "68339ca5413dbddd330a092e0819b1e8555c2c56859bd3c2dcd9a52d4f1de045",
+      "notes": "v002 adds a spoken follow line at the end. Owner: 'Sorry but follow part is not in the voice', then 'yes' to the line 'Follow for more stories about why we do what we do.' at ~26 credits (2026-12-16).",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T15:23:46+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v003.md",
+      "sha256": "09cbdfae86a1a6fe2c3d67e11789137d0050f0a373381326c489e68dfc037cbd",
+      "notes": "v003 = v002 text unchanged + image directives. Owner: 'Okay good create short for it' (2026-12-16).",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T15:29:44+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v004.md",
+      "sha256": "97762b961edf82c8ba3268261a166347d88a4bb2d1a7536bac995fbb56cb9503",
+      "notes": "v004 = v003 + one key line ('Nobody did.') so automatic key lines don't cover the speech bubbles; spoken text unchanged.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-16T19:31:59+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-you-too/scripts/script_v005.md",
+      "sha256": "3e65df787b2b5ee5648c2eb5ddb1c69b827de777557954fdf9840fb1eb1a6b30",
+      "notes": "v005 removes the spoken follow line. Owner: 'اون قسمت اخر فالو فور مور استوریش که خیلی تابلو و بد بود' (2026-12-16). 0 credits (cached segments).",
+      "event": "approved"
+    }
+  ]
+}

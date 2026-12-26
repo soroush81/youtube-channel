@@ -1,0 +1,6 @@
+{
+  "verdict": "pass",
+  "scores": {"grammar": 99, "naturalness": 95, "american": 100, "spoken": 98, "tone": 98},
+  "issues": [], "revised_paragraphs": [], "meaning_changes": "none",
+  "notes": "Script v004. Repetitions flagged by the automatic check are deliberate rhythm (\"Round one / five / twelve\", \"she's\" in the night replay, \"problem\" in the why/how beat). Research claims checked against research_report.json and the full texts: 8-min self-focus in low-mood students -> more negative interpretations, more permanent explanations, same hopes rated less likely, weakest solutions [S3]; less likely to act, less confident, want more time; pleasant activities agreed useful but less willing; suppression rebounds; avoidance lets problems recur; worry vs rumination [S2]; ~a third of the time self-reported focus, re-reading; planning didn't carry over [S4]; good-mood students unaffected [S3][S4]; distraction (boat, bus) -> mood lifted, solutions about as good as non-low students [S3][S2]; concrete how vs abstract why, via reviews [S1][S2]. No researcher names. Honest note on limits, care line, no diagnosis."
+}

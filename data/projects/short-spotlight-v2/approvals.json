@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (owner reviews the new opening in the preview before final approval)",
+      "at": "2026-12-07T20:50:06+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-spotlight-v2/scripts/script_v001.md",
+      "sha256": "88dbf9269354c4a1adf23d1a59d8f2eb01ebb61a0a4d0adec9abc2ef0c80be2c",
+      "notes": "Owner asked: 'اره انجامش بده ولی هزینه صدام مهم تیست'. New cold-open line newly narrated (~42 credits); rest verbatim from the approved Short v1."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (owner reviews the new opening in the preview before final approval)",
+      "at": "2026-12-07T20:50:06+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-spotlight-v2/scripts/script_v001.md",
+      "sha256": "88dbf9269354c4a1adf23d1a59d8f2eb01ebb61a0a4d0adec9abc2ef0c80be2c",
+      "notes": "Owner asked: 'اره انجامش بده ولی هزینه صدام مهم تیست'. New cold-open line newly narrated (~42 credits); rest verbatim from the approved Short v1.",
+      "event": "approved"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "checked_at": "2026-12-13T18:05:40+00:00",
+  "video": "/home/user/youtube-channel/data/projects/short-spotlight-animated/exports/short-spotlight-animated_final_9x16.mp4",
+  "aspect": "9:16",
+  "mode": "final",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "minor",
+      "cue": 19,
+      "message": "cue 19: reading speed 20.2 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 23,
+      "message": "cue 23: reading speed 21.0 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "message": "Only 13 tags / 214 chars: use 15-25 tags, ~350-480 chars (main keyword + variants, method/research terms, problem words, broad topic, channel)",
+      "area": "metadata"
+    }
+  ],
+  "video_facts": {
+    "duration": 69.2,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "black_segments": []
+  },
+  "audio": {
+    "duration": 69.187,
+    "lufs": -16.32,
+    "peak": -1.746362,
+    "passed": true
+  },
+  "estimated_duration_min": 1.15,
+  "production_cost_usd": 0,
+  "assets": [
+    {
+      "id": "motion_00_s0_spill",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_01_s1_spot",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_02_s2_question",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_03_s3_sorry",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_04_s4_what",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_05_s5_haircut",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_06_s6_never",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_07_s7_study",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_08_s8_result",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "motion_09_s9_inside",
+      "license": "Original animated illustration drawn for The Human Side; no third-party material."
+    },
+    {
+      "id": "music_bed",
+      "license": "Original work of The Human Side, generated in code; no third-party material."
+    },
+    {
+      "id": "sound_effects",
+      "license": "Original work of The Human Side, generated in code; no third-party material."
+    },
+    {
+      "id": "fonts",
+      "license": "OFL (SIL Open Font License)"
+    }
+  ],
+  "human_checklist": [
+    "Watched the full video once without pausing — it is meaningful, not filler.",
+    "The story and insight are original; nothing imitates another creator.",
+    "Every research claim matches its source; nothing is overstated.",
+    "Narration pronunciation is correct throughout (names, terms, heteronyms).",
+    "Visuals support the emotion of each moment; nothing feels repetitive.",
+    "Title, thumbnail and description are honest about what the video delivers.",
+    "Decided on YouTube's 'altered or synthetic content' (AI use) setting.",
+    "Legal: every 'major' item in reports/compliance.md was reviewed and is fine in context (or fixed).",
+    "Legal: no real private person is identifiable; real people named are cited researchers, described accurately.",
+    "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
+    "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line."
+  ],
+  "approval_status": "awaiting human approval"
+}

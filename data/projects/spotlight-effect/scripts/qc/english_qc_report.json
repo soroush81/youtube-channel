@@ -1,0 +1,112 @@
+{
+  "script_title": "Nobody Noticed As Much As You Think",
+  "script_path": "data/projects/spotlight-effect/scripts/script_v003.md",
+  "checked_at": "2026-12-13T17:25:55+00:00",
+  "word_count": 1128,
+  "estimated_duration_s": 506.1,
+  "scores": {
+    "grammar": 99.0,
+    "naturalness": 97.0,
+    "american": 100.0,
+    "spoken": 97.0,
+    "tone": 97.0,
+    "pronunciation": 97.5
+  },
+  "pronunciation_risk": 2.5,
+  "target_score": 90.0,
+  "status": "READY_FOR_HUMAN_APPROVAL",
+  "status_reasons": [
+    "All automated and editor checks passed. Waiting for explicit human approval."
+  ],
+  "coverage": [
+    "Rule engine: 59 grammar/fluency patterns, 1472 British spellings, 54 pronunciation entries",
+    "LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only",
+    "Editor review (LLM or human): complete"
+  ],
+  "editor_review": "complete",
+  "stats": {
+    "paragraphs": 39,
+    "sentences": 129,
+    "avg_sentence_words": 8.7,
+    "longest_sentence_words": 23,
+    "flesch_reading_ease": 84.4,
+    "sections": [
+      "HOOK",
+      "QUESTION",
+      "SITUATION",
+      "STORY",
+      "INSIGHT",
+      "SHIFT",
+      "REFLECTION",
+      "CONCLUSION"
+    ]
+  },
+  "issues": [
+    {
+      "category": "tone",
+      "severity": "minor",
+      "message": "13 absolutes (always/never/everyone).",
+      "excerpt": "everyone, never, nobody",
+      "suggestion": "Prefer 'often', 'many of us'.",
+      "paragraph": null,
+      "rule": "absolutes",
+      "auto_fixed": false
+    },
+    {
+      "category": "tone",
+      "severity": "minor",
+      "message": "Editor: Absolutes are Maya's feelings inside the story ('sure everyone saw', 'Nobody noticed') and are deliberate. Every research sentence is qualified ('about a quarter', 'far more people notice than actually do'), and the limits paragraph states explicitly that the finding is not 'nobody notices'.",
+      "excerpt": "everyone, never, nobody",
+      "suggestion": "keep",
+      "paragraph": null,
+      "rule": "editor",
+      "auto_fixed": false
+    },
+    {
+      "category": "pronunciation",
+      "severity": "minor",
+      "message": "Editor: 'minute' here is the time noun (MIN-it); listen in the narration.",
+      "excerpt": "in a minute",
+      "suggestion": "keep",
+      "paragraph": 10,
+      "rule": "editor",
+      "auto_fixed": false
+    },
+    {
+      "category": "naturalness",
+      "severity": "minor",
+      "message": "Editor: Celebrity on the shirt deliberately not named (real person; channel rule).",
+      "excerpt": "a big picture of a singer",
+      "suggestion": "keep",
+      "paragraph": 11,
+      "rule": "editor",
+      "auto_fixed": false
+    },
+    {
+      "category": "pronunciation",
+      "severity": "info",
+      "message": "Heteronym: two pronunciations exist.",
+      "excerpt": "minute",
+      "suggestion": "Listen for this word in the narration.",
+      "paragraph": 10,
+      "rule": "heteronym",
+      "auto_fixed": false
+    }
+  ],
+  "auto_corrections": [],
+  "pronunciation_notes": [
+    {
+      "term": "minute",
+      "alias": null,
+      "ipa": null,
+      "alias_applied_for_tts": false,
+      "notes": "Heteronym — listen to confirm the intended pronunciation"
+    }
+  ],
+  "issue_counts": {
+    "critical": 0,
+    "major": 0,
+    "minor": 4,
+    "info": 1
+  }
+}

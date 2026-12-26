@@ -1,0 +1,40 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-12-05T18:47:03+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-spotlight/scripts/script_v001.md",
+      "sha256": "814e9398a5a0a3a663c7fb410765627ca361b0e39e421d2f9531639920df1c2a",
+      "notes": "Owner asked: 'آره اول شورت ویدیوی شش رو بده'. Words and narration unchanged from the approved long video (script_v003)."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-05T18:52:11+00:00",
+      "artifact": "data/projects/short-spotlight/exports/short-spotlight_final_9x16.mp4",
+      "sha256": "688fd3824c44fdf303d1f15a76474312eb53a39c1952549ac861169d8748bcee",
+      "notes": "Owner watched the 720p preview and said: 'خوبه' (good), Dec 5 2026"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Claude, on the owner's request (verbatim excerpt of the owner-approved long-video script)",
+      "at": "2026-12-05T18:47:03+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-spotlight/scripts/script_v001.md",
+      "sha256": "814e9398a5a0a3a663c7fb410765627ca361b0e39e421d2f9531639920df1c2a",
+      "notes": "Owner asked: 'آره اول شورت ویدیوی شش رو بده'. Words and narration unchanged from the approved long video (script_v003).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-05T18:52:11+00:00",
+      "artifact": "data/projects/short-spotlight/exports/short-spotlight_final_9x16.mp4",
+      "sha256": "688fd3824c44fdf303d1f15a76474312eb53a39c1952549ac861169d8748bcee",
+      "notes": "Owner watched the 720p preview and said: 'خوبه' (good), Dec 5 2026",
+      "event": "approved"
+    }
+  ]
+}

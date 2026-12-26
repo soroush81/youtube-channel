@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import subprocess
 from pathlib import Path
 
@@ -36,6 +37,31 @@ def _pron() -> dict:
     return json.loads((CONFIG_DIR / "pronunciation_dictionary.json").read_text(encoding="utf-8"))
 
 
+def characters() -> dict:
+    try:
+        return load_yaml("characters.yaml")
+    except Exception:  # noqa: BLE001
+        return {"characters": {}}
+
+
+DIALOGUE_RE = re.compile(r'\{([a-z]+)\}"([^"]*)"')
+
+
+def split_voices(tts: str) -> list[tuple[str | None, str]]:
+    """Split a paragraph into (speaker or None for the narrator, text) pieces."""
+    pieces, pos = [], 0
+    for m in DIALOGUE_RE.finditer(tts):
+        before = tts[pos:m.start()].strip()
+        if re.search(r"[A-Za-z0-9]", before):
+            pieces.append((None, before))
+        pieces.append((m.group(1), m.group(2).strip()))
+        pos = m.end()
+    after = tts[pos:].strip()
+    if re.search(r"[A-Za-z0-9]", after) or not pieces:
+        pieces.append((None, after))
+    return pieces
+
+
 def segment_key(voice_id: str, model_id: str, settings: dict, text: str) -> str:
     blob = json.dumps([voice_id, model_id, settings, text], sort_keys=True).encode()
     return hashlib.sha256(blob).hexdigest()[:16]
@@ -47,7 +73,12 @@ def plan_segments(script: Script, out_dir: Path) -> list[dict]:
     segs = []
     for p in script.paragraphs:
         tts, applied = apply_pronunciation_aliases(p.tts_text, pron)
-        key = segment_key(n["voice"]["voice_id"], n["model_id"], n["voice_settings"], tts)
+        speakers = sorted({sp for sp, _ in split_voices(tts) if sp})
+        vid = n["voice"]["voice_id"]
+        if speakers:  # dialogue voices are part of the cache key
+            chars = characters().get("characters", {})
+            vid = vid + "|" + "|".join(f"{sp}={chars.get(sp, {}).get('voice_id')}:{chars.get(sp, {}).get('gain_db', 0)}" for sp in speakers)
+        key = segment_key(vid, n["model_id"], n["voice_settings"], tts)
         segs.append({"index": p.index, "section": p.section, "display_text": p.text, "tts_text": tts,
                      "aliases": applied, "pause_after": p.pause_after, "key": key,
                      "cached": (out_dir / "segments" / f"{p.index:03d}_{key}.wav").exists()})
@@ -96,6 +127,10 @@ def generate(script: Script, out_dir: Path, approve: bool = False, client: Eleve
     for s in segs:
         raw = seg_dir / f"{s['index']:03d}_{s['key']}.wav"
         align_path = seg_dir / f"{s['index']:03d}_{s['key']}.alignment.json"
+        if not raw.exists() and DIALOGUE_RE.search(s["tts_text"]):
+            billed = _synth_multi(client, n, s["tts_text"], raw, align_path)
+            tracker.record("elevenlabs", f"narration ¶{s['index'] + 1} (with dialogue voices)",
+                           estimate_elevenlabs(billed, "default").usd, units=billed, unit_name="credits")
         if not raw.exists():
             res = client.text_to_speech(n["voice"]["voice_id"], s["tts_text"], n["model_id"], n["voice_settings"],
                                         with_timestamps=True)
@@ -114,6 +149,59 @@ def generate(script: Script, out_dir: Path, approve: bool = False, client: Eleve
         s["processed"] = str(proc)
         s["alignment"] = str(align_path) if align_path.exists() else None
     return assemble(script, segs, out_dir, tempo)
+
+
+DIALOGUE_GAP_S = 0.15
+
+
+def _synth_multi(client, n: dict, tts: str, raw: Path, align_path: Path) -> int:
+    """One paragraph with character lines: each piece in its own voice, joined, alignments merged."""
+    cfg = characters()
+    chars, target = cfg.get("characters", {}), float(cfg.get("narrator_lufs", -17.0))
+    tmp = raw.with_suffix(".parts")
+    tmp.mkdir(exist_ok=True)
+    files, merged, t, billed = [], {"characters": [], "character_start_times_seconds": [],
+                                    "character_end_times_seconds": []}, 0.0, 0
+    gap = tmp / "gap.wav"
+    _ffmpeg("-f", "lavfi", "-i", f"anullsrc=r={SAMPLE_RATE}:cl=mono", "-t", f"{DIALOGUE_GAP_S}", str(gap))
+    pieces = split_voices(tts)
+    for i, (sp, text) in enumerate(pieces):
+        if sp and sp not in chars:
+            raise ValueError(f"Unknown character '{sp}' (add it to config/characters.yaml)")
+        voice = chars[sp]["voice_id"] if sp else n["voice"]["voice_id"]
+        res = client.text_to_speech(voice, text, n["model_id"], n["voice_settings"], with_timestamps=True)
+        billed += res.character_cost or len(text)
+        part = tmp / f"{i:02d}.wav"
+        atomic_write_bytes(part, to_wav_bytes(res))
+        if sp:  # match the narrator's loudness, then the character's own offset
+            lvl = tmp / f"{i:02d}_lvl.wav"
+            _ffmpeg("-i", str(part), "-af", f"loudnorm=I={target + float(chars[sp].get('gain_db', 0))}:TP=-1.5",
+                    "-ar", str(SAMPLE_RATE), "-ac", "1", str(lvl))
+            part = lvl
+        else:
+            conv = tmp / f"{i:02d}_m.wav"
+            _ffmpeg("-i", str(part), "-ar", str(SAMPLE_RATE), "-ac", "1", str(conv))
+            part = conv
+        al = res.alignment or {"characters": list(text), "character_start_times_seconds": [0.0] * len(text),
+                               "character_end_times_seconds": [0.0] * len(text)}
+        if merged["characters"]:
+            merged["characters"].append(" ")
+            merged["character_start_times_seconds"].append(t)
+            merged["character_end_times_seconds"].append(t)
+        merged["characters"] += list(al["characters"])
+        merged["character_start_times_seconds"] += [x + t for x in al["character_start_times_seconds"]]
+        merged["character_end_times_seconds"] += [x + t for x in al["character_end_times_seconds"]]
+        files.append(part)
+        t += _duration(part)
+        if i < len(pieces) - 1:
+            files.append(gap)
+            t += DIALOGUE_GAP_S
+    lst = tmp / "list.txt"
+    lst.write_text("".join(f"file '{f.resolve()}'\n" for f in files), encoding="utf-8")
+    _ffmpeg("-f", "concat", "-safe", "0", "-i", str(lst), "-ar", str(SAMPLE_RATE), "-ac", "1", str(raw))
+    write_json(align_path, merged)
+    log.info("Generated multi-voice segment %s (%s credits)", raw.name, billed)
+    return billed
 
 
 def assemble(script: Script, segs: list[dict], out_dir: Path, tempo: float = 1.0) -> Path:

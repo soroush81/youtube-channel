@@ -1,0 +1,58 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T19:50:58+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/scripts/script_v002.md",
+      "sha256": "ce5f55a1c955dd367bb0c0b4010b8c2dd2cc94477b5122073c1335752aa61a73",
+      "notes": "v002 = approved v001 + follow line at the end. Owner asked for it ('اخرش فقط جمله فالو رو میشه اضافه کنی'), chose voice + on screen, and approved v2 after watching: 'اوکیه، پکیج آپلود رو آماده کن', Dec 19 2026"
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T19:50:59+00:00",
+      "artifact": "data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_v2_9x16.mp4",
+      "sha256": "4951ccb481ca2877ee9fe1177f6ade4c850cc3d195ce595ed83eb6f14b73075c",
+      "notes": "v2 with follow line. Owner: 'اوکیه، پکیج آپلود رو آماده کن', Dec 19 2026"
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-14T17:13:28+00:00",
+      "artifact": "data/projects/short-fake-scenarios-animated/scripts/script_v001.md",
+      "sha256": "1b25fe5de668c0af64d36de79a2ea0b3ec9e938418cfb28eec1e3dd94ed5378c",
+      "notes": "Owner watched the animated 720p preview and said: 'اوکیه' (okay), Dec 14 2026. Verbatim excerpt of the owner-approved video 7 script (script_v002), narration reused at the approved x1.2 tempo.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-14T17:13:38+00:00",
+      "artifact": "data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_final_9x16.mp4",
+      "sha256": "9294772e490ea73835ec0e1d1e5ace1dfb273b84f7db4748a72bca34ab22014a",
+      "notes": "Owner watched the 720p preview and said: 'اوکیه', Dec 14 2026",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T19:50:58+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-fake-scenarios-animated/scripts/script_v002.md",
+      "sha256": "ce5f55a1c955dd367bb0c0b4010b8c2dd2cc94477b5122073c1335752aa61a73",
+      "notes": "v002 = approved v001 + follow line at the end. Owner asked for it ('اخرش فقط جمله فالو رو میشه اضافه کنی'), chose voice + on screen, and approved v2 after watching: 'اوکیه، پکیج آپلود رو آماده کن', Dec 19 2026",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-19T19:50:59+00:00",
+      "artifact": "data/projects/short-fake-scenarios-animated/exports/short-fake-scenarios-animated_v2_9x16.mp4",
+      "sha256": "4951ccb481ca2877ee9fe1177f6ade4c850cc3d195ce595ed83eb6f14b73075c",
+      "notes": "v2 with follow line. Owner: 'اوکیه، پکیج آپلود رو آماده کن', Dec 19 2026",
+      "event": "approved"
+    }
+  ]
+}
