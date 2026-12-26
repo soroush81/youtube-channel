@@ -1,0 +1,14 @@
+{
+ "verdict": "pass",
+ "scores": {
+  "grammar": 98,
+  "naturalness": 97,
+  "american": 99,
+  "spoken": 97,
+  "tone": 97
+ },
+ "issues": [],
+ "revised_paragraphs": [],
+ "meaning_changes": "none",
+ "notes": "Script v009: wording as v008 except clock times written as spoken and 'and' added in ¶40; adds delivery cues and the friend's voice. Repeats flagged by the automatic check are deliberate (clock times, 'phone' in tip 1). 'knife' is harmless (a restoration video). Heteronyms to listen for: live (live up to), does, close (up close). Research lines checked against research_report.json: S1 averages, frequency, enjoyment and daunting; S2 half exact time / half two-hour window, enjoyment, 49% vs 26% redeemed; S3 small study, exercise with if-then plans. No researcher names."
+}

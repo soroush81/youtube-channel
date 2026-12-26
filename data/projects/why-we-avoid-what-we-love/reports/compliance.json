@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-26T19:28:46+00:00",
+  "checked_at": "2026-12-26T20:30:56+00:00",
   "result": "PASS",
   "issues": [
     {
       "severity": "major",
       "area": "violence_mentions",
-      "message": "“knife” … \"t.  10:58. You're watching a stranger fix a rusty knife. The thing you love is four feet away.  You don't\"",
+      "message": "“knife” … \"fty-eight. You're watching a stranger fix a rusty knife. The thing you love is four feet away.  You don't\"",
       "where": "narration"
     },
     {

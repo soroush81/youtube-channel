@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-26T20:31:07+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v009.md",
+      "sha256": "4481ff323c17269a8baa1f32316ac51bdd746c9f98f62053f9e58a9247bbd7c5",
+      "notes": "Owner: \"آره، همون ویدیوی بلندو با Annie ضبط کن\" (2026-12-26) after being told this approves v008 and ~2,800 credits. v009 = v008 with clock times as words, one added \"and\", delivery cues, and the friend voice (Mark)."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-26T20:31:07+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v009.md",
+      "sha256": "4481ff323c17269a8baa1f32316ac51bdd746c9f98f62053f9e58a9247bbd7c5",
+      "notes": "Owner: \"آره، همون ویدیوی بلندو با Annie ضبط کن\" (2026-12-26) after being told this approves v008 and ~2,800 credits. v009 = v008 with clock times as words, one added \"and\", delivery cues, and the friend voice (Mark).",
+      "event": "approved"
+    }
+  ]
+}

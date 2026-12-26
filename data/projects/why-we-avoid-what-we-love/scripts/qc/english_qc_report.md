@@ -1,29 +1,29 @@
 # English Quality Report — Why You Avoid the Things You Love (And How to Start Again)
 
-- **Status:** `NEEDS_REVISION`
-  - Below target (90): Spoken fluency 77.9; Pronunciation (100 = no risk) 73.0
-- Checked: 2026-12-26T19:28:46+00:00
-- Words: 1084 · Estimated narration: 8.1 min
-- Editor review: pending
+- **Status:** `READY_FOR_HUMAN_APPROVAL`
+  - All automated and editor checks passed. Waiting for explicit human approval.
+- Checked: 2026-12-26T20:31:06+00:00
+- Words: 1093 · Estimated narration: 8.2 min
+- Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
 
 | Category | Score | Result |
 |---|---|---|
-| Grammar | 100.0 | PASS |
-| Naturalness (native fluency) | 98.6 | PASS |
-| American English | 100.0 | PASS |
-| Spoken fluency | 77.9 | BELOW TARGET |
-| Tone | 98.6 | PASS |
-| Pronunciation (100 = no risk) | 73.0 | BELOW TARGET |
+| Grammar | 98.0 | PASS |
+| Naturalness (native fluency) | 97.0 | PASS |
+| American English | 99.0 | PASS |
+| Spoken fluency | 97.0 | PASS |
+| Tone | 97.0 | PASS |
+| Pronunciation (100 = no risk) | 97.0 | PASS |
 
-**Pronunciation risk score:** 27.0 / 100 (lower is better)
+**Pronunciation risk score:** 3.0 / 100 (lower is better)
 
 ## Statistics
 
 - Paragraphs: 47
-- Sentences: 166
-- Avg sentence words: 6.4
+- Sentences: 165
+- Avg sentence words: 6.6
 - Longest sentence words: 23
 - Flesch reading ease: 95.7
 - Sections: ['HOOK', 'QUESTION', 'SITUATION', 'INSIGHT', 'STORY', 'SHIFT', 'REFLECTION', 'CONCLUSION']
@@ -32,30 +32,14 @@
 
 - Rule engine: 59 grammar/fluency patterns, 1472 British spellings, 55 pronunciation entries
 - LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only
-- Editor review (LLM or human): pending
+- Editor review (LLM or human): complete
 
-## Issues — 0 critical · 0 major · 18 minor · 3 info
+## Issues — 0 critical · 0 major · 2 minor · 3 info
 
 ### Minor
 
 - [script] **Tone** — 9 absolutes (always/never/everyone). “always, never, nobody” → _Prefer 'often', 'many of us'._
-- [¶1] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “9” → _e.g. 'about thirty'_
-- [¶1] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “04” → _e.g. 'about thirty'_
-- [¶2] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “9” → _e.g. 'about thirty'_
-- [¶2] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “06” → _e.g. 'about thirty'_
-- [¶3] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “10” → _e.g. 'about thirty'_
-- [¶3] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “58” → _e.g. 'about thirty'_
 - [¶11] **Naturalness** — 'effort' is used 3 times in a short span. “effort” → _Use a synonym or restructure._
-- [¶21] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “9” → _e.g. 'about thirty'_
-- [¶21] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “58” → _e.g. 'about thirty'_
-- [¶26] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “10” → _e.g. 'about thirty'_
-- [¶26] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “58” → _e.g. 'about thirty'_
-- [¶40] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “9” → _e.g. 'about thirty'_
-- [¶40] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “04” → _e.g. 'about thirty'_
-- [¶41] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “9” → _e.g. 'about thirty'_
-- [¶41] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “06” → _e.g. 'about thirty'_
-- [¶44] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “10” → _e.g. 'about thirty'_
-- [¶44] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “58” → _e.g. 'about thirty'_
 
 ### Info
 

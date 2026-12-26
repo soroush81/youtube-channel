@@ -266,3 +266,6 @@ Open items first. When one is done, move it to "Done" with the date.
   Still open before recording: read the S1 paper (PDF from the owner), and approval of the recording cost.
 - 2026-12-26: S1 paper (Schiffer & Roberts) read in full; script v008 corrects the two S1 paragraphs (average ratings, "more often" instead of "most of
   their time", enjoyment mentioned). v007 was approved; the v008 wording change is sent to the owner and waits for approval.
+- 2026-12-26: why-we-avoid-what-we-love: owner chose the long video now, no Short first ("نه لانگ"; "آره، همون ویدیوی بلندو با Annie ضبط کن"): one-time exception to
+  "long videos only from a winning Short". This approved script v008 (recorded as v009, wording the same apart from clock times as words and one "and") and ~2,800 credits.
+  Owen's friend = Mark (UgBBYS2sOqTuMpoF3BR0). The Short is on hold.
