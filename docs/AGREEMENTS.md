@@ -245,3 +245,4 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-26: Owner, comparing with the PsychToons transcript: videos should be viewer-centred, not third person ("به جای شخص سوم مخاطب محور").
   Applied in why-we-avoid-what-we-love v005: "you" carries hook, problem, attempts and ending; the character (Owen) is one short example
   that comes back once; the viewer's own object is never named, so two hobbies can't get mixed up. Script not approved yet.
+- 2026-12-26: why-we-avoid-what-we-love: owner accepted the five practical ways ("خوبه") and asked for them to be worked in professionally; done in v006. Full script not approved yet.
