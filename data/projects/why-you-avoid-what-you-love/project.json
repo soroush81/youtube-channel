@@ -1,0 +1,50 @@
+{
+  "video_id": "why-you-avoid-what-you-love",
+  "format": "long",
+  "idea": {
+    "id": "why-you-avoid-what-you-love",
+    "working_title": "Why You Avoid the Things You Love (And How to Start Again)",
+    "topic": "avoiding hobbies and activities we genuinely enjoy",
+    "target_audience": "adults who miss a hobby they never actually quit",
+    "viewer_problem": "I finally have free time, so why do I pick up my phone instead of the thing I love?",
+    "emotional_hook": "9:04 p.m., two free hours, the guitar is four feet away",
+    "main_takeaway": "It isn't laziness: the thing you love has started to look daunting, so make it smaller and closer, not more scheduled.",
+    "storytelling_angle": "second-person evening told by the clock, plus Owen, who stopped painting after 'you should sell these'",
+    "thumbnail_concept": "guitar gathering dust next to a glowing phone; text 4 FEET AWAY.",
+    "format": "long",
+    "estimated_minutes": 8.0,
+    "research_requirements": [
+      "Schiffer & Roberts 2018 J Posit Psychol 13(3) (only the BPS digest read; full text needed from the owner)",
+      "Tonietto & Malkoc 2016 J Mark Res (read)",
+      "Sirois & Pychyl 2013 (read, accepted version)"
+    ],
+    "originality_notes": "New script style requested by the owner on 2026-12-26: second person, clear promise, humor, topic-led structure.",
+    "evergreen_score": 9,
+    "status": "new",
+    "created_at": "2026-12-26T18:00:00+00:00",
+    "similar_to": [
+      "why-starting-over-feels-so-hard"
+    ]
+  },
+  "stage": "ENGLISH_QC",
+  "created_at": "2026-12-26T17:47:37+00:00",
+  "history": [
+    {
+      "ts": "2026-12-26T17:47:37+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-26T17:47:38+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-you-avoid-what-you-love/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-26T17:47:42+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-you-avoid-what-you-love/scripts/script_v001.md"
+    }
+  ]
+}
