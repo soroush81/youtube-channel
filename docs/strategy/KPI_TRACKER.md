@@ -82,3 +82,6 @@ YPP goals: 500 subs + 3,000 h (fan-funding tier, if available) → 1,000 subs + 
   Read: Sk (new animated story model, 58 s) has the best watch per view (~27 s ≈ 46%), the most US viewers and the only
   subscribers; the 75-s S6 got more views but ~29% viewed and 0 subs. NL appears in all three (owner's own region).
   Working hypothesis (small samples): ~55–60 s US-specific animated stories hold best; check 'stayed to watch' per Short.
+- 2026-12-26 video 10 (time-speeds-up, public 19:00 NL): at ~3.8 h vidIQ estimates 2 public views, same as videos 5 and 6 at that age (2 each); similar small
+  channels had 0-2. Owner reports no impressions in Studio yet and is discouraged about long videos. Too early to judge: read impressions, CTR and traffic sources at 48 h (28 Dec 19:00 NL).
+  Real trend to watch, impressions per long video (different ages, owner's Studio numbers): v2 710 (6 d), v3 ~300 (7 d), v4 249 (4 d), v5 33 (21 h), v6 22.
