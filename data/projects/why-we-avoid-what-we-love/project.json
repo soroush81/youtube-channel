@@ -26,7 +26,7 @@
       "why-starting-over-feels-so-hard"
     ]
   },
-  "stage": "SCRIPT_APPROVED",
+  "stage": "AUDIO_QC",
   "created_at": "2026-12-26T17:47:37+00:00",
   "history": [
     {
@@ -153,6 +153,19 @@
       "stage": "SCRIPT_APPROVED",
       "event": "approved by Channel owner (approved in chat)",
       "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v009.md"
+    },
+    {
+      "ts": "2026-12-26T20:33:26+00:00",
+      "stage": "AUDIO_QC",
+      "event": "FAIL",
+      "duration": 353.853
+    },
+    {
+      "ts": "2026-12-26T20:34:22+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 371.868
     }
-  ]
+  ],
+  "narration_tempo": 1.15
 }
