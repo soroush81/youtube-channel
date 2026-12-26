@@ -234,3 +234,7 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-24: Overthinking: narration approved ("اوکی"); thumbnails: owner picked the plain-white minimal one as best ("۴ از
   همه بهتره") -> main; the AI navy "STILL REPLAYING?" is the Test & Compare partner. Data point for the PsychToons test.
 - 2026-12-25: Overthinking final approved ("اوکیه، دو تا نکته رو درست کن و بسته رو آماده کن"); real narration cost 3,625 credits (estimate 4,198); proposed release Sat 2027-01-16; evaluate the plain-white thumbnail and long identity topic after 7 days.
+- 2026-12-26: Script why-we-avoid-what-we-love (draft, not approved): owner found v002 confusing (guitar or painting?), the follow line
+  a stock repeat, and the mid-video knife callback unclear. v003: only Owen and painting, knife only in the hook, new ending. Rules
+  "No stock follow line" and "One thread per story" added to CLAUDE.md; check `stock_cta` added. The topic has no Short yet, so
+  the "long videos only from a winning Short" rule is still open for it (Claude suggested a Short first; owner to decide).

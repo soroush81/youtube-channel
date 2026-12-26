@@ -107,6 +107,14 @@ SCENE_SETTING_RE = re.compile(r"^(?:a (?:week|day|month|year)s? later|later that
                               r"so\b|this is|meet\b|here'?s)", re.I)
 
 
+def _stock_cta_issues(texts: list[str]) -> list[dict]:
+    """The owner found the repeated 'If you've ever..., this channel is for you' follow line worn out (2026-12-26)."""
+    if any(re.search(r"this channel(?:'s| is) for you", t, re.I) for t in texts):
+        return [{"severity": "warning", "rule": "stock_cta",
+                 "message": "Stock follow line ('...this channel is for you'). Write a fresh one from this story."}]
+    return []
+
+
 def check_short(script: Script) -> dict:
     """Shorts (owner, 2026-12-07, after S3 kept only 45% of viewers): open on the most gripping line
     (a confession, a line of dialogue, a surprising moment), not on scene-setting. Target 'stayed to watch' >= 60%."""
@@ -130,6 +138,7 @@ def check_short(script: Script) -> dict:
     secs = sum(_secs(p.word_count) + p.pause_after for p in script.paragraphs)
     if secs > 75:
         issues.append({"severity": "warning", "rule": "short_length", "message": f"~{secs:.0f} s; keep Shorts ≤ ~70 s."})
+    issues += _stock_cta_issues([p.text for p in script.paragraphs])
     warnings = sum(1 for i in issues if i["severity"] == "warning")
     return {"title": script.title, "estimated_minutes": round(secs / 60, 1), "hook_words": n, "question_at": None,
             "longest_research_run_words": 0, "issues": issues, "result": "OK" if warnings == 0 else f"{warnings} warning(s)"}
@@ -259,6 +268,7 @@ def check_script(script: Script, researchers: list[str] | None = None, has_brief
                                       f"too obvious to the owner. Echo the hook's words instead (soft payoff)."})
 
     # 5. CTAs and ending signals
+    issues += _stock_cta_issues([p.text for _, p in timeline])
     for st, p in timeline:
         if st < RULES["no_cta_before_seconds"] and EARLY_CTA_RE.search(p.text):
             issues.append({"severity": "warning", "rule": "early_cta",

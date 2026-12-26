@@ -1,11 +1,17 @@
 {
-  "checked_at": "2026-12-26T18:14:33+00:00",
+  "checked_at": "2026-12-26T18:34:19+00:00",
   "result": "PASS",
   "issues": [
     {
       "severity": "major",
       "area": "violence_mentions",
-      "message": "“knife” … \"st.  10:58. You're watching a man restore a rusty knife. The guitar is four feet away.  You don't own a k\"",
+      "message": "“knife” … \"rst.  10:58. He's watching a stranger fix a rusty knife. His easel is four feet away.  Owen doesn't own a\"",
+      "where": "narration"
+    },
+    {
+      "severity": "major",
+      "area": "people",
+      "message": "“Tonight Owen” looks like a real person's name: make sure it is a cited public figure, said accurately, or clearly a fictional character",
       "where": "narration"
     }
   ],

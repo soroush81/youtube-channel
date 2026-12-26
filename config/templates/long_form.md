@@ -18,7 +18,7 @@ research block. So the question comes earlier and research never runs more than 
 | `## INSIGHT` | The research as surprising one-liners inside the story, chunks of ≤ ~30 s (≤ 90 words). No researcher names. Every claim gets [S#]. After each chunk, return to a character. | ~1.5 min total |
 | `## SHIFT` | The perspective shift: what the viewer may see differently now. Place a twist or "here's the surprising part" around the midpoint. | 60–90 s |
 | `## REFLECTION` | 3 small, gentle takeaways. Invite, don't instruct. Don't announce the ending ("so, to wrap up"). | 60–90 s |
-| `## CONCLUSION` | Return to the opening moment; end on one memorable line. Then ONE story-tied follow line ("If you've ever..., this channel is for you. Follow.") and one sentence pointing to the next story (end screen). | 20–40 s |
+| `## CONCLUSION` | Return to the opening moment; end on one memorable line. Then ONE story-tied follow line (fresh wording from this story; NOT the stock "If you've ever..., this channel is for you") and one sentence pointing to the next story (end screen). | 20–40 s |
 
 **Before writing:** the packaging brief (`config/templates/packaging.md`) is done and the title/thumbnail
 promise is fixed. The HOOK + QUESTION must confirm that promise within ~45 s (checked by `pipeline packaging`).

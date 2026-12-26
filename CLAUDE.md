@@ -182,6 +182,12 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   linked below (set the long video as Related video), then a short story-tied follow. Only claim what the long video shows.
   **Long videos too** (owner, 2026-12-19, video 9: "اخرش فالو نداره"): the last paragraph has one story-tied follow
   line ("If you've ever..., this channel is for you. Follow.") before the end-screen hand-off.
+  **No stock follow line** (owner, 2026-12-26: "جمله فالوه اخر خیلی فرمتش چرت تو اکراریه"): don't reuse the "If you've
+  ever..., this channel is for you" format in new videos or Shorts; write the follow line fresh from this story (e.g. it
+  leads into the next character). `pipeline retention` warns (`stock_cta`).
+- **One thread per story** (owner, 2026-12-26: "قاطی کردم موضوع گیتار بود یا نقاشی"): one main character and one object from
+  hook to ending; the viewer's own version gets one line, not a parallel story. A callback must make sense on its own:
+  don't refer mid-video to a detail (the rusty knife) the viewer may have forgotten.
 - **Shorts are animated, not still pictures** (owner, 2026-12-16, "مگه قرار نشد انیمیشن بشه"): characters blink, talk
   when they speak, move; objects move (water, road, bars grow). Engine `modules/svg_anim.py` (frame(t) -> SVG, piped to
   ffmpeg; `video_editor` uses `<scene>.anim.mp4` instead of a camera move). Characters stay normal size in a full

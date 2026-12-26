@@ -1,9 +1,9 @@
 # English Quality Report — Why You Avoid the Things You Love (And How to Start Again)
 
 - **Status:** `NEEDS_REVISION`
-  - Below target (90): Spoken fluency 74.6; Pronunciation (100 = no risk) 74.0
-- Checked: 2026-12-26T18:14:32+00:00
-- Words: 945 · Estimated narration: 7.1 min
+  - Below target (90): Spoken fluency 74.2; Pronunciation (100 = no risk) 74.0
+- Checked: 2026-12-26T18:34:18+00:00
+- Words: 931 · Estimated narration: 7.0 min
 - Editor review: pending
 
 ## Scores (0–100, target ≥ 90)
@@ -11,9 +11,9 @@
 | Category | Score | Result |
 |---|---|---|
 | Grammar | 100.0 | PASS |
-| Naturalness (native fluency) | 98.4 | PASS |
+| Naturalness (native fluency) | 100.0 | PASS |
 | American English | 100.0 | PASS |
-| Spoken fluency | 74.6 | BELOW TARGET |
+| Spoken fluency | 74.2 | BELOW TARGET |
 | Tone | 100.0 | PASS |
 | Pronunciation (100 = no risk) | 74.0 | BELOW TARGET |
 
@@ -21,11 +21,11 @@
 
 ## Statistics
 
-- Paragraphs: 44
-- Sentences: 138
-- Avg sentence words: 6.7
-- Longest sentence words: 20
-- Flesch reading ease: 92.7
+- Paragraphs: 43
+- Sentences: 134
+- Avg sentence words: 6.8
+- Longest sentence words: 18
+- Flesch reading ease: 93.0
 - Sections: ['HOOK', 'QUESTION', 'SITUATION', 'INSIGHT', 'STORY', 'SHIFT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
@@ -34,7 +34,7 @@
 - LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only
 - Editor review (LLM or human): pending
 
-## Issues — 0 critical · 0 major · 17 minor · 2 info
+## Issues — 0 critical · 0 major · 16 minor · 2 info
 
 ### Minor
 
@@ -44,17 +44,16 @@
 - [¶2] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “06” → _e.g. 'about thirty'_
 - [¶3] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “10” → _e.g. 'about thirty'_
 - [¶3] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “58” → _e.g. 'about thirty'_
-- [¶9] **Naturalness** — Three sentences in a row start with 'He'. “He has a very expensive easel.” → _Vary the openings (unless it's deliberate repetition)._
 - [¶22] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “9” → _e.g. 'about thirty'_
 - [¶22] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “58” → _e.g. 'about thirty'_
 - [¶27] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “10” → _e.g. 'about thirty'_
 - [¶27] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “58” → _e.g. 'about thirty'_
+- [¶39] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “9” → _e.g. 'about thirty'_
+- [¶39] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “04” → _e.g. 'about thirty'_
 - [¶40] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “9” → _e.g. 'about thirty'_
-- [¶40] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “04” → _e.g. 'about thirty'_
-- [¶41] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “9” → _e.g. 'about thirty'_
-- [¶41] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “06” → _e.g. 'about thirty'_
-- [¶42] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “9” → _e.g. 'about thirty'_
-- [¶42] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “11” → _e.g. 'about thirty'_
+- [¶40] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “06” → _e.g. 'about thirty'_
+- [¶41] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “10” → _e.g. 'about thirty'_
+- [¶41] **Spoken fluency** — Numeral — consider writing it as the narrator should say it. “58” → _e.g. 'about thirty'_
 
 ### Info
 
