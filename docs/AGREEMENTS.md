@@ -42,6 +42,15 @@ Open items first. When one is done, move it to "Done" with the date.
 ## Done
 - 2026-12-16: video 6 thumbnails (MAIN O ChatGPT, TEST N).
 
+### 2026-12-27 · Short "Why Your Year Went By So Fast" (short-waiting-for-friday)
+- Goes with video 10 (Related video). Owner rejected three drafts: Lena counting the week she remembers (twice: "کپی نکن از کارای
+  قبلیت"), and a surreal lost-and-found desk ("خیلی دری وریه"). Picked "always waiting for Friday" from three real-life angles in a
+  few Persian lines, then approved the full text and a 450-credit cap ("اره خوبه").
+- Lesson: pitch 2-3 plain real-life story angles first (one feeling everyone has had), then write the script; not a rehash of a
+  long video, not a surreal concept.
+- Every finished long video gets a companion Short proposed at the same time (missed for video 10; owner asked why).
+- Recorded: 382 credits. Pauses and rushed lines fixed for free (`modules/pace_fix.py`). Audio v1 sent, waiting for OK.
+
 ### 2026-12-26 · Short owen-dogs dropped, new Short "Why You Stopped Doing What You Loved" (short-owen-paints)
 - Owner on the finished dog Short: the problem is at the root; put the story on painting for himself → a friend's praise →
   classes and perfectionism → one day he sees he hasn't painted for ages. Dog version is kept, not uploaded.

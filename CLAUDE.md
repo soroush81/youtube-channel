@@ -192,6 +192,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **The feeling is the subject, not a funny prop** (owner, 2026-12-26, dog Short: "به جای با مزه بودن ... موضوعو از سگ برداری
   بذاری رو اینکه اون برای دل خودش میکشید"): before writing, name the emotional core in one sentence (he painted for himself,
   praise made him serious, perfectionism took the joy). If a cute detail gets more attention than that core, cut the detail.
+- **Real-life angles first, companion Short with every long video** (owner, 2026-12-27: "کپی نکن از کارای قبلیت", "خیلی دری وریه",
+  "ما چرا برای این زمان میگذره شورت نساختیم"): pitch 2–3 plain everyday stories in a few Persian lines, let the owner pick, then write.
+  Never a rehash of a long video, never a surreal concept. When a long video is finished, propose its companion Short the same day.
 - **Shorts start on the full picture** (2026-12-26, found while checking short-owen-dogs): no fade from black and no
   fade-out in 9:16 (`video_editor._final_pass`); the first frame is already the hook picture. Scenes that keep the caption
   band free of drawn writing render with `clear_band=True`, so captions are never skipped; check the frames for captions

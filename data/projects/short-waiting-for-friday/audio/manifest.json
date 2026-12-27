@@ -1,0 +1,1152 @@
+{
+  "created_at": "2026-12-27T22:44:01+00:00",
+  "script_title": "Why Your Year Went By So Fast",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 1.15
+  },
+  "duration": 66.759,
+  "audio": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.0,
+      "end": 4.05,
+      "pause_after": 0.0,
+      "display_text": "Nora couldn't wait for Friday. It was Monday, eight a.m.",
+      "tts_text": "Nora couldn't wait for Friday. It was Monday, eight a.m.",
+      "key": "f719449f20ebbd3f"
+    },
+    {
+      "index": 1,
+      "section": "STORY",
+      "start": 4.5,
+      "end": 10.798,
+      "pause_after": 0.0,
+      "display_text": "She kept a calendar in her kitchen, and every night, she crossed off the day. One down. Four to go.",
+      "tts_text": "She kept a calendar in her kitchen, and every night, she crossed off the day. One down. Four to go.",
+      "key": "3ede834959ff6c4d"
+    },
+    {
+      "index": 2,
+      "section": "STORY",
+      "start": 11.248,
+      "end": 17.724,
+      "pause_after": 0.0,
+      "display_text": "Friday came, and it was great. Until Sunday night. Then she was waiting for the next one.",
+      "tts_text": "Friday came, and it was great. Until Sunday night. Then she was waiting for the next one.",
+      "key": "e9b7c3cea928ffb0"
+    },
+    {
+      "index": 3,
+      "section": "STORY",
+      "start": 18.174,
+      "end": 23.42,
+      "pause_after": 0.0,
+      "display_text": "Then for payday. Then for summer. Then for things to finally calm down.",
+      "tts_text": "Then for payday. Then for summer. Then for things to finally calm down.",
+      "key": "23e3851e3e116ab6"
+    },
+    {
+      "index": 4,
+      "section": "STORY",
+      "start": 23.87,
+      "end": 30.298,
+      "pause_after": 0.0,
+      "display_text": "\"I just need to get through this week.\" She said it in February. She said it in May. She said it in October.",
+      "tts_text": "{nora}\"[tired] I just need to get through this week.\" She said it in February. She said it in May. She said it in October.",
+      "key": "ac7589d770150027"
+    },
+    {
+      "index": 5,
+      "section": "STORY",
+      "start": 30.748,
+      "end": 35.698,
+      "pause_after": 0.0,
+      "display_text": "Then one night in December, she stops, pen in hand. \"Where did this year go?\"",
+      "tts_text": "Then one night in December, she stops, pen in hand. {nora}\"Where did this year go?\"",
+      "key": "baff306c9d3537ef"
+    },
+    {
+      "index": 6,
+      "section": "STORY",
+      "start": 36.148,
+      "end": 44.155,
+      "pause_after": 0.0,
+      "display_text": "She flips back. September. June. March. An X on every single day. In her own hand.",
+      "tts_text": "She flips back. September. June. March. An X on every single day. In her own hand.",
+      "key": "4460bd7adae74741"
+    },
+    {
+      "index": 7,
+      "section": "STORY",
+      "start": 44.605,
+      "end": 47.818,
+      "pause_after": 0.0,
+      "display_text": "Nobody took her year. She'd crossed it out herself.",
+      "tts_text": "Nobody took her year. She'd crossed it out herself.",
+      "key": "12fc42c50b3b095a"
+    },
+    {
+      "index": 8,
+      "section": "STORY",
+      "start": 48.268,
+      "end": 54.729,
+      "pause_after": 0.0,
+      "display_text": "The next day is a Tuesday. Nothing special. It snows a little. She calls her mom. She burns the soup.",
+      "tts_text": "The next day is a Tuesday. Nothing special. It snows a little. She calls her mom. She burns the soup.",
+      "key": "b547c46d783e5c2c"
+    },
+    {
+      "index": 9,
+      "section": "CONCLUSION",
+      "start": 55.179,
+      "end": 62.793,
+      "pause_after": 0.0,
+      "display_text": "That night, she picks up the pen. But instead of an X, she writes: \"Snow. Mom. Burnt soup.\"",
+      "tts_text": "That night, she picks up the pen. But instead of an X, she writes: {nora}\"Snow. Mom. Burnt soup.\"",
+      "key": "4543e8fa7fbc7a10"
+    },
+    {
+      "index": 10,
+      "section": "CONCLUSION",
+      "start": 63.243,
+      "end": 66.759,
+      "pause_after": 0.0,
+      "display_text": "It was only a Tuesday. But this one, she kept.",
+      "tts_text": "It was only a Tuesday. But this one, she kept.",
+      "key": "7d706523a9f7cd67"
+    }
+  ],
+  "words": [
+    {
+      "text": "Nora",
+      "start": 0.0,
+      "end": 0.4173913043478261,
+      "paragraph": 0
+    },
+    {
+      "text": "couldn't",
+      "start": 0.4469565217391305,
+      "end": 0.765217391304348,
+      "paragraph": 0
+    },
+    {
+      "text": "wait",
+      "start": 0.8069565217391306,
+      "end": 0.973913043478261,
+      "paragraph": 0
+    },
+    {
+      "text": "for",
+      "start": 0.991304347826087,
+      "end": 1.0434782608695652,
+      "paragraph": 0
+    },
+    {
+      "text": "Friday.",
+      "start": 1.1130434782608698,
+      "end": 1.6000000000000003,
+      "paragraph": 0
+    },
+    {
+      "text": "It",
+      "start": 1.7391304347826089,
+      "end": 2.017391304347826,
+      "paragraph": 0
+    },
+    {
+      "text": "was",
+      "start": 2.0695652173913044,
+      "end": 2.2260869565217396,
+      "paragraph": 0
+    },
+    {
+      "text": "Monday,",
+      "start": 2.286086956521739,
+      "end": 2.9217391304347826,
+      "paragraph": 0
+    },
+    {
+      "text": "eight",
+      "start": 2.945217391304348,
+      "end": 3.060869565217392,
+      "paragraph": 0
+    },
+    {
+      "text": "a.m.",
+      "start": 3.1304347826086962,
+      "end": 3.4782608695652177,
+      "paragraph": 0
+    },
+    {
+      "text": "She",
+      "start": 4.499977,
+      "end": 4.646430089244852,
+      "paragraph": 1
+    },
+    {
+      "text": "kept",
+      "start": 4.690366016018307,
+      "end": 4.866109723112128,
+      "paragraph": 1
+    },
+    {
+      "text": "a",
+      "start": 4.902722995423342,
+      "end": 4.9393362677345545,
+      "paragraph": 1
+    },
+    {
+      "text": "calendar",
+      "start": 4.987848853546911,
+      "end": 5.378695535469108,
+      "paragraph": 1
+    },
+    {
+      "text": "in",
+      "start": 5.403409494279177,
+      "end": 5.451922080091534,
+      "paragraph": 1
+    },
+    {
+      "text": "her",
+      "start": 5.488535352402747,
+      "end": 5.598375169336385,
+      "paragraph": 1
+    },
+    {
+      "text": "kitchen,",
+      "start": 5.644141759725401,
+      "end": 6.330640615560641,
+      "paragraph": 1
+    },
+    {
+      "text": "and",
+      "start": 6.348947251716248,
+      "end": 6.403867160183067,
+      "paragraph": 1
+    },
+    {
+      "text": "every",
+      "start": 6.465194391304348,
+      "end": 6.7699998832951955,
+      "paragraph": 1
+    },
+    {
+      "text": "night,",
+      "start": 6.818512469107552,
+      "end": 7.3558122402746005,
+      "paragraph": 1
+    },
+    {
+      "text": "she",
+      "start": 7.392425512585813,
+      "end": 7.502265329519451,
+      "paragraph": 1
+    },
+    {
+      "text": "crossed",
+      "start": 7.548031919908468,
+      "end": 7.86839805263158,
+      "paragraph": 1
+    },
+    {
+      "text": "off",
+      "start": 7.905011324942793,
+      "end": 8.01485114187643,
+      "paragraph": 1
+    },
+    {
+      "text": "the",
+      "start": 8.033157778032038,
+      "end": 8.088077686498856,
+      "paragraph": 1
+    },
+    {
+      "text": "day.",
+      "start": 8.161304231121283,
+      "end": 8.527436954233412,
+      "paragraph": 1
+    },
+    {
+      "text": "One",
+      "start": 8.710503315789474,
+      "end": 9.259702400457666,
+      "paragraph": 1
+    },
+    {
+      "text": "down.",
+      "start": 9.332928945080093,
+      "end": 9.95535457437071,
+      "paragraph": 1
+    },
+    {
+      "text": "Four",
+      "start": 10.021258464530895,
+      "end": 10.284874025171625,
+      "paragraph": 1
+    },
+    {
+      "text": "to",
+      "start": 10.333386610983984,
+      "end": 10.431327114416478,
+      "paragraph": 1
+    },
+    {
+      "text": "go.",
+      "start": 10.504553659038903,
+      "end": 10.797459837528606,
+      "paragraph": 1
+    },
+    {
+      "text": "Friday",
+      "start": 11.247868,
+      "end": 11.595694086956522,
+      "paragraph": 2
+    },
+    {
+      "text": "came,",
+      "start": 11.665259304347826,
+      "end": 12.152215826086957,
+      "paragraph": 2
+    },
+    {
+      "text": "and",
+      "start": 12.169607130434784,
+      "end": 12.221781043478261,
+      "paragraph": 2
+    },
+    {
+      "text": "it",
+      "start": 12.245259304347826,
+      "end": 12.291346260869565,
+      "paragraph": 2
+    },
+    {
+      "text": "was",
+      "start": 12.326128869565217,
+      "end": 12.430476695652175,
+      "paragraph": 2
+    },
+    {
+      "text": "great.",
+      "start": 12.500041913043479,
+      "end": 12.917433217391306,
+      "paragraph": 2
+    },
+    {
+      "text": "Until",
+      "start": 13.126128869565218,
+      "end": 14.169607130434784,
+      "paragraph": 2
+    },
+    {
+      "text": "Sunday",
+      "start": 14.219172347826088,
+      "end": 14.517433217391305,
+      "paragraph": 2
+    },
+    {
+      "text": "night.",
+      "start": 14.575694086956522,
+      "end": 14.93482452173913,
+      "paragraph": 2
+    },
+    {
+      "text": "Then",
+      "start": 15.157433217391306,
+      "end": 16.047868,
+      "paragraph": 2
+    },
+    {
+      "text": "she",
+      "start": 16.15221582608696,
+      "end": 16.465259304347825,
+      "paragraph": 2
+    },
+    {
+      "text": "was",
+      "start": 16.50004191304348,
+      "end": 16.604389739130436,
+      "paragraph": 2
+    },
+    {
+      "text": "waiting",
+      "start": 16.63917234782609,
+      "end": 16.882650608695656,
+      "paragraph": 2
+    },
+    {
+      "text": "for",
+      "start": 16.917433217391306,
+      "end": 17.021781043478263,
+      "paragraph": 2
+    },
+    {
+      "text": "the",
+      "start": 17.03917234782609,
+      "end": 17.091346260869564,
+      "paragraph": 2
+    },
+    {
+      "text": "next",
+      "start": 17.16091147826087,
+      "end": 17.439172347826087,
+      "paragraph": 2
+    },
+    {
+      "text": "one.",
+      "start": 17.491346260869566,
+      "end": 17.717433217391306,
+      "paragraph": 2
+    },
+    {
+      "text": "Then",
+      "start": 18.173854,
+      "end": 18.312984434782607,
+      "paragraph": 3
+    },
+    {
+      "text": "for",
+      "start": 18.34776704347826,
+      "end": 18.452114869565214,
+      "paragraph": 3
+    },
+    {
+      "text": "payday.",
+      "start": 18.521680086956522,
+      "end": 19.00863660869565,
+      "paragraph": 3
+    },
+    {
+      "text": "Then",
+      "start": 19.203419217391303,
+      "end": 19.68254965217391,
+      "paragraph": 3
+    },
+    {
+      "text": "for",
+      "start": 19.717332260869565,
+      "end": 19.82168008695652,
+      "paragraph": 3
+    },
+    {
+      "text": "summer.",
+      "start": 19.88168008695652,
+      "end": 20.378201826086954,
+      "paragraph": 3
+    },
+    {
+      "text": "Then",
+      "start": 20.600810521739128,
+      "end": 21.091245304347826,
+      "paragraph": 3
+    },
+    {
+      "text": "for",
+      "start": 21.178201826086955,
+      "end": 21.439071391304346,
+      "paragraph": 3
+    },
+    {
+      "text": "things",
+      "start": 21.479071391304345,
+      "end": 21.717332260869565,
+      "paragraph": 3
+    },
+    {
+      "text": "to",
+      "start": 21.763419217391302,
+      "end": 21.856462695652173,
+      "paragraph": 3
+    },
+    {
+      "text": "finally",
+      "start": 21.926027913043477,
+      "end": 22.412984434782608,
+      "paragraph": 3
+    },
+    {
+      "text": "calm",
+      "start": 22.51037573913043,
+      "end": 22.89994095652174,
+      "paragraph": 3
+    },
+    {
+      "text": "down.",
+      "start": 22.983419217391305,
+      "end": 23.38689747826087,
+      "paragraph": 3
+    },
+    {
+      "text": "\"I",
+      "start": 24.075501101449273,
+      "end": 24.101588057971014,
+      "paragraph": 4
+    },
+    {
+      "text": "just",
+      "start": 24.163423806763284,
+      "end": 24.410766801932365,
+      "paragraph": 4
+    },
+    {
+      "text": "need",
+      "start": 24.4416846763285,
+      "end": 24.56535617391304,
+      "paragraph": 4
+    },
+    {
+      "text": "to",
+      "start": 24.591443130434783,
+      "end": 24.64265085990338,
+      "paragraph": 4
+    },
+    {
+      "text": "get",
+      "start": 24.68129820289855,
+      "end": 24.797240231884057,
+      "paragraph": 4
+    },
+    {
+      "text": "through",
+      "start": 24.826225739130432,
+      "end": 25.029124289855073,
+      "paragraph": 4
+    },
+    {
+      "text": "this",
+      "start": 25.075501101449273,
+      "end": 25.261008347826085,
+      "paragraph": 4
+    },
+    {
+      "text": "week.\"",
+      "start": 25.338303033816423,
+      "end": 25.802071149758454,
+      "paragraph": 4
+    },
+    {
+      "text": "She",
+      "start": 26.146998685990336,
+      "end": 26.224293371980675,
+      "paragraph": 4
+    },
+    {
+      "text": "said",
+      "start": 26.27067018357488,
+      "end": 26.45617742995169,
+      "paragraph": 4
+    },
+    {
+      "text": "it",
+      "start": 26.482264386473428,
+      "end": 26.53347211594203,
+      "paragraph": 4
+    },
+    {
+      "text": "in",
+      "start": 26.584679845410626,
+      "end": 26.688061487922702,
+      "paragraph": 4
+    },
+    {
+      "text": "February.",
+      "start": 26.747964869565216,
+      "end": 27.30641897584541,
+      "paragraph": 4
+    },
+    {
+      "text": "She",
+      "start": 27.403037333333334,
+      "end": 27.692892405797103,
+      "paragraph": 4
+    },
+    {
+      "text": "said",
+      "start": 27.739269217391303,
+      "end": 27.924776463768115,
+      "paragraph": 4
+    },
+    {
+      "text": "it",
+      "start": 27.950863420289853,
+      "end": 28.002071149758454,
+      "paragraph": 4
+    },
+    {
+      "text": "in",
+      "start": 28.02815810628019,
+      "end": 28.079365835748792,
+      "paragraph": 4
+    },
+    {
+      "text": "May.",
+      "start": 28.175984193236715,
+      "end": 28.54313395169082,
+      "paragraph": 4
+    },
+    {
+      "text": "She",
+      "start": 28.736370666666666,
+      "end": 29.3160808115942,
+      "paragraph": 4
+    },
+    {
+      "text": "said",
+      "start": 29.346998685990336,
+      "end": 29.470670183574878,
+      "paragraph": 4
+    },
+    {
+      "text": "it",
+      "start": 29.49675714009662,
+      "end": 29.547964869565217,
+      "paragraph": 4
+    },
+    {
+      "text": "in",
+      "start": 29.599172599033817,
+      "end": 29.702554241545894,
+      "paragraph": 4
+    },
+    {
+      "text": "October.",
+      "start": 29.77018709178744,
+      "end": 30.320911729468598,
+      "paragraph": 4
+    },
+    {
+      "text": "Then",
+      "start": 30.747866999999996,
+      "end": 30.89130043792021,
+      "paragraph": 5
+    },
+    {
+      "text": "one",
+      "start": 30.927158797400264,
+      "end": 31.034733875840427,
+      "paragraph": 5
+    },
+    {
+      "text": "night",
+      "start": 31.07059223532048,
+      "end": 31.24988403272075,
+      "paragraph": 5
+    },
+    {
+      "text": "in",
+      "start": 31.274088425369786,
+      "end": 31.321600751680858,
+      "paragraph": 5
+    },
+    {
+      "text": "December,",
+      "start": 31.369113077991926,
+      "end": 32.03876794128193,
+      "paragraph": 5
+    },
+    {
+      "text": "she",
+      "start": 32.092555480502014,
+      "end": 32.25391809816225,
+      "paragraph": 5
+    },
+    {
+      "text": "stops,",
+      "start": 32.32563481712236,
+      "end": 32.97108528776333,
+      "paragraph": 5
+    },
+    {
+      "text": "pen",
+      "start": 33.00694364724338,
+      "end": 33.114518725683546,
+      "paragraph": 5
+    },
+    {
+      "text": "in",
+      "start": 33.16203105199462,
+      "end": 33.25795216360376,
+      "paragraph": 5
+    },
+    {
+      "text": "hand.",
+      "start": 33.315325538771845,
+      "end": 34.03168591528462,
+      "paragraph": 5
+    },
+    {
+      "text": "\"Where",
+      "start": 34.16615476333482,
+      "end": 34.38130492021514,
+      "paragraph": 5
+    },
+    {
+      "text": "did",
+      "start": 34.435092459435225,
+      "end": 34.59645507709547,
+      "paragraph": 5
+    },
+    {
+      "text": "this",
+      "start": 34.62514176467951,
+      "end": 34.739888515015686,
+      "paragraph": 5
+    },
+    {
+      "text": "year",
+      "start": 34.79726189018377,
+      "end": 35.02675539085612,
+      "paragraph": 5
+    },
+    {
+      "text": "go?\"",
+      "start": 35.17018882877633,
+      "end": 35.67220586149708,
+      "paragraph": 5
+    },
+    {
+      "text": "She",
+      "start": 36.148275,
+      "end": 36.217840217391306,
+      "paragraph": 6
+    },
+    {
+      "text": "flips",
+      "start": 36.27610108695652,
+      "end": 36.56566630434782,
+      "paragraph": 6
+    },
+    {
+      "text": "back.",
+      "start": 36.62131847826087,
+      "end": 36.913492391304345,
+      "paragraph": 6
+    },
+    {
+      "text": "September.",
+      "start": 37.010883695652176,
+      "end": 37.95697065217391,
+      "paragraph": 6
+    },
+    {
+      "text": "June.",
+      "start": 38.1378402173913,
+      "end": 39.38305760869565,
+      "paragraph": 6
+    },
+    {
+      "text": "March.",
+      "start": 39.470014130434784,
+      "end": 39.97436195652174,
+      "paragraph": 6
+    },
+    {
+      "text": "An",
+      "start": 40.18305760869565,
+      "end": 40.60044891304348,
+      "paragraph": 6
+    },
+    {
+      "text": "X",
+      "start": 40.80914456521739,
+      "end": 41.0178402173913,
+      "paragraph": 6
+    },
+    {
+      "text": "on",
+      "start": 41.08740543478261,
+      "end": 41.22653586956522,
+      "paragraph": 6
+    },
+    {
+      "text": "every",
+      "start": 41.29610108695652,
+      "end": 41.64392717391304,
+      "paragraph": 6
+    },
+    {
+      "text": "single",
+      "start": 41.703927173913044,
+      "end": 42.061318478260866,
+      "paragraph": 6
+    },
+    {
+      "text": "day.",
+      "start": 42.13088369565217,
+      "end": 42.40914456521739,
+      "paragraph": 6
+    },
+    {
+      "text": "In",
+      "start": 42.617840217391304,
+      "end": 43.03523152173913,
+      "paragraph": 6
+    },
+    {
+      "text": "her",
+      "start": 43.08740543478261,
+      "end": 43.24392717391304,
+      "paragraph": 6
+    },
+    {
+      "text": "own",
+      "start": 43.330883695652176,
+      "end": 43.59175326086957,
+      "paragraph": 6
+    },
+    {
+      "text": "hand.",
+      "start": 43.67523152173913,
+      "end": 44.148275,
+      "paragraph": 6
+    },
+    {
+      "text": "Nobody",
+      "start": 44.604828,
+      "end": 44.95265408695652,
+      "paragraph": 7
+    },
+    {
+      "text": "took",
+      "start": 45.00830626086956,
+      "end": 45.23091495652174,
+      "paragraph": 7
+    },
+    {
+      "text": "her",
+      "start": 45.26569756521739,
+      "end": 45.370045391304345,
+      "paragraph": 7
+    },
+    {
+      "text": "year.",
+      "start": 45.43961060869565,
+      "end": 46.10048017391304,
+      "paragraph": 7
+    },
+    {
+      "text": "She'd",
+      "start": 46.19613234782609,
+      "end": 46.55265408695652,
+      "paragraph": 7
+    },
+    {
+      "text": "crossed",
+      "start": 46.596132347826085,
+      "end": 46.90048017391304,
+      "paragraph": 7
+    },
+    {
+      "text": "it",
+      "start": 46.923958434782605,
+      "end": 46.970045391304346,
+      "paragraph": 7
+    },
+    {
+      "text": "out",
+      "start": 47.004827999999996,
+      "end": 47.109175826086954,
+      "paragraph": 7
+    },
+    {
+      "text": "herself.",
+      "start": 47.187436695652174,
+      "end": 47.804828,
+      "paragraph": 7
+    },
+    {
+      "text": "The",
+      "start": 48.26832,
+      "end": 48.34078376811595,
+      "paragraph": 8
+    },
+    {
+      "text": "next",
+      "start": 48.38426202898551,
+      "end": 48.55817507246377,
+      "paragraph": 8
+    },
+    {
+      "text": "day",
+      "start": 48.594406956521745,
+      "end": 48.70310260869565,
+      "paragraph": 8
+    },
+    {
+      "text": "is",
+      "start": 48.751109855072464,
+      "end": 48.84803014492754,
+      "paragraph": 8
+    },
+    {
+      "text": "a",
+      "start": 48.88426202898551,
+      "end": 48.92049391304348,
+      "paragraph": 8
+    },
+    {
+      "text": "Tuesday.",
+      "start": 48.98389971014493,
+      "end": 49.717595362318846,
+      "paragraph": 8
+    },
+    {
+      "text": "Nothing",
+      "start": 49.753827246376815,
+      "end": 50.00745043478261,
+      "paragraph": 8
+    },
+    {
+      "text": "special.",
+      "start": 50.061798260869566,
+      "end": 50.58716057971015,
+      "paragraph": 8
+    },
+    {
+      "text": "It",
+      "start": 50.68408086956522,
+      "end": 50.87701565217392,
+      "paragraph": 8
+    },
+    {
+      "text": "snows",
+      "start": 50.93498666666667,
+      "end": 51.20310260869566,
+      "paragraph": 8
+    },
+    {
+      "text": "a",
+      "start": 51.22121855072464,
+      "end": 51.23933449275363,
+      "paragraph": 8
+    },
+    {
+      "text": "little.",
+      "start": 51.28100115942029,
+      "end": 51.60165333333334,
+      "paragraph": 8
+    },
+    {
+      "text": "She",
+      "start": 51.71034898550725,
+      "end": 52.03643594202899,
+      "paragraph": 8
+    },
+    {
+      "text": "calls",
+      "start": 52.0844431884058,
+      "end": 52.32629101449276,
+      "paragraph": 8
+    },
+    {
+      "text": "her",
+      "start": 52.344406956521745,
+      "end": 52.3987547826087,
+      "paragraph": 8
+    },
+    {
+      "text": "mom.",
+      "start": 52.48933449275363,
+      "end": 52.833537391304354,
+      "paragraph": 8
+    },
+    {
+      "text": "She",
+      "start": 52.924117101449276,
+      "end": 53.195856231884065,
+      "paragraph": 8
+    },
+    {
+      "text": "burns",
+      "start": 53.24386347826087,
+      "end": 53.48571130434783,
+      "paragraph": 8
+    },
+    {
+      "text": "the",
+      "start": 53.5219431884058,
+      "end": 53.630638840579714,
+      "paragraph": 8
+    },
+    {
+      "text": "soup.",
+      "start": 53.68860985507247,
+      "end": 53.992957681159425,
+      "paragraph": 8
+    },
+    {
+      "text": "That",
+      "start": 55.17936300000001,
+      "end": 55.388058652173925,
+      "paragraph": 9
+    },
+    {
+      "text": "night,",
+      "start": 55.43414560869566,
+      "end": 55.944580391304356,
+      "paragraph": 9
+    },
+    {
+      "text": "she",
+      "start": 55.979363000000006,
+      "end": 56.083710826086964,
+      "paragraph": 9
+    },
+    {
+      "text": "picks",
+      "start": 56.11849343478262,
+      "end": 56.29240647826088,
+      "paragraph": 9
+    },
+    {
+      "text": "up",
+      "start": 56.33849343478262,
+      "end": 56.43153691304349,
+      "paragraph": 9
+    },
+    {
+      "text": "the",
+      "start": 56.44892821739131,
+      "end": 56.501102130434795,
+      "paragraph": 9
+    },
+    {
+      "text": "pen.",
+      "start": 56.58805865217392,
+      "end": 57.05762386956523,
+      "paragraph": 9
+    },
+    {
+      "text": "But",
+      "start": 57.21414560869566,
+      "end": 57.683710826086966,
+      "paragraph": 9
+    },
+    {
+      "text": "instead",
+      "start": 57.718493434782616,
+      "end": 57.96197169565218,
+      "paragraph": 9
+    },
+    {
+      "text": "of",
+      "start": 58.00805865217392,
+      "end": 58.10110213043479,
+      "paragraph": 9
+    },
+    {
+      "text": "an",
+      "start": 58.124580391304356,
+      "end": 58.1706673478261,
+      "paragraph": 9
+    },
+    {
+      "text": "X,",
+      "start": 58.37936300000001,
+      "end": 58.72718908695653,
+      "paragraph": 9
+    },
+    {
+      "text": "she",
+      "start": 58.77936300000001,
+      "end": 58.935884739130444,
+      "paragraph": 9
+    },
+    {
+      "text": "writes:",
+      "start": 58.98544995652175,
+      "end": 59.56197169565218,
+      "paragraph": 9
+    },
+    {
+      "text": "\"Snow.",
+      "start": 59.69240647826088,
+      "end": 60.17936300000001,
+      "paragraph": 9
+    },
+    {
+      "text": "Mom.",
+      "start": 60.54458039130436,
+      "end": 61.25979778260871,
+      "paragraph": 9
+    },
+    {
+      "text": "Burnt",
+      "start": 61.52414560869566,
+      "end": 62.1206673478261,
+      "paragraph": 9
+    },
+    {
+      "text": "soup.\"",
+      "start": 62.21805865217392,
+      "end": 62.74675430434784,
+      "paragraph": 9
+    },
+    {
+      "text": "It",
+      "start": 63.24271900000001,
+      "end": 63.31752030902292,
+      "paragraph": 10
+    },
+    {
+      "text": "was",
+      "start": 63.35492096353437,
+      "end": 63.46712292706873,
+      "paragraph": 10
+    },
+    {
+      "text": "only",
+      "start": 63.512003712482475,
+      "end": 63.69152685413746,
+      "paragraph": 10
+    },
+    {
+      "text": "a",
+      "start": 63.72892750864891,
+      "end": 63.76632816316037,
+      "paragraph": 10
+    },
+    {
+      "text": "Tuesday.",
+      "start": 63.83177930855541,
+      "end": 64.36473863534363,
+      "paragraph": 10
+    },
+    {
+      "text": "But",
+      "start": 64.60784288966808,
+      "end": 65.33715565264143,
+      "paragraph": 10
+    },
+    {
+      "text": "this",
+      "start": 65.38203643805518,
+      "end": 65.56155957971015,
+      "paragraph": 10
+    },
+    {
+      "text": "one,",
+      "start": 65.61766056147734,
+      "end": 65.86076481580179,
+      "paragraph": 10
+    },
+    {
+      "text": "she",
+      "start": 65.95426645208042,
+      "end": 66.23477136091633,
+      "paragraph": 10
+    },
+    {
+      "text": "kept.",
+      "start": 66.32453293174382,
+      "end": 66.75838052407668,
+      "paragraph": 10
+    }
+  ]
+}
