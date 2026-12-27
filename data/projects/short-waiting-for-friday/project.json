@@ -20,7 +20,7 @@
     "created_at": "2026-12-20T13:00:00+00:00",
     "similar_to": []
   },
-  "stage": "AUDIO_QC",
+  "stage": "SCRIPT_APPROVED",
   "created_at": "2026-12-27T22:42:41+00:00",
   "history": [
     {
@@ -62,6 +62,18 @@
       "stage": "AUDIO_QC",
       "event": "PASS",
       "duration": 66.759
+    },
+    {
+      "ts": "2026-12-27T22:50:24+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-27T22:50:24+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v002.md"
     }
   ],
   "narration_tempo": 1.15

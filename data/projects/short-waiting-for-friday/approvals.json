@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-27T22:43:00+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v001.md",
-      "sha256": "4e133fc44db5e11273881d604258c11d94524678012ac6fd6c16bb81d23bd8ff",
-      "notes": "Owner: \"اره خوبه\" (2026-12-27) to the full text and a cap of 450 credits, Annie K + Nora voice."
+      "at": "2026-12-27T22:50:24+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v002.md",
+      "sha256": "79c13ba6adb8f780ed8b7c8e17144f88f941d538ece748622c9b4652f3f06f18",
+      "notes": "v002 = v001 (approved: \"اره خوبه\") with image directives only; spoken text unchanged. Audio v1 approved: \"خوبه بساز\"."
     }
   },
   "log": [
@@ -17,6 +17,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v001.md",
       "sha256": "4e133fc44db5e11273881d604258c11d94524678012ac6fd6c16bb81d23bd8ff",
       "notes": "Owner: \"اره خوبه\" (2026-12-27) to the full text and a cap of 450 credits, Annie K + Nora voice.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-27T22:50:24+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v002.md",
+      "sha256": "79c13ba6adb8f780ed8b7c8e17144f88f941d538ece748622c9b4652f3f06f18",
+      "notes": "v002 = v001 (approved: \"اره خوبه\") with image directives only; spoken text unchanged. Audio v1 approved: \"خوبه بساز\".",
       "event": "approved"
     }
   ]
