@@ -49,7 +49,7 @@ Open items first. When one is done, move it to "Done" with the date.
 - Lesson: pitch 2-3 plain real-life story angles first (one feeling everyone has had), then write the script; not a rehash of a
   long video, not a surreal concept.
 - Every finished long video gets a companion Short proposed at the same time (missed for video 10; owner asked why).
-- Recorded: 382 credits. Pauses and rushed lines fixed for free (`modules/pace_fix.py`). Audio v1 approved ("خوبه بساز"). Animation: `stories/waiting_for_friday_short.py` (one object, the 2026 calendar).
+- Recorded: 382 credits. Pauses and rushed lines fixed for free (`modules/pace_fix.py`). Audio v1 approved ("خوبه بساز"). Animation: `stories/waiting_for_friday_short.py` (one object, the 2026 calendar). Preview v1 approved ("خوبه"); upload package made.
 
 ### 2026-12-26 · Short owen-dogs dropped, new Short "Why You Stopped Doing What You Loved" (short-owen-paints)
 - Owner on the finished dog Short: the problem is at the root; put the story on painting for himself → a friend's praise →

@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v002.md",
       "sha256": "79c13ba6adb8f780ed8b7c8e17144f88f941d538ece748622c9b4652f3f06f18",
       "notes": "v002 = v001 (approved: \"اره خوبه\") with image directives only; spoken text unchanged. Audio v1 approved: \"خوبه بساز\"."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-27T23:20:00+00:00",
+      "artifact": "data/projects/short-waiting-for-friday/exports/short-waiting-for-friday_final_9x16.mp4",
+      "sha256": "9ddca0b83d864c702f2f255fa1bdd1e369db7a91603326c1f60f9a1f63e37323",
+      "notes": "Owner on preview v1: \"خوبه\" (2026-12-28)."
     }
   },
   "log": [
@@ -26,6 +34,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v002.md",
       "sha256": "79c13ba6adb8f780ed8b7c8e17144f88f941d538ece748622c9b4652f3f06f18",
       "notes": "v002 = v001 (approved: \"اره خوبه\") with image directives only; spoken text unchanged. Audio v1 approved: \"خوبه بساز\".",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-27T23:20:00+00:00",
+      "artifact": "data/projects/short-waiting-for-friday/exports/short-waiting-for-friday_final_9x16.mp4",
+      "sha256": "9ddca0b83d864c702f2f255fa1bdd1e369db7a91603326c1f60f9a1f63e37323",
+      "notes": "Owner on preview v1: \"خوبه\" (2026-12-28).",
       "event": "approved"
     }
   ]
