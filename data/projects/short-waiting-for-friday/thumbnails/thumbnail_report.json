@@ -1,0 +1,14 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/thumbnails/thumbnail.jpg",
+  "small_preview": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/thumbnails/thumbnail_small.png",
+  "text": "WAITING.",
+  "words": 1,
+  "contrast_ratio": 1.91,
+  "bytes": 62446,
+  "text_height_px_at_168w": 17.2,
+  "issues": [
+    "Use 2–4 words.",
+    "Low contrast (1.91:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
+}
