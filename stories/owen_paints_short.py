@@ -248,7 +248,7 @@ def paper_close(t, prog, wob=1.0, cx=540, cy=720, w=980, mud=1.0, hand=True, swa
     if hand:
         tx, ty = cx + tip[0] * u, cy + tip[1] * u
         hx, hy = tx + 128, ty + 170
-        body += (_taper((hx + 520, hy + 1050), (hx + 56, hy + 104), 220, 124, OWEN["shirt"]) + f'<g transform="translate({tx:.1f},{ty:.1f}) rotate({146 + 4 * math.sin(t * 7) * sway:.1f})">' + brush_svg(.86, COLS[i]) + "</g>" + _hand(hx, hy, 4.0, SKIN, 152, -1))
+        body += (_taper((hx + 984, hy + 1996), (hx + 56, hy + 104), 316, 124, OWEN["shirt"]) + f'<g transform="translate({tx:.1f},{ty:.1f}) rotate({146 + 4 * math.sin(t * 7) * sway:.1f})">' + brush_svg(.86, COLS[i]) + "</g>" + _hand(hx, hy, 4.0, SKIN, 152, -1))
     return body
 
 
@@ -343,7 +343,7 @@ def s_fixing(t):
         body = paper_close(t, 1.0, 0, hand=False, mud=0, rot=0, wear=wear)
         tx, ty = 540 + (175 + 74 * math.sin(t * 13)) * u, 720 + (-20 + 50 * math.sin(t * 3.1)) * u
         hx, hy = tx + 128, ty + 170
-        body += _taper((hx + 520, hy + 1050), (hx + 56, hy + 104), 220, 124, OWEN["shirt"]) + f'<g transform="translate({tx:.1f},{ty:.1f}) rotate(146)">' + brush_svg(.86, "#9a958f") + "</g>" + _hand(hx, hy, 4.0, SKIN, 152, -1)
+        body += _taper((hx + 984, hy + 1996), (hx + 56, hy + 104), 316, 124, OWEN["shirt"]) + f'<g transform="translate({tx:.1f},{ty:.1f}) rotate(146)">' + brush_svg(.86, "#9a958f") + "</g>" + _hand(hx, hy, 4.0, SKIN, 152, -1)
         return doc(cool(cam(body, 1.0 + .12 * g, 560, 700, dx=-130), .6 + .15 * g), "anxiety")
     u = (t - t_wait) / (b + .5 - t_wait)                           # nobody at the table; the lamp goes off; days pass in the window
     day = .5 + .5 * math.sin(u * 7 * math.pi - math.pi / 2)

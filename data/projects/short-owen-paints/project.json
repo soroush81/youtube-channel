@@ -141,6 +141,28 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-owen-paints/exports/short-owen-paints_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-28T20:41:31+00:00",
+      "stage": "SUBTITLES",
+      "event": "33 cues, 4 issues"
+    },
+    {
+      "ts": "2026-12-28T20:41:34+00:00",
+      "stage": "VISUALS",
+      "event": "11 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-28T20:43:20+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-owen-paints_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-28T20:43:27+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-owen-paints/exports/short-owen-paints_final_9x16.mp4"
     }
   ],
   "narration_tempo": 1.2
