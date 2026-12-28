@@ -1,9 +1,9 @@
 # Upload guide: Short "Why You Stopped Doing What You Loved"
 
-Proposed: **Monday 28 December 2026, 19:30 (NL time)**. You upload manually; nothing is published automatically.
+Proposed: **Wednesday 30 December 2026, 19:30 (NL time)**. You upload manually; nothing is published automatically.
 
-- **Video:** `short-owen-paints_final_9x16.mp4` (1080x1920, 70 s, captions burned in). Final QC PASS.
-- Approved by you 2026-12-27: "عالی این نسخه کاملشه؟"
+- **Video:** `short-owen-paints_final_9x16.mp4` (1080x1920, 73.6 s, captions burned in). Final QC PASS.
+- v2 with the spoken subscribe line, approved by you 2026-12-28: "آره". **Delete the earlier scheduled upload (70 s) first.**
 
 ## Steps
 1. Upload the video. Title: **Why You Stopped Doing What You Loved**
@@ -11,7 +11,7 @@ Proposed: **Monday 28 December 2026, 19:30 (NL time)**. You upload manually; not
 3. Audience: "No, it's not made for kids". **Age restriction: No.**
 4. Altered or synthetic content: No (clearly non-realistic illustrations; the AI voice is disclosed in the description).
 5. Related video: none (this story has no public long video yet). Playlist: none (long videos only).
-6. Schedule: Monday 28 Dec 2026, 19:30.
+6. Schedule: Wednesday 30 Dec 2026, 19:30.
 
 ## After it goes live
 7. Pin this comment: "What did you love, before you tried to be good at it?"

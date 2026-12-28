@@ -11,10 +11,10 @@
     "FINAL": {
       "gate": "FINAL",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-27T16:49:44+00:00",
+      "at": "2026-12-28T20:45:54+00:00",
       "artifact": "data/projects/short-owen-paints/exports/short-owen-paints_final_9x16.mp4",
-      "sha256": "64f66c268c8b2c54b86e02f34120ea48683584316a3f6b14e386340386d999c9",
-      "notes": "Owner on preview v1: \"عالی این نسخه کاملشه؟\" (2026-12-27)."
+      "sha256": "93bfee380c861b37de35e9dcd52c6e19d05deab685e4ab04d231f7ce7635ab49",
+      "notes": "Owner on v2 with the subscribe line: \"آره\" (2026-12-28)."
     }
   },
   "log": [
@@ -52,6 +52,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v003.md",
       "sha256": "4fb6db21b0025ed76f7542a0026ae41f311a2baca46ae41fc1f16f4311a9b8cf",
       "notes": "v003 = v002 + new last line \"Subscribe. Then go be bad at it again.\" (<= 30 credits). Owner: \"نه برای اون یکی شورته که مربوط به علایق بود ته اضافه کن\" (2026-12-28).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-28T20:45:54+00:00",
+      "artifact": "data/projects/short-owen-paints/exports/short-owen-paints_final_9x16.mp4",
+      "sha256": "93bfee380c861b37de35e9dcd52c6e19d05deab685e4ab04d231f7ce7635ab49",
+      "notes": "Owner on v2 with the subscribe line: \"آره\" (2026-12-28).",
       "event": "approved"
     }
   ]
