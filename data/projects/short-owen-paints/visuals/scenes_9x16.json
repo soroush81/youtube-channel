@@ -139,7 +139,7 @@
     "paragraph": 9,
     "section": "CONCLUSION",
     "start": 66.365,
-    "end": 70.393,
+    "end": 70.618,
     "direction": "illustration: illustrations/anim/you.png",
     "motif": "illustration",
     "seed": 0,
@@ -148,5 +148,20 @@
     "key_start": null,
     "key_end": null,
     "asset": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_009_illus_you.png"
+  },
+  {
+    "index": 10,
+    "paragraph": 10,
+    "section": "CONCLUSION",
+    "start": 70.618,
+    "end": 73.585,
+    "direction": "illustration: illustrations/anim/bad.png",
+    "motif": "illustration",
+    "seed": 0,
+    "motion": "push_out",
+    "key_text": null,
+    "key_start": null,
+    "key_end": null,
+    "asset": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/bg_9x16_010_illus_bad.png"
   }
 ]

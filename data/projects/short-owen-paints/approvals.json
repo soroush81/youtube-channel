@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-26T23:02:18+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v002.md",
-      "sha256": "7d0a5da0fd6c505f481551040e9899ad0285913cbce11020b26327293ceee39a",
-      "notes": "v002 = v001 (approved: \"آره عالی\") with image directives only; spoken text unchanged. Audio v1 approved: \"عالی\"."
+      "at": "2026-12-28T20:34:02+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v003.md",
+      "sha256": "4fb6db21b0025ed76f7542a0026ae41f311a2baca46ae41fc1f16f4311a9b8cf",
+      "notes": "v003 = v002 + new last line \"Subscribe. Then go be bad at it again.\" (<= 30 credits). Owner: \"نه برای اون یکی شورته که مربوط به علایق بود ته اضافه کن\" (2026-12-28)."
     },
     "FINAL": {
       "gate": "FINAL",
@@ -43,6 +43,15 @@
       "artifact": "data/projects/short-owen-paints/exports/short-owen-paints_final_9x16.mp4",
       "sha256": "64f66c268c8b2c54b86e02f34120ea48683584316a3f6b14e386340386d999c9",
       "notes": "Owner on preview v1: \"عالی این نسخه کاملشه؟\" (2026-12-27).",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-28T20:34:02+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v003.md",
+      "sha256": "4fb6db21b0025ed76f7542a0026ae41f311a2baca46ae41fc1f16f4311a9b8cf",
+      "notes": "v003 = v002 + new last line \"Subscribe. Then go be bad at it again.\" (<= 30 credits). Owner: \"نه برای اون یکی شورته که مربوط به علایق بود ته اضافه کن\" (2026-12-28).",
       "event": "approved"
     }
   ]

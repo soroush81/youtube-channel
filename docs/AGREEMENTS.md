@@ -44,7 +44,9 @@ Open items first. When one is done, move it to "Done" with the date.
 
 ### 2026-12-28 · Subscribe line missing in two Shorts
 - short-owen-paints and short-waiting-for-friday were recorded without a subscribe line (Claude's mistake; the owner objected).
-  Rule + automatic check `missing_cta` added. Proposed for waiting-for-friday: one new last line, ≤ 30 credits, waiting for OK.
+  Rule + automatic check `missing_cta` added. waiting-for-friday was already published by the owner
+  (28 Dec), so it stays as is. short-owen-paints (Wed 30 Dec) got the last line "Subscribe. Then go be bad at it again." (owner: "نه برای
+  اون یکی شورته که مربوط به علایق بود ته اضافه کن"; 17 credits). Its last shot is the opening close-up again, so the Short loops.
 
 ### 2026-12-27 · Short "Why Your Year Went By So Fast" (short-waiting-for-friday)
 - Goes with video 10 (Related video). Owner rejected three drafts: Lena counting the week she remembers (twice: "کپی نکن از کارای

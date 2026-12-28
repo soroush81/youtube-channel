@@ -1,14 +1,14 @@
 {
   "file": "/home/user/youtube-channel/data/projects/short-owen-paints/audio/narration.wav",
-  "checked_at": "2026-12-26T22:55:26+00:00",
-  "duration_s": 70.393,
+  "checked_at": "2026-12-28T20:34:10+00:00",
+  "duration_s": 73.585,
   "sample_rate": 44100,
   "channels": 1,
-  "peak_dbfs": -1.497793,
-  "rms_dbfs": -17.24175,
-  "integrated_lufs": -16.26,
+  "peak_dbfs": -1.497478,
+  "rms_dbfs": -17.174114,
+  "integrated_lufs": -16.17,
   "true_peak_dbtp": -1.5,
-  "loudness_range_lu": 2.9,
+  "loudness_range_lu": 3.1,
   "leading_silence_s": 0.0,
   "trailing_silence_s": 0.0,
   "internal_silences": [
@@ -176,16 +176,26 @@
       "start": 68.0694,
       "end": 68.4698,
       "duration": 0.400385
+    },
+    {
+      "start": 70.368,
+      "end": 70.877,
+      "duration": 0.509002
+    },
+    {
+      "start": 71.4296,
+      "end": 71.8554,
+      "duration": 0.425782
     }
   ],
-  "words": 187,
-  "words_per_minute": 159.4,
+  "words": 195,
+  "words_per_minute": 159.0,
   "passed": true,
   "issues": [
     {
       "severity": "minor",
       "check": "pacing",
-      "message": "Pace is 159.4 words/min (expected 160–185)."
+      "message": "Pace is 159.0 words/min (expected 160–185)."
     }
   ]
 }

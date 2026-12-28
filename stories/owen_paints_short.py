@@ -447,10 +447,18 @@ def s_you(t):
     body = (kitchen(t) + f'<rect x="395" y="620" width="290" height="420" rx="40" fill="#765640"/><rect x="431" y="660" width="218" height="60" rx="20" fill="#5c4231"/><rect x="431" y="760" width="218" height="60" rx="20" fill="#5c4231"/><rect x="431" y="860" width="218" height="60" rx="20" fill="#5c4231"/>'
             + table_top(yb) + paint_box(190, yb + 120, 1.25) + glass(930, yb + 130, 1.3) + sheet(540, 1230, 760, "", 0, .56)
             + f'<g transform="translate({330 + 130 * roll:.0f},{1130 + 90 * roll:.0f}) rotate({-62 + 14 * roll:.1f})">' + brush_svg(.7, "#c96f65") + "</g>" + f'<circle cx="540" cy="1100" r="640" fill="url(#lamp)" opacity="{.45 * k:.2f}"/>')
-    return doc(cam(body, 1.0 + .16 * ramp(t, a - .3, END), 540, 1000), "happiness")
+    return doc(cam(body, 1.0 + .16 * ramp(t, a - .3, b + .4), 540, 1000), "happiness")
 
 
-SCENES = {"hook": (s_hook, 0), "nobody": (s_nobody, 1), "friend": (s_friend, 2), "class": (s_class, 3), "fixing": (s_fixing, 4), "find": (s_find, 5), "date": (s_date, 6), "quit": (s_quit, 7), "again": (s_again, 8), "you": (s_you, 9)}
+
+def s_bad(t):
+    """Subscribe. Then go be bad at it again. (added 2026-12-28; ends on the same close-up the Short opens with, so it loops)"""
+    a, b = seg(10)
+    pr = .02 + .93 * min(1, max(0, (t - a + .2) / (END - a - .1)))
+    return doc(cam(paper_close(t, pr, 1.3), 1.16 - .08 * ramp(t, a, END), 540, 720), "happiness")
+
+
+SCENES = {"hook": (s_hook, 0), "nobody": (s_nobody, 1), "friend": (s_friend, 2), "class": (s_class, 3), "fixing": (s_fixing, 4), "find": (s_find, 5), "date": (s_date, 6), "quit": (s_quit, 7), "again": (s_again, 8), "you": (s_you, 9), "bad": (s_bad, 10)}
 ORDER = list(SCENES)
 
 

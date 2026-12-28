@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T23:13:34+00:00",
+  "checked_at": "2026-12-28T20:37:24+00:00",
   "video": "/home/user/youtube-channel/data/projects/short-owen-paints/exports/short-owen-paints_final_9x16.mp4",
   "aspect": "9:16",
   "mode": "final",
@@ -8,7 +8,7 @@
     {
       "severity": "minor",
       "area": "audio",
-      "message": "Pace is 159.4 words/min (expected 160–185)."
+      "message": "Pace is 159.0 words/min (expected 160–185)."
     },
     {
       "severity": "minor",
@@ -41,7 +41,7 @@
     }
   ],
   "video_facts": {
-    "duration": 70.393,
+    "duration": 73.6,
     "width": 1080,
     "height": 1920,
     "fps": "30/1",
@@ -50,13 +50,13 @@
     "black_segments": []
   },
   "audio": {
-    "duration": 70.393,
-    "lufs": -16.26,
-    "peak": -1.497793,
+    "duration": 73.585,
+    "lufs": -16.17,
+    "peak": -1.497478,
     "passed": true
   },
-  "estimated_duration_min": 1.17,
-  "production_cost_usd": 0.0941,
+  "estimated_duration_min": 1.23,
+  "production_cost_usd": 0.0978,
   "assets": [
     {
       "id": "bg_9x16_000_illus_hook",
@@ -97,6 +97,10 @@
     {
       "id": "bg_9x16_009_illus_you",
       "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_010_illus_bad",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
     }
   ],
   "human_checklist": [
@@ -112,5 +116,5 @@
     "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
     "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line."
   ],
-  "approval_status": "awaiting human approval"
+  "approval_status": "FINAL approved"
 }

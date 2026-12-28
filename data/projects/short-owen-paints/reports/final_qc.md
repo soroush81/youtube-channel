@@ -1,12 +1,12 @@
 # Final QC — PASS
 
 - Video: `/home/user/youtube-channel/data/projects/short-owen-paints/exports/short-owen-paints_final_9x16.mp4` (9:16, final)
-- Duration: 1.17 min · Production cost: $0.09
-- Approval: awaiting human approval
+- Duration: 1.23 min · Production cost: $0.10
+- Approval: FINAL approved
 
 ## Issues
 
-- **minor** [audio] Pace is 159.4 words/min (expected 160–185).
+- **minor** [audio] Pace is 159.0 words/min (expected 160–185).
 - **minor** [subtitles] cue 9: reading speed 24.2 chars/s
 - **minor** [subtitles] cue 11: reading speed 21.7 chars/s
 - **minor** [subtitles] cue 16: reading speed 21.7 chars/s
@@ -39,3 +39,4 @@
 - bg_9x16_007_illus_quit: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_008_illus_again: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
 - bg_9x16_009_illus_you: Original illustration drawn for The Human Side (SVG character kit); no third-party material.
+- bg_9x16_010_illus_bad: Original illustration drawn for The Human Side (SVG character kit); no third-party material.

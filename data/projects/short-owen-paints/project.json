@@ -20,7 +20,7 @@
     "created_at": "2026-12-20T13:00:00+00:00",
     "similar_to": []
   },
-  "stage": "FINAL_APPROVED",
+  "stage": "FINAL_QC",
   "created_at": "2026-12-26T22:54:20+00:00",
   "history": [
     {
@@ -101,6 +101,46 @@
       "ts": "2026-12-27T16:49:45+00:00",
       "stage": "FINAL_APPROVED",
       "event": "approved by Channel owner (approved in chat)"
+    },
+    {
+      "ts": "2026-12-28T20:34:01+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-28T20:34:02+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-owen-paints/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-28T20:34:10+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 73.585
+    },
+    {
+      "ts": "2026-12-28T20:35:20+00:00",
+      "stage": "SUBTITLES",
+      "event": "33 cues, 4 issues"
+    },
+    {
+      "ts": "2026-12-28T20:35:25+00:00",
+      "stage": "VISUALS",
+      "event": "11 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-owen-paints/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-28T20:37:17+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-owen-paints_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-28T20:37:24+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-owen-paints/exports/short-owen-paints_final_9x16.mp4"
     }
   ],
   "narration_tempo": 1.2

@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-26T22:55:25+00:00",
+  "created_at": "2026-12-28T20:34:08+00:00",
   "script_title": "Why You Stopped Doing What You Loved",
   "format": "short",
   "narrator": {
@@ -7,7 +7,7 @@
     "model_id": "eleven_v3",
     "tempo": 1.2
   },
-  "duration": 70.393,
+  "duration": 73.585,
   "audio": "/home/user/youtube-channel/data/projects/short-owen-paints/audio/narration.wav",
   "segments": [
     {
@@ -109,6 +109,16 @@
       "display_text": "What did you love, before you tried to be good at it?",
       "tts_text": "What did you love, before you tried to be good at it?",
       "key": "b885dc8074ef313c"
+    },
+    {
+      "index": 10,
+      "section": "CONCLUSION",
+      "start": 70.843,
+      "end": 73.585,
+      "pause_after": 0.0,
+      "display_text": "Subscribe. Then go be bad at it again.",
+      "tts_text": "Subscribe. Then go be bad at it again.",
+      "key": "ebd6aacc21cd5e26"
     }
   ],
   "words": [
@@ -1233,6 +1243,54 @@
       "start": 70.1770273023256,
       "end": 70.42470172093026,
       "paragraph": 9
+    },
+    {
+      "text": "Subscribe.",
+      "start": 70.84287900000002,
+      "end": 71.37621233333336,
+      "paragraph": 10
+    },
+    {
+      "text": "Then",
+      "start": 71.5095456666667,
+      "end": 72.04287900000003,
+      "paragraph": 10
+    },
+    {
+      "text": "go",
+      "start": 72.19871233333336,
+      "end": 72.5095456666667,
+      "paragraph": 10
+    },
+    {
+      "text": "be",
+      "start": 72.55371233333335,
+      "end": 72.64287900000002,
+      "paragraph": 10
+    },
+    {
+      "text": "bad",
+      "start": 72.70954566666668,
+      "end": 72.90954566666669,
+      "paragraph": 10
+    },
+    {
+      "text": "at",
+      "start": 72.95371233333336,
+      "end": 73.04287900000003,
+      "paragraph": 10
+    },
+    {
+      "text": "it",
+      "start": 73.06537900000002,
+      "end": 73.10954566666669,
+      "paragraph": 10
+    },
+    {
+      "text": "again.",
+      "start": 73.16537900000003,
+      "end": 73.57621233333336,
+      "paragraph": 10
     }
   ]
 }
