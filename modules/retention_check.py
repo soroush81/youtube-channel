@@ -115,6 +115,14 @@ def _stock_cta_issues(texts: list[str]) -> list[dict]:
     return []
 
 
+def _missing_cta_issues(texts: list[str]) -> list[dict]:
+    """Every Short needs one spoken subscribe/follow line at the end (owner, 2026-12-28: two Shorts in a row had none)."""
+    if any(re.search(r"\b(?:subscribe|follow)\b", t, re.I) for t in texts[-2:]):
+        return []
+    return [{"severity": "warning", "rule": "missing_cta",
+             "message": "No subscribe/follow line at the end. Add ONE short spoken line written from this story."}]
+
+
 def check_short(script: Script) -> dict:
     """Shorts (owner, 2026-12-07, after S3 kept only 45% of viewers): open on the most gripping line
     (a confession, a line of dialogue, a surprising moment), not on scene-setting. Target 'stayed to watch' >= 60%."""
@@ -139,6 +147,7 @@ def check_short(script: Script) -> dict:
     if secs > 75:
         issues.append({"severity": "warning", "rule": "short_length", "message": f"~{secs:.0f} s; keep Shorts ≤ ~70 s."})
     issues += _stock_cta_issues([p.text for p in script.paragraphs])
+    issues += _missing_cta_issues([p.text for p in script.paragraphs])
     warnings = sum(1 for i in issues if i["severity"] == "warning")
     return {"title": script.title, "estimated_minutes": round(secs / 60, 1), "hook_words": n, "question_at": None,
             "longest_research_run_words": 0, "issues": issues, "result": "OK" if warnings == 0 else f"{warnings} warning(s)"}
