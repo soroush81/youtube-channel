@@ -46,8 +46,8 @@ Open items first. When one is done, move it to "Done" with the date.
 - Text = the owner's own edit (after consulting Gemini) + ending agreed in chat: short story-tied subscribe line first ("Subscribe if your
   shoes are still in the box."), then the link as the LAST thing heard. Owner: "آره خوبه، با همین پایان ضبطش کن". Cap 350, used 290 credits.
 - Visuals: warm gold for the dream; sudden dark blue + rain + a 6:00 clock on "January second"; sun and rain cloud together at the end.
-- The long video must be public BEFORE this Short (Related video). Recommended (owner asked for exact times, 2026-12-29): Sun 3 Jan 2027,
-  long 15:00, Short 19:30 NL. A judgement, not channel data.
+- The long video must be public BEFORE this Short (Related video). Recommended (owner asked for exact times, 2026-12-29): long Sun 3 Jan 2027 15:00,
+  Short Mon 4 Jan 18:00 NL. Owner does not want the long video and its Short on the same day ("نه دیگه شورتو لانگ یه روز!!!!").
 
 ### 2026-12-28 · Subscribe line missing in two Shorts
 - short-owen-paints and short-waiting-for-friday were recorded without a subscribe line (Claude's mistake; the owner objected).

@@ -22,7 +22,7 @@ You upload manually; nothing is published automatically.
 7. **Tags:** copy from `metadata.md`. Category: Education. Language: English.
 8. **Altered or synthetic content:** No (clearly non-realistic illustrations; AI voice disclosed in the description).
 9. **Subtitles:** upload the new `subtitles.en.srt` (English).
-10. **Schedule:** Sunday 3 Jan 2027, 15:00 (before its Short at 19:30).
+10. **Schedule:** Sunday 3 Jan 2027, 15:00 (its Short follows on Monday 4 Jan, 18:00).
 
 ## On a computer (desktop Studio)
 11. **End screen** (last ~10 s): video element → **"Revenge Bedtime Procrastination: Why We Stay Up Late"** (video 5,
