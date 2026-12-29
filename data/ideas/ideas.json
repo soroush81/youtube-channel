@@ -507,5 +507,27 @@
     "pillar": "working-against-ourselves",
     "created_at": "2026-12-20T13:00:00+00:00",
     "similar_to": []
+  },
+  {
+    "id": "short-add-the-rain",
+    "working_title": "Why Your New Year's Goal Never Gets Past Day One (Short)",
+    "topic": "picturing the goal feels so good that you never start",
+    "target_audience": "adults setting New Year's goals",
+    "viewer_problem": "I plan the new me every January and never start.",
+    "emotional_hook": "The best you'll ever feel about your New Year's goal is right before you start.",
+    "main_takeaway": "Keep the dream, and picture the obstacle too.",
+    "storytelling_angle": "New running shoes, a perfect imagined run, then January 2nd, 6 a.m., pouring rain; the shoes stay in the box",
+    "thumbnail_concept": "Not needed for Shorts.",
+    "format": "short",
+    "estimated_minutes": 0.8,
+    "research_requirements": [
+      "Kappes & Oettingen 2011 (already read in full for positive-thinking)"
+    ],
+    "originality_notes": "Companion Short for positive-thinking (2026-12-29). Owner's own edit of the text after consulting Gemini.",
+    "evergreen_score": 7,
+    "status": "next",
+    "pillar": "working-against-ourselves",
+    "created_at": "2026-12-29T10:00:00+00:00",
+    "similar_to": []
   }
 ]

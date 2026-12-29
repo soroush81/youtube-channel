@@ -42,6 +42,13 @@ Open items first. When one is done, move it to "Done" with the date.
 ## Done
 - 2026-12-16: video 6 thumbnails (MAIN O ChatGPT, TEST N).
 
+### 2026-12-29 · Companion Short for positive-thinking: "add the rain" (short-add-the-rain)
+- Text = the owner's own edit (after consulting Gemini) + ending agreed in chat: short story-tied subscribe line first ("Subscribe if your
+  shoes are still in the box."), then the link as the LAST thing heard. Owner: "آره خوبه، با همین پایان ضبطش کن". Cap 350, used 290 credits.
+- Visuals: warm gold for the dream; sudden dark blue + rain + a 6:00 clock on "January second"; sun and rain cloud together at the end.
+- The long video must be public BEFORE this Short (Related video). Proposed Fri 1 Jan 2027: long 19:00, Short 19:30 NL (owner to confirm;
+  the plan had the long video on 9 Jan).
+
 ### 2026-12-28 · Subscribe line missing in two Shorts
 - short-owen-paints and short-waiting-for-friday were recorded without a subscribe line (Claude's mistake; the owner objected).
   Rule + automatic check `missing_cta` added. waiting-for-friday was already published by the owner

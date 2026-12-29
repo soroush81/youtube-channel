@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-29T14:16:23+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-add-the-rain/scripts/script_v001.md",
+      "sha256": "e4999755a22da9810e70cdb2ca549edf4cfd8c894a1f13c79d0cff4b3b1b373e",
+      "notes": "Owner: \"آره خوبه، با همین پایان ضبطش کن\" (2026-12-29), cap 350 credits."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-29T14:16:23+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-add-the-rain/scripts/script_v001.md",
+      "sha256": "e4999755a22da9810e70cdb2ca549edf4cfd8c894a1f13c79d0cff4b3b1b373e",
+      "notes": "Owner: \"آره خوبه، با همین پایان ضبطش کن\" (2026-12-29), cap 350 credits.",
+      "event": "approved"
+    }
+  ]
+}
