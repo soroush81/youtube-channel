@@ -1,7 +1,7 @@
 # Upload guide: video 9 "Why Positive Thinking Doesn't Work (And What Does)" (animated refresh)
 
 **This replaces the version you already uploaded.** YouTube can't swap the file: delete (or keep private) the old
-upload, then upload this one. Proposed: **Saturday 9 January 2027, 19:00 (NL time)** (or the date you choose).
+upload, then upload this one. Proposed: **Sunday 3 January 2027, 15:00 (NL time, 9:00 am US Eastern)** (or the date you choose).
 You upload manually; nothing is published automatically.
 
 ## Files in this folder
@@ -22,7 +22,7 @@ You upload manually; nothing is published automatically.
 7. **Tags:** copy from `metadata.md`. Category: Education. Language: English.
 8. **Altered or synthetic content:** No (clearly non-realistic illustrations; AI voice disclosed in the description).
 9. **Subtitles:** upload the new `subtitles.en.srt` (English).
-10. **Schedule:** Saturday 9 Jan, 19:00.
+10. **Schedule:** Sunday 3 Jan 2027, 15:00 (before its Short at 19:30).
 
 ## On a computer (desktop Studio)
 11. **End screen** (last ~10 s): video element → **"Revenge Bedtime Procrastination: Why We Stay Up Late"** (video 5,
