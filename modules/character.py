@@ -510,6 +510,9 @@ def torso(x, y, s, p, breath=0.0, uid="t", light=0) -> str:
             f'stroke-width="{9 * s}" fill="none" stroke-linecap="round"/>')
 
 
+RUN_CADENCE = 1.5
+
+
 def _side(kind, d, x, y, s, t):
     """(shoulder, elbow, hand) for one arm; d = -1 screen-left arm, +1 screen-right arm."""
     S = (x + d * 92 * s, y + 34 * s)
@@ -529,6 +532,12 @@ def _side(kind, d, x, y, s, t):
         return (x + d * 92 * s, y + 22 * s), (x + d * 142 * s, y + 110 * s), (x + d * 168 * s, y + 58 * s)
     if kind == "paint":                       # arm out to the side at chest height, holding a brush up to a canvas
         return S, (x + d * 150 * s, y + 128 * s), (x + d * 236 * s, y + 52 * s)
+    if kind == "run":                         # elbows bent, hands pumping in turn (pair with walk=True, cadence=RUN_CADENCE)
+        a = math.sin(t * RUN_CADENCE * 2 * math.pi) * d
+        return S, (x + d * 134 * s, y + (142 - 18 * a) * s), (x + d * (72 - 16 * a) * s, y + (96 - 62 * a) * s)
+    if kind == "arms_up":                     # both arms high (finish line)
+        a = math.sin(t * 7 + d) * 8
+        return S, (x + d * 158 * s, y - 42 * s), (x + d * (150 * s + a * s), y - 172 * s)
     if kind == "wave":
         a = math.sin(t * 7) * 12
         return S, (x + d * 160 * s, y - 20 * s), (x + d * 170 * s + a * s, y - 140 * s)
@@ -538,7 +547,7 @@ def _side(kind, d, x, y, s, t):
 def arms_for(pose: str, x, y, s, t=0.0, swing=0.0, rest="table"):
     """Pose name: table | down | open | shrug | <gesture>_l / <gesture>_r (one arm gestures, the other rests).
     Returns [(shoulder, elbow, hand) screen-left arm, (...) screen-right arm]."""
-    if pose in ("table", "down", "open", "shrug"):
+    if pose in ("table", "down", "open", "shrug", "run", "arms_up"):
         kinds = (pose, pose)
     elif pose.endswith(("_l", "_r")):
         g = pose[:-2]
@@ -615,7 +624,12 @@ def legs(x, y, s, p, phase=None) -> str:
             out.append(_taper(knee, (foot[0], foot[1] - 20 * s), 60 * s, 50 * s, _shade(col, -0.05)))
             out.append(_shoe(foot[0], foot[1] - 6 * s, s, d, shoes))
             continue
-        if phase is None:
+        if isinstance(phase, tuple):                                  # ("run", angle): running toward the viewer, knees lift in turn
+            a = max(0.0, math.sin(phase[1] + (0 if d < 0 else math.pi)))
+            knee = (hipx + d * 8 * s, y + (530 - 95 * a) * s)
+            foot = (hipx + d * (8 - 14 * a) * s, y + (732 - 170 * a) * s)
+            col = _shade(col, 0.06 * a)
+        elif phase is None:
             knee, foot = (hipx + d * 6 * s, y + 530 * s), (hipx + d * 12 * s, y + 732 * s)
         else:
             a = math.sin(phase + (0 if d < 0 else math.pi))           # -1..1, forward when > 0
@@ -664,7 +678,7 @@ def character(p, x, y, s, t, *, expr="calm", talk=None, words=None, look=0.0, ti
         gy_ = y + (534 if sit else 770) * s - bobv
         out.append(f'<ellipse cx="{x}" cy="{gy_}" rx="{150 * s}" ry="{22 * s}" fill="#3a2a1e" opacity="0.16"/>')
     if full or sit:
-        out.append(legs(x, y, s, p, "sit" if sit else ph))
+        out.append(legs(x, y, s, p, "sit" if sit else ("run", ph) if pose == "run" and walk else ph))
     out.append(f'<g transform="rotate({ln_:.3f} {x} {y + 300 * s}) translate({bx:.2f},0)">')
     out.append(torso(x, y, s, p, br, uid=f"{abs(hash(seed)) % 10 ** 6}{int(x)}", light=light))
     sleeve, skin = _shade(p["shirt"], -0.06), p["skin"]
