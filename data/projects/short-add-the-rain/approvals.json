@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-add-the-rain/scripts/script_v002.md",
       "sha256": "030e64787a305780e64e23e766d48ce1116d77d943d93c34149b8c7d6a912d22",
       "notes": "v002 = v001 text unchanged + image directives. Text: \"آره خوبه، با همین پایان ضبطش کن\"; audio: \"اره\" (2026-12-29)."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-29T14:44:17+00:00",
+      "artifact": "data/projects/short-add-the-rain/exports/short-add-the-rain_final_9x16.mp4",
+      "sha256": "716fd84cd33cd3a24d810efedcc001132d8100bef3ec146f0e392d2576955c6e",
+      "notes": "Owner on preview v1: \"عالی\" (2026-12-29)."
     }
   },
   "log": [
@@ -26,6 +34,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-add-the-rain/scripts/script_v002.md",
       "sha256": "030e64787a305780e64e23e766d48ce1116d77d943d93c34149b8c7d6a912d22",
       "notes": "v002 = v001 text unchanged + image directives. Text: \"آره خوبه، با همین پایان ضبطش کن\"; audio: \"اره\" (2026-12-29).",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-29T14:44:17+00:00",
+      "artifact": "data/projects/short-add-the-rain/exports/short-add-the-rain_final_9x16.mp4",
+      "sha256": "716fd84cd33cd3a24d810efedcc001132d8100bef3ec146f0e392d2576955c6e",
+      "notes": "Owner on preview v1: \"عالی\" (2026-12-29).",
       "event": "approved"
     }
   ]
