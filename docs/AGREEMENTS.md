@@ -42,6 +42,10 @@ Open items first. When one is done, move it to "Done" with the date.
 ## Done
 - 2026-12-16: video 6 thumbnails (MAIN O ChatGPT, TEST N).
 
+### 2026-12-30 · What the channel is about (owner's definition)
+- Owner: "این یه کانال روانسناسی در باره انسان و‌احساساتش و رفتاراش ... کنک کنه خودشو بهتر بشناسن دلیل رفتاراشونو بدونن دلیل
+  رفتارای دیگرانو بدونن". The "50% misjudging others" share was Claude's proposal in Growth Plan v1, wrongly called "our plan"; dropped.
+
 ### 2026-12-29 · Companion Short for positive-thinking: "add the rain" (short-add-the-rain)
 - Text = the owner's own edit (after consulting Gemini) + ending agreed in chat: short story-tied subscribe line first ("Subscribe if your
   shoes are still in the box."), then the link as the LAST thing heard. Owner: "آره خوبه، با همین پایان ضبطش کن". Cap 350, used 290 credits.

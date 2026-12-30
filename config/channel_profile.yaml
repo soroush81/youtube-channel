@@ -58,11 +58,12 @@ viewer_persona: >
   "The quiet overthinker", 22-40, US-first: replays conversations, hides how they feel, is "the strong
   one", stays up too late. Not looking for therapy or hacks; wants to feel understood and a little lighter.
 
+# No quotas between pillars (owner, 2026-12-30). They are labels for variety, not limits on topics.
 content_pillars:   # every idea in data/ideas/ideas.json carries one of these ids
-  misjudging-others:        {share: 0.5, label: "They don't think what you think", examples: [asking for help, liking gap, reaching out, spotlight effect]}
-  what-we-dont-say:         {share: 0.2, label: "Hidden feelings", examples: ["I'm fine", vulnerability, envy, guilt]}
-  working-against-ourselves: {share: 0.2, label: "Why we do the thing we don't want to", examples: [bedtime procrastination, avoiding what we love, "just focus"]}
-  connection-and-change:    {share: 0.1, label: "Connection over time", examples: [old friends, strangers, starting over]}
+  misjudging-others:        {label: "They don't think what you think", examples: [asking for help, liking gap, reaching out, spotlight effect]}
+  what-we-dont-say:         {label: "Hidden feelings", examples: ["I'm fine", vulnerability, envy, guilt]}
+  working-against-ourselves: {label: "Why we do the thing we don't want to", examples: [bedtime procrastination, avoiding what we love, "just focus"]}
+  connection-and-change:    {label: "Connection over time", examples: [old friends, strangers, starting over]}
 
 schedule:
   long_form_per_week: 1          # one flagship story; consistency beats volume

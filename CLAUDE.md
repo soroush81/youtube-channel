@@ -6,6 +6,9 @@ language they use. Keep replies short and practical; the owner reads on a phone.
 ## Channel
 - **The Human Side · Psychology Stories** (@TheHumanSidePsych). Psychology + emotional storytelling,
   American English narration, global audience (US-first). Name was checked for trademark risk (Nov 2026): keep it.
+- **What the channel is** (owner, 2026-12-30): a psychology channel about people, their feelings and behaviour; it helps viewers know
+  themselves better and understand the reasons behind their own and other people's behaviour. Any topic that does this fits; no quotas
+  between pillars. Never present Claude's own proposals as something "we agreed": check `docs/AGREEMENTS.md` first.
 - Each long video: one everyday story with recurring illustrated characters, real peer-reviewed research
   (verified by reading the source), honest limits, 3 small takeaways, warm ending. ~6 min from video 9 (5.5–6.8; was 8–9).
 - **Channel model from 2026-12-16** (owner: "آره قبوله"; details in `docs/AGREEMENTS.md`): Shorts are standalone

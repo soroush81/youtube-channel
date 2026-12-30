@@ -91,6 +91,11 @@ that payoff (help, liking gap, I'm fine, reaching out). That's our brand; lean i
 
 ## 3. Content pillars
 
+**2026-12-30, owner's definition of the channel (wins over this section):** a psychology channel about people, their feelings and
+behaviour, that helps viewers know themselves better and understand why they, and others, act the way they do. The "Share"
+percentages below were Claude's own proposal of 2026-12-01, never agreed with the owner: **they no longer apply.** Pillars are only
+labels to keep topics varied.
+
 Every idea in `data/ideas/ideas.json` now has a `pillar` field (definitions in `config/channel_profile.yaml`).
 
 | Pillar | Share | Promise to the viewer | Done / queued | Next ideas (in ideas.json) |
