@@ -20,7 +20,7 @@
     "created_at": "2026-12-30T16:00:00+00:00",
     "similar_to": []
   },
-  "stage": "FINAL_QC",
+  "stage": "FINAL_APPROVED",
   "created_at": "2026-12-30T14:25:13+00:00",
   "history": [
     {
@@ -133,6 +133,11 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-nothing-important/exports/short-nothing-important_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-30T17:33:14+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (uploaded and scheduled it, chat 2026-12-30: 'اپلود کردمش برا هفت ژانویه')"
     }
   ],
   "narration_tempo": 1.15,

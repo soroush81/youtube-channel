@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-nothing-important/scripts/script_v005.md",
       "sha256": "851da7cd9b7a7fed8b4f8c361d17b3b2faf0e450eb878c1d641c9b55b2ea529c",
       "notes": "v005: v004 plus image links only; spoken text and pauses identical."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (uploaded and scheduled it, chat 2026-12-30: 'اپلود کردمش برا هفت ژانویه')",
+      "at": "2026-12-30T17:33:13+00:00",
+      "artifact": "data/projects/short-nothing-important/exports/short-nothing-important_final_9x16.mp4",
+      "sha256": "469e97171860115dde3e97b0a13524c5975bcd7a7e008d39c4463f36f362efd2",
+      "notes": ""
     }
   },
   "log": [
@@ -35,6 +43,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-nothing-important/scripts/script_v005.md",
       "sha256": "851da7cd9b7a7fed8b4f8c361d17b3b2faf0e450eb878c1d641c9b55b2ea529c",
       "notes": "v005: v004 plus image links only; spoken text and pauses identical.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (uploaded and scheduled it, chat 2026-12-30: 'اپلود کردمش برا هفت ژانویه')",
+      "at": "2026-12-30T17:33:13+00:00",
+      "artifact": "data/projects/short-nothing-important/exports/short-nothing-important_final_9x16.mp4",
+      "sha256": "469e97171860115dde3e97b0a13524c5975bcd7a7e008d39c4463f36f362efd2",
+      "notes": "",
       "event": "approved"
     }
   ]
