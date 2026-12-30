@@ -256,12 +256,12 @@ WORD_CREAM, WORD_KEY = "&HDDEBF3&", "&H8EB4F0&"      # #F3EBDD, #F0B48E (soft te
 
 
 def word_groups(words: list[dict], max_words: int = 3, max_chars: int = 18) -> list[list[dict]]:
-    """Groups of 1-3 spoken words; never across a sentence end or a paragraph."""
+    """Groups of 1-3 spoken words; never across a sentence end or a paragraph. A highlighted phrase ("hl") stays in one group."""
     groups, cur = [], []
     for w in words:
         if not w.get("text", "").strip():
             continue
-        if cur and (len(cur) == max_words or len(" ".join(x["text"] for x in cur + [w])) > max_chars
+        if cur and (bool(w.get("hl")) != bool(cur[-1].get("hl")) or len(cur) == max_words or len(" ".join(x["text"] for x in cur + [w]).strip("\"\u201c\u201d")) > max_chars
                     or w.get("paragraph") != cur[-1].get("paragraph")):
             groups.append(cur)
             cur = []
@@ -271,6 +271,11 @@ def word_groups(words: list[dict], max_words: int = 3, max_chars: int = 18) -> l
             cur = []
     if cur:
         groups.append(cur)
+    # a single plain word left alone just before a highlighted phrase takes the word before it along ("can't say" / "I miss you.")
+    for p, g, n in zip(groups, groups[1:], groups[2:]):
+        if (len(g) == 1 and not g[0].get("hl") and n[0].get("hl") and len(p) == max_words and p[-1].get("paragraph") == g[0].get("paragraph")
+                and not p[-1].get("hl") and not re.search(r"[.?!:;,]\W*$", p[-1]["text"].strip())):
+            g.insert(0, p.pop())
     return groups
 
 

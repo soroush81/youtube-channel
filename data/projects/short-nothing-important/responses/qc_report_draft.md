@@ -16,3 +16,15 @@ Checked on the rendered file (frames pulled from the video), not only the code.
 
 Open: no human voices yet (timing is estimated, lips follow the estimated words); Mom's voice not chosen; sound balance can only be judged with voices;
 title search check waits for vidIQ credits; thumbnail and metadata not started.
+
+## Second refinement round (owner, 2026-12-30: "polish the existing video, not reinvent it")
+
+| Point | What changed |
+|---|---|
+| Camera | Lena's extra shot in `delete` removed; Mom's live call shown from the other side of the kitchen; her answer to Lena is a real close-up; smaller zooms on phone shots |
+| Emotional reveal | Phone stays at her ear after the goodbye; blink, one small look down, hesitant then faint smile; about 2.5 s with no words (script_v004 pause) |
+| Final call | Split screen with both the same size, same eye line, turned slightly toward each other, almost still |
+| Captions | Key phrases never split: "Nothing important", "I miss you", "Nobody hangs up"; phone frame ends above the captions |
+| Transitions | Plain cuts inside voicemail and call; dissolves only when time or place changes |
+| Voicemails | Dog appears with the first words of its line; weather on her tablet, then her face; soup with the pot |
+| Ending | 1 s of silence after "nobody hangs up", then the line over the saved voicemail list; no subscribe graphic |

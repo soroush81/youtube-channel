@@ -311,7 +311,7 @@ def screen(inner, t, y=110, bg="#f8f2e7", night=0.0, sleeve=True, thumb=None, pr
     o += "".join(f'<rect x="868" y="{y + 640 + 104 * i}" width="66" height="84" rx="33" fill="{_shade(SKIN_L, -.05)}"/>' for i in range(4))
     o += f'<path d="M330,1420 C200,1330 120,1180 134,{y + 700} C140,{y + 640} 214,{y + 640} 216,{y + 704} C218,1040 226,1190 330,1360 L380,1420 Z" fill="{SKIN_L}"/><path d="M146,{y + 716} C150,{y + 672} 202,{y + 672} 204,{y + 716} L203,{y + 742} Q176,{y + 756} 148,{y + 742} Z" fill="#f1d3bd"/>'
     if sleeve:
-        o += f'<path d="M180,1960 C190,1790 250,1720 300,1690 H830 C880,1730 930,1800 940,1960 Z" fill="{C.lavender}"/><path d="M290,1716 Q560,1764 842,1716" stroke="{_shade(C.lavender, -.12)}" stroke-width="30" fill="none"/>'
+        o += f'<path d="M180,2200 C190,1790 250,1720 300,1690 H830 C880,1730 930,1800 940,2200 Z" fill="{C.lavender}"/><path d="M290,1716 Q560,1764 842,1716" stroke="{_shade(C.lavender, -.12)}" stroke-width="30" fill="none"/>'
     if thumb:                                                              # the other hand: a pointing finger, knuckles, wrist, sleeve
         tx, ty = thumb
         d = _shade(SKIN_L, -.1)
@@ -319,7 +319,7 @@ def screen(inner, t, y=110, bg="#f8f2e7", night=0.0, sleeve=True, thumb=None, pr
               + f'<path d="M-46,200 C-62,300 -70,380 -56,494 H136 C156,400 168,330 160,262 C154,206 110,186 60,190 Z" fill="{SKIN_L}"/>' + _taper((0, 34), (-4, 250), 66, 86, SKIN_L)
               + "".join(f'<rect x="{q}" y="{196 + z}" width="62" height="112" rx="31" fill="{_shade(SKIN_L, -.03)}"/><path d="M{q + 4},{226 + z} v52" stroke="{d}" stroke-width="5" stroke-linecap="round"/>' for q, z in ((36, 0), (76, 12), (112, 28)))
               + f'<path d="M-46,330 C-84,300 -78,236 -44,214 C-20,206 4,240 6,280 C6,330 -10,360 -46,330 Z" fill="{SKIN_L}"/><path d="M-22,4 Q0,-8 22,4 V26 Q0,40 -22,26 Z" fill="#f1d3bd"/></g>')
-    return o
+    return f'<g transform="translate(540,230) scale(.93) translate(-540,-230)">{o}</g>'
 
 
 FULL = (.34, .21, .46, .28, .52, .18, .4, .3, .25)
@@ -452,7 +452,7 @@ def s_dog(t):
     """The neighbors got a dog."""
     a, b = seg(4)
     x, y, w, h = 330, 170, 620, 900
-    up = ease(min(1, max(0, (t - a - .15) / .45)))
+    up = ease(min(1, max(0, (t - a + .2) / .4)))
     hop = 14 * abs(math.sin(t * 5)) * up
     f = "#e4d8c6"
     view = sky(x, y, w, h, "day") + f'<path d="M{x},{y + 520} Q{x + 260},{y + 420} {x + w},{y + 500} V{y + h} H{x} Z" fill="{C.sage}"/><rect x="{x + 370}" y="{y + 210}" width="230" height="330" fill="#ddcfba"/><path d="M{x + 340},{y + 220} L{x + 485},{y + 110} L{x + 640},{y + 220} Z" fill="{C.terracotta}"/><rect x="{x + 430}" y="{y + 290}" width="70" height="80" fill="{C.dusty_blue}"/>'
@@ -499,7 +499,7 @@ def s_soup(t):
     tubs = "".join(tub(q, r, n[i]) for i, (q, r) in enumerate(((372, 1216), (156, 1216), (372, 1098), (156, 1098), (372, 980), (156, 980))))
     body = kitchen(t, "dusk", flip=True, lampx=900) + mom(760, 770, 1.28, t, [(0, "hopeful"), (t_w, "happy")], side=1, look=[(0, -.1), (t_w, -.8)], gaze_y=[(0, .9), (t_w, .3)], tilt=[(0, 2), (t_w, -5)], **talk(6)) + island(1210, tubs + pot(760, 1216, t) + bowl(530, 1240, .55, C.cream))
     k = ramp(t, t_w - .35, t_w + .5)
-    return doc(cam(body, 1.42 - .38 * k, 740 - 200 * k, 830 + 60 * k, dy=20) + pill(t, 13 + t - a, speak(t, 6)))
+    return doc(cam(body, 1.34 - .30 * k, 740 - 200 * k, 830 + 60 * k, dy=20) + pill(t, 13 + t - a, speak(t, 6)))
 
 
 def blanket(x, y, w, col=None) -> str:
@@ -516,16 +516,14 @@ def close_lena(t, expr, rain=0.0, s=1.9, x=560, y=1010, room=1, phone=True, **kw
 
 
 def s_delete(t):
-    """Mom was right. None of it is important. But then Lena hears the end."""
+    """Mom was right. None of it is important. (the finger goes to Delete) But then Lena hears the end. (her face)"""
     a, b = seg(7)
     t_none, t_but, t_end = at("None of", 7), at("But then", 7), at("the end.", 7)
-    if t < t_none - .1:
-        return doc(cam(close_lena(t, [(0, "calm")], look=0, gaze_y=.8, tilt=[(0, 4)]), 1.0, 540, 900), cool=.12)
     if t < t_but - .1:
         k = ramp(t, t_none, t_but - .3)
-        return doc(cam(screen(player(t, 17 + t - t_none, .75 * max(.35, abs(math.sin(t * 2.3))), hot="delete", played=.8), t, night=1, thumb=(560 - 140 * k, 1330 - 60 * k)), 1.02 + .06 * k, 440, 1000), cool=.08)
-    body = close_lena(t, [(0, "calm"), (t_but + .3, "thinking"), (t_end, "hopeful")], look=[(0, 0), (t_end - .2, -.25)], gaze_y=[(0, .8), (t_end - .1, .25)], tilt=[(0, 4), (t_but + .4, -2)])
-    return doc(cam(body, 1.0 + .1 * ramp(t, t_but, b + .4), 550, 860), cool=.1)
+        return doc(cam(screen(player(t, 16 + t - a, .75 * max(.35, abs(math.sin(t * 2.3))), hot="delete" if t > t_none else None, played=.8), t, night=1, thumb=(560 - 140 * k, 1400 - 130 * k)), 1.0 + .03 * ramp(t, a, t_but), 540, 700), cool=.08)
+    body = close_lena(t, [(0, "calm"), (t_but + .3, "thinking"), (t_end, "hopeful")], x=540, y=1030, s=2.25, look=[(0, 0), (t_end - .2, -.25)], gaze_y=[(0, 1.0), (t_end - .1, .25)], tilt=[(0, 4), (t_but + .4, -2)])
+    return doc(cam(body, 1.0 + .04 * ramp(t, t_but, b + .4), 550, 860), cool=.1)
 
 
 def s_bye(t):
@@ -534,40 +532,28 @@ def s_bye(t):
     lv = speak(t, 8)
     q = ramp(t, b + .3, b + 1.0)
     body = screen(player(t, 19 + t - a, lv, hot="delete" if t < b + .3 else None, played=.86), t, night=1, thumb=(424 + 300 * q, 1270 + 420 * q))
-    return doc(cam(body, 1.04 + .10 * ramp(t, a, b + 1.6), 540, 800), cool=.08 * (1 - q))
-
-
-def lowering(y0):
-    """Phone that turns from the ear (edge) to in front of her (its back), following the hand; y0 = the character's y."""
-    def f(hands, s):
-        x, y = hands[1]
-        u = max(0, min(1, (y - (y0 - 62 * s)) / (188 * s)))
-        w, cx, cy = 26 + 46 * u, x - (6 + 0 * u) * s, y - (6 + 28 * u) * s
-        o = f'<circle cx="{cx:.1f}" cy="{cy - 70 * s:.1f}" r="{200 * s:.0f}" fill="url(#lamp)" opacity="{.42 * u:.2f}"/><g transform="translate({cx:.1f},{cy:.1f}) rotate({9 - 13 * u:.1f})"><rect x="{-w / 2 * s:.1f}" y="{-62 * s:.1f}" width="{w * s:.1f}" height="{124 * s:.1f}" rx="{(9 + 4 * u) * s:.1f}" fill="{C.charcoal}"/><rect x="{(-w / 2 + 4 * u) * s:.1f}" y="{-58 * s:.1f}" width="{(6 + 58 * u) * s:.1f}" height="{116 * s:.1f}" rx="{(3 + 7 * u) * s:.1f}" fill="{"#f6e6c8" if u < .25 else "#454b52"}"/></g>'
-        if u > .6:
-            o += "".join(f'<ellipse cx="{cx + 33 * s:.1f}" cy="{cy + (18 + k * 17) * s:.1f}" rx="{13 * s}" ry="{8 * s}" fill="{SKIN_M}" opacity="{(u - .6) / .4:.2f}"/>' for k in range(3))
-        return o
-    return f
+    return doc(cam(body, 1.0 + .04 * ramp(t, a, b + 1.6), 540, 700), cool=.08 * (1 - q))
 
 
 def s_there(t):
-    """After every "okay, bye," Mom doesn't hang up. For a few seconds, she's just... there.
-    One shot, one lamp, the room soft and dark behind her: she takes the phone from her ear, looks at it, and does not end the call."""
+    """After every "okay, bye," Mom doesn't hang up. For a few seconds, she's just... there.  (then about 2.5 s of nothing else)
+    One shot, one lamp, the room soft and dark behind her, the phone still at her ear. Blink, a small look down, the smallest smile."""
     a, b = seg(9)
     t_mom, t_for, t_there = at("Mom doesn't", 9), at("For a", 9), at("there.", 9)
-    x, y, s = 540, 930, 1.9
-    hes = dict(brow_in=4.5, brow_out=1, eye=.84, smile=.26, open=0)          # hesitant: inner brows up a little, mouth almost level
-    warm = dict(brow_in=3.5, brow_out=1, eye=.88, smile=.46, open=0)
-    back = f'<g style="filter:blur(7px)">{cam(kitchen(t, "night", lampx=250), 1.3, 420, 560)}</g><rect width="{W}" height="{H}" fill="{C.charcoal}" opacity=".46"/><circle cx="330" cy="330" r="900" fill="url(#lamp)" opacity=".55"/>'
-    who = mom(x, y + 10 * ramp(t, t_for, t_there + .5), s, t, [(0, "calm"), (t_mom + .4, hes), (t_there + .3, warm)], pose=[(0, "ear_r"), (a + .35, "phone_r")], held=lowering(y),
-              look=[(0, 0), (a + .6, .15), (t_there + .3, -.35), (t_there + 1.3, .15)], gaze_y=[(0, .1), (a + .6, 1.7), (t_there + .3, .2), (t_there + 1.3, 1.7)], tilt=[(0, 3), (t_mom, 0), (t_for + .4, 4)])
-    return doc(cam(back + who + island(1500), 1.0 + .10 * ramp(t, a, b + 1.2), 540, 800) + pill(t, 22 + (t - a) * .9, 0.0), warm=.05)
+    x, y, s = 520, 980, 2.15
+    hes = dict(brow_in=4, brow_out=.8, eye=.95, smile=.24, open=0)           # hesitant: inner brows up a little, mouth almost level
+    warm = dict(brow_in=3.2, brow_out=.8, eye=.88, smile=.44, open=0)
+    end = SEGS[10]["start"]
+    back = f'<g style="filter:blur(7px)">{cam(kitchen(t, "night", lampx=250), 1.3, 420, 560)}</g><rect width="{W}" height="{H}" fill="{C.charcoal}" opacity="{.40 + .10 * ramp(t, a, t_there):.3f}"/><circle cx="330" cy="330" r="900" fill="url(#lamp)" opacity=".55"/>'
+    who = mom(x, y + 8 * ramp(t, t_for, t_there + .6), s, t, [(0, "calm"), (t_mom + .5, hes), (t_there + 1.1, warm)],
+              look=[(0, .1), (t_mom + .5, -.15), (t_there + .5, -.3)], gaze_y=[(0, .1), (t_for + .5, .5), (t_there + .5, 1.45), (t_there + 1.75, .35)], tilt=[(0, 1), (t_for + .3, 5)])
+    return doc(cam(back + who + island(1640), 1.0 + .06 * ramp(t, a, end), 520, 800) + pill(t, 22 + (t - a) * .9, 0.0), warm=.05)
 
 
 def outside(t) -> str:
     """Night, seen from the yard: the only lit window, Mom behind the glass."""
     x, y, w, h = 170, 260, 740, 900
-    inner = cam(kitchen(t, "night", win=False, lampx=300), .98, 480, 600, dy=60) + mom(540, 800, 1.5, t, [(0, dict(brow_in=3.5, brow_out=.5, eye=.92, smile=.2, open=0))], pose="phone_r", held=lowering(800), look=[(0, .1), (at("say", 10), .55)], gaze_y=[(0, .5), (at("say", 10), -.05)], tilt=[(0, 3), (at("say", 10), -2)])
+    inner = cam(kitchen(t, "night", win=False, lampx=300), .98, 480, 600, dy=60) + mom(540, 800, 1.5, t, [(0, dict(brow_in=3.5, brow_out=.5, eye=.92, smile=.2, open=0))], look=[(0, 0), (at("say", 10), -.5)], gaze_y=[(0, .4), (at("say", 10), -.05)], tilt=[(0, 3), (at("say", 10), -2)])
     wall = "#4d5863"
     o = f'<rect x="-300" y="-300" width="{W + 600}" height="{H + 700}" fill="{wall}"/>' + "".join(f'<path d="M-300,{q} H{W + 300}" stroke="#444e58" stroke-width="7"/>' for q in range(-250, H + 300, 92))
     o += f'<ellipse cx="540" cy="710" rx="820" ry="900" fill="url(#lamp)" opacity=".5"/><rect x="{x - 34}" y="{y - 34}" width="{w + 68}" height="{h + 68}" rx="12" fill="{C.beige}"/><clipPath id="ow"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath><g clip-path="url(#ow)">{inner}'
@@ -579,12 +565,12 @@ def outside(t) -> str:
 def s_keyline(t):
     """Some people can't say "I miss you." (from outside, Mom at her lit window) So they tell you it's going to rain. (Lena, her rain, her jacket)"""
     a, b = seg(10)
-    t_so = at("So they", 10)
-    if t < t_so - .15:
-        return doc(cam(outside(t), 1.0 + .09 * ramp(t, a - .5, t_so), 540, 640))
-    t_r = at("rain.", 10)
-    body = close_lena(t, [(0, "thinking"), (t_r - .1, "hopeful")], rain=1.2, x=720, look=[(0, 0), (t_so + .5, -.9)], gaze_y=[(0, .7), (t_so + .5, -.45)], tilt=[(0, 3), (t_so + .6, -4)])
-    return doc(cam(body, 1.0 + .07 * ramp(t, t_so, b + .5), 480, 800), cool=.06, warm=.05)
+    t_so, t_r = at("So they", 10), at("rain.", 10)
+    k = ramp(t, t_so - .4, t_so)
+    first = cam(outside(t), 1.0 + .05 * ramp(t, a - .1, t_so), 540, 640) if k < 1 else ""
+    body = close_lena(t, [(0, "thinking"), (t_r - .1, "hopeful")], rain=1.2, x=720, look=[(0, 0), (t_so + .5, -.9)], gaze_y=[(0, .7), (t_so + .5, -.45)], tilt=[(0, 3), (t_so + .6, -4)]) if k > 0 else ""
+    second = f'<g opacity="{k:.3f}">{cam(body, 1.0 + .04 * ramp(t, t_so, b + .5), 480, 800)}</g>' if k > 0 else ""
+    return doc(first + second, cool=.06 * k, warm=.05 * k)
 
 
 def s_call(t):
@@ -614,7 +600,7 @@ def s_call(t):
 def s_wrong(t):
     """Lena? What's wrong?"""
     a, b = seg(12)
-    body = cam(kitchen(t, "night"), 1.35, 480, 560) + mom(540, 1040, 2.35, t, [(0, dict(brow_in=5, brow_out=4, eye=1.1, smile=0, open=0)), (at("What's", 12), "worried")], look=[(0, .25), (a + .5, 0)], gaze_y=0, tilt=[(0, 0), (at("What's", 12), 4)], **talk(12)) + island(1700)
+    body = cam(kitchen(t, "night", flip=True, lampx=560), 1.3, 540, 560) + mom(540, 1040, 2.35, t, [(0, dict(brow_in=5, brow_out=4, eye=1.1, smile=0, open=0)), (at("What's", 12), "worried")], look=[(0, .25), (a + .5, 0)], gaze_y=0, tilt=[(0, 0), (at("What's", 12), 4)], **talk(12)) + island(1700)
     return doc(cam(body, 1.02 + .06 * ramp(t, a, b), 500, 830), warm=.08)
 
 
@@ -634,21 +620,22 @@ def s_nothing(t):
     if t < t_cut:
         body = close_lena(t, [(0, "thinking"), (a + .3, "hopeful"), (t_its, "calm")], rain=1.0, x=540, y=1040, s=2.3, phone=False, pose="ear_r", held=ear_phone(1), look=[(0, -.2), (t_its, 0)], gaze_y=[(0, .5), (a + .4, .1), (t_its + .1, .3)], tilt=[(0, 5), (t_its, 2)], **talk(14))
         return doc(cam(body, 1.03 + .05 * ramp(t, a, t_cut), 560, 850), warm=.07)
-    body = cam(kitchen(t, "night"), 1.35, 480, 560) + mom(540, 1040, 2.35, t, [(0, "worried"), (t_cut + .25, dict(brow_in=5, brow_out=1, eye=.95, smile=.42, open=0))], look=0, gaze_y=[(0, .1), (t_cut + .5, .4)], tilt=[(0, 4), (t_cut + .4, 1)]) + island(1700)
+    body = cam(kitchen(t, "night", flip=True, lampx=560), 1.3, 540, 560) + mom(540, 1130, 3.0, t, [(0, "worried"), (t_cut + .25, dict(brow_in=5, brow_out=1, eye=.95, smile=.42, open=0))], look=0, gaze_y=[(0, .1), (t_cut + .5, .4)], tilt=[(0, 4), (t_cut + .4, 1)]) + island(1960)
     return doc(cam(body, 1.02 + .04 * ramp(t, t_cut, t_cut + 1.4), 500, 830), warm=.12)
 
 
 def s_both(t):
-    """For a moment, nobody says a thing. And nobody hangs up."""
+    """For a moment, nobody says a thing. And nobody hangs up.  Same size, same eye line, turned a little toward each other; almost no movement."""
     a, b = seg(15)
     t_n = at("And nobody", 15)
     g = ramp(t, t_n, b + .6)
-    soft = dict(brow_in=2.5, brow_out=.5, eye=.86, smile=.48, open=0)
-    z = 1.0 + .05 * ramp(t, a, b + 1.2)
-    L = cam(living(t, 1, 1.0), 1.0, 300, 600, dx=-60) + '<rect x="-160" y="1040" width="900" height="900" rx="110" fill="#7d726a"/>' + lena(285, 1010, 1.28, t, [(0, "hopeful"), (t_n, soft)], pose="ear_l", held=ear_phone(-1), look=[(0, .2), (a + 1.2, .5)], gaze_y=[(0, .3), (a + .8, .65), (t_n + .5, .2)], tilt=[(0, 2), (t_n, 5)]) + blanket(285, 1345, 620)
-    R = f'<g transform="translate(-20,0)">{kitchen(t, "night", win=True, lampx=980)}</g>' + mom(800, 1010, 1.28, t, [(0, "hopeful"), (t_n, soft)], side=1, look=[(0, -.2), (a + 1.2, -.5)], gaze_y=[(0, .2), (a + 1.0, .6), (t_n + .7, .2)], tilt=[(0, -2), (t_n, -5)]) + island(1360)
-    body = (f'<clipPath id="lh"><rect x="-10" y="-10" width="550" height="1940"/></clipPath><clipPath id="rh"><rect x="540" y="-10" width="560" height="1940"/></clipPath><g clip-path="url(#lh)">{cam(L, z, 285, 850)}<rect width="540" height="{H}" fill="{C.dusty_blue}" opacity="{.16 * (1 - g):.2f}" style="mix-blend-mode:multiply"/></g><g clip-path="url(#rh)">{cam(R, z, 800, 850)}</g>'
-            f'<defs><linearGradient id="seam"><stop offset="0" stop-color="#ffe9c4" stop-opacity="0"/><stop offset=".5" stop-color="#ffe9c4" stop-opacity=".95"/><stop offset="1" stop-color="#ffe9c4" stop-opacity="0"/></linearGradient></defs><rect x="{540 - 5 - 95 * g:.0f}" width="{10 + 190 * g:.0f}" height="{H}" fill="url(#seam)" opacity="{.9 - .25 * g:.2f}"/><rect x="536" width="8" height="{H}" fill="{C.cream}" opacity="{1 - g:.2f}"/>')
+    quiet, soft = dict(brow_in=3, brow_out=.8, eye=.95, smile=.3, open=0), dict(brow_in=2.5, brow_out=.5, eye=.88, smile=.5, open=0)
+    z = 1.0 + .025 * ramp(t, a, b + 1.0)
+    y, s = 960, 1.62
+    L = cam(living(t, 1, 1.0), 1.0, 300, 600, dx=-60) + '<rect x="-160" y="1000" width="900" height="900" rx="110" fill="#7d726a"/>' + lena(282, y, s, t, [(0, quiet), (t_n, soft)], pose="ear_l", held=ear_phone(-1), look=[(0, .3), (a + 1.0, .65)], gaze_y=[(0, .2), (a + .9, .5), (t_n + .4, .1)], tilt=[(0, 1), (t_n, 4)]) + blanket(282, 1382, 620)
+    R = kitchen(t, "night", flip=True, lampx=930) + mom(798, y, s, t, [(0, quiet), (t_n + .25, soft)], side=1, look=[(0, -.3), (a + 1.2, -.65)], gaze_y=[(0, .1), (a + 1.2, .5), (t_n + .6, .1)], tilt=[(0, -1), (t_n + .2, -4)]) + island(1400)
+    body = (f'<clipPath id="lh"><rect x="-10" y="-10" width="550" height="1940"/></clipPath><clipPath id="rh"><rect x="540" y="-10" width="560" height="1940"/></clipPath><g clip-path="url(#lh)">{cam(L, z, 285, 850)}<rect width="540" height="{H}" fill="{C.dusty_blue}" opacity="{.14 * (1 - g):.2f}" style="mix-blend-mode:multiply"/></g><g clip-path="url(#rh)">{cam(R, z, 798, 850)}</g>'
+            f'<defs><linearGradient id="seam"><stop offset="0" stop-color="#ffe9c4" stop-opacity="0"/><stop offset=".5" stop-color="#ffe9c4" stop-opacity=".8"/><stop offset="1" stop-color="#ffe9c4" stop-opacity="0"/></linearGradient></defs><rect x="{540 - 5 - 45 * g:.0f}" width="{10 + 90 * g:.0f}" height="{H}" fill="url(#seam)" opacity=".8"/><rect x="537" width="6" height="{H}" fill="{C.cream}" opacity="{1 - .6 * g:.2f}"/>')
     return doc(body, warm=.10)
 
 
@@ -659,7 +646,7 @@ def s_sub(t):
     return doc(cam(body, 1.05 - .05 * ramp(t, a, END), 540, 700), warm=.05)
 
 
-KEY = {0: "nine voicemails", 1: "nothing important.", 2: "Nothing important.", 9: "Mom doesn't hang up.", 10: "I miss you.", 15: "nobody hangs up.", 16: "nothing important."}
+KEY = {1: "nothing important.", 2: "Nothing important.", 10: "I miss you.", 14: "nothing important.", 15: "nobody hangs up.", 16: "nothing important."}
 
 
 def tagged(words=WORDS):
@@ -745,7 +732,7 @@ def preview(out: Path) -> Path:
 
 
 SCENES = {n: (globals()[f"s_{n}"], i) for i, n in enumerate(ORDER)}
-HARD_CUTS = ("mom_hi", "dog", "rain", "soup", "wrong", "because", "nothing")     # voicemail and call cutting back and forth: plain cuts
+HARD_CUTS = ("mom_hi", "texts", "dog", "rain", "soup", "keyline", "wrong", "because", "nothing")     # voicemail and call cutting back and forth: plain cuts
 
 
 def frame_of(name):

@@ -1,6 +1,6 @@
 # Production plan: Why Your Mom Always Says "It's Nothing Important"
 
-Working file for script_v003. Built from the owner's production brief (2026-12-30). Timings are ESTIMATED until the narration is recorded;
+Working file for script_v004. Built from the owner's production brief (2026-12-30). Timings are ESTIMATED until the narration is recorded;
 the scenes read their timing from the narration file, so they re-time themselves.
 
 ## 1. Script evaluation
@@ -33,7 +33,6 @@ rest of the mailbox. It is said once and shown once. The story is fiction; no st
 - Transition in: Crossfade inside the scene
 - Colour and light: Cool, grey day
 - Sound: soft piano bed
-- Highlighted caption: "nine voicemails"
 
 ### S02 `mom_hi` · 3.6–7.0 s (3.3 s)
 **Narration:** "Hi, honey, it's me. It's nothing important."
@@ -118,9 +117,9 @@ rest of the mailbox. It is said once and shown once. The story is fiction; no st
 ### S08 `delete` · 28.7–33.4 s (4.6 s)
 **Narration:** Mom was right. None of it is important. But then Lena hears the end.
 
-- Position: Lena under a blanket; phone; Lena again
+- Position: Phone, then Lena under a blanket
 - Environment and props: Playback screen, Delete
-- Framing: Medium, close-up, medium
+- Framing: Phone close-up, then her face, closer
 - Expression: Nothing, then listening
 - Movement: Finger moves to Delete; then her eyes lift
 - Background animation: City lights
@@ -128,12 +127,12 @@ rest of the mailbox. It is said once and shown once. The story is fiction; no st
 - Colour and light: Cool night
 - Sound: music thins
 
-### S09 `bye` · 33.4–36.2 s (2.8 s)
+### S09 `bye` · 33.4–36.0 s (2.6 s)
 **Narration:** "Okay. Bye, honey."
 
 - Position: Phone fills the frame
 - Environment and props: Waveform goes FLAT, timer turns terracotta and keeps counting
-- Framing: Close-up, slow push-in
+- Framing: Close-up, very small push-in
 - Expression: none
 - Movement: Finger leaves Delete
 - Background animation: Timer
@@ -141,21 +140,20 @@ rest of the mailbox. It is said once and shown once. The story is fiction; no st
 - Colour and light: Neutral
 - Sound: voicemail tone, then music fades to almost nothing
 
-### S10 `there` · 36.2–43.2 s (7.0 s)
+### S10 `there` · 36.0–44.3 s (8.3 s)
 **Narration:** After every "okay, bye," Mom doesn't hang up. For a few seconds, she's just... there.
 
 - Position: Mom alone, centre; the room behind her soft and dark, one lamp
-- Environment and props: Her phone; the waveform tag stays flat while the time runs
+- Environment and props: Phone at her ear; the waveform tag stays flat while the time runs
 - Framing: Medium close-up, one slow push-in, no cut
 - Expression: Quiet, slightly hesitant, warm; mouth almost level, then the smallest smile
-- Movement: Takes the phone from her ear, looks down at it, does not end the call; blink, breath, shoulders drop once
+- Movement: Keeps the phone at her ear after the goodbye; blink, one small look down, breath; about 2.5 s with no words
 - Background animation: Second hand, steam
 - Transition in: Crossfade
 - Colour and light: Darkest kitchen of the film, warm light on her
 - Sound: near silence: room tone and clock only
-- Highlighted caption: "Mom doesn't hang up."
 
-### S11 `keyline` · 43.2–48.5 s (5.3 s)
+### S11 `keyline` · 44.3–49.6 s (5.3 s)
 **Narration:** Some people can't say "I miss you." So they tell you it's going to rain.
 
 - Position: From the yard: Mom behind her lit window, looking out; then Lena beside her rainy window
@@ -169,7 +167,7 @@ rest of the mailbox. It is said once and shown once. The story is fiction; no st
 - Sound: music returns very softly, rain
 - Highlighted caption: "I miss you."
 
-### S12 `call` · 48.5–52.6 s (4.1 s)
+### S12 `call` · 49.6–53.7 s (4.1 s)
 **Narration:** So Lena calls. No reason. Mom picks up on the first ring.
 
 - Position: Lena's phone; Mom's counter
@@ -182,7 +180,7 @@ rest of the mailbox. It is said once and shown once. The story is fiction; no st
 - Colour and light: Warmer
 - Sound: ringback, Mom's ringtone, pick-up
 
-### S13 `wrong` · 52.6–54.3 s (1.7 s)
+### S13 `wrong` · 53.7–55.4 s (1.7 s)
 **Narration:** "Lena? What's wrong?"
 
 - Position: Mom close
@@ -195,7 +193,7 @@ rest of the mailbox. It is said once and shown once. The story is fiction; no st
 - Colour and light: Warm
 - Sound: room tone
 
-### S14 `because` · 54.3–57.6 s (3.3 s)
+### S14 `because` · 55.4–58.5 s (3.1 s)
 **Narration:** Because Lena only ever calls when something is.
 
 - Position: Lena right, her rainy window left
@@ -208,7 +206,7 @@ rest of the mailbox. It is said once and shown once. The story is fiction; no st
 - Colour and light: Cool with lamp
 - Sound: rain
 
-### S15 `nothing` · 57.6–61.7 s (4.1 s)
+### S15 `nothing` · 58.5–62.4 s (3.9 s)
 **Narration:** "Nothing's wrong, Mom. It's nothing important."
 
 - Position: Lena; then Mom after the last word
@@ -220,13 +218,14 @@ rest of the mailbox. It is said once and shown once. The story is fiction; no st
 - Transition in: Hard cut inside the scene
 - Colour and light: Warm
 - Sound: music opens a little
+- Highlighted caption: "nothing important."
 
-### S16 `both` · 61.7–66.9 s (5.2 s)
+### S16 `both` · 62.4–67.6 s (5.2 s)
 **Narration:** For a moment, nobody says a thing. And nobody hangs up.
 
 - Position: Side by side
 - Environment and props: Lena's rainy room, Mom's kitchen
-- Framing: Split screen, tiny push-in
+- Framing: Split screen: both the same size, same eye line, turned slightly toward each other; almost still
 - Expression: Quiet, content
 - Movement: Eyes drift toward each other; two different blinks
 - Background animation: Rain, clock; the dividing line turns into light on 'nobody hangs up'
@@ -235,7 +234,7 @@ rest of the mailbox. It is said once and shown once. The story is fiction; no st
 - Sound: piano and soft rain
 - Highlighted caption: "nobody hangs up."
 
-### S17 `sub` · 66.9–70.0 s (3.1 s)
+### S17 `sub` · 67.6–70.7 s (3.1 s)
 **Narration:** Subscribe. It's nothing important.
 
 - Position: Phone
@@ -273,5 +272,5 @@ long push-in, no cut.
   Music drops to near silence from the end of "Bye, honey." to the key line.
 
 ## 7. Captions
-One to three words at a time, cream with a dark outline, lower third above the Shorts buttons; only the marked phrases turn terracotta. Draft timing: `subtitles/draft_v003.srt`.
+One to three words at a time, cream with a dark outline, lower third above the Shorts buttons; only the marked phrases turn terracotta. Draft timing: `subtitles/draft_v004.srt`.
 There is no Subscribe graphic: the last line says it, and a graphic would break the ending.

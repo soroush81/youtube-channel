@@ -1,7 +1,7 @@
 # Channel status (updated 2026-12-20; all branches merged into claude/magical-carson-scm4fh)
 
 - **Short `short-nothing-important` (2026-12-30):** art direction and palette approved by the owner. Script v003, 17 animated scenes, original sound bed and a captioned
-  preview without voices are done (`stories/nothing_important_short.py`; plan and QC in `responses/`). Script v003 approved. Waiting for: Mom's voice (3 samples sent), recording cost. After the
+  preview without voices are done (`stories/nothing_important_short.py`; plan and QC in `responses/`). Script v004 (v003 words, longer pauses) and second visual polish done. Waiting for: final pick for Mom (Julie or Carol) and the recording cost. After the
   recording, re-render: scenes take their timing from `audio/manifest.json`.
 
 ## Videos

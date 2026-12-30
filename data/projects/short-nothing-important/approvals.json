@@ -2,11 +2,11 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (approved in chat 2026-12-30: 'آره، متن خوبه، سه نمونه صدای مامان رو بساز')",
-      "at": "2026-12-30T15:56:13+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-nothing-important/scripts/script_v003.md",
-      "sha256": "9b6d8da7203fc4607f15dc166162f981475685dfb2dc00fa3da6217e9429b726",
-      "notes": ""
+      "approved_by": "Channel owner (words approved in chat 2026-12-30: 'آره، متن خوبه'; this version changes pauses only)",
+      "at": "2026-12-30T16:00:19+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-nothing-important/scripts/script_v004.md",
+      "sha256": "7a051ad8414750a2df2eb05c4e812b3f0df20df4401b415b6600ab1ba5735b28",
+      "notes": "v004: spoken text identical to approved v003. Pauses changed on the owner's request for 2-3 s of breathing room in the key scene."
     }
   },
   "log": [
@@ -17,6 +17,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-nothing-important/scripts/script_v003.md",
       "sha256": "9b6d8da7203fc4607f15dc166162f981475685dfb2dc00fa3da6217e9429b726",
       "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (words approved in chat 2026-12-30: 'آره، متن خوبه'; this version changes pauses only)",
+      "at": "2026-12-30T16:00:19+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-nothing-important/scripts/script_v004.md",
+      "sha256": "7a051ad8414750a2df2eb05c4e812b3f0df20df4401b415b6600ab1ba5735b28",
+      "notes": "v004: spoken text identical to approved v003. Pauses changed on the owner's request for 2-3 s of breathing room in the key scene.",
       "event": "approved"
     }
   ]
