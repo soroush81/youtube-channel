@@ -731,6 +731,20 @@ def preview(out: Path) -> Path:
     return out
 
 
+def final():
+    """The normal pipeline render (audio, soundtrack, QC), with this Short's own scene timing and highlighted captions."""
+    import workflow.production_pipeline as pp
+    plain = pp.render_video
+
+    def render(scenes, *args, **kw):
+        assert len(scenes) == len(ORDER)
+        for sc, (a, b) in zip(scenes, bounds()):
+            sc.start, sc.end, sc.key_text = a, b, None
+        return plain(scenes, *args, **dict(kw, captions=tagged()))
+    pp.render_video = render
+    return pp.Project("short-nothing-important").produce(aspect="9:16", final=True)
+
+
 SCENES = {n: (globals()[f"s_{n}"], i) for i, n in enumerate(ORDER)}
 HARD_CUTS = ("mom_hi", "texts", "dog", "rain", "soup", "keyline", "wrong", "because", "nothing")     # voicemail and call cutting back and forth: plain cuts
 
@@ -781,8 +795,10 @@ def main():
         print(sound())
     elif cmd == ["preview"]:
         print(preview(Path(sys.argv[2])))
-    elif cmd == ["directives"]:
-        print("image directives are written into the approved script version after the narration is recorded")
+    elif cmd == ["final"]:
+        sound()
+        r = final()
+        print(r["video"], r["final_qc"]["result"])
     else:
         build(sys.argv[1:] or None)
 
