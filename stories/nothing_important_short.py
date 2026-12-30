@@ -560,7 +560,7 @@ def s_there(t):
     warm = dict(brow_in=3.5, brow_out=1, eye=.88, smile=.46, open=0)
     back = f'<g style="filter:blur(7px)">{cam(kitchen(t, "night", lampx=250), 1.3, 420, 560)}</g><rect width="{W}" height="{H}" fill="{C.charcoal}" opacity=".46"/><circle cx="330" cy="330" r="900" fill="url(#lamp)" opacity=".55"/>'
     who = mom(x, y + 10 * ramp(t, t_for, t_there + .5), s, t, [(0, "calm"), (t_mom + .4, hes), (t_there + .3, warm)], pose=[(0, "ear_r"), (a + .35, "phone_r")], held=lowering(y),
-              look=[(0, 0), (a + .6, .15), (t_there + .3, -.35), (t_there + 1.3, .15)], gaze_y=[(0, .1), (a + .6, 1.9), (t_there + .3, .2), (t_there + 1.3, 1.7)], tilt=[(0, 3), (t_mom, 0), (t_for + .4, 4)])
+              look=[(0, 0), (a + .6, .15), (t_there + .3, -.35), (t_there + 1.3, .15)], gaze_y=[(0, .1), (a + .6, 1.7), (t_there + .3, .2), (t_there + 1.3, 1.7)], tilt=[(0, 3), (t_mom, 0), (t_for + .4, 4)])
     return doc(cam(back + who + island(1500), 1.0 + .10 * ramp(t, a, b + 1.2), 540, 800) + pill(t, 22 + (t - a) * .9, 0.0), warm=.05)
 
 

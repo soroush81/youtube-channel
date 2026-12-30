@@ -277,8 +277,9 @@ def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0, 
                        f'stroke="{DARK}" stroke-width="{3.8 * s}" fill="none" stroke-linecap="round"/>')
         elif grown:                                      # smaller almond eye, soft white, brown iris under the lid, a faint fold above
             ry, rx = 7.4 * s * min(eye, 1.12), 10.2 * s
+            lid = 1.36 - 0.75 * max(0.0, min(1.0, gaze_y - 0.95))          # looking well down: the upper lid follows the eye
             cid = f"e{abs(hash((round(ex, 1), round(ey, 1)))) % 10 ** 8}"
-            lens = f'M{ex - rx},{ey + 0.6 * s} C{ex - rx * 0.62},{ey - ry * 1.36} {ex + rx * 0.62},{ey - ry * 1.36} {ex + rx},{ey + 0.6 * s} '
+            lens = f'M{ex - rx},{ey + 0.6 * s} C{ex - rx * 0.62},{ey - ry * lid} {ex + rx * 0.62},{ey - ry * lid} {ex + rx},{ey + 0.6 * s} '
             ix_, iy_ = ex + el * 3.0 * s, ey - 0.6 * s + gaze_y * 2.6 * s
             out.append(f'<clipPath id="{cid}"><path d="{lens}Q{ex},{ey + ry * 1.7} {ex - rx},{ey + 0.6 * s} Z"/></clipPath><g clip-path="url(#{cid})">'
                        f'<rect x="{ex - rx}" y="{ey - 14 * s}" width="{2 * rx}" height="{28 * s}" fill="#f6eee3"/><circle cx="{ix_}" cy="{iy_}" r="{5.6 * s}" fill="#5b4334"/>'
