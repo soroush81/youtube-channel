@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import modules.character as _ch  # noqa: E402
 from modules.character import _hand, _shade, _taper, character as rig  # noqa: E402
 from modules.style import CAST, P, defs, picture, plant, shelf  # noqa: E402
+from modules.motion_short import text_w  # noqa: E402
 from modules.svg_anim import ease, ramp, render_animation, scaled, words_between  # noqa: E402
 from stories.adhd_short import cam, clock, doc, txt  # noqa: E402
 from stories.owen_paints_short import cool, forearm  # noqa: E402
@@ -268,7 +269,8 @@ def big_hand(x, y, ang, s=4.2, ex=300, ey=900, thumb=-1) -> str:
     """Lena's hand and sleeve entering from off frame."""
     a = math.radians(ang)
     wx, wy = x + 26 * s * math.sin(a), y - 26 * s * math.cos(a)
-    return _taper((x + ex, y + ey), (wx, wy), 74 * s, 34 * s, _shade(LENA["shirt"], -.03)) + _hand(x, y, s, LENA["skin"], ang, thumb)
+    f = 2.2                                                                    # the sleeve runs on well past the frame
+    return _taper((wx + (x + ex - wx) * f, wy + (y + ey - wy) * f), (wx, wy), (34 + 40 * f) * s, 34 * s, _shade(LENA["shirt"], -.03)) + _hand(x, y, s, LENA["skin"], ang, thumb)
 
 
 def pen_hand(tx, ty, s=4.0) -> str:
@@ -358,7 +360,7 @@ BLOW = dict(brow_in=3, brow_out=2, eye=.7, smile=0, open=.22)
 
 def s_wide_sip(t):
     l = kf(t, (0, 70), (.3, 118), (.75, 118), (1.35, 0))
-    return on_couch(t, [(0, SIP), (.85, CONTENT)], items(t, mugon=False, down=True), pose=two(l), held=cup(t, -8 * l / 118, 1 - .4 * l / 118), look=[(0, 0), (1.05, -.5)], gaze_y=0, tilt=[(0, 0), (1.05, 4)], head_dy=16 * l / 118 - kf(t, (1.2, 0), (1.6, 4), (2.1, 0)),
+    return on_couch(t, [(0, SIP), (.85, CONTENT)], items(t, mugon=False, down=True), pose=two(l), held=cup(t, -8 * l / 118, 1 - min(1, l / 100)), look=[(0, 0), (1.05, -.5)], gaze_y=0, tilt=[(0, 0), (1.05, 4)], head_dy=16 * l / 118 - kf(t, (1.2, 0), (1.6, 4), (2.1, 0)),
                     k=kf(t, (0, 1.12), (2.1, 1.16)), cx=540, cy=960)
 
 
@@ -577,7 +579,7 @@ def s_buzz(t):
     up = kf(t, (41.55, 0), (42.3, 1))
     hk = kf(t, (40.95, 0), (41.45, 1))
     o = '<g transform="rotate(8 100 1000)">' + notebook_big(t, 7, x=-240, y=330, rot=0, score=1) + '</g>'
-    o += f'<circle cx="740" cy="650" r="620" fill="url(#lamp)" opacity="{.6 * lit:.2f}"/><g transform="translate({j - 180 * up:.1f},{j * .4 + 40 * up:.1f}) rotate({7 * (1 - up) + j * .1:.2f} 740 680) translate(740,680) scale({1 + .75 * up:.3f}) translate(-740,-680)"><rect x="560" y="340" width="360" height="680" rx="54" fill="#2a2f3a"/><rect x="578" y="358" width="324" height="644" rx="40" fill="#cfdadd"/><clipPath id="bz"><rect x="600" y="470" width="280" height="300" rx="20"/></clipPath><g clip-path="url(#bz)">{gym(460, 380)}{small(JESS, 740, 670, .46, 1.9, "happy", pose="arms_up", held=dumbbells)}</g>' + txt(740, 440, "Jess", 62) + '<rect x="600" y="800" width="280" height="80" rx="30" fill="#fffaf3"/><rect x="630" y="832" width="180" height="16" rx="8" fill="#b9ab98"/><rect x="578" y="358" width="324" height="644" rx="40" fill="#3a4252" opacity="{1 - lit:.2f}"/></g>'
+    o += f'<circle cx="740" cy="650" r="620" fill="url(#lamp)" opacity="{.6 * lit:.2f}"/><g transform="translate({j - 180 * up:.1f},{j * .4 + 40 * up:.1f}) rotate({7 * (1 - up) + j * .1:.2f} 740 680) translate(740,680) scale({1 + .75 * up:.3f}) translate(-740,-680)"><rect x="560" y="340" width="360" height="680" rx="54" fill="#2a2f3a"/><rect x="578" y="358" width="324" height="644" rx="40" fill="#cfdadd"/><clipPath id="bz"><rect x="600" y="470" width="280" height="300" rx="20"/></clipPath><g clip-path="url(#bz)">{gym(460, 380)}{small(JESS, 740, 670, .46, 1.9, "happy", pose="arms_up", held=dumbbells)}</g>' + txt(740, 440, "Jess", 62) + f'<rect x="600" y="800" width="280" height="80" rx="30" fill="#fffaf3"/><rect x="630" y="832" width="180" height="16" rx="8" fill="#b9ab98"/><rect x="578" y="358" width="324" height="644" rx="40" fill="#3a4252" opacity="{1 - lit:.2f}"/></g>'
     return top_down(o + (big_hand(880 + 120 * (1 - hk) + 60 * up, 1010 + 900 * (1 - hk) + 330 * up, 166, 5.0 + 1.4 * up, 220, 820) if hk > 0 else ""), .14)
 
 
@@ -610,7 +612,7 @@ def chat(t) -> str:
     d = draft_at(t) if 45 < t < T_SEND else ""
     o += txt(284, 980, d, 48, INK, 800, "start") if d else ""
     if (t * 1.7) % 1 < .6 or 45 < t < 46.3:
-        o += f'<rect x="{288 + sum(9 if c in "ilt. " else 40 if c in "Wm" else 27 for c in d):.0f}" y="934" width="5" height="56" fill="#e0552b"/>'
+        o += f'<rect x="{288 + (text_w(d, 48) if d else 0):.0f}" y="934" width="5" height="56" fill="#e0552b"/>'
     return o
 
 
@@ -635,7 +637,7 @@ def standing(t, x, expr, k, cx, cy, eve=.72, coolk=0.0, warm=0.0, phone=True, dy
 
 def s_look_list(t):
     neck = kf(t, (43.75, 0), (44.35, 1))
-    p = hands(-104 + 44 * neck, 262 - 262 * neck + 6, 30, 126 + 14 * neck)
+    p = hands(-104 + 32 * neck, 268 - 332 * neck, 30, 126 + 14 * neck)
     return standing(t, 400 + kf(t, (43.6, -10), (44.5, 6)), [(0, "calm"), (43.9, "thinking")], kf(t, (43.6, 1.38), (45, 1.46)), 500, 1000, coolk=.10, pose=p, look=[(0, .1), (43.8, .4)], gaze_y=1.0, tilt=[(0, 0), (43.9, 8)], lean=kf(t, (43.7, 0), (44.5, 3)))
 
 
@@ -652,7 +654,7 @@ def s_jess(t):
     b += dumbbells([(300, 1452), (830, 1462)], 1.0)
     x, y, s = 550, 830 + kf(t, (50.6, 0), (51.1, 12)), 1.0
     wipe = kf(t, (48.9, 1), (49.3, 1), (49.8, 0))
-    p = hands(-58 + 20 * wipe + osc(t, 48.9, 49.4, 2.4, 10), 138 - 236 * wipe, 30, 126 + 10 * wipe)
+    p = hands(-58 + 4 * wipe + osc(t, 48.9, 49.4, 2.4, 10), 138 - 274 * wipe, 30, 126 + 10 * wipe)
     towel = f'<path d="M{x - 92},{y + 20} q92,54 184,0 l14,150 q-24,10 -44,2 l-10,-96 q-54,22 -106,0 l-10,96 q-20,8 -44,-2 Z" fill="#fffaf3"/>'
     sweat = f'<path d="M{x + 74},{y - 150 + 46 * ((t - 48.9) % 1.6) / 1.6:.1f} q14,22 0,32 q-14,-10 0,-32 Z" fill="#9fd0ea" opacity="{min(1, 2 - 2 * ((t - 48.9) % 1.6) / 1.6):.2f}"/>'
     def held(h, q):
@@ -669,7 +671,7 @@ def seg(i):
 def s_see_couch(t):
     """She lowers the phone and sees what Jess would give anything for: an empty couch in the sun."""
     on = kf(t, (52.2, .4), (53.2, 1))
-    sun = f'<path d="M470,930 L800,890 L860,1180 H560 Z" fill="#fff3cf" opacity="{.38 * on:.2f}"/>'
+    sun = f'<path d="M470,930 L800,890 L860,1180 H560 Z" fill="#ffe7a0" opacity="{.36 * on:.2f}"/>'
     y, s, x = 716 + kf(t, (52.5, 0), (53.1, 5)), .80, 262
     k = kf(t, (51.95, 0), (52.55, 1))
     e = [(0, "calm"), (51.9, "happy"), (52.5, dict(brow_in=3, brow_out=2, eye=.95, smile=.5, open=0))]
@@ -689,7 +691,7 @@ def s_close(t):
         if c > .55:
             o += f'<g opacity="{(c - .55) / .45:.2f}"><rect x="132" y="316" width="58" height="{yb - 316:.0f}" fill="#3d6c8a"/></g>'
     px, py = 640 + 370 * lay, 860 + 260 * lay
-    pen = f'<g transform="translate({px:.1f},{py:.1f}) rotate({143 - 33 * lay:.1f})"><path d="M0,-150 L-12,-112 L12,-112 Z" fill="#e8d2b0" transform="translate(0,150)"/><rect x="-12" y="-300" width="24" height="264" rx="6" fill="#e6b75a"/></g>'
+    pen = f'<g transform="translate({px:.1f},{py:.1f}) rotate({143 - 33 * lay:.1f})"><path d="M0,0 L-12,-38 L12,-38 Z" fill="#e8d2b0"/><rect x="-12" y="-300" width="24" height="264" rx="6" fill="#e6b75a"/></g>'
     if t < 53.85:
         hx, hy = px + 120 - 20 * lay, py + 150
     else:
@@ -723,7 +725,7 @@ def s_pour(t):
 def s_sink(t):
     """Back on the couch: she blows on it, and drinks it, hot."""
     l = kf(t, (57.0, 20), (57.35, 72), (57.85, 72), (58.2, 118), (58.95, 118), (59.5, 10))
-    return on_couch(t, [(0, CONTENT), (57.3, BLOW), (57.95, SIP), (59.0, CLOSED)], items(t, mugon=False, down=True), pose=two(l), held=cup(t, -9 * max(0, l - 72) / 46, 1 - .4 * l / 118), look=0, tilt=[(0, 0), (59.1, 5)], head_dy=16 * max(0, l - 40) / 78 + kf(t, (59.1, 0), (59.6, 8)),
+    return on_couch(t, [(0, CONTENT), (57.3, BLOW), (57.95, SIP), (59.0, CLOSED)], items(t, mugon=False, down=True), pose=two(l), held=cup(t, -9 * max(0, l - 72) / 46, 1 - min(1, l / 100)), look=0, tilt=[(0, 0), (59.1, 5)], head_dy=16 * max(0, l - 40) / 78 + kf(t, (59.1, 0), (59.6, 8)),
                     k=kf(t, (57, 1.86), (59.6, 1.95)), cx=560, cy=1000, dy=-30, eve=.9, warm=.20)
 
 
@@ -807,8 +809,146 @@ def strip(out: Path, t0: float, t1: float, n=24, cols=8, cw=230) -> Path:
     return Path(out)
 
 
+KEY = {0: "feel guilty", 3: "falling behind.", 4: "feeling useless.", 6: "being nobody.", 10: "Nothing.", 11: "so jealous.", 13: "nobody's measuring.", 14: "do nothing."}
+CLIPS = PRJ / "visuals" / "illustrations" / "anim"
+NAMES = [f"p{i:02d}" for i in range(len(SEGS))]                         # one clip per script paragraph; the shots cut inside them
+END = SEGS[-1]["end"]
+
+
+def tagged(words=WORDS):
+    """Caption words with hl=True on the few phrases that matter."""
+    out = [dict(w, hl=False) for w in words]
+    for i, ph in KEY.items():
+        a, b = words_between([w for w in words if w["paragraph"] == i], ph)
+        for w in out:
+            if w["paragraph"] == i and a - .01 <= w["start"] and w["end"] <= b + .01:
+                w["hl"] = True
+    return out
+
+
+def bounds():
+    st = [0.0] + [SEGS[i]["start"] - .3 for i in range(1, len(SEGS))] + [END]
+    return list(zip(st, st[1:]))
+
+
+def _render(name):
+    a, b = bounds()[NAMES.index(name)]
+    render_animation(film, max(0.0, a - .5), b + .5, CLIPS / f"{name}.png", clear_band=True)
+    return name
+
+
+def build(names=None, workers=4):
+    CLIPS.mkdir(parents=True, exist_ok=True)
+    B = dict(zip(NAMES, bounds()))
+    with ProcessPoolExecutor(workers) as ex:
+        for n in ex.map(_render, sorted(names or NAMES, key=lambda n: B[n][0] - B[n][1])):
+            print("rendered", n, flush=True)
+
+
+# ------------------------------------------------------------------------------------------------ sound: all synthesized here, no samples
+def sound() -> Path:
+    """audio/soundtrack.wav: soft bed, room, the small sounds of the day. Almost silent for the cold coffee, the list and the reply."""
+    import numpy as np
+
+    from modules.motion_short import SR, _lp, _tone, music_bed, sfx, write_wav
+    n = int(END * SR)
+    tt = np.arange(n) / SR
+    rng = np.random.default_rng(5)
+
+    def gate(spans, f=.4):
+        g = np.zeros(n)
+        for a, b in spans:
+            g = np.maximum(g, np.clip(np.minimum((tt - a) / f, (b - tt) / f), 0, 1))
+        return g
+    m = music_bed(71.9, [(0, "warm"), (9.9, "quiet"), (18.5, "tense"), (28.3, "quiet"), (38.4, "tense"), (47.4, "quiet"), (53.3, "end")], bpm=70, seed=11)[:n]
+    m = m * (1 - .94 * gate([(28.0, 31.8), (43.6, 47.7)], .7)) * (1 - .4 * gate([(9.8, 28.0)], .8)) * np.clip((END - tt) / 1.4, 0, 1)
+    ns = rng.normal(0, 1, n).astype(np.float32)
+    amb = _lp(ns, .03) * .09 * gate([(0, 9.9), (14.7, 47.0), (51.9, END + 1)], .3)
+    amb += (_lp(ns, .10) - _lp(ns, .02)) * .035 * gate([(48.9, 51.9)], .12)                                    # the gym is busier than home
+    amb += _lp(ns, .015) * .16 * (1 + .3 * np.sin(tt * .6)) * gate([(34.6, 38.4)], .15)                        # outside
+    pour = _lp(ns, .30) - _lp(ns, .08)
+    amb += pour * .085 * (1 + .5 * np.sin(tt * 2 * np.pi * (11 + 3 * (tt - 55.6)))) * gate([(55.66, 56.75)], .10)
+    scr = (_lp(ns, .5) - _lp(ns, .2)) * .040 * (.35 + .65 * np.abs(np.sin(tt * 2 * np.pi * 4.6)))                # pencil on paper
+    amb += scr * gate([(21.4, 21.75), (22.2, 22.5), (22.55, 23.2), (23.4, 24.05), (31.5, 32.2), (32.45, 33.55), (33.78, 34.14), (34.18, 34.36)], .04)
+    fx = np.zeros(n + 4 * SR, np.float32)
+
+    def put(t, x, g=1.0):
+        i = int(max(0, t) * SR)
+        x = x[: len(fx) - i]
+        fx[i:i + len(x)] += (x * g).astype(np.float32)
+
+    def knock(f=150, d=.05):
+        """something put down on wood"""
+        return _tone(f, .3, a=.002, d=d, harm=(1, .5, .2)) * .16 + np.pad(sfx("back", 2), (0, max(0, int(.3 * SR) - int(.04 * SR))))[: int(.3 * SR)] * .5
+    put(1.35, knock(190, .03), .25)
+    put(7.72, knock(140), .9); put(8.52, knock(240, .02), .35)                                                  # mug down, phone up
+    put(11.14, sfx("whoosh", 1), .35); put(12.54, sfx("whoosh", 2), .40)                                         # swipes
+    put(19.5, knock(220, .025), .5)                                                                             # laptop open
+    for i, q in enumerate(np.arange(20.02, 20.5, .095)):
+        put(q, sfx("tap", i), .7)
+    put(20.98, sfx("tap", 40), 1.3); put(27.62, sfx("tap", 41), 1.3)
+    put(25.36, knock(230, .02), .22)
+    k = 28.9
+    while k < 38.3:                                                                                            # the clock, loud only when she looks up
+        x = rng.normal(0, 1, int(.05 * SR)) * np.exp(-np.arange(int(.05 * SR)) / SR / .005)
+        put(k, _lp(x.astype(np.float32), .30 if round(k) % 2 else .22), .16 if k < 31.4 else .07 if k < 34.6 else .0)
+        k += 1
+    put(39.3, sfx("buzz"), .45)                                                                                # two pulses, like in the picture
+    put(42.46, sfx("pop"), .55)
+    for i in range(len(DRAFT)):
+        put(45.03 + .6 * i / len(DRAFT), sfx("tap", 50 + i), .55)
+    for i in range(len(DRAFT)):
+        put(45.89 + .39 * i / len(DRAFT), sfx("back", 70 + i), .40)
+    put(T_SEND, sfx("send", 3), .40)
+    put(53.78, knock(420, .02), .35)                                                                           # pencil down
+    put(54.38, knock(120, .05), .7); put(55.02, knock(170, .04), .95)                                             # notebook, laptop
+    mixd = m * .62 + amb + fx[:n]
+    out = write_wav(PRJ / "audio" / "soundtrack.wav", mixd.astype(np.float32) * .9)
+    (PRJ / "audio" / "soundtrack.json").write_text(json.dumps(dict(file="soundtrack.wav", gain=.55, source="Synthesized in stories/doing_nothing_short.py (sound) with modules/motion_short.py",
+                                                                    license="Original work of the channel; no samples, no third-party material"), indent=1))
+    return out
+
+
+def directives() -> Path:
+    """script_v004 = script_v003 with the clip of each paragraph; the spoken words are identical."""
+    lines, i = [], 0
+    for ln in (PRJ / "scripts" / "script_v003.md").read_text().splitlines():
+        lines.append(ln)
+        if ln.startswith("<!-- visual:"):
+            lines.append(f"<!-- image: illustrations/anim/{NAMES[i]}.png -->")
+            i += 1
+    assert i == len(NAMES), i
+    out = PRJ / "scripts" / "script_v004.md"
+    out.write_text("\n".join(lines) + "\n")
+    return out
+
+
+def final():
+    """The normal pipeline render (audio, soundtrack, QC) with this Short's scene timing and highlighted captions."""
+    import workflow.production_pipeline as pp
+    plain = pp.render_video
+
+    def render(scenes, *args, **kw):
+        assert len(scenes) == len(NAMES)
+        for sc, (a, b) in zip(scenes, bounds()):
+            sc.start, sc.end, sc.key_text = a, b, None
+        return plain(scenes, *args, **dict(kw, captions=tagged()))
+    pp.render_video = render
+    return pp.Project("short-doing-nothing").produce(aspect="9:16", final=True)
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["board"]:
         print(board(Path(sys.argv[2]), *(int(v) for v in sys.argv[3:5])))
     elif sys.argv[1:2] == ["strip"]:
         print(strip(Path(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4]), *(int(v) for v in sys.argv[5:6])))
+    elif sys.argv[1:2] == ["directives"]:
+        print(directives())
+    elif sys.argv[1:2] == ["sound"]:
+        print(sound())
+    elif sys.argv[1:2] == ["final"]:
+        sound()
+        r = final()
+        print(r["video"], r["final_qc"]["result"])
+    else:
+        build(sys.argv[1:] or None)
