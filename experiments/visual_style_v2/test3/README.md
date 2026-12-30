@@ -27,3 +27,6 @@ Isolated experiment. Nothing in the main project uses these files, and `rig.js`,
 - Sets are seen from one direction; the camera can push, pull and slide, not turn around the room.
 - Characters are drawn with a three-quarter face only.
 - Render time: 888 frames (29.6 s) in 6 min 43 s on 4 cores. The detailed sets are slower than test 2.
+
+## Revision 2: street scale
+Lena was more than twice life size in the window. The facade now follows one scale (116 px = 1 m): Lena is reduced from 0.115 to 0.042, stands in a small drawn room behind the curtains and the normal window bars, and is seen from the hips up. Also corrected: street lamp, umbrella, tree leaves, window lamps and plants, shop books, awning height. Other six shots unchanged. Output: `test3_v2_*`.
