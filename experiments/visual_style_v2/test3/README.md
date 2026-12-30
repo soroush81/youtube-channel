@@ -26,3 +26,4 @@ Isolated experiment. Nothing in the main project uses these files, and `rig.js`,
 - Characters have no legs: the blanket, counter and quilt hide them. The walker in the street is a small simple figure, not a rigged character.
 - Sets are seen from one direction; the camera can push, pull and slide, not turn around the room.
 - Characters are drawn with a three-quarter face only.
+- Render time: 888 frames (29.6 s) in 6 min 43 s on 4 cores. The detailed sets are slower than test 2.
