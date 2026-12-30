@@ -39,6 +39,12 @@
       "stage": "ENGLISH_QC",
       "event": "READY_FOR_HUMAN_APPROVAL",
       "script": "/home/user/youtube-channel/data/projects/short-doing-nothing/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-30T19:07:10+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-doing-nothing/scripts/script_v002.md"
     }
   ]
 }

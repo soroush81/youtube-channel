@@ -328,6 +328,6 @@ Open items first. When one is done, move it to "Done" with the date.
   Short text and audio sent; waiting for approval before animating. The Christian-voice test Short stays open for later.
 
 - 2026-12-30 · Next Short "Why You Feel Guilty Doing Nothing": story direction is the owner's (Lena alone, compares herself on her phone, starts "being productive"); Claude proposed a shorter
-  version with a twist (the gym friend is jealous of her "Nothing"). Text with the twist: "اوکی" (2026-12-30); project short-doing-nothing, script v001; new first line and recording cost shown to the owner, not approved yet. The owner wants a research-based long video from it afterwards ("میخوام بعدش از این یه لانگم در بیارم با ریسرچ").
+  version with a twist (the gym friend is jealous of her "Nothing"). Text with the twist: "اوکی" (2026-12-30); project short-doing-nothing, script v002 with the owner's calmer opening ("همون شروع قبلی بهتره"); full text sent for reading, recording not approved yet. The owner wants a research-based long video from it afterwards ("میخوام بعدش از این یه لانگم در بیارم با ریسرچ").
   Candidate sources, found but NOT read yet: Tonietto, Malkoc, Reczek & Norton 2021 (doi 10.1016/j.jesp.2021.104198, PDF on business.rutgers.edu); Hsee, Yang & Wang 2010 (doi 10.1177/0956797610374738,
   no free full text found: ask the owner for the PDF); Schoetensack et al. on guilt about free-time technology use (researchonline.ljmu.ac.uk eprint 28901). No study found that tests "seeing others achieve causes guilt while resting": don't claim it.
