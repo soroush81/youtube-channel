@@ -1,0 +1,117 @@
+{
+  "checked_at": "2026-12-30T20:22:35+00:00",
+  "video": "/home/user/youtube-channel/data/projects/short-doing-nothing/exports/short-doing-nothing_final_9x16.mp4",
+  "aspect": "9:16",
+  "mode": "final",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "minor",
+      "area": "audio",
+      "message": "Pace is 129.1 words/min (expected 160–185)."
+    },
+    {
+      "severity": "major",
+      "area": "metadata",
+      "message": "Metadata not generated"
+    },
+    {
+      "severity": "minor",
+      "area": "thumbnail",
+      "message": "No thumbnail report"
+    }
+  ],
+  "video_facts": {
+    "duration": 66.5,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "black_segments": []
+  },
+  "audio": {
+    "duration": 66.471,
+    "lufs": -16.04,
+    "peak": -1.49244,
+    "passed": true
+  },
+  "estimated_duration_min": 1.11,
+  "production_cost_usd": 0.0824,
+  "assets": [
+    {
+      "id": "bg_9x16_000_illus_p00",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_001_illus_p01",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_002_illus_p02",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_003_illus_p03",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_004_illus_p04",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_005_illus_p05",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_006_illus_p06",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_007_illus_p07",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_008_illus_p08",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_009_illus_p09",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_010_illus_p10",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_011_illus_p11",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_012_illus_p12",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_013_illus_p13",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    },
+    {
+      "id": "bg_9x16_014_illus_p14",
+      "license": "Original illustration drawn for The Human Side (SVG character kit); no third-party material."
+    }
+  ],
+  "human_checklist": [
+    "Watched the full video once without pausing — it is meaningful, not filler.",
+    "The story and insight are original; nothing imitates another creator.",
+    "Every research claim matches its source; nothing is overstated.",
+    "Narration pronunciation is correct throughout (names, terms, heteronyms).",
+    "Visuals support the emotion of each moment; nothing feels repetitive.",
+    "Title, thumbnail and description are honest about what the video delivers.",
+    "Decided on YouTube's 'altered or synthetic content' (AI use) setting.",
+    "Legal: every 'major' item in reports/compliance.md was reviewed and is fine in context (or fixed).",
+    "Legal: no real private person is identifiable; real people named are cited researchers, described accurately.",
+    "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
+    "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line."
+  ],
+  "approval_status": "awaiting human approval"
+}
