@@ -1,0 +1,14 @@
+{
+ "verdict": "pass",
+ "scores": {
+  "grammar": 98,
+  "naturalness": 98,
+  "american": 99,
+  "spoken": 99,
+  "tone": 98
+ },
+ "issues": [],
+ "revised_paragraphs": [],
+ "meaning_changes": "",
+ "notes": "Review by Claude (editor role). Fictional story, no research claims; 'can start to feel' keeps the key line careful. Every line fits one breath."
+}
