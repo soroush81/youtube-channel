@@ -1,14 +1,14 @@
 {
   "file": "/home/user/youtube-channel/data/projects/short-doing-nothing/audio/narration.wav",
-  "checked_at": "2026-12-30T19:18:30+00:00",
-  "duration_s": 62.871,
+  "checked_at": "2026-12-30T20:03:28+00:00",
+  "duration_s": 66.471,
   "sample_rate": 44100,
   "channels": 1,
   "peak_dbfs": -1.49244,
-  "rms_dbfs": -17.173592,
-  "integrated_lufs": -16.05,
+  "rms_dbfs": -17.407193,
+  "integrated_lufs": -16.04,
   "true_peak_dbtp": -1.49,
-  "loudness_range_lu": 3.2,
+  "loudness_range_lu": 4.2,
   "leading_silence_s": 0.0,
   "trailing_silence_s": 0.0,
   "internal_silences": [
@@ -79,93 +79,93 @@
     },
     {
       "start": 27.0767,
-      "end": 27.6009,
-      "duration": 0.524172
+      "end": 28.6009,
+      "duration": 1.52417
     },
     {
-      "start": 28.7816,
-      "end": 29.9225,
-      "duration": 1.14095
+      "start": 29.7816,
+      "end": 31.7225,
+      "duration": 1.94095
     },
     {
-      "start": 32.2233,
-      "end": 32.8438,
+      "start": 34.0233,
+      "end": 34.6438,
       "duration": 0.620522
     },
     {
-      "start": 35.7792,
-      "end": 37.1159,
+      "start": 37.5792,
+      "end": 38.9159,
       "duration": 1.33671
     },
     {
-      "start": 38.1999,
-      "end": 38.9475,
+      "start": 39.9999,
+      "end": 40.7475,
       "duration": 0.747596
     },
     {
-      "start": 40.295,
-      "end": 40.8062,
+      "start": 42.095,
+      "end": 42.6062,
       "duration": 0.511179
     },
     {
-      "start": 41.4546,
-      "end": 41.968,
+      "start": 43.2546,
+      "end": 43.768,
       "duration": 0.513356
     },
     {
-      "start": 43.241,
-      "end": 44.135,
-      "duration": 0.894036
+      "start": 45.041,
+      "end": 47.1349,
+      "duration": 2.09395
     },
     {
-      "start": 44.504,
-      "end": 46.1467,
-      "duration": 1.64268
+      "start": 47.506,
+      "end": 49.1467,
+      "duration": 1.6407
     },
     {
-      "start": 48.666,
-      "end": 49.7975,
-      "duration": 1.13145
+      "start": 51.666,
+      "end": 53.3975,
+      "duration": 1.73145
     },
     {
-      "start": 50.932,
-      "end": 51.6266,
+      "start": 54.532,
+      "end": 55.2266,
       "duration": 0.69458
     },
     {
-      "start": 52.6967,
-      "end": 53.3911,
+      "start": 56.2967,
+      "end": 56.9911,
       "duration": 0.694376
     },
     {
-      "start": 53.955,
-      "end": 54.4806,
+      "start": 57.555,
+      "end": 58.0806,
       "duration": 0.525601
     },
     {
-      "start": 55.3597,
-      "end": 56.3248,
+      "start": 58.9597,
+      "end": 59.9248,
       "duration": 0.965102
     },
     {
-      "start": 59.2368,
-      "end": 60.5088,
+      "start": 62.8368,
+      "end": 64.1088,
       "duration": 1.27193
     },
     {
-      "start": 61.7382,
-      "end": 62.1295,
+      "start": 65.3382,
+      "end": 65.7295,
       "duration": 0.391315
     }
   ],
   "words": 143,
-  "words_per_minute": 136.5,
+  "words_per_minute": 129.1,
   "passed": true,
   "issues": [
     {
       "severity": "minor",
       "check": "pacing",
-      "message": "Pace is 136.5 words/min (expected 160–185)."
+      "message": "Pace is 129.1 words/min (expected 160–185)."
     }
   ]
 }

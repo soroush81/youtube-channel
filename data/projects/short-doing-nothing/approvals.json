@@ -2,10 +2,10 @@
   "approvals": {
     "SCRIPT": {
       "gate": "SCRIPT",
-      "approved_by": "Channel owner (approved in chat 2026-12-30: 'عالی', text and recording up to about 440 credits)",
-      "at": "2026-12-30T19:17:32+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/short-doing-nothing/scripts/script_v002.md",
-      "sha256": "e78af24b5f7c1a240290de2ac9da05fc3b31ceb5b830f7caeb32bcb47924dd05",
+      "approved_by": "Channel owner (approved in chat: 'خوبه', 2026-12-30, storyboard v2 + four longer pauses; words unchanged from v002)",
+      "at": "2026-12-30T20:03:21+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-doing-nothing/scripts/script_v003.md",
+      "sha256": "4ef5b6855f793516dffe44b8e3948ce00e8d643f2494a70f6b464dc06f2ea731",
       "notes": ""
     }
   },
@@ -16,6 +16,15 @@
       "at": "2026-12-30T19:17:32+00:00",
       "artifact": "/home/user/youtube-channel/data/projects/short-doing-nothing/scripts/script_v002.md",
       "sha256": "e78af24b5f7c1a240290de2ac9da05fc3b31ceb5b830f7caeb32bcb47924dd05",
+      "notes": "",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat: 'خوبه', 2026-12-30, storyboard v2 + four longer pauses; words unchanged from v002)",
+      "at": "2026-12-30T20:03:21+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-doing-nothing/scripts/script_v003.md",
+      "sha256": "4ef5b6855f793516dffe44b8e3948ce00e8d643f2494a70f6b464dc06f2ea731",
       "notes": "",
       "event": "approved"
     }

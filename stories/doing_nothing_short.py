@@ -3,23 +3,25 @@
 Owner's production brief 2026-12-30: the ESTABLISHED channel look only (WARM CINEMATIC MODERN, rig v4, style.brand),
 no storybook experiment, Lena not redesigned (CAST["lena"]: bun, lavender sweater). One apartment, one set of objects
 (mug left, notebook middle, laptop right). On the couch = resting; on the floor at the coffee table = working.
-STATUS: storyboard only. The full film is rendered after the owner approves the storyboard.
+Storyboard v2 approved by the owner ("خوبه", 2026-12-30). film(t) draws the whole Short on the narration clock; every shot moves by
+itself (eyes, head, hands, objects), the camera only follows.
 
-Run:  python stories/doing_nothing_short.py board OUT.png [first last]
+Run:  python stories/doing_nothing_short.py board OUT.png [first last] | strip OUT.png T0 T1 [N] | [scene ...] | directives | sound | final
 """
 from __future__ import annotations
 
 import json
 import math
 import sys
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+import modules.character as _ch  # noqa: E402
 from modules.character import _hand, _shade, _taper, character as rig  # noqa: E402
 from modules.style import CAST, P, defs, picture, plant, shelf  # noqa: E402
-from modules.svg_anim import ease, pop, ramp, scaled  # noqa: E402
+from modules.svg_anim import ease, ramp, render_animation, scaled, words_between  # noqa: E402
 from stories.adhd_short import cam, clock, doc, txt  # noqa: E402
 from stories.owen_paints_short import cool, forearm  # noqa: E402
 
@@ -33,6 +35,44 @@ _M = json.loads((PRJ / "audio" / "manifest.json").read_text())
 WORDS, SEGS, END = _M["words"], _M["segments"], _M["duration"]
 # her own goals, copied from other people's posts (gym, promotion, Italian); no chores, nobody asked for any of it
 TASKS = ("Online course", "Gym 5x a week", "Ask for a raise", "Learn Italian", "Read 20 books", "Catch up", "Rest (30 min)")
+
+
+def kf(t, *keys) -> float:
+    """Eased value through (time, value) keys: arrives at each value at its time."""
+    if t <= keys[0][0]:
+        return keys[0][1]
+    for (a, va), (b, vb) in zip(keys, keys[1:]):
+        if t < b:
+            return va + (vb - va) * ease((t - a) / (b - a))
+    return keys[-1][1]
+
+
+def osc(t, a, b, hz=4.0, amp=1.0) -> float:
+    """A wiggle that only lives between a and b (tapping, typing, writing, shaking)."""
+    return amp * math.sin((t - a) * hz * 2 * math.pi) * min(1, max(0, (t - a) / .12), max(0, (b - t) / .12)) if a < t < b else 0.0
+
+
+# Free hand positions for the rig, only inside this file: pose "@lx,ly,rx,ry" (units of s from the shoulder line; elbows by the rig's own IK).
+_arms_for = _ch.arms_for
+
+
+def _free_arms(pose, x, y, s, t=0.0, swing=0.0, rest="table"):
+    if not pose.startswith("@"):
+        return _arms_for(pose, x, y, s, t, swing, rest)
+    v = [float(q) for q in pose[1:].split(",")]
+    out = []
+    for d, hx, hy in ((-1, v[0], v[1]), (1, v[2], v[3])):
+        S, hand = (x + d * 92 * s, y + 34 * s), (x + hx * s, y + hy * s)
+        el, hand = _ch.solve_elbow(*S, *hand, x + d * 190 * s, y + 150 * s, s, (128 * s, 112 * s))
+        out.append((S, el, hand))
+    return out
+
+
+_ch.arms_for = _free_arms
+
+
+def hands(lx, ly, rx, ry) -> str:
+    return f"@{lx:.2f},{ly:.2f},{rx:.2f},{ry:.2f}"
 
 
 # ------------------------------------------------------------------------------------------------ the apartment
@@ -132,17 +172,33 @@ def mug_top(x, y, t, steam=1.0, s=1.0) -> str:
     return f'<g transform="translate({x},{y}) scale({s})"><ellipse cx="10" cy="14" rx="92" ry="90" fill="{INK}" opacity=".16"/><rect x="60" y="-19" width="74" height="38" rx="17" fill="{_shade(MUG, -.08)}"/><circle r="84" fill="{MUG}"/><circle r="68" fill="#4c2f22"/><path d="M-44,-20 A50,50 0 0 1 -8,-48" stroke="#8a5c44" stroke-width="7" fill="none" stroke-linecap="round"/>{st}</g>'
 
 
-def crossed(x, y, s) -> str:
+def crossed(x, y, s, wig=0.0) -> str:
     """Crossed legs with warm socks: she is really sitting (couch or floor)."""
     c, d = LENA["pants"], _shade(LENA["pants"], .14)
     return (f'<ellipse cx="{x}" cy="{y + 62 * s}" rx="{215 * s}" ry="{20 * s}" fill="{INK}" opacity=".16"/>' + _taper((x - 60 * s, y - 6 * s), (x - 168 * s, y + 26 * s), 92 * s, 78 * s, c) + _taper((x + 60 * s, y - 6 * s), (x + 168 * s, y + 26 * s), 92 * s, 78 * s, c)
-            + _taper((x + 160 * s, y + 34 * s), (x - 44 * s, y + 42 * s), 62 * s, 50 * s, _shade(c, -.06)) + _taper((x - 160 * s, y + 34 * s), (x + 44 * s, y + 46 * s), 62 * s, 50 * s, d) + _taper((x + 52 * s, y + 46 * s), (x + 100 * s, y + 50 * s), 48 * s, 40 * s, "#f0d9b8") + _taper((x - 58 * s, y + 46 * s), (x - 104 * s, y + 48 * s), 46 * s, 38 * s, "#e3c9a4"))
+            + _taper((x + 160 * s, y + 34 * s), (x - 44 * s, y + 42 * s), 62 * s, 50 * s, _shade(c, -.06)) + _taper((x - 160 * s, y + 34 * s), (x + 44 * s, y + 46 * s), 62 * s, 50 * s, d) + _taper((x + 52 * s, y + 46 * s), (x + 100 * s, y + (50 - 9 * wig) * s), 48 * s, 40 * s, "#f0d9b8") + _taper((x - 58 * s, y + 46 * s), (x - 104 * s, y + 48 * s), 46 * s, 38 * s, "#e3c9a4"))
 
 
-def in_hands(x, y, s) -> str:
-    """Both hands round the mug in front of the chest (rig pose 'phone')."""
-    sk = LENA["skin"]
-    return "".join(f'<ellipse cx="{x + d * 33 * s}" cy="{y + (92 + 13 * i) * s}" rx="{17 * s}" ry="{8.5 * s}" fill="{_shade(sk, -.03 * i)}"/>' for d in (-1, 1) for i in range(4))
+def cup(t, tilt=0.0, steam=1.0, tap=0.0):
+    """held= for the rig: the mug between both hands, wherever they are; tap lifts one finger."""
+    def f(h, s):
+        x, y = (h[0][0] + h[1][0]) / 2, (h[0][1] + h[1][1]) / 2
+        sk = LENA["skin"]
+        fing = "".join(f'<ellipse cx="{x + d * 33 * s:.1f}" cy="{y + (-34 + 13 * i - (9 * tap if d > 0 and i == 0 else 0)) * s:.1f}" rx="{17 * s}" ry="{8.5 * s}" fill="{_shade(sk, -.03 * i)}"/>' for d in (-1, 1) for i in range(4))
+        return f'<g transform="rotate({tilt:.2f} {x:.1f} {y:.1f})">' + mug(x, y + 20 * s, t, steam, .92 * s) + fing + "</g>"
+    return f
+
+
+def two(lift=0.0, dx=0.0) -> str:
+    """Pose: both hands round the mug, `lift` above the chest (about 118 = drinking)."""
+    return hands(-30 + dx, 126 - lift, 30 + dx, 126 - lift)
+
+
+def cell(glow=1.0, skin=None):
+    """held=: the phone in the right hand, wherever the hand is."""
+    def f(h, s):
+        return phone_held(h[1][0] - 30 * s, h[1][1] - 126 * s, s, glow).replace(LENA["skin"], skin or LENA["skin"])
+    return f
 
 
 def phone_held(x, y, s, glow=1.0) -> str:
@@ -162,13 +218,9 @@ CX, CY, CS = 560, 934, .74              # Lena on the couch
 FX, FY, FS = 540, 1150, .80             # Lena on the floor behind the coffee table
 
 
-def on_couch(t, expr, items="", eve=0.0, hold=None, k=1.0, cx=540, cy=960, dy=0.0, coolk=0.0, warm=0.0, extra="", **kw) -> str:
-    kw.setdefault("pose", "phone" if hold == "mug" else "phone_r" if hold == "phone" else "table")
-    b = room(t, eve) + couch() + lena(CX, CY, CS, t, expr, **kw) + crossed(CX, CY + 302 * CS, CS)
-    if hold == "mug":
-        b += mug(CX, CY + 146 * CS, t, 1, .92 * CS) + in_hands(CX, CY, CS)
-    elif hold == "phone":
-        b += phone_held(CX, CY, CS)
+def on_couch(t, expr, items="", eve=0.0, k=1.0, cx=540, cy=960, dy=0.0, coolk=0.0, warm=0.0, extra="", **kw) -> str:
+    wig, down = kw.pop("wig", 0.0), kw.pop("down", 0.0)
+    b = room(t, eve) + couch() + lena(CX, CY + down, CS, t, expr, **kw) + crossed(CX, CY + 302 * CS, CS, wig)
     b += couch_arms() + table(items) + extra
     return finish(cam(b, k, cx, cy, dy=dy), coolk, warm)
 
@@ -196,10 +248,10 @@ def finish(body, coolk=0.0, warm=0.0) -> str:
     return doc(b)
 
 
-def items(t, steam=1.0, phone=True, lines=None, lap=0.0, down=False, mugon=True, lit=0.0, closed=None) -> str:
+def items(t, steam=1.0, phone=True, lines=None, lap=0.0, down=False, mugon=True, lit=0.0, closed=None, bx=500.0) -> str:
     """The same three things in the same three places in every shot."""
     o = mug(262, 1330, t, steam, .74) if mugon else ""
-    o += book_flat(500, 1322, .86, lines or 0, closed=(lines is None) if closed is None else closed)
+    o += book_flat(bx, 1322, .86, lines or 0, closed=(lines is None) if closed is None else closed)
     o += laptop_flat(770, 1322, .95, lap)
     if phone:
         o += phone_flat(372, 1352, .62, lit, down)
@@ -229,13 +281,13 @@ def notebook_big(t, n, x=150, y=250, w=780, rot=-3, last=1.0, score=0.0) -> str:
     o = f'<g transform="rotate({rot} 540 760)"><rect x="{x - 18}" y="{y - 14}" width="{w + 36}" height="1140" rx="26" fill="#4f86a8"/><rect x="{x}" y="{y}" width="{w}" height="1112" rx="14" fill="#fffaf3"/>' + "".join(f'<circle cx="{x + 60 + i * 73}" cy="{y + 14}" r="13" fill="#4a5264"/>' for i in range(10))
     o += txt(x + 70, y + 130, "Saturday", 74, INK, 900, "start") + "".join(f'<path d="M{x + 60},{y + 246 + 112 * i} H{x + w - 50}" stroke="#d8e2e8" stroke-width="4"/>' for i in range(8))
     for i in range(n):
-        q = TASKS[i][:max(1, int(len(TASKS[i]) * (last if i == n - 1 else 1)))]
+        q = TASKS[i][:max(1, round(len(TASKS[i]) * (last if i == n - 1 else 1)))]
         yy = y + 230 + 112 * i
         o += f'<rect x="{x + 66}" y="{yy - 42}" width="44" height="44" rx="8" fill="none" stroke="{INK}" stroke-width="6"/>' + txt(x + 138, yy, q, 62, INK, 800, "start")
         if i == 0 and score:
             o += f'<path d="M{x + 72},{yy - 24} l14,16 l30,-40" stroke="{INK}" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
     if score:
-        o += txt(x + 560, y + 1090 - 34, "1 / 7", 92, INK, 900) + f'<path d="M{x + 450},{y + 1076} q110,14 220,-4" stroke="{INK}" stroke-width="8" fill="none" stroke-linecap="round"/>'
+        o += txt(x + 470, y + 1056, "1 / 7"[:max(1, round(5 * min(1, score / .6)))], 92, INK, 900, "start") + (f'<path d="M{x + 450},{y + 1076} q110,14 220,-4" pathLength="1" stroke-dasharray="{(score - .65) / .35:.3f} 2" stroke="{INK}" stroke-width="8" fill="none" stroke-linecap="round"/>' if score > .66 else "")
     return o + "</g>"
 
 
@@ -243,7 +295,8 @@ def lock(x, y, w, time, line, rot=0.0, lit=1.0) -> str:
     """Phone lying on the table with its lock screen: the time and whether anybody wants anything."""
     h = w * 1.86
     return (f'<g transform="rotate({rot} {x + w / 2} {y + h / 2})"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{w * .15}" fill="#2a2f3a"/><rect x="{x + 16}" y="{y + 16}" width="{w - 32}" height="{h - 32}" rx="{w * .11}" fill="#5d7f98"/>'
-            + txt(x + w / 2, y + h * .27, time, w * .27, "#ffffff") + txt(x + w / 2, y + h * .36, "Saturday", w * .10, "#e8f1f4", 800) + txt(x + w / 2, y + h * .62, line[0], w * .115, "#ffffff", 800) + txt(x + w / 2, y + h * .69, line[1], w * .115, "#ffffff", 800) + "</g>")
+            + txt(x + w / 2, y + h * .27, time, w * .27, "#ffffff") + txt(x + w / 2, y + h * .36, "Saturday", w * .10, "#e8f1f4", 800) + txt(x + w / 2, y + h * .62, line[0], w * .115, "#ffffff", 800) + txt(x + w / 2, y + h * .69, line[1], w * .115, "#ffffff", 800)
+            + f'<rect x="{x + 16}" y="{y + 16}" width="{w - 32}" height="{h - 32}" rx="{w * .11}" fill="#3a4252" opacity="{1 - lit:.3f}"/></g>')
 
 
 def handset(inner, t, bg="#fffaf3", thumb=None, steam=.8, coolk=0.0, warm=0.0) -> str:
@@ -273,81 +326,147 @@ def dumbbells(hands, s) -> str:
     return "".join(f'<g transform="translate({x:.1f},{y:.1f})"><rect x="{-60 * s}" y="{-8 * s}" width="{120 * s}" height="{16 * s}" fill="#8a929e"/><rect x="{-84 * s}" y="{-32 * s}" width="{34 * s}" height="{64 * s}" rx="{8 * s}" fill="#3a3f4f"/><rect x="{50 * s}" y="{-32 * s}" width="{34 * s}" height="{64 * s}" rx="{8 * s}" fill="#3a3f4f"/></g>' for x, y in hands)
 
 
+def lift_k(t) -> float:
+    return .5 - .5 * math.cos(t * 2 * math.pi / 1.5)
+
+
+def lift_pose(t) -> str:
+    k = lift_k(t)
+    return hands(-112 - 34 * k, -40 - 128 * k, 112 + 34 * k, -40 - 128 * k)
+
+
 def post(kind, t, dy=0.0) -> str:
     """One original, brand-free post: small portrait, picture, one line of text."""
     who = {"gym": JESS, "job": CAST["extra_mustard"], "italian": CAST["extra_slate"]}[kind]
     cap = {"gym": "Morning workout!", "job": "Got the promotion!", "italian": "Ciao! Day 30"}[kind]
     if kind == "gym":
-        pic = gym(230, 330) + small(JESS, 560, 800, .92, t, "happy", pose="arms_up", held=dumbbells)
+        pic = gym(230, 330) + small(JESS, 560, 800, .92, t, "happy", pose=lift_pose(t), held=dumbbells, head_dy=-6 * lift_k(t))
     elif kind == "job":
-        pic = f'<rect x="228" y="300" width="664" height="800" fill="#dfe6df"/><rect x="620" y="360" width="220" height="330" fill="#9fc4de" stroke="#765640" stroke-width="14"/><path d="M730,360 V690" stroke="#765640" stroke-width="10"/>' + small(CAST["extra_mustard"], 520, 740, 1.0, t, "laugh", pose="explain_l", rest="table") + '<rect x="228" y="890" width="664" height="230" fill="#96745a"/>' + "".join(f'<rect x="{x}" y="{y}" width="16" height="26" rx="4" fill="{c}" transform="rotate({x} {x} {y})"/>' for x, y, c in ((300, 420, "#c96f65"), (380, 360, "#e6b75a"), (690, 520, "#8271b5"), (300, 610, "#4f86a8"), (820, 740, "#c96f65"), (600, 400, "#8ba987"), (460, 440, "#8271b5")))
+        pic = f'<rect x="228" y="300" width="664" height="800" fill="#dfe6df"/><rect x="620" y="360" width="220" height="330" fill="#9fc4de" stroke="#765640" stroke-width="14"/><path d="M730,360 V690" stroke="#765640" stroke-width="10"/>' + small(CAST["extra_mustard"], 520, 740, 1.0, t, "laugh", pose=hands(-150, 30 - 40 * abs(math.sin(t * 5)), 60, 138), head_dy=-6 * abs(math.sin(t * 5))) + '<rect x="228" y="890" width="664" height="230" fill="#96745a"/>' + "".join(f'<rect x="{x + 14 * math.sin(t * 3 + x):.1f}" y="{330 + (y - 330 + (t - 11.2) * 170) % 560:.1f}" width="16" height="26" rx="4" fill="{c}" transform="rotate({x + t * 160:.0f} {x} {330 + (y - 330 + (t - 11.2) * 170) % 560:.1f})"/>' for x, y, c in ((300, 420, "#c96f65"), (380, 360, "#e6b75a"), (690, 520, "#8271b5"), (300, 610, "#4f86a8"), (820, 740, "#c96f65"), (600, 400, "#8ba987"), (460, 440, "#8271b5")))
     else:
-        pic = '<rect x="228" y="300" width="664" height="800" fill="#f0d9b8"/><rect x="290" y="360" width="150" height="190" rx="6" fill="#8ba987"/><circle cx="365" cy="440" r="36" fill="#f5ebdd"/>' + small(CAST["extra_slate"], 570, 740, 1.0, t, "happy", pose="phone") + '<path d="M420,830 Q500,800 570,836 Q640,800 720,830 V960 Q640,930 570,964 Q500,930 420,960 Z" fill="#c96f65"/><path d="M436,822 Q506,796 570,828 Q634,796 704,822 V840 Q634,816 570,850 Q506,816 436,840 Z" fill="#fffaf3"/><rect x="228" y="980" width="664" height="140" fill="#96745a"/>' + f'<g transform="rotate(5 770 480)"><rect x="660" y="410" width="200" height="120" rx="14" fill="#fffaf3"/>{txt(760, 490, "ciao", 62, "#4f86a8")}</g>'
+        pic = '<rect x="228" y="300" width="664" height="800" fill="#f0d9b8"/><rect x="290" y="360" width="150" height="190" rx="6" fill="#8ba987"/><circle cx="365" cy="440" r="36" fill="#f5ebdd"/>' + small(CAST["extra_slate"], 570, 740, 1.0, t, "happy", pose="phone", talk=(12.9, 14.6), words=[dict(text="ciao", start=13.0 + .5 * q, end=13.3 + .5 * q) for q in range(3)], gaze_y=.4) + '<path d="M420,830 Q500,800 570,836 Q640,800 720,830 V960 Q640,930 570,964 Q500,930 420,960 Z" fill="#c96f65"/><path d="M436,822 Q506,796 570,828 Q634,796 704,822 V840 Q634,816 570,850 Q506,816 436,840 Z" fill="#fffaf3"/><rect x="228" y="980" width="664" height="140" fill="#96745a"/>' + f'<g transform="rotate(5 770 480)"><rect x="660" y="410" width="200" height="120" rx="14" fill="#fffaf3"/>{txt(760, 490, "ciao", 62, "#4f86a8")}</g>'
     uid = f"pc{kind}"
     return (f'<g transform="translate(0,{dy:.0f})"><rect x="228" y="172" width="664" height="1146" fill="#fffaf3"/><circle cx="300" cy="276" r="36" fill="{who["shirt"]}"/><circle cx="300" cy="270" r="17" fill="{who["skin"]}"/><rect x="354" y="258" width="190" height="20" rx="10" fill="#d9c9b2"/>'
             f'<clipPath id="{uid}"><rect x="228" y="330" width="664" height="740"/></clipPath><g clip-path="url(#{uid})">{pic}</g>' + txt(262, 1164, cap, 60, INK, 900, "start") + '</g>')
 
 
 # ------------------------------------------------------------------------------------------------ shots (all functions of t)
+CLOSED = dict(brow_in=2, brow_out=0, eye=.08, smile=.8, open=0)
+SIP = dict(brow_in=2, brow_out=1, eye=.1, smile=.3, open=0)
+BLOW = dict(brow_in=3, brow_out=2, eye=.7, smile=0, open=.22)
+
+
 def s_wide_sip(t):
-    return on_couch(t, CONTENT, items(t, mugon=False), hold="mug", look=-.35, tilt=3, k=1.12, cx=540, cy=960)
+    l = kf(t, (0, 70), (.3, 118), (.75, 118), (1.35, 0))
+    return on_couch(t, [(0, SIP), (.85, CONTENT)], items(t, mugon=False, down=True), pose=two(l), held=cup(t, -8 * l / 118, 1 - .4 * l / 118), look=[(0, 0), (1.05, -.5)], gaze_y=0, tilt=[(0, 0), (1.05, 4)], head_dy=16 * l / 118 - kf(t, (1.2, 0), (1.6, 4), (2.1, 0)),
+                    k=kf(t, (0, 1.12), (2.1, 1.16)), cx=540, cy=960)
 
 
 def s_flicker(t):
-    return on_couch(t, "thinking", items(t, mugon=False, down=True), hold="mug", look=[(0, -.35), (2.7, -.15)], gaze_y=[(0, 0), (2.7, 1.0)], tilt=[(0, 3), (2.7, -3)], k=2.0, cx=560, cy=1000, dy=-40)
+    tap = abs(osc(t, 3.35, 4.3, 3.2))
+    return on_couch(t, [(0, CONTENT), (2.95, "thinking")], items(t, mugon=False, down=True), pose=two(kf(t, (2.1, 14), (3.1, -14))), held=cup(t, 0, 1, tap), look=[(0, -.5), (2.75, -.2)], gaze_y=[(0, 0), (2.75, 1.0)], tilt=[(0, 4), (2.95, -4)],
+                    head_dy=kf(t, (2.8, 0), (3.4, 7)), wig=osc(t, 3.2, 4.4, 2.6), k=kf(t, (2.1, 1.96), (4.2, 2.06)), cx=560, cy=1000, dy=-40)
 
 
 def s_mug(t):
     x, y, s = 540, 560, 3.3
-    b = cam(room(t) + couch(), 2.6, 560, 980) + rig(LENA, x, y, s, t, expr=CONTENT, seed="lena", pose="phone", light=-1, tilt=2) + mug(x, y + 146 * s, t, 1, .92 * s) + in_hands(x, y, s)
+    l = kf(t, (4.2, 0), (5.0, 34), (6.1, 34), (6.8, 0))
+    b = cam(room(t) + couch(), 2.6, 560, 980) + rig(LENA, x, y + kf(t, (5.0, -10), (6.0, 8)), s, t, expr=[(0, CONTENT), (4.95, CLOSED), (6.25, CONTENT), (6.75, "thinking")], seed="lena", pose=two(l), light=-1, tilt=[(0, 2), (5.0, -3), (6.7, 3)], look=[(0, 0), (6.7, .45)],
+                                                     gaze_y=[(0, .1), (6.7, 1.0)], head_dy=kf(t, (4.6, 0), (5.2, 6), (6.2, 0)), held=cup(t, -2 * l / 34))
     return finish(b, warm=.12)
 
 
 def s_pick(t):
-    return top_down(mug_top(880, 470, t, 1, 1.75) + lock(330, 330, 330, "12:40", ("No new", "messages"), 7) + big_hand(690, 900, 160, 5.2, 260, 820), warm=.08)
+    """The mug goes down, the hand moves over to the phone and brings it up to us."""
+    put = kf(t, (7.3, 1), (7.75, 0))
+    mx, my = 880 + 60 * put, 470 + 380 * put
+    up = kf(t, (9.05, 0), (9.9, 1))
+    w = 330 + 378 * up
+    px, py, rot = 330 - 124 * up, 330 - 180 * up, 7 * (1 - up)
+    lit = ramp(t, 8.55, 8.75)
+    if t < 7.95:
+        hx, hy, a = mx + 96, my + 84, 165
+    else:
+        k = kf(t, (7.95, 0), (8.5, 1))
+        hx, hy, a = 976 + (690 - 976) * k, 554 + (900 - 554) * k - 60 * math.sin(math.pi * k), 165 - 5 * k
+        hx, hy = hx + 160 * up, hy + 400 * up
+    return top_down(mug_top(mx + 400 * up, my, t, 1, 1.75 * (1 + .1 * put)) + lock(px, py, w, "12:40", ("No new", "messages"), rot, lit) + big_hand(hx, hy, a, 5.2 + 1.2 * up, 260, 820), warm=.08)
 
 
-def s_post(kind):
-    def f(t):
-        return handset(post(kind, t), t, thumb=(330, 1235), coolk=.05)
-    return f
+def s_feed(t):
+    """Three posts on one feed; each swipe is a little quicker, then the thumb just hovers."""
+    a, b = kf(t, (11.12, 0), (11.42, 1)), kf(t, (12.52, 0), (12.78, 1))
+    scroll = 1010 * (a + b)
+    inner = "".join(post(kd, t, dy=1010 * i - scroll) for i, kd in enumerate(("gym", "job", "italian")) if abs(1010 * i - scroll) < 1200)
+    ty = kf(t, (10.8, 1235), (11.1, 1150), (11.4, 800), (11.8, 1235), (12.3, 1235), (12.5, 1150), (12.75, 800), (13.1, 1225), (13.7, 1225), (14.2, 1190))
+    tx = kf(t, (11.1, 330), (11.4, 430), (11.8, 330), (12.5, 330), (12.75, 430), (13.1, 330), (14.2, 350))
+    return handset(inner, t, thumb=(tx, ty + osc(t, 14.1, 14.8, 5, 2)), coolk=.05)
 
 
 def s_react(t):
-    return on_couch(t, "worried", items(t, .7, phone=False), hold="phone", look=[(0, .1), (16.4, -.5), (17.2, .6)], gaze_y=[(0, .9), (16.4, .8)], tilt=[(0, 0), (16.4, 4)], lean=[(0, 0), (17.2, 3)], k=2.2, cx=560, cy=960, dy=-10, coolk=.10)
+    low = kf(t, (14.9, 0), (16.2, 16), (17.5, 16), (18.4, 74))
+    e = [(0, dict(brow_in=1, brow_out=1, eye=.95, smile=.15, open=0)), (15.2, "worried")]
+    return on_couch(t, e, items(t, .7, phone=False), pose=hands(kf(t, (17.0, -52), (17.6, -128)), kf(t, (17.0, 138), (17.6, 236)), 30, 126 + low), held=cell(1 - low / 90), look=[(0, .12), (15.9, -.6), (16.75, .7)], gaze_y=[(0, .9), (15.9, .75), (16.75, .8)],
+                    tilt=[(0, 3), (15.9, -4), (16.75, 4)], lean=kf(t, (16.8, 0), (17.6, 3), (18.5, 8)), head_dy=kf(t, (15.2, 12), (16.8, -6)), down=kf(t, (17.7, 0), (18.5, 26)), wig=osc(t, 16.9, 18.6, 3), k=kf(t, (14.7, 2.1), (18.5, 2.28)), cx=560, cy=960, dy=-10, coolk=.10)
 
 
 def s_open_laptop(t):
-    return on_floor(t, "thinking", items(t, .5, lap=ramp(t, 18.8, 19.6), lines=0, closed=False), look=.45, gaze_y=.7, lean=3, left=(430, 1320), right=(664, 1296), k=1.5, cx=560, cy=1130, dy=-60, coolk=.12)
+    k = kf(t, (18.75, 0), (19.55, 1))
+    pull = kf(t, (18.9, -70), (19.6, 0))
+    return on_floor(t, "thinking", items(t, .5, lap=max(.06, k) if t > 18.75 else 0, lines=0, closed=t < 19.5, bx=500 + pull), look=[(0, .3), (18.8, .55), (19.7, .4)], gaze_y=.8, lean=[(0, 0), (18.7, 5)], tilt=2, left=(430 + pull, 1320), right=(666, 1310 - 118 * math.sin(math.pi * .5 * k) * (1 - ramp(t, 19.6, 19.95)) - 14 * ramp(t, 19.6, 19.95)),
+                    k=kf(t, (18.5, 1.44), (20.1, 1.54)), cx=560, cy=1130, dy=-60, coolk=.12)
 
 
 def s_course(t):
     o = '<rect x="-60" y="1210" width="1200" height="800" fill="#4a5264"/>' + "".join(f'<rect x="{-20 + c * 112 + (r % 2) * 26}" y="{1300 + r * 104}" width="96" height="86" rx="14" fill="#6b7488"/>' for r in range(6) for c in range(-1, 11))
-    o += f'<rect x="50" y="150" width="980" height="1060" rx="36" fill="#2a2f3a"/><rect x="80" y="180" width="920" height="1000" rx="14" fill="#fffaf3"/><rect x="80" y="180" width="920" height="76" fill="#e9d7bf"/><circle cx="124" cy="218" r="12" fill="#c96f65"/><circle cx="160" cy="218" r="12" fill="#e6b75a"/><rect x="220" y="198" width="560" height="40" rx="20" fill="#fffaf3"/>'
-    o += '<rect x="130" y="300" width="820" height="380" rx="18" fill="#8ba987"/><circle cx="540" cy="490" r="72" fill="#fffaf3"/><path d="M516,450 L584,490 L516,530 Z" fill="#4f86a8"/>' + txt(130, 780, "Learn something new", 70, INK, 900, "start") + txt(130, 850, "12 weeks", 50, "#7a6a5c", 800, "start")
-    k = pop(t, 20.9, .3) if t < 21.3 else 1
-    o += scaled(f'<rect x="130" y="930" width="380" height="120" rx="60" fill="#e0552b"/>' + txt(320, 1010, "Sign up", 58, "#ffffff"), 320, 990, max(.9, k)) + '<path d="M440,1000 l0,86 l22,-20 l16,36 l18,-8 l-16,-34 l30,-2 Z" fill="#342b27" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>'
-    return top_down(o + big_hand(330, 1560, 165, 4.6, -120, 700, 1) + big_hand(760, 1590, 195, 4.6, 120, 700, -1), .12)
+    o += '<rect x="50" y="150" width="980" height="1060" rx="36" fill="#2a2f3a"/><rect x="80" y="180" width="920" height="1000" rx="14" fill="#fffaf3"/>'
+    up = 120 * (1 - kf(t, (20.1, 0), (20.4, 1)))
+    o += f'<clipPath id="crs"><rect x="80" y="180" width="920" height="1000"/></clipPath><g clip-path="url(#crs)"><g transform="translate(0,{up:.1f})"><rect x="130" y="300" width="820" height="380" rx="18" fill="#8ba987"/><circle cx="540" cy="490" r="72" fill="#fffaf3"/><path d="M516,450 L584,490 L516,530 Z" fill="#4f86a8"/>' + txt(130, 780, "Learn something new", 70, INK, 900, "start") + txt(130, 850, "12 weeks", 50, "#7a6a5c", 800, "start")
+    press = max(0, 1 - abs(t - 20.98) / .1)
+    done = t > 21.05
+    o += scaled(f'<rect x="130" y="930" width="{470 if done else 380}" height="120" rx="60" fill="{"#8ba987" if done else "#e0552b"}"/>' + txt(365 if done else 320, 1010, "Signed up!" if done else "Sign up", 58, "#ffffff"), 320, 990, 1 - .07 * press) + "</g></g>"
+    o += '<rect x="80" y="180" width="920" height="76" fill="#e9d7bf"/><circle cx="124" cy="218" r="12" fill="#c96f65"/><circle cx="160" cy="218" r="12" fill="#e6b75a"/><rect x="220" y="198" width="560" height="40" rx="20" fill="#fffaf3"/>'
+    cx, cy = kf(t, (20.35, 330), (20.85, 0)), kf(t, (20.35, -300), (20.85, 0))
+    o += f'<g transform="translate({cx:.1f},{cy:.1f})"><path d="M440,1000 l0,86 l22,-20 l16,36 l18,-8 l-16,-34 l30,-2 Z" fill="#342b27" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/></g>'
+    ty = osc(t, 20.0, 20.5, 5, 20)
+    return top_down(o + big_hand(330, 1560 + ty, 165, 4.6, -120, 700, 1) + big_hand(760 + .25 * cx, 1590 - ty + .12 * cy + 8 * press, 195, 4.6, 120, 700, -1), .12)
 
 
 def s_shoulder(t):
     """From behind and above her: she copies the gym post into her own list. The phone stands against the laptop."""
+    w = kf(t, (21.4, .1), (21.8, .5), (22.15, .5), (22.5, 1))
     o = f'<ellipse cx="260" cy="420" rx="330" ry="260" fill="url(#lamp)" opacity=".45"/><path d="M40,180 H470 L500,520 H10 Z" fill="#2a2f3a"/><path d="M62,200 H450 L474,498 H38 Z" fill="#fffaf3"/><rect x="84" y="226" width="340" height="120" rx="10" fill="#8ba987"/><rect x="84" y="376" width="240" height="22" rx="11" fill="#d9c9b2"/><rect x="84" y="420" width="130" height="44" rx="22" fill="#e0552b"/><path d="M10,520 H500 L520,690 H-10 Z" fill="#4a5264"/>'
     o += f'<g transform="translate(610,130) rotate(7) scale(.42)"><rect x="0" y="0" width="708" height="1190" rx="74" fill="#2a2f3a"/><clipPath id="osp"><rect x="22" y="22" width="664" height="1146" rx="56"/></clipPath><g clip-path="url(#osp)"><g transform="translate(-206,-150)">{post("gym", t)}</g></g></g>'
-    o += mug_top(1000, 560, t, .3, 1.2) + f'<g transform="translate(330,640) scale(.62)">{notebook_big(t, 2, x=0, y=0, rot=0, last=.55)}</g>'
-    tx, ty = 660, 850
+    o += mug_top(1000, 560, t, .3, 1.2) + f'<g transform="translate(330,640) scale(.62)">{notebook_big(t, 2, x=0, y=0, rot=0, last=w)}</g>'
+    tx, ty = 480 + 215 * w + osc(t, 21.4, 22.5, 7, 4), 850 + osc(t, 21.4, 22.5, 9, 5)
+    glance = kf(t, (21.75, 0), (21.95, 1), (22.15, 1), (22.35, 0))      # looks over at the phone, then back
     pen = f'<g transform="translate({tx},{ty}) rotate(150) scale(.8)"><path d="M0,0 L-12,-38 L12,-38 Z" fill="#e8d2b0"/><rect x="-12" y="-260" width="24" height="224" rx="6" fill="#e6b75a"/></g>'
     sh, hair = LENA["shirt"], LENA["hair"]
-    o += pen + _taper((850, 1420), (748, 1040), 250, 120, _shade(sh, -.05)) + _hand(730, 960, 3.6, LENA["skin"], 164, -1)
+    o += pen + _taper((850, 1420), (tx + 88, ty + 190), 250, 120, _shade(sh, -.05)) + _hand(tx + 70, ty + 110, 3.6, LENA["skin"], 164, -1)
     o += _taper((210, 1500), (300, 1210), 250, 120, _shade(sh, -.05)) + _hand(318, 1130, 3.6, LENA["skin"], 190, 1)
     o += f'<path d="M90,2000 C80,1640 190,1500 390,1470 H690 C890,1500 1000,1640 990,2000 Z" fill="{sh}"/><path d="M430,1480 Q540,1530 650,1480 L640,1400 H440 Z" fill="{_shade(LENA["skin"], -.06)}"/>'
-    o += f'<ellipse cx="540" cy="1290" rx="178" ry="190" fill="{hair}"/><circle cx="540" cy="1190" r="92" fill="{_shade(hair, .10)}"/><path d="M476,1180 Q540,1120 604,1180 M486,1216 Q540,1170 594,1216" stroke="{_shade(hair, .22)}" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="362" cy="1320" rx="22" ry="38" fill="{LENA["skin"]}"/><ellipse cx="718" cy="1320" rx="22" ry="38" fill="{LENA["skin"]}"/>'
+    o += f'<g transform="translate({26 * glance:.1f},{-10 * glance:.1f}) rotate({7 * glance:.2f} 540 1420)">' + f'<ellipse cx="540" cy="1290" rx="178" ry="190" fill="{hair}"/><circle cx="540" cy="1190" r="92" fill="{_shade(hair, .10)}"/><path d="M476,1180 Q540,1120 604,1180 M486,1216 Q540,1170 594,1216" stroke="{_shade(hair, .22)}" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="362" cy="1320" rx="22" ry="38" fill="{LENA["skin"]}"/><ellipse cx="718" cy="1320" rx="22" ry="38" fill="{LENA["skin"]}"/>' + '</g>'
     return top_down(o, .08)
 
 
+def write(t, *spans):
+    """How much of the current line is written: spans of (start, end) per line -> (line index, share)."""
+    for i, (a, b) in enumerate(spans):
+        if t < b or i == len(spans) - 1:
+            return i, min(1.0, max(0.0, (t - a) / (b - a)))
+
+
 def s_nobody_asked(t):
-    """The list, and next to it her silent phone."""
-    return top_down(f'<g transform="translate(-110,40)">{notebook_big(t, 4, last=.7)}</g>' + lock(800, 330, 250, "2:15", ("No new", "messages"), 6) + pen_hand(560, 880), .10)
+    """The list grows, and next to it her silent phone."""
+    i, k = write(t, (22.55, 23.2), (23.4, 24.05))
+    yy = 40 + 250 + 230 + 112 * (2 + i)
+    n = len(TASKS[2 + i])
+    x = 178 + 33 * n * k + osc(t, 22.5, 24.2, 8, 5)
+    if i == 1 and t < 23.4:
+        q = ease((t - 23.2) / .2)
+        x, yy = 178 + 33 * len(TASKS[2]) * (1 - q), yy - 112 * (1 - q)
+    lit = ramp(t, 22.6, 22.75) * (1 - ramp(t, 23.95, 24.15))
+    return top_down(f'<g transform="translate(-110,40)">{notebook_big(t, 3 + i, last=k)}</g>' + lock(800, 330, 250, "2:15", ("No new", "messages"), 6, lit) + pen_hand(x + 4, yy + 4 - .05 * (x - 540) + osc(t, 22.5, 24.2, 6, 6)), .10)
 
 
 def lid(t, top, expr, coolk=.16, eve=.45, warm=0.0, hands=True, **kw) -> str:
@@ -365,54 +484,77 @@ def lid(t, top, expr, coolk=.16, eve=.45, warm=0.0, hands=True, **kw) -> str:
 
 
 def s_almost(t):
-    """Lid halfway down ... and there it stops."""
-    return lid(t, 930, "worried", look=.12, gaze_y=1.0, tilt=5, lean=1)
+    """The lid comes down and uncovers her ... halfway it stops."""
+    top = kf(t, (24.45, 610), (25.35, 925), (25.6, 912), (26.0, 936), (26.35, 922), (26.9, 868)) + osc(t, 25.4, 26.3, 3.2, 3)
+    return lid(t, top, [(0, "tired"), (25.4, "worried")], look=[(0, 0), (24.6, -.2), (25.7, .15)], gaze_y=[(0, .8), (24.6, .2), (25.7, 1.0)], tilt=[(0, 0), (25.6, 6)], lean=1, head_dy=kf(t, (25.4, 0), (26.0, 10)))
 
 
 def s_suggest(t):
     """What stops her: one more thing she could be doing. The lid opens again."""
+    q_ = kf(t, (26.9, .52), (27.6, .52), (28.25, .84))                       # the lid opens again
+    ty = 1189 - 1210 * q_
+    click = max(0, 1 - abs(t - 27.62) / .1)
     o = '<rect x="-60" y="1130" width="1200" height="900" fill="#4a5264"/>' + "".join(f'<rect x="{-20 + c * 112 + (q % 2) * 26}" y="{1220 + q * 104}" width="96" height="86" rx="14" fill="#6b7488"/>' for q in range(7) for c in range(-1, 11))
     scr = '<rect x="80" y="180" width="920" height="1000" fill="#fffaf3"/>' + txt(130, 300, "You're in!", 84, INK, 900, "start") + txt(130, 400, "You might also like", 54, "#7a6a5c", 800, "start")
     for i, (a, c) in enumerate((("Public speaking", "#c96f65"), ("Up at 5 a.m.", "#e6b75a"), ("Speed reading", "#4f86a8"))):
         y = 450 + 230 * i
-        scr += f'<rect x="120" y="{y}" width="840" height="200" rx="24" fill="{"#f6e3b8" if i == 1 else "#f0e6d8"}"/><rect x="150" y="{y + 30}" width="180" height="140" rx="16" fill="{c}"/><path d="M222,{y + 74} l44,26 l-44,26 Z" fill="#fffaf3"/>' + txt(370, y + 122, a, 62, INK, 900, "start")
-    scr += '<path d="M800,790 l0,86 l22,-20 l16,36 l18,-8 l-16,-34 l30,-2 Z" fill="#342b27" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>'
-    o += f'<g transform="translate(0,560) scale(1,.52)"><rect x="50" y="140" width="980" height="1070" rx="36" fill="#2a2f3a"/>{scr}<rect x="80" y="180" width="920" height="420" fill="url(#lidsh)"/></g><defs><linearGradient id="lidsh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f3a" stop-opacity=".34"/><stop offset="1" stop-color="#2a2f3a" stop-opacity="0"/></linearGradient></defs>'
-    k = "".join(_taper((540 + d * 640, 1960), (540 + d * 520, 960), 300, 150, LENA["shirt"]) + _taper((540 + d * 516, 930), (540 + d * 498, 800), 118, 108, LENA["skin"])
-                + "".join(f'<rect x="{540 + d * 470 - 44}" y="{716 + 34 * q}" width="88" height="30" rx="15" fill="{_shade(LENA["skin"], -.03 * (q % 2))}"/>' for q in range(4)) for d in (-1, 1))
+        scr += f'<rect x="120" y="{y}" width="840" height="200" rx="24" fill="{"#f6d88f" if i == 1 and t > 27.35 else "#f0e6d8"}"/><rect x="150" y="{y + 30}" width="180" height="140" rx="16" fill="{c}"/><path d="M222,{y + 74} l44,26 l-44,26 Z" fill="#fffaf3"/>' + txt(370, y + 122, a, 62, INK, 900, "start")
+    scr += f'<path transform="translate({kf(t, (26.95, 60), (27.35, 0)):.1f},{kf(t, (26.95, -330), (27.35, 0)) + 8 * click:.1f})" d="M800,790 l0,86 l22,-20 l16,36 l18,-8 l-16,-34 l30,-2 Z" fill="#342b27" stroke="#ffffff" stroke-width="6" stroke-linejoin="round"/>'
+    o += f'<g transform="translate(0,{ty:.1f}) scale(1,{q_:.4f})"><rect x="50" y="140" width="980" height="1070" rx="36" fill="#2a2f3a"/>{scr}<rect x="80" y="180" width="920" height="420" fill="url(#lidsh)"/></g><defs><linearGradient id="lidsh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2f3a" stop-opacity=".34"/><stop offset="1" stop-color="#2a2f3a" stop-opacity="0"/></linearGradient></defs>'
+    k = "".join(_taper((540 + d * 640, 1960), (540 + d * 520, ty + 140 * q_ + 328), 300, 150, LENA["shirt"]) + _taper((540 + d * 516, ty + 140 * q_ + 298), (540 + d * 498, ty + 140 * q_ + 168), 118, 108, LENA["skin"])
+                + "".join(f'<rect x="{540 + d * 470 - 44}" y="{ty + 140 * q_ + 84 + 34 * q:.1f}" width="88" height="30" rx="15" fill="{_shade(LENA["skin"], -.03 * (q % 2))}"/>' for q in range(4)) for d in (-1, 1))
     return top_down(o + k, .14)
 
 
 def s_cold(t):
-    k = ramp(t, 28.3, 29.6)
+    k = ramp(t, 28.4, 29.4)
+    go = kf(t, (28.75, 0), (29.25, 1), (29.4, 1), (29.95, 0))
+    hx, hy = 870 + 420 * (1 - go), 1330 + 700 * (1 - go)
+    got = t > 29.3
+    pen = f'<g transform="translate({hx - 70 if got else 800:.1f},{hy - 75 if got else 1255:.1f}) rotate(64)"><rect x="-150" y="-9" width="300" height="18" rx="6" fill="#e6b75a"/></g>'
     b = cam(room(t, .5) + couch(), 2.3, 470, 900) + '<rect x="-100" y="900" width="1300" height="1200" fill="#b07c50"/><rect x="-100" y="900" width="1300" height="14" fill="#c4915f"/>'
     b += "".join(f'<path d="M-60,{y} q360,16 700,0 t560,0" stroke="#946339" stroke-width="5" fill="none" opacity=".35"/>' for y in (1010, 1230, 1500, 1720))
     b += f'<path d="M{-300 + 260 * k:.0f},1330 L{760 + 260 * k:.0f},960 H{1040 + 260 * k:.0f} L{120 + 260 * k:.0f},1330 Z" fill="#fff0cc" opacity=".22"/>' + laptop_flat(900, 1010, 2.3, 1) + book_flat(810, 1180, 1.9, 7)
-    return finish(b + mug(330, 1190, t, .5 * (1 - k), 4.3) + '<path d="M170,846 q160,30 320,0" stroke="#7a5240" stroke-width="7" fill="none" opacity=".7"/>' + f'<g transform="translate(800,1255) rotate(64)"><rect x="-150" y="-9" width="300" height="18" rx="6" fill="#e6b75a"/></g>' + big_hand(870, 1330, 168, 4.4, 230, 700), .20)
+    return finish(b + mug(330, 1190, t, .5 * (1 - k), 4.3) + '<path d="M170,846 q160,30 320,0" stroke="#7a5240" stroke-width="7" fill="none" opacity=".7"/>' + pen + big_hand(hx, hy, 168, 4.4, 230, 700), .20)
 
 
 def s_clock(t):
     """Her point of view: the wall opposite the couch. Four hours are gone."""
     b = defs() + f'<rect width="{W}" height="{H}" fill="{P["wall"]}"/><rect y="1500" width="{W}" height="420" fill="{P["wainscot"]}"/><rect y="1492" width="{W}" height="16" fill="{P["trim"]}"/>'
-    b += '<path d="M60,420 L820,250 V1130 L60,1330 Z" fill="#ffc27a" opacity=".45"/><path d="M430,336 L452,331 V1228 L430,1234 Z M60,850 L820,672 V694 L60,872 Z" fill="#f0d9b8"/>' + f'<circle cx="556" cy="716" r="262" fill="{INK}" opacity=".16"/>' + clock(540, 700, 240, 4 + 50 / 60 + (t - 30.6) / 3600)
-    return finish(cam(b + plant(960, 1510, t, 2.4), 1.0), .14)
+    b += f'<g transform="translate({16 * (t - 30):.1f},{-6 * (t - 30):.1f})"><path d="M60,420 L820,250 V1130 L60,1330 Z" fill="#ffc27a" opacity=".45"/><path d="M430,336 L452,331 V1228 L430,1234 Z M60,850 L820,672 V694 L60,872 Z" fill="#f0d9b8"/></g>' + f'<circle cx="556" cy="716" r="262" fill="{INK}" opacity=".16"/>' + clock(540, 700, 240, 4 + (49 + kf(t, (30.62, 0), (30.74, 1.15), (30.84, 1))) / 60)
+    return finish(cam(b + plant(960, 1510, t, 2.4), kf(t, (30, 1.0), (31.4, 1.05)), 540, 700), .14)
 
 
 def s_slump(t):
     """Table level: her cheek on her arm, and the pen still writes."""
-    x, y, s = 400, 1010, 1.9
-    b = cam(room(t, .6) + couch(), 2.5, 560, 1010, dy=-120) + rig(LENA, x, y, s, t, expr=dict(brow_in=3, brow_out=-2, eye=.42, smile=-.25, open=0), seed="lena", light=-1, pose="down", rest="down", tilt=34, lean=10, gaze_y=1.0, look=.5, head_dy=26)
+    d = kf(t, (31.3, 0), (32.1, 1))
+    x, y, s = 400, 1010 - 70 * (1 - d), 1.9
+    b = cam(room(t, .6) + couch(), 2.5, 560, 1010, dy=-120) + rig(LENA, x, y, s, t, expr=dict(brow_in=3, brow_out=-2, eye=kf(t, (32.0, .6), (32.3, .15), (32.5, .15), (32.8, .42)), smile=-.25, open=0), seed="lena", light=-1, pose="down", rest="down", tilt=12 + 22 * d, lean=3 + 7 * d, gaze_y=1.0, look=.5, head_dy=26 * d)
     b += '<rect x="-100" y="1040" width="1300" height="1000" fill="#b07c50"/><rect x="-100" y="1040" width="1300" height="14" fill="#c4915f"/>' + "".join(f'<path d="M-60,{q} q360,16 700,0 t560,0" stroke="#946339" stroke-width="5" fill="none" opacity=".35"/>' for q in (1300, 1560, 1760))
+    w = kf(t, (31.5, .1), (32.2, .55), (32.45, .55), (33.0, 1))
     b += _taper((180, 1130), (600, 1070), 150, 104, _shade(LENA["shirt"], -.06)) + _hand(650, 1064, 3.0, LENA["skin"], -96, 1)
-    b += '<path d="M520,1150 H1010 L1120,1360 H500 Z" fill="#4f86a8"/><path d="M534,1156 H1000 L1100,1346 H516 Z" fill="#fffaf3"/>' + "".join(f'<path d="M{556 - 4 * i},{1186 + 25 * i} h{190 + 40 * (i * 7 % 3)}" stroke="{INK}" stroke-width="7" stroke-linecap="round" opacity=".75"/>' for i in range(6))
-    px = 800 + 6 * math.sin(t * 8)
-    b += f'<g transform="translate({px:.1f},1306) rotate(28)"><path d="M0,0 L-9,-28 L9,-28 Z" fill="#e8d2b0"/><rect x="-9" y="-190" width="18" height="164" rx="5" fill="#e6b75a"/></g>' + _taper((1190, 1130), (930, 1210), 170, 110, _shade(LENA["shirt"], -.03)) + _hand(880, 1230, 3.0, LENA["skin"], 74, 1)
+    b += '<path d="M520,1150 H1010 L1120,1360 H500 Z" fill="#4f86a8"/><path d="M534,1156 H1000 L1100,1346 H516 Z" fill="#fffaf3"/>' + "".join(f'<path d="M{556 - 4 * i},{1186 + 25 * i} h{190 + 40 * (i * 7 % 3)}" stroke="{INK}" stroke-width="7" stroke-linecap="round" opacity=".75"/>' for i in range(5)) + f'<path d="M536,1311 h{270 * w:.0f}" stroke="{INK}" stroke-width="7" stroke-linecap="round" opacity=".75"/>'
+    px, dy = 540 + 270 * w + osc(t, 31.4, 33, 7, 4), osc(t, 31.4, 33, 9, 4)
+    b += f'<g transform="translate({px:.1f},{1306 + dy:.1f}) rotate(28)"><path d="M0,0 L-9,-28 L9,-28 Z" fill="#e8d2b0"/><rect x="-9" y="-190" width="18" height="164" rx="5" fill="#e6b75a"/></g>' + _taper((1190, 1130), (px + 130, 1210 + dy), 170, 110, _shade(LENA["shirt"], -.03)) + _hand(px + 80, 1230 + dy, 3.0, LENA["skin"], 74, 1)
     return finish(b, .20)
 
 
 def s_score(t):
     """Even rest becomes a task; and she gives the day a mark."""
-    return top_down(cam(notebook_big(t, 7, score=1) + pen_hand(812, 1290, 3.0), 1.42, 640, 1290, dy=-330), .18)
+    k = ramp(t, 32.95, 33.55)
+    sc = max(0.0, (t - 33.75) / .6) if t > 33.75 else 0.0
+    if t < 33.55:
+        px, py = 280 + 27 * len(TASKS[6]) * k, 1152
+    elif t < 33.75:
+        q = ease((t - 33.55) / .2)
+        px, py = 280 + 27 * len(TASKS[6]) + (620 - 280 - 27 * len(TASKS[6])) * q, 1152 + 150 * q
+    elif sc < .6:
+        px, py = 620 + 200 * sc / .6, 1290
+    else:
+        q = min(1, max(0, (sc - .65) / .35))
+        px, py = 600 + 220 * q, 1326
+    away = kf(t, (34.4, 0), (34.6, 1)) * 60
+    return top_down(cam(notebook_big(t, 7, last=k, score=min(1, sc)) + pen_hand(px + osc(t, 32.9, 34.4, 8, 4) + away, py + osc(t, 32.9, 34.4, 7, 5) + away, 3.0), kf(t, (33, 1.38), (34.5, 1.46)), 640, 1290, dy=-330), .18)
 
 
 def s_window(t):
@@ -422,18 +564,21 @@ def s_window(t):
     x0, y0, w, h = 150, 210, 780, 1090
     room_ = f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" fill="#e9d3b4"/><rect x="{x0}" y="960" width="{w}" height="400" fill="{P["floor"]}"/>' + clock(330, 420, 62, 4.95) + f'<rect x="600" y="330" width="240" height="640" rx="8" fill="#cdb69d"/><rect x="628" y="364" width="184" height="260" rx="6" fill="#d9c3ab"/><rect x="628" y="660" width="184" height="270" rx="6" fill="#d9c3ab"/><circle cx="822" cy="660" r="11" fill="{P["wood_dark"]}"/>'
     room_ += f'<g transform="translate(-60,0)"><ellipse cx="760" cy="960" rx="210" ry="130" fill="url(#lamp)" opacity=".8"/>' + f'<path d="M600,1040 H960 V1078 H584 Z" fill="#a8744a"/><rect x="630" y="1078" width="20" height="150" fill="{P["wood_dark"]}"/><path d="M752,1036 L764,930 H900 L912,1036 Z" fill="#2a2f3a"/><path d="M766,1026 L776,942 H888 L898,1026 Z" fill="#fff1d0"/>' + book_flat(672, 1052, .52, 7) + '</g>'
-    room_ += lena(430, 800, 1.42, t, "worried", pose="table", look=[(0, .1), (35.8, .95)], gaze_y=[(0, 0), (35.8, .55)], tilt=[(0, 0), (35.8, 5)], lean=-2)
+    room_ += lena(430 + kf(t, (35.7, -8), (36.5, 8)), 800 + kf(t, (37.0, 0), (37.5, 9)), 1.42, t, [(0, "tired"), (35.9, "worried")], pose=hands(kf(t, (34.4, -60), (35.3, -26)), 140, kf(t, (34.4, 60), (35.3, 26)), kf(t, (34.4, 140), (35.3, 128), (36.6, 128), (37.1, 118))), look=[(0, -.2), (35.75, .95), (37.35, .1)], gaze_y=[(0, -.1), (35.75, .55), (37.35, .5)], tilt=[(0, -2), (35.8, 5), (37.4, -3)], lean=kf(t, (35.7, -2), (36.4, 2)), head_dy=kf(t, (37.0, 0), (37.5, 8)))
     room_ += f'<path d="M{x0},{y0} h100 q-14,500 10,1090 h-110 Z" fill="#f0d9b8"/><path d="M{x0 + w},{y0} h-84 q12,500 -10,1090 h94 Z" fill="#f0d9b8"/>'
     b += f'<clipPath id="wi"><rect x="{x0}" y="{y0}" width="{w}" height="{h}"/></clipPath><rect x="{x0 - 34}" y="{y0 - 34}" width="{w + 68}" height="{h + 68}" rx="8" fill="{P["wood_dark"]}"/><g clip-path="url(#wi)">{room_}<path d="M{x0},{y0 + 760} L{x0 + 560},{y0} H{x0 + 700} L{x0},{y0 + 960} Z M{x0 + 330},{y0 + h} L{x0 + w},{y0 + 440} V{y0 + 520} L{x0 + 390},{y0 + h} Z" fill="#ffffff" opacity=".10"/></g>'
     b += f'<rect x="{x0}" y="{y0 + 300}" width="{w}" height="18" fill="{P["wood"]}"/><rect x="{x0 - 70}" y="{y0 + h + 30}" width="{w + 140}" height="44" rx="8" fill="#e9d7bf"/>'
-    return finish(cam(b, 1.03, 540, 760), .16)
+    return finish(cam(b, kf(t, (34.5, 1.0), (38.4, 1.12)), 540, 740), .16)
 
 
 def s_buzz(t):
-    j = 5 * math.sin(t * 60)
+    j = 6 * math.sin(t * 95) * (1.0 if 39.3 < t < 39.62 or 39.8 < t < 40.12 else 0)
+    lit = ramp(t, 39.28, 39.36)
+    up = kf(t, (41.55, 0), (42.3, 1))
+    hk = kf(t, (40.95, 0), (41.45, 1))
     o = '<g transform="rotate(8 100 1000)">' + notebook_big(t, 7, x=-240, y=330, rot=0, score=1) + '</g>'
-    o += f'<circle cx="740" cy="650" r="620" fill="url(#lamp)" opacity=".6"/><g transform="translate({j:.1f},0) rotate(7 740 680)"><rect x="560" y="340" width="360" height="680" rx="54" fill="#2a2f3a"/><rect x="578" y="358" width="324" height="644" rx="40" fill="#cfdadd"/><clipPath id="bz"><rect x="600" y="470" width="280" height="300" rx="20"/></clipPath><g clip-path="url(#bz)">{gym(460, 380)}{small(JESS, 740, 670, .46, t, "happy", pose="arms_up", held=dumbbells)}</g>' + txt(740, 440, "Jess", 62) + '<rect x="600" y="800" width="280" height="80" rx="30" fill="#fffaf3"/><rect x="630" y="832" width="180" height="16" rx="8" fill="#b9ab98"/></g>'
-    return top_down(o, .14)
+    o += f'<circle cx="740" cy="650" r="620" fill="url(#lamp)" opacity="{.6 * lit:.2f}"/><g transform="translate({j - 180 * up:.1f},{j * .4 + 40 * up:.1f}) rotate({7 * (1 - up) + j * .1:.2f} 740 680) translate(740,680) scale({1 + .75 * up:.3f}) translate(-740,-680)"><rect x="560" y="340" width="360" height="680" rx="54" fill="#2a2f3a"/><rect x="578" y="358" width="324" height="644" rx="40" fill="#cfdadd"/><clipPath id="bz"><rect x="600" y="470" width="280" height="300" rx="20"/></clipPath><g clip-path="url(#bz)">{gym(460, 380)}{small(JESS, 740, 670, .46, 1.9, "happy", pose="arms_up", held=dumbbells)}</g>' + txt(740, 440, "Jess", 62) + '<rect x="600" y="800" width="280" height="80" rx="30" fill="#fffaf3"/><rect x="630" y="832" width="180" height="16" rx="8" fill="#b9ab98"/><rect x="578" y="358" width="324" height="644" rx="40" fill="#3a4252" opacity="{1 - lit:.2f}"/></g>'
+    return top_down(o + (big_hand(880 + 120 * (1 - hk) + 60 * up, 1010 + 900 * (1 - hk) + 330 * up, 166, 5.0 + 1.4 * up, 220, 820) if hk > 0 else ""), .14)
 
 
 def bubble_row(y, s, mine, k=1.0) -> str:
@@ -442,122 +587,176 @@ def bubble_row(y, s, mine, k=1.0) -> str:
     return scaled(f'<rect x="{x}" y="{y}" width="{w}" height="116" rx="50" fill="{"#8271b5" if mine else "#e9d7bf"}"/>' + txt(x + w / 2, y + 75, s, 54, "#ffffff" if mine else INK, 800), 862 if mine else 258, y + 100, k)
 
 
-T_SEND = 47.1                           # "Nothing." on the proposed clock
+T_SEND = 47.4                           # the reply leaves while "Nothing." is being said
+DRAFT = "Working on some"
 
 
-def chat(t, draft="", asked=True) -> str:
+def draft_at(t) -> str:
+    """What stands in the text field: a better-sounding answer, deleted; then the true one."""
+    if t < 45.7:
+        return DRAFT[:round(len(DRAFT) * ramp(t, 45.02, 45.62))]
+    if t < 46.4:
+        return DRAFT[:round(len(DRAFT) * (1 - ramp(t, 45.88, 46.28)))]
+    return "Nothing."
+
+
+def chat(t) -> str:
     o = f'<rect x="228" y="172" width="664" height="170" fill="#f0e2cf"/><circle cx="312" cy="276" r="40" fill="{JESS["shirt"]}"/><circle cx="312" cy="268" r="20" fill="{JESS["skin"]}"/>' + txt(376, 296, "Jess", 58, INK, 900, "start")
-    o += bubble_row(420, "What are you up to?", False, min(1, pop(t, 42.5, .3) if t < 43 else 1)) + (bubble_row(580, "Nothing.", True, min(1, pop(t, T_SEND, .3) if t < T_SEND + .5 else 1)) if t > T_SEND else "")
+    o += bubble_row(420, "What are you up to?", False, min(1, kf(t, (42.44, 0), (42.62, 1.05), (42.72, 1)))) + (bubble_row(580, "Nothing.", True, kf(t, (T_SEND, .2), (T_SEND + .16, 1.05), (T_SEND + .26, 1))) if t > T_SEND else "")
+    if t > 48.2:                                                               # Jess is typing
+        o += scaled('<rect x="258" y="740" width="170" height="104" rx="50" fill="#e9d7bf"/>' + "".join(f'<circle cx="{304 + 39 * i}" cy="{792 - 9 * max(0, math.sin(t * 9 - i * .9)):.1f}" r="11" fill="#8a7a6a"/>' for i in range(3)), 258, 844, ramp(t, 48.2, 48.35))
     o += '<rect x="228" y="900" width="664" height="430" fill="#e9dfd2"/>' + "".join(f'<rect x="{250 + c * 64 + (24 if q % 2 else 0)}" y="{1034 + q * 72}" width="54" height="58" rx="10" fill="#fffaf3"/>' for q in range(4) for c in range(10 - q % 2))
-    o += '<rect x="250" y="916" width="532" height="92" rx="46" fill="#fffaf3"/><circle cx="838" cy="962" r="42" fill="#8271b5"/><path d="M820,980 L838,940 L856,980 L838,970 Z" fill="#ffffff"/>'
-    if t < T_SEND:
-        o += txt(284, 980, draft, 48, INK, 800, "start") + f'<rect x="{288 + len(draft) * 27.2}" y="934" width="5" height="56" fill="#e0552b"/>'
+    o += '<rect x="250" y="916" width="532" height="92" rx="46" fill="#fffaf3"/>' + scaled('<circle cx="838" cy="962" r="42" fill="#8271b5"/><path d="M820,980 L838,940 L856,980 L838,970 Z" fill="#ffffff"/>', 838, 962, 1 - .15 * max(0, 1 - abs(t - T_SEND) / .1))
+    d = draft_at(t) if 45 < t < T_SEND else ""
+    o += txt(284, 980, d, 48, INK, 800, "start") if d else ""
+    if (t * 1.7) % 1 < .6 or 45 < t < 46.3:
+        o += f'<rect x="{288 + sum(9 if c in "ilt. " else 40 if c in "Wm" else 27 for c in d):.0f}" y="934" width="5" height="56" fill="#e0552b"/>'
     return o
 
 
-def s_ask(t):
-    return handset(chat(t), t, thumb=(300, 1180), steam=0, coolk=.08)
+def s_chat(t):
+    """The three phone moments: the question, the deleted answer, the true one."""
+    if t < 44:
+        th = (kf(t, (42.3, 300), (43.0, 300), (43.5, 470)), kf(t, (42.3, 1180), (43.0, 1180), (43.5, 1110)))
+    elif t < 46.5:
+        q = osc(t, 45.0, 45.65, 7, 1)
+        th = (560 + 90 * math.sin(t * 13) * (1 if t < 45.62 else 0), 1110 + 18 * q) if t < 45.68 else (kf(t, (45.68, 560), (45.86, 790), (46.3, 790)), kf(t, (45.68, 1110), (45.86, 1220)) + osc(t, 45.86, 46.28, 9, 8))
+    else:
+        th = (kf(t, (46.9, 740), (47.36, 826), (47.6, 826), (48.1, 320)), kf(t, (46.9, 1130), (47.36, 1010), (47.6, 1030), (48.1, 1235)))
+    return handset(chat(t), t, thumb=th, steam=0, coolk=.08 - .04 * ramp(t, 47, 48))
 
 
 def standing(t, x, expr, k, cx, cy, eve=.72, coolk=0.0, warm=0.0, phone=True, dy=0.0, pose="phone_r", it=None, extra="", **kw) -> str:
     """On her feet between the couch and the table."""
     y, s = 716, .80
-    b = room(t, eve) + couch() + couch_arms() + lena(x, y, s, t, expr, full=True, pose=pose, rest="down", **kw) + (phone_held(x, y, s) if phone else "") + extra + table(it if it is not None else items(t, 0, phone=False, lap=1, lines=7))
+    b = room(t, eve) + couch() + couch_arms() + lena(x, y, s, t, expr, full=True, pose=pose, rest="down", held=cell() if phone else None, **kw) + extra + table(it if it is not None else items(t, 0, phone=False, lap=1, lines=7))
     return finish(cam(b, k, cx, cy, dy=dy), coolk, warm)
 
 
 def s_look_list(t):
-    return standing(t, 400, "thinking", 1.42, 500, 1000, coolk=.10, look=[(0, .1), (43.9, .35)], gaze_y=1.0, tilt=[(0, 0), (43.9, 7)], lean=2)
-
-
-def s_draft(t):
-    return handset(chat(t, "Working on some"), t, thumb=(600, 1090), steam=0, coolk=.06)
+    neck = kf(t, (43.75, 0), (44.35, 1))
+    p = hands(-104 + 44 * neck, 262 - 262 * neck + 6, 30, 126 + 14 * neck)
+    return standing(t, 400 + kf(t, (43.6, -10), (44.5, 6)), [(0, "calm"), (43.9, "thinking")], kf(t, (43.6, 1.38), (45, 1.46)), 500, 1000, coolk=.10, pose=p, look=[(0, .1), (43.8, .4)], gaze_y=1.0, tilt=[(0, 0), (43.9, 8)], lean=kf(t, (43.7, 0), (44.5, 3)))
 
 
 def s_hesitate(t):
-    """The real answer is hard to send: eyes off the phone, lips pressed, thumb waiting."""
-    e = dict(brow_in=5, brow_out=0, eye=.85, smile=-.12, open=0)
-    return standing(t, 400, e, 3.0, 420, 700, coolk=.05, dy=150, look=[(0, .1), (46.3, .55)], gaze_y=[(0, 1.0), (46.3, .35)], tilt=-5)
-
-
-def s_nothing(t):
-    return handset(chat(t), t, thumb=(826, 1040) if t < T_SEND + .5 else (330, 1235), steam=0, warm=.06)
+    """The real answer is hard to send: eyes off the phone, lips pressed, a small breath."""
+    e = [(0, "thinking"), (46.35, dict(brow_in=6, brow_out=0, eye=.85, smile=-.15, open=0))]
+    b = kf(t, (46.35, 0), (46.65, -7), (47.0, 3))
+    return standing(t, 400, e, kf(t, (46.3, 2.95), (47, 3.08)), 420, 700, coolk=.05, dy=150, pose=hands(-104, 262, 30, 126 + b), look=[(0, .1), (46.35, .6)], gaze_y=[(0, 1.0), (46.35, .3)], tilt=[(0, 0), (46.4, -5)], head_dy=b)
 
 
 def s_jess(t):
+    """The same gym as in her post, seen after the photo."""
     b = gym(0, 330) + '<rect x="230" y="1130" width="640" height="60" rx="26" fill="#3a3f4f"/><rect x="300" y="1190" width="34" height="210" fill="#4a5264"/><rect x="770" y="1190" width="34" height="210" fill="#4a5264"/>'
     b += dumbbells([(300, 1452), (830, 1462)], 1.0)
-    x, y, s = 550, 830, 1.0
-    b += small(JESS, x, y, s, t, [(0, "tired"), (50.9, "happy")], sit=True, pose="phone_r", rest="table", gaze_y=.8, tilt=6, head_dy=4, lean=-2)
-    b += f'<path d="M{x - 92},{y + 20} q92,54 184,0 l14,150 q-24,10 -44,2 l-10,-96 q-54,22 -106,0 l-10,96 q-20,8 -44,-2 Z" fill="#fffaf3"/>'
-    b += phone_held(x, y, s).replace(LENA["skin"], JESS["skin"]) + f'<path d="M{x + 74},{y - 150} q14,22 0,32 q-14,-10 0,-32 Z" fill="#9fd0ea"/>'
-    return finish(cam(b, 1.28, 550, 900, dy=60))
+    x, y, s = 550, 830 + kf(t, (50.6, 0), (51.1, 12)), 1.0
+    wipe = kf(t, (48.9, 1), (49.3, 1), (49.8, 0))
+    p = hands(-58 + 20 * wipe + osc(t, 48.9, 49.4, 2.4, 10), 138 - 236 * wipe, 30, 126 + 10 * wipe)
+    towel = f'<path d="M{x - 92},{y + 20} q92,54 184,0 l14,150 q-24,10 -44,2 l-10,-96 q-54,22 -106,0 l-10,96 q-20,8 -44,-2 Z" fill="#fffaf3"/>'
+    sweat = f'<path d="M{x + 74},{y - 150 + 46 * ((t - 48.9) % 1.6) / 1.6:.1f} q14,22 0,32 q-14,-10 0,-32 Z" fill="#9fd0ea" opacity="{min(1, 2 - 2 * ((t - 48.9) % 1.6) / 1.6):.2f}"/>'
+    def held(h, q):
+        return towel + cell(1, JESS["skin"])(h, q)
+    b += rig(JESS, x, y, s, t, expr=[(0, "tired"), (49.9, "happy"), (50.75, "tired"), (51.2, "happy")], light=1, sit=True, pose=p, held=held, gaze_y=[(0, .5), (49.5, .85)], tilt=[(0, -4), (49.8, 6), (50.9, 9)], head_dy=kf(t, (48.9, 0), (50.2, 4), (50.7, 0), (51.1, 14)), lean=[(0, 1), (50.6, -3)],
+             talk=(seg(11)[0], seg(11)[1]), words=WORDS, seed="jess") + sweat
+    return finish(cam(b, kf(t, (48.9, 1.24), (51.9, 1.32)), 550, 900, dy=60))
+
+
+def seg(i):
+    return SEGS[i]["start"], SEGS[i]["end"]
 
 
 def s_see_couch(t):
     """She lowers the phone and sees what Jess would give anything for: an empty couch in the sun."""
-    sun = '<path d="M470,930 L800,890 L860,1180 H560 Z" fill="#fff3cf" opacity=".34"/>'
-    y, s, x = 716, .80, 262
-    e = dict(brow_in=3, brow_out=2, eye=.95, smile=.45, open=0)
-    b = room(t, .85) + couch() + sun + couch_arms() + lena(x, y, s, t, e, full=True, pose="down", rest="down", look=.8, gaze_y=.4, tilt=5) + f'<g transform="rotate(8 {x + 108 * s} {y + 310 * s})"><rect x="{x + 88 * s}" y="{y + 262 * s}" width="{40 * s}" height="{92 * s}" rx="8" fill="#2a2f3a"/></g>' + table(items(t, 0, phone=False, lap=1, lines=7))
-    return finish(cam(b, 1.12, 540, 960), warm=.14)
+    on = kf(t, (52.2, .4), (53.2, 1))
+    sun = f'<path d="M470,930 L800,890 L860,1180 H560 Z" fill="#fff3cf" opacity="{.38 * on:.2f}"/>'
+    y, s, x = 716 + kf(t, (52.5, 0), (53.1, 5)), .80, 262
+    k = kf(t, (51.95, 0), (52.55, 1))
+    e = [(0, "calm"), (51.9, "happy"), (52.5, dict(brow_in=3, brow_out=2, eye=.95, smile=.5, open=0))]
+    b = room(t, .85) + couch() + sun + couch_arms() + lena(x, y, s, t, e, full=True, pose=hands(-104, 262, 30 + 76 * k, 126 + 138 * k), held=cell(1 - k), look=[(0, .1), (52.35, .9)], gaze_y=[(0, .9), (52.35, .45)], tilt=[(0, 0), (52.4, 6)], lean=kf(t, (52.4, 0), (53.2, 2))) + table(items(t, 0, phone=False, lap=1, lines=7))
+    return finish(cam(b, kf(t, (51.9, 1.1), (53.3, 1.18)), 540, 960), warm=.14)
 
 
 def s_close(t):
-    """Six tasks still open, and she closes it anyway."""
+    """Six tasks still open. The pencil stops above them, is laid down, and the cover closes."""
     o = notebook_big(t, 7, x=150, y=330, rot=0, score=1)
-    o += '<g filter="url(#soft)"><path d="M132,316 H948 V760 Q540,800 132,760 Z" fill="#4f86a8"/><path d="M132,730 Q540,770 948,730 V760 Q540,800 132,760 Z" fill="#6f9fbd"/></g>'
-    o += '<g transform="rotate(-70 1010 1100)"><rect x="860" y="1088" width="300" height="24" rx="8" fill="#e6b75a"/></g>'
-    return top_down(o + big_hand(640, 800, 172, 5.2, 170, 1000), warm=.12)
+    lay = kf(t, (53.45, 0), (53.8, 1))
+    c = kf(t, (53.9, 0), (54.42, 1))
+    yb = 316 + 1156 * c
+    lift = 60 * math.sin(math.pi * c)                                        # the cover comes over in a small arc
+    if c > 0:
+        o += f'<rect x="132" y="{yb:.0f}" width="816" height="{max(0, 40 * (1 - c)):.0f}" fill="{INK}" opacity=".14"/><path d="M132,316 H948 L{948 + lift * .5:.1f},{yb:.1f} Q540,{yb + 10 + lift * .3:.1f} {132 - lift * .5:.1f},{yb:.1f} Z" fill="{mix("#6f9fbd", "#4f86a8", c)}"/>'
+        if c > .55:
+            o += f'<g opacity="{(c - .55) / .45:.2f}"><rect x="132" y="316" width="58" height="{yb - 316:.0f}" fill="#3d6c8a"/></g>'
+    px, py = 640 + 370 * lay, 860 + 260 * lay
+    pen = f'<g transform="translate({px:.1f},{py:.1f}) rotate({143 - 33 * lay:.1f})"><path d="M0,-150 L-12,-112 L12,-112 Z" fill="#e8d2b0" transform="translate(0,150)"/><rect x="-12" y="-300" width="24" height="264" rx="6" fill="#e6b75a"/></g>'
+    if t < 53.85:
+        hx, hy = px + 120 - 20 * lay, py + 150
+    else:
+        g = kf(t, (53.85, 0), (53.98, 1))
+        hx, hy = 1110 + (640 - 1110) * g, 1270 + (yb + 60 - 1270) * g if g < 1 else yb + 50
+    return top_down(o + pen + big_hand(hx, hy, 165, 5.0, 200, 1000), warm=.12)
 
 
 def s_lid_closed(t):
     """Same frame as shot 13; this time the lid goes all the way down."""
-    e = dict(brow_in=2, brow_out=1, eye=.7, smile=.5, open=0)
-    return lid(t, 1236, e, 0, .85, .16, look=0, gaze_y=.9, tilt=3)
+    top = kf(t, (54.5, 800), (55.05, 1240))
+    return lid(t, top, [(0, "calm"), (54.95, dict(brow_in=2, brow_out=1, eye=.75, smile=.55, open=0))], 0, .85, .16, look=[(0, 0), (55.1, -.1)], gaze_y=[(0, .9), (55.1, .3)], tilt=[(0, 0), (55.0, 4)], head_dy=kf(t, (55.0, -3), (55.4, 6)))
 
 
 def s_pour(t):
     """The same mug, fresh coffee."""
     b = defs() + f'<rect width="{W}" height="{H}" fill="#eadbc4"/>' + "".join(f'<path d="M0,{y} H{W}" stroke="#d9c3ab" stroke-width="5"/>' for y in range(100, 1100, 150)) + "".join(f'<path d="M{x + (75 if j % 2 else 0)},{100 + 150 * j} v150" stroke="#d9c3ab" stroke-width="5"/>' for j in range(6) for x in range(0, 1150, 150))
     b += '<path d="M0,250 L620,60 V760 L0,980 Z" fill="#ffc27a" opacity=".28"/><rect y="1040" width="1080" height="900" fill="#96745a"/><rect y="1040" width="1080" height="20" fill="#b08a6c"/>'
-    b += '<path d="M448,408 C484,520 474,740 476,930 H504 C506,740 512,520 474,398 Z" fill="#5c3a2a"/>' + mug(490, 1230, t, 1, 3.6)
-    b += '<g transform="rotate(-32 760 420)"><path d="M560,300 L500,250 L600,250 Z" fill="#e8f1f4"/><path d="M590,240 H920 L960,620 Q960,660 920,660 H600 Q560,660 560,620 Z" fill="#dce8ec"/><path d="M572,430 H940 L960,620 Q960,660 920,660 H600 Q560,660 560,620 Z" fill="#5c3a2a"/><rect x="580" y="214" width="350" height="44" rx="14" fill="#2a2f3a"/><path d="M940,290 q130,0 130,130 q0,130 -112,130" stroke="#2a2f3a" stroke-width="40" fill="none"/></g>'
-    b += _taper((1230, 330), (1030, 250), 190, 130, LENA["shirt"]) + _taper((1010, 240), (950, 212), 112, 100, LENA["skin"])
-    return finish(b, warm=.14)
+    on, off = ramp(t, 55.55, 55.72), ramp(t, 56.55, 56.7)
+    y0, y1 = 408 + 540 * off, 408 + 522 * on
+    if on > 0 and off < 1:
+        w = 1 + .12 * math.sin(t * 40)
+        b += f'<clipPath id="strm"><rect x="300" y="{y0:.0f}" width="400" height="{max(0, y1 - y0):.0f}"/></clipPath><path clip-path="url(#strm)" d="M448,408 C484,520 474,740 476,930 H{476 + 28 * w:.1f} C506,740 512,520 474,398 Z" fill="#5c3a2a"/>'
+    b += mug(490, 1230, t, .25 + .75 * ramp(t, 55.8, 56.6), 3.6)
+    rot = kf(t, (55.4, -20), (55.62, -32), (56.45, -32), (56.8, -6))
+    b += f'<g transform="translate(0,{kf(t, (56.45, 0), (57, -70)):.1f}) rotate({rot:.1f} 760 420)"><path d="M560,300 L500,250 L600,250 Z" fill="#e8f1f4"/><path d="M590,240 H920 L960,620 Q960,660 920,660 H600 Q560,660 560,620 Z" fill="#dce8ec"/><path d="M572,{430 + 60 * ramp(t, 55.6, 56.6):.0f} H944 L960,620 Q960,660 920,660 H600 Q560,660 560,620 Z" fill="#5c3a2a"/><rect x="580" y="214" width="350" height="44" rx="14" fill="#2a2f3a"/><path d="M940,290 q130,0 130,130 q0,130 -112,130" stroke="#2a2f3a" stroke-width="40" fill="none"/>'
+    b += _taper((1300, 470), (1110, 400), 190, 130, LENA["shirt"]) + _taper((1090, 392), (1040, 360), 112, 100, LENA["skin"]) + "</g>"
+    return finish(cam(b, kf(t, (55.4, 1.0), (57, 1.05)), 500, 1000), warm=.14)
 
 
 def s_sink(t):
-    """Back on the couch: she drinks it, hot."""
-    def held(h, s):
-        return f'<g transform="rotate(-9 {CX} {CY - 40 * s})">{mug(CX + 4, CY + 6 * s, t, .9, .86 * s)}</g>'
-    e = dict(brow_in=2, brow_out=1, eye=.1, smile=.6, open=0)
-    return on_couch(t, e, items(t, mugon=False, lap=0, down=True), pose="chin_r", rest="table", held=held, look=0, tilt=-4, head_dy=2, k=1.9, cx=560, cy=1000, dy=-30, eve=.9, warm=.20)
+    """Back on the couch: she blows on it, and drinks it, hot."""
+    l = kf(t, (57.0, 20), (57.35, 72), (57.85, 72), (58.2, 118), (58.95, 118), (59.5, 10))
+    return on_couch(t, [(0, CONTENT), (57.3, BLOW), (57.95, SIP), (59.0, CLOSED)], items(t, mugon=False, down=True), pose=two(l), held=cup(t, -9 * max(0, l - 72) / 46, 1 - .4 * l / 118), look=0, tilt=[(0, 0), (59.1, 5)], head_dy=16 * max(0, l - 40) / 78 + kf(t, (59.1, 0), (59.6, 8)),
+                    k=kf(t, (57, 1.86), (59.6, 1.95)), cx=560, cy=1000, dy=-30, eve=.9, warm=.20)
 
 
 def s_wide_evening(t):
     """The frame of shot 1. Another post lights the phone; she glances, and lets it go dark by itself."""
-    lit = ramp(t, 60.6, 60.9) * (1 - ramp(t, 62.4, 62.9))
-    return on_couch(t, CONTENT, items(t, mugon=False, lit=lit), hold="mug", look=[(0, -.35), (61.0, -.25), (62.2, -.5)], gaze_y=[(0, 0), (61.0, 1.0), (62.2, 0)], tilt=4, k=1.12, cx=540, cy=960, eve=1.0, warm=.30)
+    lit = ramp(t, 60.7, 60.85) * (1 - ramp(t, 62.75, 63.2))
+    return on_couch(t, CONTENT, items(t, mugon=False, lit=lit), pose=two(kf(t, (59.6, 8), (61.0, 0), (62.6, 0), (63.4, 22))), held=cup(t), look=[(0, -.5), (60.95, -.25), (61.85, -.55)], gaze_y=[(0, 0), (60.95, 1.0), (61.85, -.05)], tilt=[(0, 4), (60.95, 0), (61.9, 5)], head_dy=kf(t, (62, 0), (62.8, 4)),
+                    k=kf(t, (59.6, 1.12), (63.7, 1.17)), cx=540, cy=960, eve=1.0, warm=.30)
 
 
 def s_last(t):
-    e = dict(brow_in=2, brow_out=0, eye=.08, smile=.8, open=0)
-    return on_couch(t, e, items(t, mugon=False, down=True), hold="mug", look=-.1, tilt=7, head_dy=5, k=2.7, cx=560, cy=940, dy=0, eve=1.0, warm=.32)
+    return on_couch(t, [(0, CONTENT), (64.35, CLOSED)], items(t, mugon=False), pose=two(kf(t, (63.7, 22), (64.8, 4))), held=cup(t), look=[(0, -.5), (64.3, -.1)], tilt=[(0, 4), (64.4, 8)], head_dy=kf(t, (64.2, 0), (65.2, 9)), down=kf(t, (64.2, 0), (65.4, 8)), k=kf(t, (63.7, 2.6), (66.5, 2.76)), cx=560, cy=940, eve=1.0, warm=.32)
 
 
-# (name, start, end, still time, drawing). Times are on the PROPOSED clock: the recorded voice, unchanged, with four longer
-# silences: +1.0 s before "Her coffee goes cold", +0.8 after it, +1.2 before "Nothing.", +0.6 after "I'm so jealous." (66.5 s).
+# (name, start, end, still time, drawing), on the narration clock (script_v003: the approved longer pauses)
 SHOTS = [
-    ("01 wide", 0.0, 2.1, 1.0, s_wide_sip), ("02 medium", 2.1, 4.2, 3.6, s_flicker), ("03 close", 4.2, 7.3, 6.0, s_mug), ("04 insert", 7.3, 9.9, 8.8, s_pick),
-    ("05 phone", 9.9, 11.3, 10.8, s_post("gym")), ("06 phone", 11.3, 12.7, 12.0, s_post("job")), ("07 phone", 12.7, 14.7, 13.6, s_post("italian")), ("08 close", 14.7, 18.5, 16.9, s_react),
-    ("09 medium", 18.5, 20.1, 19.7, s_open_laptop), ("10 insert", 20.1, 21.3, 21.2, s_course), ("11 shoulder", 21.3, 22.5, 22.2, s_shoulder), ("12 insert", 22.5, 24.2, 23.8, s_nobody_asked),
-    ("13 low", 24.2, 26.9, 26.0, s_almost), ("14 insert", 26.9, 28.3, 27.6, s_suggest), ("15 close", 28.3, 30.0, 28.8, s_cold), ("16 her view", 30.0, 31.4, 30.8, s_clock),
-    ("17 low", 31.4, 33.0, 32.2, s_slump), ("18 insert", 33.0, 34.5, 34.2, s_score), ("19 outside", 34.5, 38.4, 37.2, s_window), ("20 insert", 38.4, 42.3, 40.2, s_buzz),
-    ("21 phone", 42.3, 43.6, 43.2, s_ask), ("22 standing", 43.6, 45.0, 44.6, s_look_list), ("23 phone", 45.0, 46.1, 45.7, s_draft), ("24 close", 46.1, 47.0, 46.8, s_hesitate),
-    ("25 phone", 47.0, 49.3, 48.6, s_nothing), ("26 medium", 49.3, 52.2, 51.4, s_jess), ("27 wide", 52.2, 53.4, 53.0, s_see_couch), ("28 insert", 53.4, 54.5, 54.0, s_close),
-    ("29 low", 54.5, 55.4, 55.2, s_lid_closed), ("30 insert", 55.4, 57.0, 56.2, s_pour), ("31 medium", 57.0, 59.6, 58.4, s_sink), ("32 wide", 59.6, 63.7, 61.6, s_wide_evening), ("33 close", 63.7, 66.5, 65.2, s_last),
+    ("01 wide", 0.0, 2.1, 1.7, s_wide_sip), ("02 medium", 2.1, 4.2, 3.6, s_flicker), ("03 close", 4.2, 7.3, 6.0, s_mug), ("04 insert", 7.3, 9.9, 8.8, s_pick),
+    ("05 phone", 9.9, 11.3, 10.8, s_feed), ("06 phone", 11.3, 12.7, 12.2, s_feed), ("07 phone", 12.7, 14.7, 13.6, s_feed), ("08 close", 14.7, 18.5, 16.9, s_react),
+    ("09 medium", 18.5, 20.1, 19.4, s_open_laptop), ("10 insert", 20.1, 21.3, 20.9, s_course), ("11 shoulder", 21.3, 22.5, 22.4, s_shoulder), ("12 insert", 22.5, 24.2, 23.8, s_nobody_asked),
+    ("13 low", 24.2, 26.9, 26.0, s_almost), ("14 insert", 26.9, 28.3, 27.6, s_suggest), ("15 close", 28.3, 30.0, 29.3, s_cold), ("16 her view", 30.0, 31.4, 30.8, s_clock),
+    ("17 low", 31.4, 32.9, 32.6, s_slump), ("18 insert", 32.9, 34.6, 34.4, s_score), ("19 outside", 34.6, 38.4, 36.6, s_window), ("20 insert", 38.4, 42.3, 40.2, s_buzz),
+    ("21 phone", 42.3, 43.6, 43.2, s_chat), ("22 standing", 43.6, 45.0, 44.6, s_look_list), ("23 phone", 45.0, 46.3, 45.7, s_chat), ("24 close", 46.3, 47.0, 46.8, s_hesitate),
+    ("25 phone", 47.0, 48.9, 48.6, s_chat), ("26 medium", 48.9, 51.9, 50.4, s_jess), ("27 wide", 51.9, 53.3, 53.0, s_see_couch), ("28 insert", 53.3, 54.5, 54.15, s_close),
+    ("29 low", 54.5, 55.4, 55.2, s_lid_closed), ("30 insert", 55.4, 57.0, 56.2, s_pour), ("31 medium", 57.0, 59.6, 58.5, s_sink), ("32 wide", 59.6, 63.7, 61.4, s_wide_evening), ("33 close", 63.7, 66.6, 65.6, s_last),
 ]
+
+
+def film(t) -> str:
+    """The whole Short at time t. Scenes overlap in the editor; both sides draw this same picture, so its crossfades are invisible."""
+    for _, a, b, _, f in SHOTS:
+        if t < b - 1e-4:
+            return f(max(t, a))
+    return SHOTS[-1][4](t)
 
 
 def board(out: Path, lo=1, hi=99, cols=3, cw=460) -> Path:
@@ -587,7 +786,29 @@ def board(out: Path, lo=1, hi=99, cols=3, cw=460) -> Path:
     return out
 
 
+def strip(out: Path, t0: float, t1: float, n=24, cols=8, cw=230) -> Path:
+    """Frames of film(t) in time order, to check movement."""
+    import tempfile
+
+    from PIL import Image, ImageDraw
+
+    from modules.illustration_kit import render_svg
+    ts = [t0 + (t1 - t0) * i / (n - 1) for i in range(n)]
+    ch = cw * 16 // 9
+    sheet = Image.new("RGB", (cols * (cw + 6), -(-n // cols) * (ch + 6)), "#ffffff")
+    with tempfile.TemporaryDirectory() as td:
+        with ThreadPoolExecutor(4) as ex:
+            files = list(ex.map(lambda k: render_svg(film(ts[k]), Path(td) / f"{k}.png", 540, 960), range(n)))
+        for k, f in enumerate(files):
+            im = Image.open(f).convert("RGB").resize((cw, ch), Image.LANCZOS)
+            ImageDraw.Draw(im).text((6, 4), f"{ts[k]:.2f}", fill="#d00000")
+            sheet.paste(im, ((k % cols) * (cw + 6), (k // cols) * (ch + 6)))
+    sheet.save(out)
+    return Path(out)
+
+
 if __name__ == "__main__":
-    if sys.argv[1:2] != ["board"]:
-        raise SystemExit(__doc__)
-    print(board(Path(sys.argv[2]), *(int(v) for v in sys.argv[3:5])))
+    if sys.argv[1:2] == ["board"]:
+        print(board(Path(sys.argv[2]), *(int(v) for v in sys.argv[3:5])))
+    elif sys.argv[1:2] == ["strip"]:
+        print(strip(Path(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4]), *(int(v) for v in sys.argv[5:6])))
