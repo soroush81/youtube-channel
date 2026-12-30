@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat 2026-12-30: 'عالی', text and recording up to about 440 credits)",
+      "at": "2026-12-30T19:17:32+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-doing-nothing/scripts/script_v002.md",
+      "sha256": "e78af24b5f7c1a240290de2ac9da05fc3b31ceb5b830f7caeb32bcb47924dd05",
+      "notes": ""
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat 2026-12-30: 'عالی', text and recording up to about 440 credits)",
+      "at": "2026-12-30T19:17:32+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-doing-nothing/scripts/script_v002.md",
+      "sha256": "e78af24b5f7c1a240290de2ac9da05fc3b31ceb5b830f7caeb32bcb47924dd05",
+      "notes": "",
+      "event": "approved"
+    }
+  ]
+}
