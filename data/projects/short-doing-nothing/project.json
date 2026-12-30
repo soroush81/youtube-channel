@@ -121,6 +121,28 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-doing-nothing/exports/short-doing-nothing_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-30T20:28:41+00:00",
+      "stage": "SUBTITLES",
+      "event": "28 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-30T20:28:45+00:00",
+      "stage": "VISUALS",
+      "event": "15 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-doing-nothing/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-30T20:30:32+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-doing-nothing_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-30T20:30:39+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-doing-nothing/exports/short-doing-nothing_final_9x16.mp4"
     }
   ],
   "narration_tempo": 1.18,
