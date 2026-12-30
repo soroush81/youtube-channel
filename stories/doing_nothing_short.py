@@ -860,8 +860,8 @@ def sound() -> Path:
         for a, b in spans:
             g = np.maximum(g, np.clip(np.minimum((tt - a) / f, (b - tt) / f), 0, 1))
         return g
-    m = music_bed(71.9, [(0, "warm"), (9.9, "quiet"), (18.5, "tense"), (28.3, "quiet"), (38.4, "tense"), (47.4, "quiet"), (53.3, "end")], bpm=70, seed=11)[:n]
-    m = m * (1 - .94 * gate([(28.0, 31.8), (43.6, 47.7)], .7)) * (1 - .4 * gate([(9.8, 28.0)], .8)) * np.clip((END - tt) / 1.4, 0, 1)
+    m = music_bed(71.9, [(0, "warm"), (9.9, "quiet"), (18.5, "tense"), (28.3, "quiet"), (38.4, "tense"), (47.4, "quiet"), (53.3, "end")], bpm=70, seed=7)[:n]
+    m = m * (1 - .94 * gate([(28.0, 31.8), (43.6, 47.7)], .7)) * (1 - .4 * gate([(-1, 28.0)], .8)) * np.clip((END - tt) / 1.4, 0, 1)
     ns = rng.normal(0, 1, n).astype(np.float32)
     amb = _lp(ns, .03) * .09 * gate([(0, 9.9), (14.7, 47.0), (51.9, END + 1)], .3)
     amb += (_lp(ns, .10) - _lp(ns, .02)) * .035 * gate([(48.9, 51.9)], .12)                                    # the gym is busier than home
@@ -893,7 +893,7 @@ def sound() -> Path:
         x = rng.normal(0, 1, int(.05 * SR)) * np.exp(-np.arange(int(.05 * SR)) / SR / .005)
         put(k, _lp(x.astype(np.float32), .30 if round(k) % 2 else .22), .16 if k < 31.4 else .07 if k < 34.6 else .0)
         k += 1
-    put(39.3, sfx("buzz"), .45)                                                                                # two pulses, like in the picture
+    put(39.3, sfx("buzz"), .34)                                                                                # two pulses, like in the picture
     put(42.46, sfx("pop"), .55)
     for i in range(len(DRAFT)):
         put(45.03 + .6 * i / len(DRAFT), sfx("tap", 50 + i), .55)
