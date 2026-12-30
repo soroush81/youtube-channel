@@ -1,7 +1,7 @@
 # Channel status (updated 2026-12-20; all branches merged into claude/magical-carson-scm4fh)
 
 - **Short `short-doing-nothing` (2026-12-30, "Why You Feel Guilty Doing Nothing"):** script, recording (375 credits, 66.5 s) and storyboard v2 approved ("خوبه"); full animation in
-  `stories/doing_nothing_short.py` (33 shots, one clip per paragraph, script v004 = image directives only); final render waits for the owner's approval. Not scheduled yet (after 7 January).
+  `stories/doing_nothing_short.py` (33 shots, one clip per paragraph, script v004 = image directives only); final QC PASS, approved (2026-12-30: asked for title, description and tags), upload package ready; proposed Tue 12 January 2027, 02:00 NL.
 - **Short `short-nothing-important` (2026-12-30):** art direction and palette approved by the owner. Script v003, 17 animated scenes, original sound bed and a captioned
   preview without voices are done (`stories/nothing_important_short.py`; plan and QC in `responses/`). Script v004 (v003 words, longer pauses) and second visual polish done. Recorded (Annie, Danielle, Julie as Mom; 76 s, 431 credits). Audio approved ("خوبه"). Final video rendered with real timing, QC PASS (76 s). **Uploaded by the owner, scheduled for Thu 7 Jan 2027** ("اپلود کردمش برا هفت ژانویه"). Open: pin the comment on 7 Jan, numbers on 10 Jan, title search check. After the
   recording, re-render: scenes take their timing from `audio/manifest.json`.

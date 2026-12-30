@@ -20,7 +20,7 @@
     "created_at": "2026-12-30T19:00:00+00:00",
     "similar_to": []
   },
-  "stage": "FINAL_QC",
+  "stage": "FINAL_APPROVED",
   "created_at": "2026-12-30T19:05:31+00:00",
   "history": [
     {
@@ -143,6 +143,11 @@
       "stage": "FINAL_QC",
       "event": "PASS",
       "video": "/home/user/youtube-channel/data/projects/short-doing-nothing/exports/short-doing-nothing_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-30T20:50:37+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (chat, 2026-12-30: 'عنوان و دیسکریپشن و تگاشو بده', in answer to: do you approve this version so I prepare title, description, tags and upload guide?)"
     }
   ],
   "narration_tempo": 1.18,

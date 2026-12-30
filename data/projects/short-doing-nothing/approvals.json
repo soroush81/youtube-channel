@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-doing-nothing/scripts/script_v004.md",
       "sha256": "91587c14b54c1a1e03ee650e8d8e7d7e0e69b8054231189612c8b756241cbce7",
       "notes": "v004 = v003 plus image directives for the animated clips; spoken words and pauses identical."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (chat, 2026-12-30: 'عنوان و دیسکریپشن و تگاشو بده', in answer to: do you approve this version so I prepare title, description, tags and upload guide?)",
+      "at": "2026-12-30T20:50:37+00:00",
+      "artifact": "data/projects/short-doing-nothing/exports/short-doing-nothing_final_9x16.mp4",
+      "sha256": "2b837ddf0aac4d9abb7aa59f593eb72ca5b2fb81e86be4b25b32fe9b33a59221",
+      "notes": ""
     }
   },
   "log": [
@@ -35,6 +43,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/short-doing-nothing/scripts/script_v004.md",
       "sha256": "91587c14b54c1a1e03ee650e8d8e7d7e0e69b8054231189612c8b756241cbce7",
       "notes": "v004 = v003 plus image directives for the animated clips; spoken words and pauses identical.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (chat, 2026-12-30: 'عنوان و دیسکریپشن و تگاشو بده', in answer to: do you approve this version so I prepare title, description, tags and upload guide?)",
+      "at": "2026-12-30T20:50:37+00:00",
+      "artifact": "data/projects/short-doing-nothing/exports/short-doing-nothing_final_9x16.mp4",
+      "sha256": "2b837ddf0aac4d9abb7aa59f593eb72ca5b2fb81e86be4b25b32fe9b33a59221",
+      "notes": "",
       "event": "approved"
     }
   ]
