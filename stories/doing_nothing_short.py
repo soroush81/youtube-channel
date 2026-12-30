@@ -64,6 +64,9 @@ def _free_arms(pose, x, y, s, t=0.0, swing=0.0, rest="table"):
     out = []
     for d, hx, hy in ((-1, v[0], v[1]), (1, v[2], v[3])):
         S, hand = (x + d * 92 * s, y + 34 * s), (x + hx * s, y + hy * s)
+        if d < 0 and len(v) > 4:                                       # elbow given too (arm_swing)
+            out.append((S, (x + v[4] * s, y + v[5] * s), hand))
+            continue
         el, hand = _ch.solve_elbow(*S, *hand, x + d * 190 * s, y + 150 * s, s, (128 * s, 112 * s))
         out.append((S, el, hand))
     return out
@@ -74,6 +77,19 @@ _ch.arms_for = _free_arms
 
 def hands(lx, ly, rx, ry) -> str:
     return f"@{lx:.2f},{ly:.2f},{rx:.2f},{ry:.2f}"
+
+
+def arm_swing(h0, h1, k, rx, ry) -> str:
+    """Pose whose left hand goes h0 -> h1 by turning shoulder and elbow, the forearm passing in front of the body: the elbow never jumps."""
+    S, U, F = (-92.0, 34.0), _ch.UPPER, _ch.FORE
+    ang = []
+    for h in (h0, h1):
+        c = [_ch.solve_elbow(*S, *h, S[0] + q, S[1] + 60, 1.0) for q in (-300, 300)]
+        (ex, ey), (hx, hy) = min(c, key=lambda e: e[0][0])                # the solution with the elbow away from the body
+        ang.append((math.degrees(math.atan2(ey - S[1], ex - S[0])) % 360, math.degrees(math.atan2(hy - ey, hx - ex))))
+    u, w = (math.radians(p + (q - p) * k) for p, q in zip(*ang))
+    e = (S[0] + U * math.cos(u), S[1] + U * math.sin(u))
+    return f"@{e[0] + F * math.cos(w):.2f},{e[1] + F * math.sin(w):.2f},{rx:.2f},{ry:.2f},{e[0]:.2f},{e[1]:.2f}"
 
 
 # ------------------------------------------------------------------------------------------------ the apartment
@@ -580,7 +596,7 @@ def s_buzz(t):
     hk = kf(t, (40.95, 0), (41.45, 1))
     o = '<g transform="rotate(8 100 1000)">' + notebook_big(t, 7, x=-240, y=330, rot=0, score=1) + '</g>'
     o += f'<circle cx="740" cy="650" r="620" fill="url(#lamp)" opacity="{.6 * lit:.2f}"/><g transform="translate({j - 180 * up:.1f},{j * .4 + 40 * up:.1f}) rotate({7 * (1 - up) + j * .1:.2f} 740 680) translate(740,680) scale({1 + .75 * up:.3f}) translate(-740,-680)"><rect x="560" y="340" width="360" height="680" rx="54" fill="#2a2f3a"/><rect x="578" y="358" width="324" height="644" rx="40" fill="#cfdadd"/><clipPath id="bz"><rect x="600" y="470" width="280" height="300" rx="20"/></clipPath><g clip-path="url(#bz)">{gym(460, 380)}{small(JESS, 740, 670, .46, 1.9, "happy", pose="arms_up", held=dumbbells)}</g>' + txt(740, 440, "Jess", 62) + f'<rect x="600" y="800" width="280" height="80" rx="30" fill="#fffaf3"/><rect x="630" y="832" width="180" height="16" rx="8" fill="#b9ab98"/><rect x="578" y="358" width="324" height="644" rx="40" fill="#3a4252" opacity="{1 - lit:.2f}"/></g>'
-    return top_down(o + (big_hand(880 + 120 * (1 - hk) + 60 * up, 1010 + 900 * (1 - hk) + 330 * up, 166, 5.0 + 1.4 * up, 220, 820) if hk > 0 else ""), .14)
+    return top_down("<g transform=\"translate(0,-150)\">" + o + (big_hand(880 + 120 * (1 - hk) + 60 * up, 1010 + 900 * (1 - hk) + 330 * up, 166, 5.0 + 1.4 * up, 220, 820) if hk > 0 else "") + "</g>", .14)
 
 
 def bubble_row(y, s, mine, k=1.0) -> str:
@@ -637,7 +653,7 @@ def standing(t, x, expr, k, cx, cy, eve=.72, coolk=0.0, warm=0.0, phone=True, dy
 
 def s_look_list(t):
     neck = kf(t, (43.75, 0), (44.35, 1))
-    p = hands(-104 + 32 * neck, 268 - 332 * neck, 30, 126 + 14 * neck)
+    p = arm_swing((-104, 262), (-72, -64), neck, 30, 126 + 14 * neck)
     return standing(t, 400 + kf(t, (43.6, -10), (44.5, 6)), [(0, "calm"), (43.9, "thinking")], kf(t, (43.6, 1.38), (45, 1.46)), 500, 1000, coolk=.10, pose=p, look=[(0, .1), (43.8, .4)], gaze_y=1.0, tilt=[(0, 0), (43.9, 8)], lean=kf(t, (43.7, 0), (44.5, 3)))
 
 
@@ -654,7 +670,7 @@ def s_jess(t):
     b += dumbbells([(300, 1452), (830, 1462)], 1.0)
     x, y, s = 550, 830 + kf(t, (50.6, 0), (51.1, 12)), 1.0
     wipe = kf(t, (48.9, 1), (49.3, 1), (49.8, 0))
-    p = hands(-58 + 4 * wipe + osc(t, 48.9, 49.4, 2.4, 10), 138 - 274 * wipe, 30, 126 + 10 * wipe)
+    p = arm_swing((-58, 138), (-54 + osc(t, 48.9, 49.35, 2.4, 10), -136), wipe, 30, 126 + 10 * wipe)
     towel = f'<path d="M{x - 92},{y + 20} q92,54 184,0 l14,150 q-24,10 -44,2 l-10,-96 q-54,22 -106,0 l-10,96 q-20,8 -44,-2 Z" fill="#fffaf3"/>'
     sweat = f'<path d="M{x + 74},{y - 150 + 46 * ((t - 48.9) % 1.6) / 1.6:.1f} q14,22 0,32 q-14,-10 0,-32 Z" fill="#9fd0ea" opacity="{min(1, 2 - 2 * ((t - 48.9) % 1.6) / 1.6):.2f}"/>'
     def held(h, q):
@@ -697,7 +713,7 @@ def s_close(t):
     else:
         g = kf(t, (53.85, 0), (53.98, 1))
         hx, hy = 1110 + (640 - 1110) * g, 1270 + (yb + 60 - 1270) * g if g < 1 else yb + 50
-    return top_down(o + pen + big_hand(hx, hy, 165, 5.0, 200, 1000), warm=.12)
+    return top_down('<g transform="translate(0,-150)">' + o + pen + big_hand(hx, hy, 165, 5.0, 200, 1000) + "</g>", warm=.12)
 
 
 def s_lid_closed(t):
