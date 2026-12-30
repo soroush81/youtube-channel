@@ -252,6 +252,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 WORD_YELLOW = "&H003BC3F5&"          # #F5C33B (ASS is BGR)
 
 
+WORD_CREAM, WORD_KEY = "&HDDEBF3&", "&H8EB4F0&"      # #F3EBDD, #F0B48E (soft terracotta): used when words carry "hl"
+
+
 def word_groups(words: list[dict], max_words: int = 3, max_chars: int = 18) -> list[list[dict]]:
     """Groups of 1-3 spoken words; never across a sentence end or a paragraph."""
     groups, cur = [], []
@@ -325,6 +328,10 @@ def word_caption_events(words: list[dict], key_lines: list | None = None, lift_a
             continue
         # the same words are already on screen as a key line: don't say them twice (owner, 2026-12-19)
         if gt and any(gt in kt and g[0]["start"] < k1 and g_end > k0 for k0, k1, kt in keys):
+            continue
+        if "hl" in g[0]:                                    # story asks for calm captions: cream, only key phrases coloured, no pop
+            parts = [(f"{{\\c{WORD_KEY}}}{_ass_escape(x['text'])}{{\\c{WORD_CREAM}}}" if x.get("hl") else _ass_escape(x["text"])) for x in g]
+            ev.append(f"Dialogue: 0,{_ass_time(g[0]['start'])},{_ass_time(g_end)},Word,,0,0,0,,{{\\c{WORD_CREAM}}}{' '.join(parts)}")
             continue
         for wi, w in enumerate(g):
             st = w["start"]

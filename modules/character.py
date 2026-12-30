@@ -264,6 +264,9 @@ def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0, 
     fx = look * 7 * s                                    # features shift a little when the head turns
     out = [f'<ellipse cx="{hx + fx - 36 * s}" cy="{hy + 22 * s}" rx="{11 * s}" ry="{7 * s}" fill="#e8907e" opacity="0.38"/>',
            f'<ellipse cx="{hx + fx + 36 * s}" cy="{hy + 22 * s}" rx="{11 * s}" ry="{7 * s}" fill="#e8907e" opacity="0.38"/>']
+    grown = p.get("grown")                               # calmer adult face (Short "It's nothing important", 2026-12-30)
+    if grown:
+        out = [f'<ellipse cx="{hx + fx + d * 37 * s}" cy="{hy + 25 * s}" rx="{13 * s}" ry="{8 * s}" fill="#c98972" opacity="0.26"/>' for d in (-1, 1)]
     ey = hy + 4 * s
     eye = prm["eye"] * (1 - blink)
     for d in (-1, 1):
@@ -272,6 +275,17 @@ def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0, 
             up = prm["smile"] > 0.5 and blink < 0.5
             out.append(f'<path d="M{ex - 9 * s},{ey + 1 * s} Q{ex},{ey + (-8 if up else 6) * s} {ex + 9 * s},{ey + 1 * s}" '
                        f'stroke="{DARK}" stroke-width="{3.8 * s}" fill="none" stroke-linecap="round"/>')
+        elif grown:                                      # smaller almond eye, soft white, brown iris under the lid, a faint fold above
+            ry, rx = 7.4 * s * min(eye, 1.12), 10.2 * s
+            cid = f"e{abs(hash((round(ex, 1), round(ey, 1)))) % 10 ** 8}"
+            lens = f'M{ex - rx},{ey + 0.6 * s} C{ex - rx * 0.62},{ey - ry * 1.36} {ex + rx * 0.62},{ey - ry * 1.36} {ex + rx},{ey + 0.6 * s} '
+            ix_, iy_ = ex + el * 3.0 * s, ey - 0.6 * s + gaze_y * 2.6 * s
+            out.append(f'<clipPath id="{cid}"><path d="{lens}Q{ex},{ey + ry * 1.7} {ex - rx},{ey + 0.6 * s} Z"/></clipPath><g clip-path="url(#{cid})">'
+                       f'<rect x="{ex - rx}" y="{ey - 14 * s}" width="{2 * rx}" height="{28 * s}" fill="#f6eee3"/><circle cx="{ix_}" cy="{iy_}" r="{5.6 * s}" fill="#5b4334"/>'
+                       f'<circle cx="{ix_}" cy="{iy_}" r="{3.3 * s}" fill="{DARK}"/><circle cx="{ix_ - 1.7 * s}" cy="{iy_ - 2 * s}" r="{1.4 * s}" fill="#fffaf0"/>'
+                       f'<rect x="{ex - rx}" y="{ey - 14 * s}" width="{2 * rx}" height="{14 * s - ry * 0.5}" fill="{DARK}" opacity="0.14"/></g>'
+                       f'<path d="{lens}" stroke="#33282a" stroke-width="{2.7 * s}" fill="none" stroke-linecap="round"/>'
+                       f'<path d="M{ex - 7.5 * s},{ey - ry * 0.8 - 3.4 * s} Q{ex},{ey - ry * 1.15 - 5.4 * s} {ex + 7.5 * s},{ey - ry * 0.8 - 3.4 * s}" stroke="{_shade(skin, -0.24)}" stroke-width="{1.7 * s}" fill="none" stroke-linecap="round" opacity="0.7"/>')
         else:
             ry = 10.8 * s * min(eye, 1.35)
             pr = (5.8 if prm["eye"] < 1.2 else 4.2) * s
@@ -287,19 +301,31 @@ def face(hx, hy, s, p, prm, *, look=0.0, blink=0.0, open_extra=0.0, gaze_y=0.0, 
         ix, ox = ex - d * 9 * s, ex + d * 10 * s
         iy, oy = by - prm["brow_in"] * s, by - prm["brow_out"] * s
         out.append(f'<path d="M{ix},{iy} Q{(ix + ox) / 2},{min(iy, oy) - 3 * s} {ox},{oy}" stroke="{_shade(hair, -0.1)}" '
-                   f'stroke-width="{4.4 * s}" fill="none" stroke-linecap="round"/>')
+                   f'stroke-width="{(3.7 if grown else 4.4) * s}" fill="none" stroke-linecap="round"/>')
     # nose
     nx = hx + fx * 1.3
     out.append(f'<path d="M{nx - 3 * s},{hy + 16 * s} Q{nx + 1 * s},{hy + 21 * s} {nx + 4 * s},{hy + 16 * s}" stroke="{_shade(skin, -0.25)}" '
                f'stroke-width="{2.6 * s}" fill="none" stroke-linecap="round"/>')
+    if grown:                               # a soft bridge shadow gives the nose some length
+        out.append(f'<path d="M{nx + 3.5 * s},{hy + 1 * s} Q{nx + 6 * s},{hy + 10 * s} {nx + 5 * s},{hy + 16 * s}" stroke="{_shade(skin, -0.16)}" stroke-width="{2.4 * s}" fill="none" stroke-linecap="round" opacity="0.6"/>')
+    if p.get("mature"):                     # soft smile lines and a crease beside each eye, nothing more
+        ln = _shade(skin, -0.15 if grown else -0.2)
+        out += [f'<path d="M{hx + fx + d * 25 * s},{hy + 20 * s} Q{hx + fx + d * 31 * s},{hy + 27 * s} {hx + fx + d * 28 * s},{hy + 36 * s}" stroke="{ln}" stroke-width="{2.2 * s}" '
+                f'fill="none" stroke-linecap="round" opacity="0.6"/><path d="M{hx + fx + d * 37 * s},{hy + 7 * s} l{d * 7 * s},{3 * s}" stroke="{ln}" stroke-width="{2 * s}" '
+                f'stroke-linecap="round" opacity="0.5"/>' for d in (-1, 1)]
     # mouth
     mx, my = hx + fx * 1.2, hy + 31 * s
     op = max(0.0, min(1.0, prm["open"] + open_extra))
     sm = prm["smile"]
+    if grown:
+        op, sm = op * 0.72, sm * 0.85
+    lip, lw = ("#6a3f3a", 3.2) if grown else (DARK, 3.8)
     w = ((13 + 3 * sm) * s if op < 0.6 else (10 + 3 * sm) * s) * (mouth_w if op > 0.07 else 1.0)
     if op < 0.07:
-        out.append(f'<path d="M{mx - w},{my - sm * 2 * s} Q{mx},{my + sm * 10 * s} {mx + w},{my - sm * 2 * s}" stroke="{DARK}" '
-                   f'stroke-width="{3.8 * s}" fill="none" stroke-linecap="round"/>')
+        out.append(f'<path d="M{mx - w},{my - sm * 2 * s} Q{mx},{my + sm * 10 * s} {mx + w},{my - sm * 2 * s}" stroke="{lip}" '
+                   f'stroke-width="{lw * s}" fill="none" stroke-linecap="round"/>')
+        if grown:                           # a hint of the lower lip
+            out.append(f'<path d="M{mx - 4.5 * s},{my + (sm * 5 + 6.5) * s} Q{mx},{my + (sm * 5 + 8.5) * s} {mx + 4.5 * s},{my + (sm * 5 + 6.5) * s}" stroke="{_shade(skin, -0.2)}" stroke-width="{2 * s}" fill="none" stroke-linecap="round" opacity="0.6"/>')
     else:
         top = my - sm * 2 * s - 1 * s
         bot = my + (4 + 15 * op) * s + max(0, sm) * 4 * s
@@ -322,6 +348,12 @@ def hair_back(hx, hy, s, p) -> str:
         return "".join(f'<path d="M{hx + d * 40 * s},{hy - 50 * s} Q{hx + d * 80 * s},{hy - 20 * s} {hx + d * 78 * s},{hy + 60 * s} '
                        f'Q{hx + d * 80 * s},{hy + 110 * s} {hx + d * 70 * s},{hy + 128 * s} L{hx + d * 38 * s},{hy + 124 * s} '
                        f'Q{hx + d * 48 * s},{hy + 70 * s} {hx + d * 52 * s},{hy + 20 * s} Z" fill="{hair}"/>' for d in (-1, 1))
+    if st == "bob":                         # chin-length, softly turned in (Mom, 2026-12-30); grey = strand colour
+        out = "".join(f'<path d="M{hx + d * 34 * s},{hy - 60 * s} C{hx + d * 84 * s},{hy - 46 * s} {hx + d * 90 * s},{hy + 22 * s} {hx + d * 80 * s},{hy + 62 * s} '
+                      f'C{hx + d * 74 * s},{hy + 82 * s} {hx + d * 52 * s},{hy + 80 * s} {hx + d * 42 * s},{hy + 68 * s} '
+                      f'C{hx + d * 56 * s},{hy + 40 * s} {hx + d * 54 * s},{hy + 10 * s} {hx + d * 50 * s},{hy - 10 * s} Z" fill="{hair}"/>' for d in (-1, 1))
+        return out + "".join(f'<path d="M{hx + d * 66 * s},{hy - 20 * s} Q{hx + d * 78 * s},{hy + 20 * s} {hx + d * 68 * s},{hy + 62 * s}" stroke="{p.get("grey", hair)}" '
+                             f'stroke-width="{4 * s}" fill="none" stroke-linecap="round" opacity="0.75"/>' for d in (-1, 1))
     return ""
 
 
@@ -351,6 +383,10 @@ def hair_front(hx, hy, s, p) -> str:
                f'C{hx + 40 * s},{hy - 76 * s} {hx + 72 * s},{hy - 54 * s} {hx + 66 * s},{hy + 8 * s} '
                f'C{hx + 58 * s},{hy - 24 * s} {hx + 34 * s},{hy - 40 * s} {hx + 4 * s},{hy - 42 * s} '
                f'C{hx - 22 * s},{hy - 36 * s} {hx - 50 * s},{hy - 26 * s} {hx - 66 * s},{hy + 8 * s} Z')
+    if p.get("grey"):                       # a few grey strands swept with the fringe
+        return (f'<path d="{cap}" fill="{hair}"/>' + "".join(
+            f'<path d="M{hx + a * s},{hy - 70 * s} Q{hx + (a + b) / 2 * s},{hy - 58 * s} {hx + b * s},{hy - e * s}" stroke="{p["grey"]}" stroke-width="{w * s}" '
+            f'fill="none" stroke-linecap="round" opacity="0.8"/>' for a, b, e, w in ((-4, -46, 30, 4), (8, 50, 32, 4.5), (18, 58, 18, 3))))
     return (f'<path d="{cap}" fill="{hair}"/>'
             f'<path d="M{hx - 40 * s},{hy - 56 * s} Q{hx - 8 * s},{hy - 70 * s} {hx + 26 * s},{hy - 62 * s}" stroke="{hl}" '
             f'stroke-width="{4.5 * s}" fill="none" stroke-linecap="round" opacity="0.7"/>')
@@ -368,9 +404,21 @@ def head(x, y, s, p, prm, *, look=0.0, tilt=0.0, blink=0.0, open_extra=0.0, gaze
              f'C{hx + 62 * s},{hy + 44 * s} {hx + 34 * s},{hy + 64 * s} {hx},{hy + 64 * s} '
              f'C{hx - 34 * s},{hy + 64 * s} {hx - 62 * s},{hy + 44 * s} {hx - 63 * s},{hy + 2 * s} '
              f'C{hx - 64 * s},{hy - 38 * s} {hx - 40 * s},{hy - 66 * s} {hx},{hy - 66 * s} Z" fill="{skin}"/>')
+    if p.get("grown"):                      # form shadow: under the fringe and on the side away from the light
+        d_, cid = -p.get("light", 1), f"hs{abs(hash((round(hx, 1), round(hy, 1)))) % 10 ** 8}"
+        g.append(f'<clipPath id="{cid}"><ellipse cx="{hx}" cy="{hy}" rx="{62.5 * s}" ry="{64 * s}"/></clipPath><g clip-path="url(#{cid})" fill="{_shade(skin, -0.3)}">'
+                 f'<path d="M{hx + d_ * 66 * s},{hy - 66 * s} H{hx + d_ * 44 * s} Q{hx + d_ * 57 * s},{hy + 6 * s} {hx + d_ * 14 * s},{hy + 66 * s} H{hx + d_ * 66 * s} Z" opacity="0.17"/>'
+                 f'<path d="M{hx - 66 * s},{hy + 16 * s} C{hx - 48 * s},{hy - 18 * s} {hx - 22 * s},{hy - 27 * s} {hx + 4 * s},{hy - 32 * s} C{hx + 34 * s},{hy - 30 * s} {hx + 56 * s},{hy - 14 * s} {hx + 66 * s},{hy + 16 * s} V{hy - 70 * s} H{hx - 66 * s} Z" opacity="0.26"/></g>')
     g.append(face(hx, hy, s, p, prm, look=look, blink=blink, open_extra=open_extra, gaze_y=gaze_y, eye_look=eye_look,
                   mouth_w=mouth_w))
     g.append(hair_front(hx, hy, s, p))
+    if p.get("grown"):                      # a few strand lines: darker partings and one soft light
+        dk, lt = _shade(p["hair"], -0.26), _shade(p["hair"], 0.16)
+        g += [f'<path d="M{hx + a * s},{hy + b * s} Q{hx + c * s},{hy + e * s} {hx + f * s},{hy + h_ * s}" stroke="{dk}" stroke-width="{2.6 * s}" fill="none" stroke-linecap="round" opacity="0.6"/>'
+              for a, b, c, e, f, h_ in ((2, -72, -30, -60, -56, -20), (4, -70, -14, -56, -34, -36), (6, -72, 40, -62, 60, -18), (6, -68, 26, -56, 42, -36))]
+        if p.get("hair_style") == "long":
+            g += [f'<path d="M{hx + d * a * s},{hy + 6 * s} Q{hx + d * (a + 4) * s},{hy + 60 * s} {hx + d * (a - 5) * s},{hy + 116 * s}" stroke="{c}" stroke-width="{2.6 * s}" fill="none" stroke-linecap="round" opacity="{o}"/>'
+                  for d in (-1, 1) for a, c, o in ((60, dk, .7), (69, lt, .55))]
     g.append("</g>")
     return "".join(g)
 
@@ -502,7 +550,11 @@ def torso(x, y, s, p, breath=0.0, uid="t", light=0) -> str:
               f'<path d="M{x + 18 * s},{y + 236 * s} q{20 * s},{12 * s} {38 * s},{2 * s}" stroke="{dark}" stroke-width="{3.5 * s}" '
               f'fill="none" stroke-linecap="round" opacity="0.38"/>'
             + (f'<rect x="{x + light * 112 * s - (46 * s if light > 0 else 0)}" y="{sy - 20 * s}" width="{46 * s}" height="{380 * s}" '
-               f'fill="#fff4dc" opacity="0.14"/>' if light else '') + '</g>'
+               f'fill="#fff4dc" opacity="0.14"/>' if light else '')
+            + (f'<path d="M{x - 32 * s},{sy - 12 * s} L{x - 40 * s},{y + 340 * s} L{x + 40 * s},{y + 340 * s} L{x + 32 * s},{sy - 12 * s} Z" fill="{p["blouse"]}"/>'
+               f'<path d="M{x - 34 * s},{sy - 12 * s} Q{x - 54 * s},{y + 90 * s} {x - 42 * s},{y + 340 * s} M{x + 34 * s},{sy - 12 * s} Q{x + 54 * s},{y + 90 * s} {x + 42 * s},{y + 340 * s}" '
+               f'stroke="{rib}" stroke-width="{13 * s}" fill="none"/>' + "".join(f'<circle cx="{x}" cy="{y + k * s}" r="{4.5 * s}" fill="{_shade(p["blouse"], -0.18)}"/>' for k in (70, 130, 190, 250))
+               if p.get("blouse") else '') + '</g>'
             f'<rect x="{x - 17 * s}" y="{sy - 46 * s}" width="{34 * s}" height="{46 * s}" rx="{8 * s}" fill="{p["skin"]}"/>'
             f'<rect x="{x - 17 * s}" y="{sy - 46 * s}" width="{34 * s}" height="{16 * s}" fill="#000" opacity="0.10"/>'
             f'<path d="M{x - 30 * s},{sy - 8 * s} Q{x},{sy + 26 * s} {x + 30 * s},{sy - 8 * s} Z" fill="{p["skin"]}"/>'
@@ -538,6 +590,8 @@ def _side(kind, d, x, y, s, t):
     if kind == "arms_up":                     # both arms high (finish line)
         a = math.sin(t * 7 + d) * 8
         return S, (x + d * 158 * s, y - 42 * s), (x + d * (150 * s + a * s), y - 172 * s)
+    if kind == "ear":                         # a phone at the ear (draw the phone with held=)
+        return S, (x + d * 158 * s, y + 112 * s), (x + d * 84 * s, y - 62 * s)
     if kind == "wave":
         a = math.sin(t * 7) * 12
         return S, (x + d * 160 * s, y - 20 * s), (x + d * 170 * s + a * s, y - 140 * s)
@@ -650,10 +704,11 @@ def legs(x, y, s, p, phase=None) -> str:
 # ----------------------------------------------------------------------------------------------------- public API
 def character(p, x, y, s, t, *, expr="calm", talk=None, words=None, look=0.0, tilt=0.0, pose="down",
               full=False, walk=False, cadence=1.7, breathe=True, seed=None, shadow=True, lean=0.0, gaze_y=0.0,
-              head_dy=0.0, light=0, gesture=0.0, rest="table", sit=False) -> str:
+              head_dy=0.0, light=0, gesture=0.0, rest="table", sit=False, held=None) -> str:
     """One character at time t. expr / look / tilt / pose / lean / gaze_y / head_dy may be keyframe lists
     [(time, value), ...]; every change is eased. full=True draws legs (feet at y + 760 s); walk=True animates a walk
     cycle (move x yourself). lean = degrees the upper body tips (+ = toward screen-right) around the hips.
+    held = fn([(hand_x, hand_y), ...], s) -> SVG drawn under the raised hand(s), e.g. a phone at the ear.
     gesture = 0..1 how much the raised hand moves with the speech rhythm. light = +1 window on the right, -1 left."""
     seed = seed or f'{p.get("shirt")}{p.get("hair")}'
     prm = expr_at(t, expr)
@@ -712,6 +767,8 @@ def character(p, x, y, s, t, *, expr="calm", talk=None, words=None, look=0.0, ti
     nod = env * 3.0 * s + idle * noise(t, seed + "nod", 0.13) * 1.4 * s
     out.append(head(x, y - br * 1.5 * s - sx_lift * 0.6, s * HEAD_K, p, prm, look=lk, tilt=tl + sway, blink=blink,
                     open_extra=mo * 0.8, gaze_y=gy + sc_y, dy=hdy * s + nod, eye_look=lk_eye + sc_x, mouth_w=mw))
+    if held:
+        out.append(held([a[2] for a in pts], s))
     for i in front:
         out.append(_arm(*pts[i][0], *pts[i][1], *pts[i][2], s, sleeve, skin, wr[i], bones[i]))
     out.append("</g></g>")

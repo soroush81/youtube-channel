@@ -46,6 +46,10 @@ Open items first. When one is done, move it to "Done" with the date.
 - Claude's topic map (close relationships, family and childhood, hard feelings first; then self-image, busy mind, habits, change). Owner: "خوبه".
   January test: two Shorts from each of the first three. Next after this one: "Why You Feel Guilty When You Rest".
 - Script v001 written (Lena + her mom, nine voicemails); waiting for the owner's OK on text, Mom's voice and cost. No guilt-tripping about parents.
+- 2026-12-30, later: the owner sent a production brief, then reviewed the character sheet and previews: "Overall, I approve the current art direction and color palette."
+  For THIS Short: muted palette `short_film`, Lena with loose shoulder-length hair, Mom (sage cardigan, cream blouse). Asked for: more depth without more saturation, calmer adult
+  faces, varied kitchen shots with a purpose, a distinct "Mom doesn't hang up" scene (hesitant, warm, no crying), clear phone screens. "Do not change elements that are already working well."
+  Script v003 uses the owner's wording for that line. NOT approved yet: the script as a whole, Mom's voice, the recording cost.
 
 ### 2026-12-30 · What the channel is about (owner's definition)
 - Owner: "این یه کانال روانسناسی در باره انسان و‌احساساتش و رفتاراش ... کنک کنه خودشو بهتر بشناسن دلیل رفتاراشونو بدونن دلیل

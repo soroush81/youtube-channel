@@ -141,9 +141,11 @@ class Project:
         self.checkpoint("VISUALS", f"{len(scenes)} scenes", storyboard=str(storyboard))
         # Assembly
         burn = True if burn_captions is None else burn_captions   # word captions on Shorts and long videos (owner, 2026-12-19)
+        snd = read_json(self.dir / "audio" / "soundtrack.json")      # optional original sound bed (file, gain, source, license)
+        music = dict(snd, file=self.dir / "audio" / snd["file"]) if snd else None
         tag = f"{'final' if final else 'preview'}_{aspect.replace(':', 'x')}"
         video = render_video(scenes, Path(manifest["audio"]), self.dir / "exports" / f"{self.id}_{tag}.mp4", aspect,
-                             preview=not final, captions=manifest["words"] if burn else None,
+                             preview=not final, captions=manifest["words"] if burn else None, music=music,
                              work_dir=self.dir / "exports" / f"_work_{tag}")
         # scene clips are kept as a cache (exports/_work_*) so later fixes only re-render what changed
         self.checkpoint("ASSEMBLY", f"rendered {video.name}")
