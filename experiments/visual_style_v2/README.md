@@ -17,7 +17,7 @@ Status: **waiting for the owner's review.** Nothing in the main project imports 
   poses were measured from the owner's reference sheet.
 - A character is a set of point lists plus a pose: blink, gaze, brows, smile, mouth opening, head tilt, etc.
   The same drawing is used in every shot, so the face stays consistent.
-- Hair is about 130 to 150 tapered locks per character, generated from hand-placed guide curves with a fixed seed (no flicker).
+- Hair is 171 tapered locks per character, generated from hand-placed guide curves with a fixed seed (no flicker).
 - An arm is a shoulder, elbow and wrist point. Hands are four drawn poses: hold phone, phone at ear, hand to chin, rest.
 
 ## Limits
