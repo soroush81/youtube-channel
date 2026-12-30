@@ -14,5 +14,6 @@ from modules.style import CORE, PALETTE
 C = SimpleNamespace(**CORE)
 CAST_COLOURS = {who: CORE[name] for who, name in PALETTE["cast_colours"].items()}
 MOODS = PALETTE["moods"]
+SHORT_FILM = SimpleNamespace(**{k: v.lower() for k, v in PALETTE["short_film"].items()})     # muted story sub-palette (2026-12-30)
 
-__all__ = ["C", "CAST_COLOURS", "MOODS"]
+__all__ = ["C", "CAST_COLOURS", "MOODS", "SHORT_FILM"]

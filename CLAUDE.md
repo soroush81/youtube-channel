@@ -6,6 +6,9 @@ language they use. Keep replies short and practical; the owner reads on a phone.
 ## Channel
 - **The Human Side · Psychology Stories** (@TheHumanSidePsych). Psychology + emotional storytelling,
   American English narration, global audience (US-first). Name was checked for trademark risk (Nov 2026): keep it.
+- **What the channel is** (owner, 2026-12-30): a psychology channel about people, their feelings and behaviour; it helps viewers know
+  themselves better and understand the reasons behind their own and other people's behaviour. Any topic that does this fits; no quotas
+  between pillars. Never present Claude's own proposals as something "we agreed": check `docs/AGREEMENTS.md` first.
 - Each long video: one everyday story with recurring illustrated characters, real peer-reviewed research
   (verified by reading the source), honest limits, 3 small takeaways, warm ending. ~6 min from video 9 (5.5–6.8; was 8–9).
 - **Channel model from 2026-12-16** (owner: "آره قبوله"; details in `docs/AGREEMENTS.md`): Shorts are standalone
@@ -182,6 +185,26 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   linked below (set the long video as Related video), then a short story-tied follow. Only claim what the long video shows.
   **Long videos too** (owner, 2026-12-19, video 9: "اخرش فالو نداره"): the last paragraph has one story-tied follow
   line ("If you've ever..., this channel is for you. Follow.") before the end-screen hand-off.
+  **No stock follow line** (owner, 2026-12-26: "جمله فالوه اخر خیلی فرمتش چرت تو اکراریه"): don't reuse the "If you've
+  ever..., this channel is for you" format in new videos or Shorts; long videos end like this instead (owner, 2026-12-26,
+  "آره این خوبه"): one specific comment question, "send this to someone who..." echoing the story, then a plain "Subscribe,
+  and I'll see you in the next one." Don't disguise the follow as story. `pipeline retention` warns (`stock_cta`).
+- **Every Short ends with a spoken subscribe line** (owner, 2026-12-28: "باز دوباره شورتای اخیر هیچ فالو یا سابسکرایبی اخرش
+  نذاشتی"): banning the stock wording never meant no ask. ONE short line written from this story, shown to the owner in the script
+  before recording; if a draft has none, it isn't ready. `pipeline retention` warns (`missing_cta`).
+- **One thread per story** (owner, 2026-12-26: "قاطی کردم موضوع گیتار بود یا نقاشی"): one main character and one object from
+  hook to ending; the viewer's own version gets one line, not a parallel story. A callback must make sense on its own:
+  don't refer mid-video to a detail (the rusty knife) the viewer may have forgotten.
+- **The feeling is the subject, not a funny prop** (owner, 2026-12-26, dog Short: "به جای با مزه بودن ... موضوعو از سگ برداری
+  بذاری رو اینکه اون برای دل خودش میکشید"): before writing, name the emotional core in one sentence (he painted for himself,
+  praise made him serious, perfectionism took the joy). If a cute detail gets more attention than that core, cut the detail.
+- **Real-life angles first, companion Short with every long video** (owner, 2026-12-27: "کپی نکن از کارای قبلیت", "خیلی دری وریه",
+  "ما چرا برای این زمان میگذره شورت نساختیم"): pitch 2–3 plain everyday stories in a few Persian lines, let the owner pick, then write.
+  Never a rehash of a long video, never a surreal concept. When a long video is finished, propose its companion Short the same day.
+- **Shorts start on the full picture** (2026-12-26, found while checking short-owen-dogs): no fade from black and no
+  fade-out in 9:16 (`video_editor._final_pass`); the first frame is already the hook picture. Scenes that keep the caption
+  band free of drawn writing render with `clear_band=True`, so captions are never skipped; check the frames for captions
+  before sending a preview (test: `tests/test_shorts_captions.py`).
 - **Shorts are animated, not still pictures** (owner, 2026-12-16, "مگه قرار نشد انیمیشن بشه"): characters blink, talk
   when they speak, move; objects move (water, road, bars grow). Engine `modules/svg_anim.py` (frame(t) -> SVG, piped to
   ffmpeg; `video_editor` uses `<scene>.anim.mp4` instead of a camera move). Characters stay normal size in a full

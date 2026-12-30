@@ -31,3 +31,9 @@ def test_research_validation():
                                                        url="https://example.org", verified=True, verified_by="me")])
     probs = validate_research(s, rep)
     assert [p["severity"] for p in probs] == ["critical"]  # only the untagged statistic remains
+
+
+def test_clock_times_are_not_statistics():
+    s = parse_script("---\ntitle: t\n---\n9:04 p.m. The dishes are done.\n\n10:58. You look up.\n\nAt 9:58, 40 people came.")
+    probs = validate_research(s, None)
+    assert [p["message"].split(":")[0] for p in probs if p["severity"] == "critical"] == ["¶3"]

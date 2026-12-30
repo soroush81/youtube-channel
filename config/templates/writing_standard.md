@@ -38,7 +38,7 @@ No clickbait: every curiosity gap pays off with real value.
 | F. Pattern interrupts | everywhere | every 20–40 s |
 | G. Big revelation | `## SHIFT` | the twist, around the midpoint |
 | H. Emotional conclusion | `## REFLECTION` + `## CONCLUSION` | 3 small takeaways, then the story lands |
-| I. Natural CTA | last paragraph | ONE story-tied follow line ("If you've ever..., this channel is for you. Follow."), then the end-screen hand-off. Never mid-emotion, never generic "follow for more". |
+| I. Natural CTA | last paragraph | ONE story-tied follow line (fresh wording from this story; NOT the stock "If you've ever..., this channel is for you"), then the end-screen hand-off. Never mid-emotion, never generic "follow for more". |
 
 Shorts: pure story, no research block (`config/templates/short.md`).
 

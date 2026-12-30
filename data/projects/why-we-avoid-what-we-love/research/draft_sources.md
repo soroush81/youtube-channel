@@ -1,0 +1,8 @@
+# Sources for script_v005 (draft, not yet a research report)
+- S1 Schiffer & Roberts (2018), J Positive Psychology 13(3), 252-259, doi 10.1080/17439760.2017.1279209. Full text read 2026-12-26 (PDF from the owner); see research_report.json. v008 corrects two lines to match it.
+- S2 Tonietto & Malkoc (2016), J Marketing Research 53, 922-936 (business.rutgers.edu; Studies 6a, 6b and general discussion read). Study 6b: 148 tickets, 54 redeemed; exact time 33/67 (49.3%) vs window 21/81 (25.9%); enjoyment 6.48 vs 7.57 out of 9. Self-selection possible (authors). Put the small sample in the description. "Feels like work" was measured in their other studies, not in the coffee study.
+- Owen is fictional. The "promotion" idea, "effort vs daunting" wording and the three tips are our interpretation; S1's authors suggest preparing materials ahead but say this still needs testing.
+- v001 also used Sirois & Pychyl (2013); removed in v002 (it is mostly about unpleasant tasks).
+- S3 (v006, tip 2): Duckworth, Grant, Loew, Oettingen & Gollwitzer, doi 10.1080/01443410.2010.506003, verified for video 9 (positive-thinking S3). 66 students; the exercise combined mental contrasting with if-then plans, effects not separated. The script says "small study", "as part of a short exercise", "homework, not hobbies".
+- Tip 1 extends S1's advice to prepare materials ahead. Tips 3-5 are our own; "tie it to a moment" as the way out of the appointment/window trap is our reasoning, not tested in S2.
+- v007: the owner removed the spoken line saying which tips come from research. Say it in the description instead: only tip 2 cites a study; tips 1, 3, 4 and 5 are suggestions.

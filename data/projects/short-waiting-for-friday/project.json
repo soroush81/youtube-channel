@@ -1,0 +1,107 @@
+{
+  "video_id": "short-waiting-for-friday",
+  "format": "short",
+  "idea": {
+    "id": "short-waiting-for-friday",
+    "working_title": "Why Your Year Went By So Fast (Short)",
+    "topic": "wishing the days away: always waiting for Friday, payday, summer",
+    "target_audience": "adults who feel the year vanished",
+    "viewer_problem": "The whole year went by and I was always waiting for something.",
+    "emotional_hook": "It's Monday, 8 a.m., and she already can't wait for Friday.",
+    "main_takeaway": "Nobody took your year; you may have been wishing it away one day at a time.",
+    "storytelling_angle": "Nora crosses off every day on her kitchen calendar; in December she flips back and sees an X on every day, in her own hand; the next night she writes a line instead",
+    "thumbnail_concept": "Not needed for Shorts.",
+    "format": "short",
+    "estimated_minutes": 0.9,
+    "research_requirements": [],
+    "originality_notes": "Original fiction (2026-12-27), no research claims. Related video: time-speeds-up.",
+    "evergreen_score": 9,
+    "status": "next",
+    "created_at": "2026-12-20T13:00:00+00:00",
+    "similar_to": []
+  },
+  "stage": "FINAL_APPROVED",
+  "created_at": "2026-12-27T22:42:41+00:00",
+  "history": [
+    {
+      "ts": "2026-12-27T22:42:41+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-27T22:42:41+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-27T22:42:52+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-27T22:42:59+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-27T22:43:00+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-27T22:43:27+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 66.477
+    },
+    {
+      "ts": "2026-12-27T22:44:02+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 66.759
+    },
+    {
+      "ts": "2026-12-27T22:50:24+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-27T22:50:24+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-27T22:59:18+00:00",
+      "stage": "SUBTITLES",
+      "event": "33 cues, 0 issues"
+    },
+    {
+      "ts": "2026-12-27T22:59:21+00:00",
+      "stage": "VISUALS",
+      "event": "11 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-27T23:00:56+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-waiting-for-friday_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-27T23:01:02+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-waiting-for-friday/exports/short-waiting-for-friday_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-27T23:20:01+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat)"
+    }
+  ],
+  "narration_tempo": 1.15
+}

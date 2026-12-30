@@ -1,0 +1,1295 @@
+{
+ "created_at": "2026-12-26T21:47:56+00:00",
+ "script_title": "Why One Compliment Can Ruin Your Hobby",
+ "format": "short",
+ "narrator": {
+  "voice_id": "XW70ikSsadUbinwLMZ5w",
+  "model_id": "eleven_v3",
+  "tempo": 1.242,
+  "source": "excerpt of why-we-avoid-what-we-love/audio/narration.wav"
+ },
+ "duration": 65.497,
+ "audio": "data/projects/short-owen-dogs/audio/narration.wav",
+ "segments": [
+  {
+   "index": 0,
+   "section": "HOOK",
+   "start": 0.111,
+   "end": 6.262,
+   "pause_after": 0.0,
+   "display_text": "It was the nicest thing anyone had ever said about his dogs. And it ruined everything.",
+   "tts_text": "It was the nicest thing anyone had ever said about his dogs. And it ruined everything.",
+   "key": "excerpt:15:0:16"
+  },
+  {
+   "index": 1,
+   "section": "STORY",
+   "start": 6.664,
+   "end": 11.537,
+   "pause_after": 0.0,
+   "display_text": "In college, he painted dogs. Badly. One had five legs, and he hung it in the kitchen.",
+   "tts_text": "In college, he painted dogs. Badly. One had five legs, and he hung it in the kitchen.",
+   "key": "excerpt:13:9:None"
+  },
+  {
+   "index": 2,
+   "section": "STORY",
+   "start": 12.174,
+   "end": 16.544,
+   "pause_after": 0.0,
+   "display_text": "Then a friend looked at one and said, \"These are great. You should sell them.\"",
+   "tts_text": "Then a friend looked at one and said, \"These are great. You should sell them.\"",
+   "key": "excerpt:14:0:None"
+  },
+  {
+   "index": 3,
+   "section": "STORY",
+   "start": 17.254,
+   "end": 24.318,
+   "pause_after": 0.0,
+   "display_text": "So he bought better brushes. A real easel. A course with forty lessons. That easel has been holding up a jacket for two years.",
+   "tts_text": "So he bought better brushes. A real easel. A course with forty lessons. That easel has been holding up a jacket for two years.",
+   "key": "excerpt:15:25:None"
+  },
+  {
+   "index": 4,
+   "section": "STORY",
+   "start": 24.961,
+   "end": 32.852,
+   "pause_after": 0.0,
+   "display_text": "One Thursday, it rained, and he grabbed the jacket. When he got home, there was the easel, with nothing on it, standing right between him and the TV.",
+   "tts_text": "One Thursday, it rained, and he grabbed the jacket. When he got home, there was the easel, with nothing on it, standing right between him and the TV.",
+   "key": "excerpt:28:5:None"
+  },
+  {
+   "index": 5,
+   "section": "STORY",
+   "start": 33.499,
+   "end": 36.478,
+   "pause_after": 0.0,
+   "display_text": "He went to move it. There was a brush in the tray.",
+   "tts_text": "He went to move it. There was a brush in the tray.",
+   "key": "excerpt:29:0:None"
+  },
+  {
+   "index": 6,
+   "section": "STORY",
+   "start": 37.118,
+   "end": 42.335,
+   "pause_after": 0.0,
+   "display_text": "No lesson. No plan. He just did a dog. Fast, crooked, a little purple.",
+   "tts_text": "No lesson. No plan. He just did a dog. Fast, crooked, a little purple.",
+   "key": "excerpt:30:0:14"
+  },
+  {
+   "index": 7,
+   "section": "STORY",
+   "start": 42.854,
+   "end": 45.041,
+   "pause_after": 0.0,
+   "display_text": "Then he counted the legs. Five.",
+   "tts_text": "Then he counted the legs. Five.",
+   "key": "excerpt:31:0:None"
+  },
+  {
+   "index": 8,
+   "section": "STORY",
+   "start": 45.745,
+   "end": 55.16,
+   "pause_after": 0.0,
+   "display_text": "He laughed out loud, alone in his living room. Nobody on earth would buy this dog. And that was what had been wrong with all the others. They were for sale before he'd even started.",
+   "tts_text": "He laughed out loud, alone in his living room. Nobody on earth would buy this dog. And that was what had been wrong with all the others. They were for sale before he'd even started.",
+   "key": "excerpt:32:0:None"
+  },
+  {
+   "index": 9,
+   "section": "CONCLUSION",
+   "start": 55.776,
+   "end": 57.794,
+   "pause_after": 0.0,
+   "display_text": "Do it badly, on purpose.",
+   "tts_text": "Do it badly, on purpose.",
+   "key": "excerpt:37:1:6"
+  },
+  {
+   "index": 10,
+   "section": "CONCLUSION",
+   "start": 58.317,
+   "end": 61.753,
+   "pause_after": 0.0,
+   "display_text": "If it's terrible, good. Nobody's going to tell you to sell it.",
+   "tts_text": "If it's terrible, good. Nobody's going to tell you to sell it.",
+   "key": "excerpt:37:17:None"
+  },
+  {
+   "index": 11,
+   "section": "CONCLUSION",
+   "start": 62.398,
+   "end": 64.571,
+   "pause_after": 0.0,
+   "display_text": "Subscribe, and I'll see you in the next one.",
+   "tts_text": "Subscribe, and I'll see you in the next one.",
+   "key": "excerpt:46:0:None"
+  }
+ ],
+ "words": [
+  {
+   "text": "It",
+   "start": 0.111,
+   "end": 0.176,
+   "paragraph": 0
+  },
+  {
+   "text": "was",
+   "start": 0.207,
+   "end": 0.305,
+   "paragraph": 0
+  },
+  {
+   "text": "the",
+   "start": 0.32,
+   "end": 0.369,
+   "paragraph": 0
+  },
+  {
+   "text": "nicest",
+   "start": 0.449,
+   "end": 0.884,
+   "paragraph": 0
+  },
+  {
+   "text": "thing",
+   "start": 0.917,
+   "end": 1.077,
+   "paragraph": 0
+  },
+  {
+   "text": "anyone",
+   "start": 1.132,
+   "end": 1.464,
+   "paragraph": 0
+  },
+  {
+   "text": "had",
+   "start": 1.496,
+   "end": 1.593,
+   "paragraph": 0
+  },
+  {
+   "text": "ever",
+   "start": 1.644,
+   "end": 1.85,
+   "paragraph": 0
+  },
+  {
+   "text": "said",
+   "start": 1.915,
+   "end": 2.172,
+   "paragraph": 0
+  },
+  {
+   "text": "about",
+   "start": 2.205,
+   "end": 2.366,
+   "paragraph": 0
+  },
+  {
+   "text": "his",
+   "start": 2.398,
+   "end": 2.494,
+   "paragraph": 0
+  },
+  {
+   "text": "dogs.",
+   "start": 2.571,
+   "end": 3.074,
+   "paragraph": 0
+  },
+  {
+   "text": "And",
+   "start": 3.412,
+   "end": 4.427,
+   "paragraph": 0
+  },
+  {
+   "text": "it",
+   "start": 4.469,
+   "end": 4.556,
+   "paragraph": 0
+  },
+  {
+   "text": "ruined",
+   "start": 4.611,
+   "end": 4.942,
+   "paragraph": 0
+  },
+  {
+   "text": "everything.",
+   "start": 5.012,
+   "end": 6.262,
+   "paragraph": 0
+  },
+  {
+   "text": "In",
+   "start": 6.664,
+   "end": 6.835,
+   "paragraph": 1
+  },
+  {
+   "text": "college,",
+   "start": 6.876,
+   "end": 7.222,
+   "paragraph": 1
+  },
+  {
+   "text": "he",
+   "start": 7.265,
+   "end": 7.351,
+   "paragraph": 1
+  },
+  {
+   "text": "painted",
+   "start": 7.382,
+   "end": 7.608,
+   "paragraph": 1
+  },
+  {
+   "text": "dogs.",
+   "start": 7.685,
+   "end": 8.123,
+   "paragraph": 1
+  },
+  {
+   "text": "Badly.",
+   "start": 8.317,
+   "end": 9.412,
+   "paragraph": 1
+  },
+  {
+   "text": "One",
+   "start": 9.493,
+   "end": 9.734,
+   "paragraph": 1
+  },
+  {
+   "text": "had",
+   "start": 9.782,
+   "end": 9.927,
+   "paragraph": 1
+  },
+  {
+   "text": "five",
+   "start": 9.979,
+   "end": 10.185,
+   "paragraph": 1
+  },
+  {
+   "text": "legs,",
+   "start": 10.249,
+   "end": 10.571,
+   "paragraph": 1
+  },
+  {
+   "text": "and",
+   "start": 10.587,
+   "end": 10.636,
+   "paragraph": 1
+  },
+  {
+   "text": "he",
+   "start": 10.679,
+   "end": 10.765,
+   "paragraph": 1
+  },
+  {
+   "text": "hung",
+   "start": 10.79,
+   "end": 10.894,
+   "paragraph": 1
+  },
+  {
+   "text": "it",
+   "start": 10.915,
+   "end": 10.957,
+   "paragraph": 1
+  },
+  {
+   "text": "in",
+   "start": 10.98,
+   "end": 11.022,
+   "paragraph": 1
+  },
+  {
+   "text": "the",
+   "start": 11.038,
+   "end": 11.086,
+   "paragraph": 1
+  },
+  {
+   "text": "kitchen.",
+   "start": 11.127,
+   "end": 11.537,
+   "paragraph": 1
+  },
+  {
+   "text": "Then",
+   "start": 12.174,
+   "end": 12.25,
+   "paragraph": 2
+  },
+  {
+   "text": "a",
+   "start": 12.326,
+   "end": 12.403,
+   "paragraph": 2
+  },
+  {
+   "text": "friend",
+   "start": 12.446,
+   "end": 12.707,
+   "paragraph": 2
+  },
+  {
+   "text": "looked",
+   "start": 12.74,
+   "end": 12.936,
+   "paragraph": 2
+  },
+  {
+   "text": "at",
+   "start": 12.962,
+   "end": 13.013,
+   "paragraph": 2
+  },
+  {
+   "text": "one",
+   "start": 13.069,
+   "end": 13.242,
+   "paragraph": 2
+  },
+  {
+   "text": "and",
+   "start": 13.26,
+   "end": 13.318,
+   "paragraph": 2
+  },
+  {
+   "text": "said,",
+   "start": 13.394,
+   "end": 14.004,
+   "paragraph": 2
+  },
+  {
+   "text": "\"These",
+   "start": 14.338,
+   "end": 14.376,
+   "paragraph": 2
+  },
+  {
+   "text": "are",
+   "start": 14.414,
+   "end": 14.529,
+   "paragraph": 2
+  },
+  {
+   "text": "great.",
+   "start": 14.617,
+   "end": 15.139,
+   "paragraph": 2
+  },
+  {
+   "text": "You",
+   "start": 15.215,
+   "end": 15.444,
+   "paragraph": 2
+  },
+  {
+   "text": "should",
+   "start": 15.466,
+   "end": 15.596,
+   "paragraph": 2
+  },
+  {
+   "text": "sell",
+   "start": 15.657,
+   "end": 15.901,
+   "paragraph": 2
+  },
+  {
+   "text": "them.\"",
+   "start": 15.947,
+   "end": 16.544,
+   "paragraph": 2
+  },
+  {
+   "text": "So",
+   "start": 17.254,
+   "end": 17.683,
+   "paragraph": 3
+  },
+  {
+   "text": "he",
+   "start": 17.726,
+   "end": 17.812,
+   "paragraph": 3
+  },
+  {
+   "text": "bought",
+   "start": 17.839,
+   "end": 18.006,
+   "paragraph": 3
+  },
+  {
+   "text": "better",
+   "start": 18.043,
+   "end": 18.263,
+   "paragraph": 3
+  },
+  {
+   "text": "brushes.",
+   "start": 18.319,
+   "end": 18.778,
+   "paragraph": 3
+  },
+  {
+   "text": "A",
+   "start": 18.939,
+   "end": 19.1,
+   "paragraph": 3
+  },
+  {
+   "text": "real",
+   "start": 19.152,
+   "end": 19.357,
+   "paragraph": 3
+  },
+  {
+   "text": "easel.",
+   "start": 19.406,
+   "end": 19.938,
+   "paragraph": 3
+  },
+  {
+   "text": "A",
+   "start": 20.067,
+   "end": 20.195,
+   "paragraph": 3
+  },
+  {
+   "text": "course",
+   "start": 20.241,
+   "end": 20.518,
+   "paragraph": 3
+  },
+  {
+   "text": "with",
+   "start": 20.543,
+   "end": 20.646,
+   "paragraph": 3
+  },
+  {
+   "text": "forty",
+   "start": 20.71,
+   "end": 21.032,
+   "paragraph": 3
+  },
+  {
+   "text": "lessons.",
+   "start": 21.089,
+   "end": 21.612,
+   "paragraph": 3
+  },
+  {
+   "text": "That",
+   "start": 21.728,
+   "end": 22.192,
+   "paragraph": 3
+  },
+  {
+   "text": "easel",
+   "start": 22.241,
+   "end": 22.45,
+   "paragraph": 3
+  },
+  {
+   "text": "has",
+   "start": 22.481,
+   "end": 22.579,
+   "paragraph": 3
+  },
+  {
+   "text": "been",
+   "start": 22.605,
+   "end": 22.707,
+   "paragraph": 3
+  },
+  {
+   "text": "holding",
+   "start": 22.731,
+   "end": 22.901,
+   "paragraph": 3
+  },
+  {
+   "text": "up",
+   "start": 22.944,
+   "end": 23.03,
+   "paragraph": 3
+  },
+  {
+   "text": "a",
+   "start": 23.061,
+   "end": 23.094,
+   "paragraph": 3
+  },
+  {
+   "text": "jacket",
+   "start": 23.149,
+   "end": 23.481,
+   "paragraph": 3
+  },
+  {
+   "text": "for",
+   "start": 23.512,
+   "end": 23.609,
+   "paragraph": 3
+  },
+  {
+   "text": "two",
+   "start": 23.642,
+   "end": 23.738,
+   "paragraph": 3
+  },
+  {
+   "text": "years.",
+   "start": 23.802,
+   "end": 24.318,
+   "paragraph": 3
+  },
+  {
+   "text": "One",
+   "start": 24.961,
+   "end": 25.638,
+   "paragraph": 4
+  },
+  {
+   "text": "Thursday,",
+   "start": 25.695,
+   "end": 26.218,
+   "paragraph": 4
+  },
+  {
+   "text": "it",
+   "start": 26.26,
+   "end": 26.346,
+   "paragraph": 4
+  },
+  {
+   "text": "rained,",
+   "start": 26.379,
+   "end": 26.862,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 26.878,
+   "end": 26.926,
+   "paragraph": 4
+  },
+  {
+   "text": "he",
+   "start": 26.969,
+   "end": 27.055,
+   "paragraph": 4
+  },
+  {
+   "text": "grabbed",
+   "start": 27.079,
+   "end": 27.248,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 27.281,
+   "end": 27.377,
+   "paragraph": 4
+  },
+  {
+   "text": "jacket.",
+   "start": 27.423,
+   "end": 27.763,
+   "paragraph": 4
+  },
+  {
+   "text": "When",
+   "start": 27.867,
+   "end": 28.279,
+   "paragraph": 4
+  },
+  {
+   "text": "he",
+   "start": 28.3,
+   "end": 28.344,
+   "paragraph": 4
+  },
+  {
+   "text": "got",
+   "start": 28.375,
+   "end": 28.472,
+   "paragraph": 4
+  },
+  {
+   "text": "home,",
+   "start": 28.523,
+   "end": 29.052,
+   "paragraph": 4
+  },
+  {
+   "text": "there",
+   "start": 29.073,
+   "end": 29.181,
+   "paragraph": 4
+  },
+  {
+   "text": "was",
+   "start": 29.213,
+   "end": 29.309,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 29.325,
+   "end": 29.374,
+   "paragraph": 4
+  },
+  {
+   "text": "easel,",
+   "start": 29.438,
+   "end": 29.954,
+   "paragraph": 4
+  },
+  {
+   "text": "with",
+   "start": 29.979,
+   "end": 30.082,
+   "paragraph": 4
+  },
+  {
+   "text": "nothing",
+   "start": 30.131,
+   "end": 30.469,
+   "paragraph": 4
+  },
+  {
+   "text": "on",
+   "start": 30.511,
+   "end": 30.597,
+   "paragraph": 4
+  },
+  {
+   "text": "it,",
+   "start": 30.64,
+   "end": 30.919,
+   "paragraph": 4
+  },
+  {
+   "text": "standing",
+   "start": 30.962,
+   "end": 31.306,
+   "paragraph": 4
+  },
+  {
+   "text": "right",
+   "start": 31.338,
+   "end": 31.499,
+   "paragraph": 4
+  },
+  {
+   "text": "between",
+   "start": 31.54,
+   "end": 31.821,
+   "paragraph": 4
+  },
+  {
+   "text": "him",
+   "start": 31.886,
+   "end": 32.079,
+   "paragraph": 4
+  },
+  {
+   "text": "and",
+   "start": 32.111,
+   "end": 32.207,
+   "paragraph": 4
+  },
+  {
+   "text": "the",
+   "start": 32.224,
+   "end": 32.272,
+   "paragraph": 4
+  },
+  {
+   "text": "TV.",
+   "start": 32.401,
+   "end": 32.852,
+   "paragraph": 4
+  },
+  {
+   "text": "He",
+   "start": 33.499,
+   "end": 33.58,
+   "paragraph": 5
+  },
+  {
+   "text": "went",
+   "start": 33.628,
+   "end": 33.821,
+   "paragraph": 5
+  },
+  {
+   "text": "to",
+   "start": 33.874,
+   "end": 33.982,
+   "paragraph": 5
+  },
+  {
+   "text": "move",
+   "start": 34.031,
+   "end": 34.223,
+   "paragraph": 5
+  },
+  {
+   "text": "it.",
+   "start": 34.304,
+   "end": 34.545,
+   "paragraph": 5
+  },
+  {
+   "text": "There",
+   "start": 34.654,
+   "end": 35.19,
+   "paragraph": 5
+  },
+  {
+   "text": "was",
+   "start": 35.23,
+   "end": 35.351,
+   "paragraph": 5
+  },
+  {
+   "text": "a",
+   "start": 35.391,
+   "end": 35.431,
+   "paragraph": 5
+  },
+  {
+   "text": "brush",
+   "start": 35.499,
+   "end": 35.834,
+   "paragraph": 5
+  },
+  {
+   "text": "in",
+   "start": 35.861,
+   "end": 35.915,
+   "paragraph": 5
+  },
+  {
+   "text": "the",
+   "start": 35.934,
+   "end": 35.994,
+   "paragraph": 5
+  },
+  {
+   "text": "tray.",
+   "start": 36.075,
+   "end": 36.478,
+   "paragraph": 5
+  },
+  {
+   "text": "No",
+   "start": 37.118,
+   "end": 37.246,
+   "paragraph": 6
+  },
+  {
+   "text": "lesson.",
+   "start": 37.302,
+   "end": 37.697,
+   "paragraph": 6
+  },
+  {
+   "text": "No",
+   "start": 37.826,
+   "end": 38.084,
+   "paragraph": 6
+  },
+  {
+   "text": "plan.",
+   "start": 38.161,
+   "end": 38.535,
+   "paragraph": 6
+  },
+  {
+   "text": "He",
+   "start": 38.642,
+   "end": 38.856,
+   "paragraph": 6
+  },
+  {
+   "text": "just",
+   "start": 38.895,
+   "end": 39.05,
+   "paragraph": 6
+  },
+  {
+   "text": "did",
+   "start": 39.115,
+   "end": 39.307,
+   "paragraph": 6
+  },
+  {
+   "text": "a",
+   "start": 39.437,
+   "end": 39.566,
+   "paragraph": 6
+  },
+  {
+   "text": "dog.",
+   "start": 39.662,
+   "end": 40.017,
+   "paragraph": 6
+  },
+  {
+   "text": "Fast,",
+   "start": 40.171,
+   "end": 40.854,
+   "paragraph": 6
+  },
+  {
+   "text": "crooked,",
+   "start": 40.919,
+   "end": 41.433,
+   "paragraph": 6
+  },
+  {
+   "text": "a",
+   "start": 41.562,
+   "end": 41.691,
+   "paragraph": 6
+  },
+  {
+   "text": "little",
+   "start": 41.709,
+   "end": 41.819,
+   "paragraph": 6
+  },
+  {
+   "text": "purple.",
+   "start": 41.884,
+   "end": 42.335,
+   "paragraph": 6
+  },
+  {
+   "text": "Then",
+   "start": 42.854,
+   "end": 42.98,
+   "paragraph": 7
+  },
+  {
+   "text": "he",
+   "start": 43.002,
+   "end": 43.044,
+   "paragraph": 7
+  },
+  {
+   "text": "counted",
+   "start": 43.077,
+   "end": 43.302,
+   "paragraph": 7
+  },
+  {
+   "text": "the",
+   "start": 43.319,
+   "end": 43.367,
+   "paragraph": 7
+  },
+  {
+   "text": "legs.",
+   "start": 43.431,
+   "end": 43.818,
+   "paragraph": 7
+  },
+  {
+   "text": "Five.",
+   "start": 44.023,
+   "end": 45.041,
+   "paragraph": 7
+  },
+  {
+   "text": "He",
+   "start": 45.745,
+   "end": 45.756,
+   "paragraph": 8
+  },
+  {
+   "text": "laughed",
+   "start": 45.788,
+   "end": 46.014,
+   "paragraph": 8
+  },
+  {
+   "text": "out",
+   "start": 46.045,
+   "end": 46.143,
+   "paragraph": 8
+  },
+  {
+   "text": "loud,",
+   "start": 46.206,
+   "end": 46.465,
+   "paragraph": 8
+  },
+  {
+   "text": "alone",
+   "start": 46.594,
+   "end": 47.237,
+   "paragraph": 8
+  },
+  {
+   "text": "in",
+   "start": 47.259,
+   "end": 47.302,
+   "paragraph": 8
+  },
+  {
+   "text": "his",
+   "start": 47.35,
+   "end": 47.495,
+   "paragraph": 8
+  },
+  {
+   "text": "living",
+   "start": 47.522,
+   "end": 47.688,
+   "paragraph": 8
+  },
+  {
+   "text": "room.",
+   "start": 47.727,
+   "end": 47.946,
+   "paragraph": 8
+  },
+  {
+   "text": "Nobody",
+   "start": 48.102,
+   "end": 49.041,
+   "paragraph": 8
+  },
+  {
+   "text": "on",
+   "start": 49.127,
+   "end": 49.298,
+   "paragraph": 8
+  },
+  {
+   "text": "earth",
+   "start": 49.353,
+   "end": 49.62,
+   "paragraph": 8
+  },
+  {
+   "text": "would",
+   "start": 49.653,
+   "end": 49.814,
+   "paragraph": 8
+  },
+  {
+   "text": "buy",
+   "start": 49.862,
+   "end": 50.007,
+   "paragraph": 8
+  },
+  {
+   "text": "this",
+   "start": 50.045,
+   "end": 50.2,
+   "paragraph": 8
+  },
+  {
+   "text": "dog.",
+   "start": 50.281,
+   "end": 50.587,
+   "paragraph": 8
+  },
+  {
+   "text": "And",
+   "start": 50.748,
+   "end": 51.231,
+   "paragraph": 8
+  },
+  {
+   "text": "that",
+   "start": 51.256,
+   "end": 51.359,
+   "paragraph": 8
+  },
+  {
+   "text": "was",
+   "start": 51.392,
+   "end": 51.489,
+   "paragraph": 8
+  },
+  {
+   "text": "what",
+   "start": 51.514,
+   "end": 51.618,
+   "paragraph": 8
+  },
+  {
+   "text": "had",
+   "start": 51.633,
+   "end": 51.681,
+   "paragraph": 8
+  },
+  {
+   "text": "been",
+   "start": 51.707,
+   "end": 51.81,
+   "paragraph": 8
+  },
+  {
+   "text": "wrong",
+   "start": 51.843,
+   "end": 52.004,
+   "paragraph": 8
+  },
+  {
+   "text": "with",
+   "start": 52.03,
+   "end": 52.132,
+   "paragraph": 8
+  },
+  {
+   "text": "all",
+   "start": 52.149,
+   "end": 52.197,
+   "paragraph": 8
+  },
+  {
+   "text": "the",
+   "start": 52.23,
+   "end": 52.326,
+   "paragraph": 8
+  },
+  {
+   "text": "others.",
+   "start": 52.381,
+   "end": 52.841,
+   "paragraph": 8
+  },
+  {
+   "text": "They",
+   "start": 52.931,
+   "end": 53.292,
+   "paragraph": 8
+  },
+  {
+   "text": "were",
+   "start": 53.331,
+   "end": 53.485,
+   "paragraph": 8
+  },
+  {
+   "text": "for",
+   "start": 53.533,
+   "end": 53.679,
+   "paragraph": 8
+  },
+  {
+   "text": "sale",
+   "start": 53.73,
+   "end": 53.936,
+   "paragraph": 8
+  },
+  {
+   "text": "before",
+   "start": 53.973,
+   "end": 54.194,
+   "paragraph": 8
+  },
+  {
+   "text": "he'd",
+   "start": 54.236,
+   "end": 54.387,
+   "paragraph": 8
+  },
+  {
+   "text": "even",
+   "start": 54.426,
+   "end": 54.581,
+   "paragraph": 8
+  },
+  {
+   "text": "started.",
+   "start": 54.637,
+   "end": 55.16,
+   "paragraph": 8
+  },
+  {
+   "text": "Do",
+   "start": 55.776,
+   "end": 56.119,
+   "paragraph": 9
+  },
+  {
+   "text": "it",
+   "start": 56.142,
+   "end": 56.184,
+   "paragraph": 9
+  },
+  {
+   "text": "badly,",
+   "start": 56.27,
+   "end": 56.764,
+   "paragraph": 9
+  },
+  {
+   "text": "on",
+   "start": 56.893,
+   "end": 57.15,
+   "paragraph": 9
+  },
+  {
+   "text": "purpose.",
+   "start": 57.215,
+   "end": 57.794,
+   "paragraph": 9
+  },
+  {
+   "text": "If",
+   "start": 58.317,
+   "end": 58.66,
+   "paragraph": 10
+  },
+  {
+   "text": "it's",
+   "start": 58.704,
+   "end": 58.919,
+   "paragraph": 10
+  },
+  {
+   "text": "terrible,",
+   "start": 58.969,
+   "end": 59.627,
+   "paragraph": 10
+  },
+  {
+   "text": "good.",
+   "start": 59.704,
+   "end": 60.368,
+   "paragraph": 10
+  },
+  {
+   "text": "Nobody's",
+   "start": 60.419,
+   "end": 60.786,
+   "paragraph": 10
+  },
+  {
+   "text": "going",
+   "start": 60.808,
+   "end": 60.915,
+   "paragraph": 10
+  },
+  {
+   "text": "to",
+   "start": 60.937,
+   "end": 60.98,
+   "paragraph": 10
+  },
+  {
+   "text": "tell",
+   "start": 61.019,
+   "end": 61.173,
+   "paragraph": 10
+  },
+  {
+   "text": "you",
+   "start": 61.189,
+   "end": 61.237,
+   "paragraph": 10
+  },
+  {
+   "text": "to",
+   "start": 61.28,
+   "end": 61.366,
+   "paragraph": 10
+  },
+  {
+   "text": "sell",
+   "start": 61.405,
+   "end": 61.559,
+   "paragraph": 10
+  },
+  {
+   "text": "it.",
+   "start": 61.602,
+   "end": 61.753,
+   "paragraph": 10
+  },
+  {
+   "text": "Subscribe,",
+   "start": 62.398,
+   "end": 63.122,
+   "paragraph": 11
+  },
+  {
+   "text": "and",
+   "start": 63.143,
+   "end": 63.203,
+   "paragraph": 11
+  },
+  {
+   "text": "I'll",
+   "start": 63.244,
+   "end": 63.364,
+   "paragraph": 11
+  },
+  {
+   "text": "see",
+   "start": 63.404,
+   "end": 63.525,
+   "paragraph": 11
+  },
+  {
+   "text": "you",
+   "start": 63.545,
+   "end": 63.606,
+   "paragraph": 11
+  },
+  {
+   "text": "in",
+   "start": 63.632,
+   "end": 63.686,
+   "paragraph": 11
+  },
+  {
+   "text": "the",
+   "start": 63.706,
+   "end": 63.767,
+   "paragraph": 11
+  },
+  {
+   "text": "next",
+   "start": 63.831,
+   "end": 64.089,
+   "paragraph": 11
+  },
+  {
+   "text": "one.",
+   "start": 64.129,
+   "end": 64.571,
+   "paragraph": 11
+  }
+ ]
+}

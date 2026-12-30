@@ -1,0 +1,131 @@
+{
+  "video_id": "short-add-the-rain",
+  "format": "short",
+  "idea": {
+    "id": "short-add-the-rain",
+    "working_title": "Why Your New Year's Goal Never Gets Past Day One (Short)",
+    "topic": "picturing the goal feels so good that you never start",
+    "target_audience": "adults setting New Year's goals",
+    "viewer_problem": "I plan the new me every January and never start.",
+    "emotional_hook": "The best you'll ever feel about your New Year's goal is right before you start.",
+    "main_takeaway": "Keep the dream, and picture the obstacle too.",
+    "storytelling_angle": "New running shoes, a perfect imagined run, then January 2nd, 6 a.m., pouring rain; the shoes stay in the box",
+    "thumbnail_concept": "Not needed for Shorts.",
+    "format": "short",
+    "estimated_minutes": 0.8,
+    "research_requirements": [
+      "Kappes & Oettingen 2011 (already read in full for positive-thinking)"
+    ],
+    "originality_notes": "Companion Short for positive-thinking (2026-12-29). Owner's own edit of the text after consulting Gemini.",
+    "evergreen_score": 7,
+    "status": "next",
+    "created_at": "2026-12-29T10:00:00+00:00",
+    "similar_to": []
+  },
+  "stage": "FINAL_APPROVED",
+  "created_at": "2026-12-29T14:16:12+00:00",
+  "history": [
+    {
+      "ts": "2026-12-29T14:16:12+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-29T14:16:12+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-29T14:16:13+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/short-add-the-rain/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-29T14:16:22+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-add-the-rain/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-29T14:16:23+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-add-the-rain/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-29T14:16:47+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 42.423
+    },
+    {
+      "ts": "2026-12-29T14:17:03+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 46.255
+    },
+    {
+      "ts": "2026-12-29T14:22:28+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-add-the-rain/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-29T14:22:29+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/short-add-the-rain/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-29T14:27:58+00:00",
+      "stage": "SUBTITLES",
+      "event": "19 cues, 1 issues"
+    },
+    {
+      "ts": "2026-12-29T14:28:00+00:00",
+      "stage": "VISUALS",
+      "event": "8 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-add-the-rain/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-29T14:29:23+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-add-the-rain_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-29T14:29:28+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-add-the-rain/exports/short-add-the-rain_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-29T14:32:38+00:00",
+      "stage": "SUBTITLES",
+      "event": "19 cues, 1 issues"
+    },
+    {
+      "ts": "2026-12-29T14:32:40+00:00",
+      "stage": "VISUALS",
+      "event": "8 scenes",
+      "storyboard": "/home/user/youtube-channel/data/projects/short-add-the-rain/visuals/storyboard_9x16.png"
+    },
+    {
+      "ts": "2026-12-29T14:33:50+00:00",
+      "stage": "ASSEMBLY",
+      "event": "rendered short-add-the-rain_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-29T14:33:54+00:00",
+      "stage": "FINAL_QC",
+      "event": "PASS",
+      "video": "/home/user/youtube-channel/data/projects/short-add-the-rain/exports/short-add-the-rain_final_9x16.mp4"
+    },
+    {
+      "ts": "2026-12-29T14:44:17+00:00",
+      "stage": "FINAL_APPROVED",
+      "event": "approved by Channel owner (approved in chat)"
+    }
+  ],
+  "narration_tempo": 1.15
+}

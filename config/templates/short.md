@@ -9,7 +9,7 @@ A Short must be a complete experience: hook, one insight, one landing line. It i
 |---|---|---|
 | `## HOOK` | First 2 seconds must create curiosity through a specific moment or a surprising truth. | 1–2 sentences |
 | `## STORY` | One everyday moment, escalating; the twist reframes everything. No research block. | 6–10 short paragraphs |
-| `## CONCLUSION` | A line that reframes the hook, then ONE story-tied follow line ("If you've ever..., this channel is for you. Follow."), agreed with the owner before recording. | 2–3 sentences |
+| `## CONCLUSION` | A line that reframes the hook, then ONE story-tied follow line (fresh wording from this story; NOT the stock "If you've ever..., this channel is for you"), agreed with the owner before recording. | 2–3 sentences |
 
 ## Rules
 - Front matter: `title`, `format: short`, `video_id`, `idea_id`, optional `parent_video_id`.

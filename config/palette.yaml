@@ -56,3 +56,16 @@ moods:
   anxiety:       {colour: "#7C8AA0", opacity: 0.22}
   happiness:     {colour: "#FFC27A", opacity: 0.20}
   reflection:    {colour: "#9C8CC8", opacity: 0.18}
+
+# Muted "short film" sub-palette for quiet, intimate stories (owner's production brief, 2026-12-30, first used by
+# short-nothing-important). Used as given: scenes with it skip brand(), so nothing shifts these colours.
+short_film:
+  cream: "#F3EBDD"
+  beige: "#D9CBB8"
+  lavender: "#A99BBE"
+  dusty_blue: "#8C9EAD"
+  terracotta: "#C98972"
+  sage: "#9BAA91"
+  charcoal: "#34383D"
+  brown: "#67564B"
+  lena_hair: "#493B35"

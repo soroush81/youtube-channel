@@ -1,0 +1,105 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/short-add-the-rain/audio/narration.wav",
+  "checked_at": "2026-12-29T14:17:03+00:00",
+  "duration_s": 46.255,
+  "sample_rate": 44100,
+  "channels": 1,
+  "peak_dbfs": -1.494644,
+  "rms_dbfs": -17.265047,
+  "integrated_lufs": -16.56,
+  "true_peak_dbtp": -1.5,
+  "loudness_range_lu": 2.8,
+  "leading_silence_s": 0.0,
+  "trailing_silence_s": 0.0,
+  "internal_silences": [
+    {
+      "start": 4.24485,
+      "end": 4.71186,
+      "duration": 0.467007
+    },
+    {
+      "start": 5.81057,
+      "end": 6.19304,
+      "duration": 0.382472
+    },
+    {
+      "start": 9.96304,
+      "end": 10.4313,
+      "duration": 0.468277
+    },
+    {
+      "start": 11.8974,
+      "end": 12.3938,
+      "duration": 0.496372
+    },
+    {
+      "start": 13.4122,
+      "end": 14.0026,
+      "duration": 0.590317
+    },
+    {
+      "start": 14.9594,
+      "end": 15.5402,
+      "duration": 0.580794
+    },
+    {
+      "start": 19.9745,
+      "end": 20.4682,
+      "duration": 0.493651
+    },
+    {
+      "start": 21.2828,
+      "end": 21.7651,
+      "duration": 0.482336
+    },
+    {
+      "start": 22.373,
+      "end": 23.2086,
+      "duration": 0.835624
+    },
+    {
+      "start": 24.865,
+      "end": 25.6419,
+      "duration": 0.776916
+    },
+    {
+      "start": 27.0531,
+      "end": 27.5818,
+      "duration": 0.528639
+    },
+    {
+      "start": 29.781,
+      "end": 30.4026,
+      "duration": 0.621655
+    },
+    {
+      "start": 31.2377,
+      "end": 31.7016,
+      "duration": 0.463923
+    },
+    {
+      "start": 32.7087,
+      "end": 33.2329,
+      "duration": 0.524263
+    },
+    {
+      "start": 35.6035,
+      "end": 36.1849,
+      "duration": 0.581361
+    },
+    {
+      "start": 37.2038,
+      "end": 38.1681,
+      "duration": 0.964331
+    },
+    {
+      "start": 41.0217,
+      "end": 42.265,
+      "duration": 1.24333
+    }
+  ],
+  "words": 126,
+  "words_per_minute": 163.4,
+  "passed": true,
+  "issues": []
+}

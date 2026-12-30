@@ -1,0 +1,171 @@
+{
+  "video_id": "why-we-avoid-what-we-love",
+  "format": "long",
+  "idea": {
+    "id": "why-we-avoid-what-we-love",
+    "working_title": "Why You Avoid the Things You Love (And How to Start Again)",
+    "topic": "avoiding hobbies and activities we genuinely enjoy",
+    "target_audience": "adults who miss a hobby they never actually quit",
+    "viewer_problem": "I finally have free time, so why do I pick up my phone instead of the thing I love?",
+    "emotional_hook": "9:04 p.m., two free hours, the guitar is four feet away",
+    "main_takeaway": "It isn't laziness: the thing you love has started to look daunting, so make it smaller and closer, not more scheduled.",
+    "storytelling_angle": "second-person evening told by the clock, plus Owen, who stopped painting after 'you should sell these'",
+    "thumbnail_concept": "guitar gathering dust next to a glowing phone; text 4 FEET AWAY.",
+    "format": "long",
+    "estimated_minutes": 8.0,
+    "research_requirements": [
+      "Schiffer & Roberts 2018 J Posit Psychol 13(3) (only the BPS digest read; full text needed from the owner)",
+      "Tonietto & Malkoc 2016 J Mark Res (read)",
+      "Sirois & Pychyl 2013 (read, accepted version)"
+    ],
+    "originality_notes": "New script style requested by the owner on 2026-12-26: second person, clear promise, humor, topic-led structure.",
+    "evergreen_score": 9,
+    "status": "new",
+    "created_at": "2026-12-26T18:00:00+00:00",
+    "similar_to": [
+      "why-starting-over-feels-so-hard"
+    ]
+  },
+  "stage": "AUDIO_QC",
+  "created_at": "2026-12-26T17:47:37+00:00",
+  "history": [
+    {
+      "ts": "2026-12-26T17:47:37+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-26T17:47:38+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-26T17:47:42+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-26T18:14:16+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-26T18:14:32+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v002.md"
+    },
+    {
+      "ts": "2026-12-26T18:34:18+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-26T18:41:35+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-26T18:45:53+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v005.md"
+    },
+    {
+      "ts": "2026-12-26T18:52:25+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v006.md"
+    },
+    {
+      "ts": "2026-12-26T18:52:44+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v006.md"
+    },
+    {
+      "ts": "2026-12-26T18:54:45+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v007.md"
+    },
+    {
+      "ts": "2026-12-26T19:28:46+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v008.md"
+    },
+    {
+      "ts": "2026-12-26T19:28:54+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 8 critical"
+    },
+    {
+      "ts": "2026-12-26T19:29:00+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 8 critical"
+    },
+    {
+      "ts": "2026-12-26T19:29:06+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-26T20:30:37+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v009.md"
+    },
+    {
+      "ts": "2026-12-26T20:30:37+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-26T20:30:55+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v009.md"
+    },
+    {
+      "ts": "2026-12-26T20:30:55+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-26T20:31:06+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v009.md"
+    },
+    {
+      "ts": "2026-12-26T20:31:07+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-26T20:31:07+00:00",
+      "stage": "SCRIPT_APPROVED",
+      "event": "approved by Channel owner (approved in chat)",
+      "script": "/home/user/youtube-channel/data/projects/why-we-avoid-what-we-love/scripts/script_v009.md"
+    },
+    {
+      "ts": "2026-12-26T20:33:26+00:00",
+      "stage": "AUDIO_QC",
+      "event": "FAIL",
+      "duration": 353.853
+    },
+    {
+      "ts": "2026-12-26T20:34:22+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 371.868
+    }
+  ],
+  "narration_tempo": 1.15
+}

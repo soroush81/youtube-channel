@@ -36,3 +36,12 @@ def test_research_credits_in_narration():
             "A 2022 study asked researchers one question. [S2]\n")
     hits = [i for i in check_script(parse_script(HEAD + body))["issues"] if i["rule"] == "research_credits"]
     assert len(hits) == 1 and "University of Sheffield" in hits[0]["message"]
+
+
+def test_stock_follow_line_is_flagged_in_long_and_short():
+    line = "If you've ever lost a day, this channel is for you. Follow."
+    for head in (HEAD, HEAD.replace("format: long", "format: short")):
+        bad = check_script(parse_script(head + "## HOOK\n" + _words(8) + "\n\n## CONCLUSION\n" + line + "\n"))
+        ok = check_script(parse_script(head + "## HOOK\n" + _words(8) + "\n\n## CONCLUSION\nFollow along to Lena.\n"))
+        assert "stock_cta" in {i["rule"] for i in bad["issues"]}
+        assert "stock_cta" not in {i["rule"] for i in ok["issues"]}

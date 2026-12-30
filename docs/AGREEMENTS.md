@@ -42,6 +42,53 @@ Open items first. When one is done, move it to "Done" with the date.
 ## Done
 - 2026-12-16: video 6 thumbnails (MAIN O ChatGPT, TEST N).
 
+### 2026-12-30 · Topic map for January + Short "It's nothing important" (short-nothing-important)
+- Claude's topic map (close relationships, family and childhood, hard feelings first; then self-image, busy mind, habits, change). Owner: "خوبه".
+  January test: two Shorts from each of the first three. Next after this one: "Why You Feel Guilty When You Rest".
+- Script v001 written (Lena + her mom, nine voicemails); waiting for the owner's OK on text, Mom's voice and cost. No guilt-tripping about parents.
+- 2026-12-30, later: the owner sent a production brief, then reviewed the character sheet and previews: "Overall, I approve the current art direction and color palette."
+  For THIS Short: muted palette `short_film`, Lena with loose shoulder-length hair, Mom (sage cardigan, cream blouse). Asked for: more depth without more saturation, calmer adult
+  faces, varied kitchen shots with a purpose, a distinct "Mom doesn't hang up" scene (hesitant, warm, no crying), clear phone screens. "Do not change elements that are already working well."
+  Script v003 uses the owner's wording for that line. NOT approved yet: the script as a whole, Mom's voice, the recording cost.
+
+### 2026-12-30 · What the channel is about (owner's definition)
+- Owner: "این یه کانال روانسناسی در باره انسان و‌احساساتش و رفتاراش ... کنک کنه خودشو بهتر بشناسن دلیل رفتاراشونو بدونن دلیل
+  رفتارای دیگرانو بدونن". The "50% misjudging others" share was Claude's proposal in Growth Plan v1, wrongly called "our plan"; dropped.
+
+### 2026-12-29 · Companion Short for positive-thinking: "add the rain" (short-add-the-rain)
+- Text = the owner's own edit (after consulting Gemini) + ending agreed in chat: short story-tied subscribe line first ("Subscribe if your
+  shoes are still in the box."), then the link as the LAST thing heard. Owner: "آره خوبه، با همین پایان ضبطش کن". Cap 350, used 290 credits.
+- Visuals: warm gold for the dream; sudden dark blue + rain + a 6:00 clock on "January second"; sun and rain cloud together at the end.
+- The long video must be public BEFORE this Short (Related video). Times (owner, 2026-12-30: "راهنمای آپلود هر سه ویدیو رو با ساعتای جدید
+  درست کن"; from the vidIQ timing benchmark): short-owen-paints Thu 31 Dec 02:00, long Sun 3 Jan 03:00, Short Tue 5 Jan 02:00 NL. Owner does not want the long video and its Short on the same day ("نه دیگه شورتو لانگ یه روز!!!!").
+
+### 2026-12-28 · Subscribe line missing in two Shorts
+- short-owen-paints and short-waiting-for-friday were recorded without a subscribe line (Claude's mistake; the owner objected).
+  Rule + automatic check `missing_cta` added. waiting-for-friday was already published by the owner
+  (28 Dec), so it stays as is. short-owen-paints (Wed 30 Dec) got the last line "Subscribe. Then go be bad at it again." (owner: "نه برای
+  اون یکی شورته که مربوط به علایق بود ته اضافه کن"; 17 credits). Its last shot is the opening close-up again, so the Short loops.
+
+### 2026-12-27 · Short "Why Your Year Went By So Fast" (short-waiting-for-friday)
+- Goes with video 10 (Related video). Owner rejected three drafts: Lena counting the week she remembers (twice: "کپی نکن از کارای
+  قبلیت"), and a surreal lost-and-found desk ("خیلی دری وریه"). Picked "always waiting for Friday" from three real-life angles in a
+  few Persian lines, then approved the full text and a 450-credit cap ("اره خوبه").
+- Lesson: pitch 2-3 plain real-life story angles first (one feeling everyone has had), then write the script; not a rehash of a
+  long video, not a surreal concept.
+- Every finished long video gets a companion Short proposed at the same time (missed for video 10; owner asked why).
+- Recorded: 382 credits. Pauses and rushed lines fixed for free (`modules/pace_fix.py`). Audio v1 approved ("خوبه بساز"). Animation: `stories/waiting_for_friday_short.py` (one object, the 2026 calendar). Preview v1 approved ("خوبه"); upload package made.
+
+### 2026-12-26 · Short owen-dogs dropped, new Short "Why You Stopped Doing What You Loved" (short-owen-paints)
+- Owner on the finished dog Short: the problem is at the root; put the story on painting for himself → a friend's praise →
+  classes and perfectionism → one day he sees he hasn't painted for ages. Dog version is kept, not uploaded.
+- New script v001 + ~425 credits approved ("آره عالی"). Recorded: 428 credits (Annie K + Mark as the friend). Rushed lines slowed
+  for free; 70.4 s, tempo 1.2. Audio v1 approved ("عالی"). Animation: `stories/owen_paints_short.py` (colours cool as he gets serious and return; a tangle of thoughts over his head goes quiet when he paints for himself). Preview v1 approved 2026-12-27 ("عالی این نسخه کاملشه؟"); upload package made.
+- Ends on a question, no subscribe line. If it wins, align Owen's part in `why-we-avoid-what-we-love` with this story.
+
+### 2026-12-26 · Short owen-dogs: animation
+- Owner: "آره، انیمیشنشو شروع کن". 12 scenes (`stories/owen_dogs_short.py`), rig v4; new characters Owen (messy hair, denim
+  shirt, mustard rain jacket) and his friend. Running metaphor: a price tag lands on the dogs, does not stick to the purple one.
+- Final render QC PASS; preview `short-owen-dogs_preview_720p_v1.mp4` sent; waiting for the owner's final OK.
+
 ### 2026-12-20 · Short "Phone check" (short-phone-check) + how to pitch Short ideas
 - Owner: Shorts don't have to come from long videos ("نه لازم نیست مال لانگ ویدیو ها بشه"), a topic we won't turn into a
   long video, good for subscribers. Story/research-first pitches (Tap Test, Wrong Name, beautiful mess, doorway effect,
@@ -234,3 +281,43 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-24: Overthinking: narration approved ("اوکی"); thumbnails: owner picked the plain-white minimal one as best ("۴ از
   همه بهتره") -> main; the AI navy "STILL REPLAYING?" is the Test & Compare partner. Data point for the PsychToons test.
 - 2026-12-25: Overthinking final approved ("اوکیه، دو تا نکته رو درست کن و بسته رو آماده کن"); real narration cost 3,625 credits (estimate 4,198); proposed release Sat 2027-01-16; evaluate the plain-white thumbnail and long identity topic after 7 days.
+- 2026-12-26: Script why-we-avoid-what-we-love (draft, not approved): owner found v002 confusing (guitar or painting?), the follow line
+  a stock repeat, and the mid-video knife callback unclear. v003: only Owen and painting, knife only in the hook, new ending. Rules
+  "No stock follow line" and "One thread per story" added to CLAUDE.md; check `stock_cta` added. The topic has no Short yet, so
+  the "long videos only from a winning Short" rule is still open for it (Claude suggested a Short first; owner to decide).
+- 2026-12-26: Ending pattern for long videos (learned from a PsychToons transcript the owner shared): after the story lands, (1) one specific
+  question for the comments, (2) "send this to someone who..." naming one kind of person, echoing a line from the story, (3) a plain
+  "Subscribe, and I'll see you in the next one." Never hide the follow inside the story (the v003 Lena line was "واقعا چرته").
+  Owner approved the wording for why-we-avoid-what-we-love v004 ("آره این خوبه"); the full script is not approved yet.
+- 2026-12-26: Owner, comparing with the PsychToons transcript: videos should be viewer-centred, not third person ("به جای شخص سوم مخاطب محور").
+  Applied in why-we-avoid-what-we-love v005: "you" carries hook, problem, attempts and ending; the character (Owen) is one short example
+  that comes back once; the viewer's own object is never named, so two hobbies can't get mixed up. Script not approved yet.
+- 2026-12-26: why-we-avoid-what-we-love: owner accepted the five practical ways ("خوبه") and asked for them to be worked in professionally; done in v006. Full script not approved yet.
+- 2026-12-26: why-we-avoid-what-we-love: script v007 approved by the owner in chat ("آره") after removing one line. Condition stated to the owner: the first
+  research block (S1) stays provisional until its full paper is read; no recording before that. Owner wants a MALE narrator "این سری" (read as: this
+  video only; Annie K stays the default). Voice samples: cost to be approved first.
+- 2026-12-26: male narrator samples for why-we-avoid-what-we-love: owner approved ~900 credits ("اره"); 836 used (4 x 209, eleven_v3): Roger CwhRBWXzGAHq8TQ4Fs17,
+  Brad Dslrhjl3ZpzrctukrQSN, James EkK5I93UQWFDigLMpZcX, Michael uju3wxzG5OhpWcoi3SMy; all evened to ~172 wpm. Choice pending.
+- 2026-12-26: male narrator, round 2-3: owner rejected Roger/Brad/James/Michael ("صدایی که به یه محتوای سایکولپژی بخوره") and the free previews of Christian
+  (therapist)/EJ/Dylan/Tim/Mario; wants a native AMERICAN voice only, and said not to worry about credits for the search ("نگران اعتلار نباش بازم بگرد ولی درست بگرد").
+  Round 3 (6 x 209 = 1,254 credits, ~160 wpm): Collin P8dns5xtvcolgwsr50mm, Evan 6xJnYOrWZ7uTtvYFXwLo, Nate Ifu36BnEjjIY932etsqk, Brian gPPH6SLdL8XSX6GNJ40G,
+  Christian podcast 4hYOiGzu8fQKZ6tabJzy, Nick 7jynqzOvnVP89nA7TB0m. Choice pending. The full recording still needs its own cost approval.
+- 2026-12-26: male narrator, round 4: owner rejected round 3 ("همه بدن صداهای پاییولار چی"). Popular voices, model eleven_v4 (new to us), natural speed 154-171 wpm,
+  6 x 209 = 1,254 credits: Jon MFZUKuGQUsGJPQjTS4wC, Mark UgBBYS2sOqTuMpoF3BR0, Andrew gUABw7pXQjhjt0kNFBTF, Ryan rU18Fk3uSDhmg5Xh41o4,
+  Brian nPczCjzI2devNBz1zQrb, Dallin alFofuDn3cOwyoz1i44T. Choice pending. The narration pipeline is only tested with eleven_v3; test v4 before a full recording.
+- 2026-12-26: male narrator, round 5: owner asked for "کرستینه که قبلا فرستادی" in v4, less storyteller-like. 641 credits: 17 = Christian podcast
+  4hYOiGzu8fQKZ6tabJzy (v4), 18 = same with a casual cue, 19 = Christian therapist x6vtE4TgM6a0on8gvQac (v4). Choice pending.
+- 2026-12-26: for comparison the owner asked for the usual narrator too ("با صدای همیشگیمونم بساز مقایسه کنم"): 20 = Annie K usual setup (v3, tempo 1.2), 21 = Annie K in v4. Choice pending.
+- 2026-12-26: narrator decision for why-we-avoid-what-we-love: ANNIE K, usual setup (sample 20) ("آره موافقم، با Annie بسازیم"). This replaces the male-narrator request.
+  Also agreed: try Christian casual (sample 18, 4hYOiGzu8fQKZ6tabJzy, eleven_v4, casual cue) as narrator of ONE test Short and compare stayed-to-watch.
+  Still open before recording: read the S1 paper (PDF from the owner), and approval of the recording cost.
+- 2026-12-26: S1 paper (Schiffer & Roberts) read in full; script v008 corrects the two S1 paragraphs (average ratings, "more often" instead of "most of
+  their time", enjoyment mentioned). v007 was approved; the v008 wording change is sent to the owner and waits for approval.
+- 2026-12-26: why-we-avoid-what-we-love: owner chose the long video now, no Short first ("نه لانگ"; "آره، همون ویدیوی بلندو با Annie ضبط کن"): one-time exception to
+  "long videos only from a winning Short". This approved script v008 (recorded as v009, wording the same apart from clock times as words and one "and") and ~2,800 credits.
+  Owen's friend = Mark (UgBBYS2sOqTuMpoF3BR0). The Short is on hold.
+- 2026-12-26: why-we-avoid-what-we-love recorded with Annie K: 2,533 credits. Overall tempo 1.15 (174 wpm, 6:12); lines that came out rushed (up to ~300 wpm) were
+  slowed one by one and a 2 s silence was trimmed (free; originals in audio/segments/orig). Owner still has to approve the audio.
+- 2026-12-26: after the slow start of video 10, owner agreed ("آره"): the long video why-we-avoid-what-we-love pauses before animation (its audio is recorded, not yet approved);
+  first make the Owen Short (short-owen-dogs) from the same Annie K recording, no new audio. Make the long video if the Short holds (stayed to watch >= 60% or subscribers).
+  Short text and audio sent; waiting for approval before animating. The Christian-voice test Short stays open for later.

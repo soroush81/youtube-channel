@@ -77,3 +77,9 @@ One long video as a test: big identity topic in the viewer's search words (check
 inside but more "points", simpler visuals (illustrated scenes with light motion), thumbnail A = our style, B = plain/white
 minimal. Measure impressions and CTR in the first 7 days vs. videos 7–10. Note: this departs from the 2026-12-19 rule
 "long videos only from a winning Short", so it needs the owner's OK.
+
+## Publish times (checked 2026-12-29, YouTube public feed, last 15 long videos, 24 Nov - 27 Dec) [data]
+- US Eastern: 7 at 23:00, 1 at 01:00, 5 between 11:00 and 12:30, the latest 2 at 13:00. None in the early morning. All weekdays used.
+- The hour doesn't explain views: the two biggest (356k, 156k) went out at 12:30 and 11:15, but so did three with 10-14k.
+- Own-channel timing: vidIQ `best_time_to_post` (free, English-language benchmark, not our own data): long videos best Sun 03:00 NL
+  (Sat 21:00 ET), Sun 15:00 NL is Sunday's lowest hour; Shorts best around 02:00 NL, weekday 18:00-20:00 NL is the weakest.

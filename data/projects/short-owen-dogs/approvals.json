@@ -1,0 +1,32 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-26T22:04:01+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-owen-dogs/scripts/script_v002.md",
+      "sha256": "4e7bc0ffec7f8ce1c2d93726db1569b0241264aa312669c9c44cd6498cd93e58",
+      "notes": "Text unchanged from approved v001 (owner: \"آره، انیمیشنشو شروع کن\"); v002 only adds image directives."
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-26T21:56:31+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-owen-dogs/scripts/script_v001.md",
+      "sha256": "34993921a49626628d4e41bb71e08ce2a7e1120c0a6e28c1627d513f59bfe14d",
+      "notes": "Owner: \"آره، انیمیشنشو شروع کن\" (2026-12-26), text and audio (65 s) sent.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-26T22:04:01+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-owen-dogs/scripts/script_v002.md",
+      "sha256": "4e7bc0ffec7f8ce1c2d93726db1569b0241264aa312669c9c44cd6498cd93e58",
+      "notes": "Text unchanged from approved v001 (owner: \"آره، انیمیشنشو شروع کن\"); v002 only adds image directives.",
+      "event": "approved"
+    }
+  ]
+}

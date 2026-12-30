@@ -92,10 +92,11 @@ def _page_html(w: int, h: int) -> str:
 
 
 def render_animation(frame: Callable[[float], str], t0: float, t1: float, png: Path, w: int = 1080, h: int = 1920,
-                     fps: int = FPS, ss: int | None = None) -> Path:
+                     fps: int = FPS, ss: int | None = None, clear_band: bool = False) -> Path:
     """Render frame(t) for t in [t0, t1) to png.with_suffix('.anim.mp4'); also writes the poster PNG and .anim.json.
     Frames are drawn natively by Chromium at w x h x ss (supersampling, default 2 = 3840x2160 for 1080p) and
     downscaled once with Lanczos: even anti-aliasing on thin strokes and text, no shimmer between frames.
+    clear_band=True: the scene draws no writing in the caption band, so captions are never skipped over it.
     Intermediate clip: 4:4:4 chroma, CRF 10 (visually lossless; the final encode sets delivery quality)."""
     import os
 
@@ -134,5 +135,5 @@ def render_animation(frame: Callable[[float], str], t0: float, t1: float, png: P
         ff.stdin.close()
         ff.wait()
         tmp_html.unlink(missing_ok=True)
-    png.with_suffix(".anim.json").write_text(json.dumps({"t0": t0, "t1": t1, "fps": fps, "ss": ss}), encoding="utf-8")
+    png.with_suffix(".anim.json").write_text(json.dumps({"t0": t0, "t1": t1, "fps": fps, "ss": ss, "clear_band": clear_band}), encoding="utf-8")
     return out

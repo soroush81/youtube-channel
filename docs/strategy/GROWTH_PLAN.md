@@ -91,6 +91,11 @@ that payoff (help, liking gap, I'm fine, reaching out). That's our brand; lean i
 
 ## 3. Content pillars
 
+**2026-12-30, owner's definition of the channel (wins over this section):** a psychology channel about people, their feelings and
+behaviour, that helps viewers know themselves better and understand why they, and others, act the way they do. The "Share"
+percentages below were Claude's own proposal of 2026-12-01, never agreed with the owner: **they no longer apply.** Pillars are only
+labels to keep topics varied.
+
 Every idea in `data/ideas/ideas.json` now has a `pillar` field (definitions in `config/channel_profile.yaml`).
 
 | Pillar | Share | Promise to the viewer | Done / queued | Next ideas (in ideas.json) |
@@ -242,8 +247,16 @@ steady weekly rhythm.
 
 ## Monetization bar change (checked 2026-12-07)
 From 1 Feb 2027, new YPP applicants need 1,000 subscribers + 8,000 watch hours (12 months) or 20M Shorts views (90 days)
-(was 4,000 h / 10M). Reported by Forbes (2026-08-11) and trade sites; confirm on YouTube's Help Center.
+(was 4,000 h / 10M). **Confirmed 2026-12-30** on YouTube Help (answer/12843009).
 Math at today's ~2:00 average view duration: 8,000 h ≈ 240,000 long-video views a year. Raising AVD is the biggest lever
 (at 4:00 it halves to ~120,000). Shorts watch time does not count toward the hours.
 Faceless channels that monetized in 6–12 months exist, but most public "case studies" are composites or marketing; no
 verified psychology-storytelling example found.
+
+## Monetization policy check (YouTube Help answer/1311392, read 2026-12-30)
+- Allowed, in YouTube's words: "using AI to visualize a unique character and narrative you invented"; a series with the same characters if
+  "each video has a distinct storyline, focus, or concept". The page doesn't list AI voice as a problem by itself.
+- Not allowed: "Generic or Repetitive Content" (a template feel; "characters are put in the same situation over and over again with the same
+  outcome"), reused content, and AI personas posing as human experts on health, legal, finance or politics. Judged on the whole channel.
+- Our main risk: the repeated shape "character misreads something -> insight -> soft ending". Vary situation, structure and ending.
+- Publish time "is not known to impact a video's long-term performance" (answer/141805).
