@@ -24,3 +24,10 @@ Isolated. `rig.js`, `scenes.js`, `test2/`, `test3/` and the main project are unc
 - No walking, and no standing up or sitting down on screen. Mom has no legs yet; the counter hides them.
 - Hands: phone grip, relaxed, closed around a handle. Other actions need new hand drawings.
 - Cloth folds do not react to movement.
+
+## Checks on the finished render
+- 1080x1920, 30 fps, 1485 frames, 49.5 s, 9 shots; rendered in 12 min 58 s with 4 parallel pages. By proportion, 60 to 90 s would take about 16 to 24 min.
+- Largest frame differences fall exactly on the 8 cuts; no jump inside a shot.
+- Sampled frames of all shots: one Lena or one Mom per frame.
+- Seen and not yet fixed: a few loose leaves on the kitchen tiles; Lena's left hand briefly passes over the phone in the hallway.
+- `output/compare_window.png` and `output/compare_sofa.png`: first test 3 on the left, test 4 on the right.
