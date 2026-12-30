@@ -1,0 +1,201 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/short-nothing-important/audio/narration.wav",
+  "checked_at": "2026-12-30T16:48:46+00:00",
+  "duration_s": 76.094,
+  "sample_rate": 44100,
+  "channels": 1,
+  "peak_dbfs": -1.497163,
+  "rms_dbfs": -17.64433,
+  "integrated_lufs": -16.47,
+  "true_peak_dbtp": -1.5,
+  "loudness_range_lu": 3.9,
+  "leading_silence_s": 0.0,
+  "trailing_silence_s": 0.0,
+  "internal_silences": [
+    {
+      "start": 2.05236,
+      "end": 2.92186,
+      "duration": 0.869501
+    },
+    {
+      "start": 3.93206,
+      "end": 4.50129,
+      "duration": 0.569229
+    },
+    {
+      "start": 5.8285,
+      "end": 6.34565,
+      "duration": 0.517143
+    },
+    {
+      "start": 7.45408,
+      "end": 7.94472,
+      "duration": 0.490635
+    },
+    {
+      "start": 9.42982,
+      "end": 10.0532,
+      "duration": 0.623424
+    },
+    {
+      "start": 11.2644,
+      "end": 11.8257,
+      "duration": 0.561361
+    },
+    {
+      "start": 14.3263,
+      "end": 15.5987,
+      "duration": 1.27243
+    },
+    {
+      "start": 17.7894,
+      "end": 18.3478,
+      "duration": 0.558458
+    },
+    {
+      "start": 19.1067,
+      "end": 19.5383,
+      "duration": 0.431678
+    },
+    {
+      "start": 20.2192,
+      "end": 20.6369,
+      "duration": 0.417664
+    },
+    {
+      "start": 21.5122,
+      "end": 22.0614,
+      "duration": 0.549206
+    },
+    {
+      "start": 23.7007,
+      "end": 24.2812,
+      "duration": 0.580476
+    },
+    {
+      "start": 27.7227,
+      "end": 28.2703,
+      "duration": 0.547596
+    },
+    {
+      "start": 31.4254,
+      "end": 31.9154,
+      "duration": 0.49
+    },
+    {
+      "start": 32.5631,
+      "end": 32.9754,
+      "duration": 0.412336
+    },
+    {
+      "start": 33.9843,
+      "end": 34.8243,
+      "duration": 0.839977
+    },
+    {
+      "start": 35.2485,
+      "end": 35.9064,
+      "duration": 0.657846
+    },
+    {
+      "start": 36.795,
+      "end": 37.3118,
+      "duration": 0.51678
+    },
+    {
+      "start": 38.5764,
+      "end": 39.8909,
+      "duration": 1.31449
+    },
+    {
+      "start": 41.2583,
+      "end": 41.735,
+      "duration": 0.476689
+    },
+    {
+      "start": 42.6819,
+      "end": 43.441,
+      "duration": 0.759116
+    },
+    {
+      "start": 45.0826,
+      "end": 45.7695,
+      "duration": 0.686825
+    },
+    {
+      "start": 46.2096,
+      "end": 48.823,
+      "duration": 2.61347
+    },
+    {
+      "start": 51.0871,
+      "end": 51.6576,
+      "duration": 0.570431
+    },
+    {
+      "start": 53.7358,
+      "end": 54.741,
+      "duration": 1.00526
+    },
+    {
+      "start": 55.5591,
+      "end": 56.027,
+      "duration": 0.467868
+    },
+    {
+      "start": 56.8324,
+      "end": 57.4671,
+      "duration": 0.634762
+    },
+    {
+      "start": 58.7332,
+      "end": 59.3614,
+      "duration": 0.628141
+    },
+    {
+      "start": 60.6231,
+      "end": 61.7368,
+      "duration": 1.1137
+    },
+    {
+      "start": 64.2478,
+      "end": 65.1933,
+      "duration": 0.94542
+    },
+    {
+      "start": 67.3489,
+      "end": 68.5961,
+      "duration": 1.24714
+    },
+    {
+      "start": 69.1176,
+      "end": 69.5894,
+      "duration": 0.471837
+    },
+    {
+      "start": 70.5592,
+      "end": 71.4679,
+      "duration": 0.908776
+    },
+    {
+      "start": 72.3969,
+      "end": 73.8955,
+      "duration": 1.49859
+    },
+    {
+      "start": 74.4851,
+      "end": 75.1452,
+      "duration": 0.660113
+    }
+  ],
+  "words": 167,
+  "words_per_minute": 131.7,
+  "passed": true,
+  "issues": [
+    {
+      "severity": "minor",
+      "check": "pacing",
+      "message": "Pace is 131.7 words/min (expected 160–185)."
+    }
+  ]
+}

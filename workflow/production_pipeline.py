@@ -104,7 +104,8 @@ class Project:
                             f"the new version first (no TTS spent).")
         script = load_script(approved)
         tempo = tempo if tempo is not None else self.data.get("narration_tempo")
-        manifest = generate_narration(script, self.dir / "audio", approve=approve_cost, tempo=tempo)
+        manifest = generate_narration(script, self.dir / "audio", approve=approve_cost, tempo=tempo,
+                                       segment_tempos=self.data.get("segment_tempos"), phone_segments=self.data.get("phone_segments"))
         self._audio_qc(json.loads(Path(manifest).read_text()))
         return manifest
 

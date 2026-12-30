@@ -105,11 +105,13 @@ def _duration(path: Path) -> float:
 
 
 def generate(script: Script, out_dir: Path, approve: bool = False, client: ElevenLabsClient | None = None,
-             tracker: CostTracker | None = None, tempo: float | None = None) -> Path:
+             tracker: CostTracker | None = None, tempo: float | None = None, segment_tempos: dict | None = None,
+             phone_segments: list[int] | None = None) -> Path:
     """Generate (or reuse) all segments, assemble and master. Returns manifest path.
 
     ``tempo`` overrides the narrator's post_tempo for this project (applied after generation, so
-    trying another tempo later costs nothing: the raw segments are reused).
+    trying another tempo later costs nothing: the raw segments are reused). ``segment_tempos``
+    {paragraph index: tempo} sets single paragraphs; ``phone_segments`` get a light voicemail sound.
     """
     out_dir = Path(out_dir)
     seg_dir = out_dir / "segments"
@@ -142,9 +144,11 @@ def generate(script: Script, out_dir: Path, approve: bool = False, client: Eleve
                            units=billed, unit_name="credits")
             log.info("Generated segment %s (%s credits)", s["index"], billed)
         # tempo + gentle 10 ms edge fades to avoid clicks at joins
-        proc = seg_dir / f"{s['index']:03d}_{s['key']}.t{tempo:g}.wav"
+        s["tempo"] = float((segment_tempos or {}).get(str(s["index"]), tempo))
+        phone = s["index"] in (phone_segments or [])
+        proc = seg_dir / f"{s['index']:03d}_{s['key']}.t{s['tempo']:g}{'.phone' if phone else ''}.wav"
         if not proc.exists():
-            _ffmpeg("-i", str(raw), "-af", f"atempo={tempo},afade=t=in:d=0.01,areverse,afade=t=in:d=0.03,areverse",
+            _ffmpeg("-i", str(raw), "-af", f"atempo={s['tempo']},{PHONE_FILTER if phone else ''}afade=t=in:d=0.01,areverse,afade=t=in:d=0.03,areverse",
                     "-ar", str(SAMPLE_RATE), "-ac", "1", str(proc))
         s["processed"] = str(proc)
         s["alignment"] = str(align_path) if align_path.exists() else None
@@ -152,6 +156,7 @@ def generate(script: Script, out_dir: Path, approve: bool = False, client: Eleve
 
 
 DIALOGUE_GAP_S = 0.15
+PHONE_FILTER = "highpass=f=260,lowpass=f=4200,acompressor=threshold=-22dB:ratio=2.5:makeup=2.3,"   # voicemail: thinner, still clear
 
 
 def _synth_multi(client, n: dict, tts: str, raw: Path, align_path: Path) -> int:
@@ -225,7 +230,7 @@ def assemble(script: Script, segs: list[dict], out_dir: Path, tempo: float = 1.0
         para = script.paragraphs[s["index"]]
         display = [(w, s["index"]) for w in para.text.split()]
         if s.get("alignment"):
-            tw = words_from_alignment(read_json(Path(s["alignment"])), time_scale=1 / tempo, offset=t)
+            tw = words_from_alignment(read_json(Path(s["alignment"])), time_scale=1 / float(s.get("tempo", tempo)), offset=t)
             words = map_to_display(tw, display)
         else:
             words = proportional_words(display, t, t + dur)

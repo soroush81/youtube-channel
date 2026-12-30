@@ -1,0 +1,1188 @@
+{
+  "created_at": "2026-12-30T16:48:44+00:00",
+  "script_title": "Why Your Mom Always Says \"It's Nothing Important\"",
+  "format": "short",
+  "narrator": {
+    "voice_id": "XW70ikSsadUbinwLMZ5w",
+    "model_id": "eleven_v3",
+    "tempo": 1.15
+  },
+  "duration": 76.094,
+  "audio": "/home/user/youtube-channel/data/projects/short-nothing-important/audio/narration.wav",
+  "segments": [
+    {
+      "index": 0,
+      "section": "HOOK",
+      "start": 0.0,
+      "end": 3.936,
+      "pause_after": 0.0,
+      "display_text": "Lena has nine voicemails from her mom. She's never finished one.",
+      "tts_text": "Lena has nine voicemails from her mom. She's never finished one.",
+      "key": "c50abac54b33c69b"
+    },
+    {
+      "index": 1,
+      "section": "HOOK",
+      "start": 4.386,
+      "end": 7.455,
+      "pause_after": 0.0,
+      "display_text": "\"Hi, honey, it's me. It's nothing important.\"",
+      "tts_text": "{mom}\"[warm] Hi, honey, it's me. It's nothing important.\"",
+      "key": "630d2dcf6121c8de"
+    },
+    {
+      "index": 2,
+      "section": "STORY",
+      "start": 7.905,
+      "end": 15.083,
+      "pause_after": 0.0,
+      "display_text": "She always texts back instead. \"Busy. Everything okay?\" And Mom always writes, \"Yes! Nothing important.\"",
+      "tts_text": "She always texts back instead. \"Busy. Everything okay?\" And Mom always writes, \"Yes! Nothing important.\"",
+      "key": "34805dc8803bc74c"
+    },
+    {
+      "index": 3,
+      "section": "STORY",
+      "start": 15.533,
+      "end": 21.517,
+      "pause_after": 0.0,
+      "display_text": "Then one night, her mailbox is full. So she plays them, one by one, before she deletes them.",
+      "tts_text": "Then one night, her mailbox is full. So she plays them, one by one, before she deletes them.",
+      "key": "3a9f3b66086fa288"
+    },
+    {
+      "index": 4,
+      "section": "STORY",
+      "start": 21.967,
+      "end": 23.714,
+      "pause_after": 0.0,
+      "display_text": "\"The neighbors got a dog.\"",
+      "tts_text": "{mom}\"The neighbors got a dog.\"",
+      "key": "42e1edcc2e31611d"
+    },
+    {
+      "index": 5,
+      "section": "STORY",
+      "start": 24.164,
+      "end": 27.758,
+      "pause_after": 0.0,
+      "display_text": "\"Looks like it's going to rain there tomorrow. Take a jacket.\"",
+      "tts_text": "{mom}\"Looks like it's going to rain there tomorrow. Take a jacket.\"",
+      "key": "ca41af6ccfa11beb"
+    },
+    {
+      "index": 6,
+      "section": "STORY",
+      "start": 28.208,
+      "end": 31.427,
+      "pause_after": 0.0,
+      "display_text": "\"I made that soup you like. Way too much.\"",
+      "tts_text": "{mom}\"I made that soup you like. [chuckles] Way too much.\"",
+      "key": "828db530371fbf60"
+    },
+    {
+      "index": 7,
+      "section": "STORY",
+      "start": 31.877,
+      "end": 36.797,
+      "pause_after": 0.0,
+      "display_text": "Mom was right. None of it is important. But then Lena hears the end.",
+      "tts_text": "Mom was right. None of it is important. But then Lena hears the end.",
+      "key": "707bca5555db2c67"
+    },
+    {
+      "index": 8,
+      "section": "STORY",
+      "start": 37.247,
+      "end": 38.586,
+      "pause_after": 0.8,
+      "display_text": "\"Okay. Bye, honey.\"",
+      "tts_text": "{mom}\"Okay. Bye, honey.\"",
+      "key": "d8a73f2c1eccf6e1"
+    },
+    {
+      "index": 9,
+      "section": "STORY",
+      "start": 39.836,
+      "end": 46.24,
+      "pause_after": 2.1,
+      "display_text": "After every \"okay, bye,\" Mom doesn't hang up. For a few seconds, she's just... there.",
+      "tts_text": "[soft] After every \"okay, bye,\" Mom doesn't hang up. For a few seconds, she's just... there.",
+      "key": "95c15dccb143bee2"
+    },
+    {
+      "index": 10,
+      "section": "STORY",
+      "start": 48.79,
+      "end": 53.915,
+      "pause_after": 0.3,
+      "display_text": "Some people can't say \"I miss you.\" So they tell you it's going to rain.",
+      "tts_text": "[soft] Some people can't say \"I miss you.\" So they tell you it's going to rain.",
+      "key": "a5e2e8f3f5764249"
+    },
+    {
+      "index": 11,
+      "section": "STORY",
+      "start": 54.665,
+      "end": 58.738,
+      "pause_after": 0.0,
+      "display_text": "So Lena calls. No reason. Mom picks up on the first ring.",
+      "tts_text": "So Lena calls. No reason. Mom picks up on the first ring.",
+      "key": "16b2382b6103cf04"
+    },
+    {
+      "index": 12,
+      "section": "STORY",
+      "start": 59.188,
+      "end": 61.207,
+      "pause_after": 0.0,
+      "display_text": "\"Lena? What's wrong?\"",
+      "tts_text": "{mom}\"[worried] Lena? What's wrong?\"",
+      "key": "6b983c8f378c5e04"
+    },
+    {
+      "index": 13,
+      "section": "STORY",
+      "start": 61.657,
+      "end": 64.406,
+      "pause_after": 0.3,
+      "display_text": "Because Lena only ever calls when something is.",
+      "tts_text": "Because Lena only ever calls when something is.",
+      "key": "38f5d5f16c2b2e85"
+    },
+    {
+      "index": 14,
+      "section": "CONCLUSION",
+      "start": 65.156,
+      "end": 67.356,
+      "pause_after": 0.7,
+      "display_text": "\"Nothing's wrong, Mom. It's nothing important.\"",
+      "tts_text": "{lena}\"[soft] Nothing's wrong, Mom. It's nothing important.\"",
+      "key": "d16cf2ff33e5c6d1"
+    },
+    {
+      "index": 15,
+      "section": "CONCLUSION",
+      "start": 68.506,
+      "end": 72.411,
+      "pause_after": 1.0,
+      "display_text": "For a moment, nobody says a thing. And nobody hangs up.",
+      "tts_text": "[soft] For a moment, nobody says a thing. And nobody hangs up.",
+      "key": "c7f84e7a124d3957"
+    },
+    {
+      "index": 16,
+      "section": "CONCLUSION",
+      "start": 73.861,
+      "end": 76.094,
+      "pause_after": 0.0,
+      "display_text": "Subscribe. It's nothing important.",
+      "tts_text": "Subscribe. It's nothing important.",
+      "key": "974fc8947051b313"
+    }
+  ],
+  "words": [
+    {
+      "text": "Lena",
+      "start": 0.0,
+      "end": 0.2580645161290323,
+      "paragraph": 0
+    },
+    {
+      "text": "has",
+      "start": 0.3064516129032258,
+      "end": 0.45161290322580655,
+      "paragraph": 0
+    },
+    {
+      "text": "nine",
+      "start": 0.5290322580645161,
+      "end": 0.838709677419355,
+      "paragraph": 0
+    },
+    {
+      "text": "voicemails",
+      "start": 0.9032258064516131,
+      "end": 1.4193548387096775,
+      "paragraph": 0
+    },
+    {
+      "text": "from",
+      "start": 1.4451612903225808,
+      "end": 1.5483870967741935,
+      "paragraph": 0
+    },
+    {
+      "text": "her",
+      "start": 1.5806451612903227,
+      "end": 1.67741935483871,
+      "paragraph": 0
+    },
+    {
+      "text": "mom.",
+      "start": 1.741935483870968,
+      "end": 2.0645161290322585,
+      "paragraph": 0
+    },
+    {
+      "text": "She's",
+      "start": 2.2903225806451615,
+      "end": 3.032258064516129,
+      "paragraph": 0
+    },
+    {
+      "text": "never",
+      "start": 3.075,
+      "end": 3.2903225806451615,
+      "paragraph": 0
+    },
+    {
+      "text": "finished",
+      "start": 3.325806451612903,
+      "end": 3.6129032258064524,
+      "paragraph": 0
+    },
+    {
+      "text": "one.",
+      "start": 3.6774193548387095,
+      "end": 3.935483870967742,
+      "paragraph": 0
+    },
+    {
+      "text": "\"Hi,",
+      "start": 4.617978913043479,
+      "end": 4.733631086956522,
+      "paragraph": 1
+    },
+    {
+      "text": "honey,",
+      "start": 4.779718043478261,
+      "end": 5.220587608695652,
+      "paragraph": 1
+    },
+    {
+      "text": "it's",
+      "start": 5.266674565217392,
+      "end": 5.429283260869566,
+      "paragraph": 1
+    },
+    {
+      "text": "me.",
+      "start": 5.522326739130435,
+      "end": 6.055370217391305,
+      "paragraph": 1
+    },
+    {
+      "text": "It's",
+      "start": 6.171022391304348,
+      "end": 6.47276152173913,
+      "paragraph": 1
+    },
+    {
+      "text": "nothing",
+      "start": 6.507544130434783,
+      "end": 6.751022391304349,
+      "paragraph": 1
+    },
+    {
+      "text": "important.\"",
+      "start": 6.813631086956523,
+      "end": 7.446674565217393,
+      "paragraph": 1
+    },
+    {
+      "text": "She",
+      "start": 7.904921000000001,
+      "end": 8.032921,
+      "paragraph": 2
+    },
+    {
+      "text": "always",
+      "start": 8.069721000000001,
+      "end": 8.288921,
+      "paragraph": 2
+    },
+    {
+      "text": "texts",
+      "start": 8.352921,
+      "end": 8.672921,
+      "paragraph": 2
+    },
+    {
+      "text": "back",
+      "start": 8.724121,
+      "end": 8.928921,
+      "paragraph": 2
+    },
+    {
+      "text": "instead.",
+      "start": 8.976921,
+      "end": 9.376921000000001,
+      "paragraph": 2
+    },
+    {
+      "text": "\"Busy.",
+      "start": 9.696921000000001,
+      "end": 10.400921,
+      "paragraph": 2
+    },
+    {
+      "text": "Everything",
+      "start": 10.441721000000001,
+      "end": 10.848921,
+      "paragraph": 2
+    },
+    {
+      "text": "okay?\"",
+      "start": 10.912921,
+      "end": 11.232921000000001,
+      "paragraph": 2
+    },
+    {
+      "text": "And",
+      "start": 11.392921000000001,
+      "end": 11.872921000000002,
+      "paragraph": 2
+    },
+    {
+      "text": "Mom",
+      "start": 11.920921,
+      "end": 12.064921000000002,
+      "paragraph": 2
+    },
+    {
+      "text": "always",
+      "start": 12.110521,
+      "end": 12.384921,
+      "paragraph": 2
+    },
+    {
+      "text": "writes,",
+      "start": 12.430521,
+      "end": 12.832921000000002,
+      "paragraph": 2
+    },
+    {
+      "text": "\"Yes!",
+      "start": 12.960921000000003,
+      "end": 13.408921000000001,
+      "paragraph": 2
+    },
+    {
+      "text": "Nothing",
+      "start": 13.456921000000001,
+      "end": 13.792921000000002,
+      "paragraph": 2
+    },
+    {
+      "text": "important.\"",
+      "start": 13.837721000000002,
+      "end": 14.304921,
+      "paragraph": 2
+    },
+    {
+      "text": "Then",
+      "start": 15.532563,
+      "end": 15.741258652173913,
+      "paragraph": 3
+    },
+    {
+      "text": "one",
+      "start": 15.828215173913044,
+      "end": 16.089084739130435,
+      "paragraph": 3
+    },
+    {
+      "text": "night,",
+      "start": 16.135171695652172,
+      "end": 16.576041260869566,
+      "paragraph": 3
+    },
+    {
+      "text": "her",
+      "start": 16.610823869565216,
+      "end": 16.715171695652174,
+      "paragraph": 3
+    },
+    {
+      "text": "mailbox",
+      "start": 16.784736913043478,
+      "end": 17.27169343478261,
+      "paragraph": 3
+    },
+    {
+      "text": "is",
+      "start": 17.317780391304346,
+      "end": 17.410823869565217,
+      "paragraph": 3
+    },
+    {
+      "text": "full.",
+      "start": 17.46647604347826,
+      "end": 17.897780391304348,
+      "paragraph": 3
+    },
+    {
+      "text": "So",
+      "start": 18.060389086956523,
+      "end": 18.38473691304348,
+      "paragraph": 3
+    },
+    {
+      "text": "she",
+      "start": 18.41951952173913,
+      "end": 18.523867347826087,
+      "paragraph": 3
+    },
+    {
+      "text": "plays",
+      "start": 18.569954304347824,
+      "end": 18.802128217391303,
+      "paragraph": 3
+    },
+    {
+      "text": "them,",
+      "start": 18.843867347826087,
+      "end": 19.428215173913046,
+      "paragraph": 3
+    },
+    {
+      "text": "one",
+      "start": 19.48038908695652,
+      "end": 19.636910826086957,
+      "paragraph": 3
+    },
+    {
+      "text": "by",
+      "start": 19.682997782608695,
+      "end": 19.776041260869565,
+      "paragraph": 3
+    },
+    {
+      "text": "one,",
+      "start": 19.84560647826087,
+      "end": 20.541258652173912,
+      "paragraph": 3
+    },
+    {
+      "text": "before",
+      "start": 20.570823869565217,
+      "end": 20.749954304347824,
+      "paragraph": 3
+    },
+    {
+      "text": "she",
+      "start": 20.784736913043478,
+      "end": 20.889084739130436,
+      "paragraph": 3
+    },
+    {
+      "text": "deletes",
+      "start": 20.932563000000002,
+      "end": 21.236910826086955,
+      "paragraph": 3
+    },
+    {
+      "text": "them.",
+      "start": 21.27864995652174,
+      "end": 21.515171695652175,
+      "paragraph": 3
+    },
+    {
+      "text": "\"The",
+      "start": 21.966939,
+      "end": 22.043129476190476,
+      "paragraph": 4
+    },
+    {
+      "text": "neighbors",
+      "start": 22.10408185714286,
+      "end": 22.652653285714287,
+      "paragraph": 4
+    },
+    {
+      "text": "got",
+      "start": 22.728843761904763,
+      "end": 22.95741519047619,
+      "paragraph": 4
+    },
+    {
+      "text": "a",
+      "start": 22.99551042857143,
+      "end": 23.033605666666666,
+      "paragraph": 4
+    },
+    {
+      "text": "dog.\"",
+      "start": 23.166939,
+      "end": 23.719319952380953,
+      "paragraph": 4
+    },
+    {
+      "text": "\"Looks",
+      "start": 24.164195,
+      "end": 24.484195,
+      "paragraph": 5
+    },
+    {
+      "text": "like",
+      "start": 24.516195,
+      "end": 24.644195,
+      "paragraph": 5
+    },
+    {
+      "text": "it's",
+      "start": 24.697195,
+      "end": 24.884195,
+      "paragraph": 5
+    },
+    {
+      "text": "going",
+      "start": 24.924195,
+      "end": 25.124195,
+      "paragraph": 5
+    },
+    {
+      "text": "to",
+      "start": 25.177194999999998,
+      "end": 25.284195,
+      "paragraph": 5
+    },
+    {
+      "text": "rain",
+      "start": 25.364195,
+      "end": 25.684195,
+      "paragraph": 5
+    },
+    {
+      "text": "there",
+      "start": 25.711195,
+      "end": 25.844195,
+      "paragraph": 5
+    },
+    {
+      "text": "tomorrow.",
+      "start": 25.915195,
+      "end": 26.684195,
+      "paragraph": 5
+    },
+    {
+      "text": "Take",
+      "start": 26.724194999999998,
+      "end": 26.884195,
+      "paragraph": 5
+    },
+    {
+      "text": "a",
+      "start": 26.924194999999997,
+      "end": 26.964195,
+      "paragraph": 5
+    },
+    {
+      "text": "jacket.\"",
+      "start": 27.055194999999998,
+      "end": 27.764195,
+      "paragraph": 5
+    },
+    {
+      "text": "\"I",
+      "start": 28.207822999999998,
+      "end": 28.284013476190474,
+      "paragraph": 6
+    },
+    {
+      "text": "made",
+      "start": 28.32972776190476,
+      "end": 28.5125849047619,
+      "paragraph": 6
+    },
+    {
+      "text": "that",
+      "start": 28.543061095238095,
+      "end": 28.664965857142853,
+      "paragraph": 6
+    },
+    {
+      "text": "soup",
+      "start": 28.741156333333333,
+      "end": 29.045918238095236,
+      "paragraph": 6
+    },
+    {
+      "text": "you",
+      "start": 29.084013476190474,
+      "end": 29.198299190476188,
+      "paragraph": 6
+    },
+    {
+      "text": "like.",
+      "start": 29.274489666666664,
+      "end": 29.76972776190476,
+      "paragraph": 6
+    },
+    {
+      "text": "Way",
+      "start": 30.284013476190474,
+      "end": 30.56972776190476,
+      "paragraph": 6
+    },
+    {
+      "text": "too",
+      "start": 30.645918238095234,
+      "end": 30.874489666666665,
+      "paragraph": 6
+    },
+    {
+      "text": "much.\"",
+      "start": 30.965918238095234,
+      "end": 31.407822999999997,
+      "paragraph": 6
+    },
+    {
+      "text": "Mom",
+      "start": 31.876734999999996,
+      "end": 32.005767258064516,
+      "paragraph": 7
+    },
+    {
+      "text": "was",
+      "start": 32.05415435483871,
+      "end": 32.199315645161285,
+      "paragraph": 7
+    },
+    {
+      "text": "right.",
+      "start": 32.24205758064516,
+      "end": 32.77996080645161,
+      "paragraph": 7
+    },
+    {
+      "text": "None",
+      "start": 32.84447693548387,
+      "end": 33.1025414516129,
+      "paragraph": 7
+    },
+    {
+      "text": "of",
+      "start": 33.12431564516129,
+      "end": 33.16705758064516,
+      "paragraph": 7
+    },
+    {
+      "text": "it",
+      "start": 33.20979951612903,
+      "end": 33.296089838709676,
+      "paragraph": 7
+    },
+    {
+      "text": "is",
+      "start": 33.31786403225806,
+      "end": 33.36060596774193,
+      "paragraph": 7
+    },
+    {
+      "text": "important.",
+      "start": 33.41221887096774,
+      "end": 34.199315645161285,
+      "paragraph": 7
+    },
+    {
+      "text": "But",
+      "start": 34.36060596774193,
+      "end": 34.84447693548387,
+      "paragraph": 7
+    },
+    {
+      "text": "then",
+      "start": 34.908993064516125,
+      "end": 35.16705758064516,
+      "paragraph": 7
+    },
+    {
+      "text": "Lena",
+      "start": 35.36060596774193,
+      "end": 36.13479951612903,
+      "paragraph": 7
+    },
+    {
+      "text": "hears",
+      "start": 36.16705758064516,
+      "end": 36.328347903225804,
+      "paragraph": 7
+    },
+    {
+      "text": "the",
+      "start": 36.34447693548387,
+      "end": 36.39286403225806,
+      "paragraph": 7
+    },
+    {
+      "text": "end.",
+      "start": 36.47350919354838,
+      "end": 36.77996080645161,
+      "paragraph": 7
+    },
+    {
+      "text": "\"Okay.",
+      "start": 37.246643999999996,
+      "end": 37.69108844444444,
+      "paragraph": 8
+    },
+    {
+      "text": "Bye,",
+      "start": 37.765162518518515,
+      "end": 38.06145881481481,
+      "paragraph": 8
+    },
+    {
+      "text": "honey.\"",
+      "start": 38.12349585185185,
+      "end": 38.57997733333333,
+      "paragraph": 8
+    },
+    {
+      "text": "After",
+      "start": 40.05616799999999,
+      "end": 40.11442886956521,
+      "paragraph": 9
+    },
+    {
+      "text": "every",
+      "start": 40.16051582608695,
+      "end": 40.392689739130425,
+      "paragraph": 9
+    },
+    {
+      "text": "\"okay,",
+      "start": 40.46225495652173,
+      "end": 40.810081043478256,
+      "paragraph": 9
+    },
+    {
+      "text": "bye,\"",
+      "start": 40.86225495652173,
+      "end": 41.64486365217391,
+      "paragraph": 9
+    },
+    {
+      "text": "Mom",
+      "start": 41.697037565217386,
+      "end": 41.85355930434782,
+      "paragraph": 9
+    },
+    {
+      "text": "doesn't",
+      "start": 41.88834191304347,
+      "end": 42.131820173913034,
+      "paragraph": 9
+    },
+    {
+      "text": "hang",
+      "start": 42.17355930434782,
+      "end": 42.34051582608695,
+      "paragraph": 9
+    },
+    {
+      "text": "up.",
+      "start": 42.41008104347826,
+      "end": 42.618776695652166,
+      "paragraph": 9
+    },
+    {
+      "text": "For",
+      "start": 42.844863652173906,
+      "end": 43.52312452173913,
+      "paragraph": 9
+    },
+    {
+      "text": "a",
+      "start": 43.55790713043478,
+      "end": 43.59268973913043,
+      "paragraph": 9
+    },
+    {
+      "text": "few",
+      "start": 43.62747234782608,
+      "end": 43.731820173913036,
+      "paragraph": 9
+    },
+    {
+      "text": "seconds,",
+      "start": 43.79268973913043,
+      "end": 44.288341913043475,
+      "paragraph": 9
+    },
+    {
+      "text": "she's",
+      "start": 44.323124521739125,
+      "end": 44.56660278260869,
+      "paragraph": 9
+    },
+    {
+      "text": "just...",
+      "start": 44.65008104347825,
+      "end": 45.67964626086956,
+      "paragraph": 9
+    },
+    {
+      "text": "there.",
+      "start": 45.73790713043478,
+      "end": 46.23616799999999,
+      "paragraph": 9
+    },
+    {
+      "text": "Some",
+      "start": 48.908427518518515,
+      "end": 48.93805714814814,
+      "paragraph": 10
+    },
+    {
+      "text": "people",
+      "start": 48.99083492592592,
+      "end": 49.30842751851851,
+      "paragraph": 10
+    },
+    {
+      "text": "can't",
+      "start": 49.38250159259259,
+      "end": 49.67879788888888,
+      "paragraph": 10
+    },
+    {
+      "text": "say",
+      "start": 49.771390481481475,
+      "end": 50.049168259259254,
+      "paragraph": 10
+    },
+    {
+      "text": "\"I",
+      "start": 50.23435344444444,
+      "end": 50.56768677777777,
+      "paragraph": 10
+    },
+    {
+      "text": "miss",
+      "start": 50.597316407407405,
+      "end": 50.71583492592592,
+      "paragraph": 10
+    },
+    {
+      "text": "you.\"",
+      "start": 50.771390481481475,
+      "end": 51.012131222222216,
+      "paragraph": 10
+    },
+    {
+      "text": "So",
+      "start": 51.259353444444436,
+      "end": 51.752871962962956,
+      "paragraph": 10
+    },
+    {
+      "text": "they",
+      "start": 51.78250159259259,
+      "end": 51.90102011111111,
+      "paragraph": 10
+    },
+    {
+      "text": "tell",
+      "start": 51.945464555555546,
+      "end": 52.12324233333333,
+      "paragraph": 10
+    },
+    {
+      "text": "you",
+      "start": 52.17879788888888,
+      "end": 52.34546455555555,
+      "paragraph": 10
+    },
+    {
+      "text": "it's",
+      "start": 52.518612703703695,
+      "end": 52.93805714814814,
+      "paragraph": 10
+    },
+    {
+      "text": "going",
+      "start": 52.97509418518518,
+      "end": 53.16027937037036,
+      "paragraph": 10
+    },
+    {
+      "text": "to",
+      "start": 53.18527937037037,
+      "end": 53.23435344444444,
+      "paragraph": 10
+    },
+    {
+      "text": "rain.",
+      "start": 53.30842751851851,
+      "end": 53.9010201111111,
+      "paragraph": 10
+    },
+    {
+      "text": "So",
+      "start": 54.665169999999996,
+      "end": 54.794202258064516,
+      "paragraph": 11
+    },
+    {
+      "text": "Lena",
+      "start": 54.84581516129032,
+      "end": 55.05226677419355,
+      "paragraph": 11
+    },
+    {
+      "text": "calls.",
+      "start": 55.116782903225804,
+      "end": 55.50387967741935,
+      "paragraph": 11
+    },
+    {
+      "text": "No",
+      "start": 55.697428064516124,
+      "end": 56.084524838709676,
+      "paragraph": 11
+    },
+    {
+      "text": "reason.",
+      "start": 56.14017,
+      "end": 56.53613774193548,
+      "paragraph": 11
+    },
+    {
+      "text": "Mom",
+      "start": 56.794202258064516,
+      "end": 57.56839580645161,
+      "paragraph": 11
+    },
+    {
+      "text": "picks",
+      "start": 57.60065387096774,
+      "end": 57.76194419354838,
+      "paragraph": 11
+    },
+    {
+      "text": "up",
+      "start": 57.826460322580644,
+      "end": 57.955492580645156,
+      "paragraph": 11
+    },
+    {
+      "text": "on",
+      "start": 57.977266774193545,
+      "end": 58.02000870967741,
+      "paragraph": 11
+    },
+    {
+      "text": "the",
+      "start": 58.03613774193548,
+      "end": 58.084524838709676,
+      "paragraph": 11
+    },
+    {
+      "text": "first",
+      "start": 58.13855709677419,
+      "end": 58.407105483870964,
+      "paragraph": 11
+    },
+    {
+      "text": "ring.",
+      "start": 58.45871838709677,
+      "end": 58.72968612903225,
+      "paragraph": 11
+    },
+    {
+      "text": "\"Lena?",
+      "start": 59.39651865217392,
+      "end": 59.74434473913043,
+      "paragraph": 12
+    },
+    {
+      "text": "What's",
+      "start": 59.81390995652174,
+      "end": 60.161736043478264,
+      "paragraph": 12
+    },
+    {
+      "text": "wrong?\"",
+      "start": 60.21999691304348,
+      "end": 61.20521430434783,
+      "paragraph": 12
+    },
+    {
+      "text": "Because",
+      "start": 61.657120000000006,
+      "end": 61.92378666666667,
+      "paragraph": 13
+    },
+    {
+      "text": "Lena",
+      "start": 61.99045333333334,
+      "end": 62.25712000000001,
+      "paragraph": 13
+    },
+    {
+      "text": "only",
+      "start": 62.31045333333334,
+      "end": 62.52378666666667,
+      "paragraph": 13
+    },
+    {
+      "text": "ever",
+      "start": 62.55045333333334,
+      "end": 62.657120000000006,
+      "paragraph": 13
+    },
+    {
+      "text": "calls",
+      "start": 62.73462000000001,
+      "end": 63.123786666666675,
+      "paragraph": 13
+    },
+    {
+      "text": "when",
+      "start": 63.17712000000001,
+      "end": 63.39045333333334,
+      "paragraph": 13
+    },
+    {
+      "text": "something",
+      "start": 63.42378666666667,
+      "end": 63.723786666666676,
+      "paragraph": 13
+    },
+    {
+      "text": "is.",
+      "start": 63.85712000000001,
+      "end": 64.39045333333334,
+      "paragraph": 13
+    },
+    {
+      "text": "\"Nothing's",
+      "start": 65.33487461904762,
+      "end": 65.4605889047619,
+      "paragraph": 14
+    },
+    {
+      "text": "wrong,",
+      "start": 65.49868414285714,
+      "end": 65.76535080952381,
+      "paragraph": 14
+    },
+    {
+      "text": "Mom.",
+      "start": 65.82249366666667,
+      "end": 66.22249366666667,
+      "paragraph": 14
+    },
+    {
+      "text": "It's",
+      "start": 66.24820795238095,
+      "end": 66.37487461904762,
+      "paragraph": 14
+    },
+    {
+      "text": "nothing",
+      "start": 66.41296985714285,
+      "end": 66.67963652380952,
+      "paragraph": 14
+    },
+    {
+      "text": "important.\"",
+      "start": 66.7405889047619,
+      "end": 67.36535080952382,
+      "paragraph": 14
+    },
+    {
+      "text": "For",
+      "start": 68.61948247826088,
+      "end": 68.64556943478263,
+      "paragraph": 15
+    },
+    {
+      "text": "a",
+      "start": 68.73252595652176,
+      "end": 68.81948247826088,
+      "paragraph": 15
+    },
+    {
+      "text": "moment,",
+      "start": 68.84469986956523,
+      "end": 69.48035204347828,
+      "paragraph": 15
+    },
+    {
+      "text": "nobody",
+      "start": 69.52991726086958,
+      "end": 69.8281781304348,
+      "paragraph": 15
+    },
+    {
+      "text": "says",
+      "start": 69.86991726086958,
+      "end": 70.03687378260871,
+      "paragraph": 15
+    },
+    {
+      "text": "a",
+      "start": 70.07165639130436,
+      "end": 70.10643900000001,
+      "paragraph": 15
+    },
+    {
+      "text": "thing.",
+      "start": 70.16469986956523,
+      "end": 70.97600421739132,
+      "paragraph": 15
+    },
+    {
+      "text": "And",
+      "start": 71.10643900000001,
+      "end": 71.4977433478261,
+      "paragraph": 15
+    },
+    {
+      "text": "nobody",
+      "start": 71.5473085652174,
+      "end": 71.84556943478262,
+      "paragraph": 15
+    },
+    {
+      "text": "hangs",
+      "start": 71.89165639130437,
+      "end": 72.12383030434785,
+      "paragraph": 15
+    },
+    {
+      "text": "up.",
+      "start": 72.19339552173915,
+      "end": 72.40209117391306,
+      "paragraph": 15
+    },
+    {
+      "text": "Subscribe.",
+      "start": 73.86129200000002,
+      "end": 74.41781373913045,
+      "paragraph": 16
+    },
+    {
+      "text": "It's",
+      "start": 74.6725963478261,
+      "end": 75.32216156521741,
+      "paragraph": 16
+    },
+    {
+      "text": "nothing",
+      "start": 75.33955286956524,
+      "end": 75.46129200000001,
+      "paragraph": 16
+    },
+    {
+      "text": "important.",
+      "start": 75.50998765217393,
+      "end": 76.08737895652176,
+      "paragraph": 16
+    }
+  ]
+}

@@ -53,7 +53,8 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-30: script v003 approved, and three Mom voice samples (about 100 credits): "آره، متن خوبه، سه نمونه صدای مامان رو بساز". Samples (eleven_v3): 1 Carol
   5u41aNhyCU6hXOcjPPv0, 2 Elise Hart 8fwYhwfiWkLjR4FKLHSQ, 3 Julie g12yXXabMWeFoLMzxPrF. Open: the choice, and the full recording cost (about 400-450 credits).
 - 2026-12-30 (same Short): keep current characters, style, palette and animation approach. A new "editorial" character style is only to be considered for a future video.
-  Key scene: Mom keeps the phone at her ear, 2-3 s of breathing room. Mom's voice: "جولی و کرول جفتش خوب بودن" (final pick still open).
+  Key scene: Mom keeps the phone at her ear, 2-3 s of breathing room. Mom's voice: "جولی و کرول جفتش خوب بودن" . Final pick: Julie, and the full recording (quoted 400-450 credits): "خوبه".
+  Recorded 2026-12-30: 431 credits used. Tempo is set per paragraph (`segment_tempos`), Mom's five voicemail lines have a light phone sound (`phone_segments`), her live line does not.
 
 ### 2026-12-30 · What the channel is about (owner's definition)
 - Owner: "این یه کانال روانسناسی در باره انسان و‌احساساتش و رفتاراش ... کنک کنه خودشو بهتر بشناسن دلیل رفتاراشونو بدونن دلیل

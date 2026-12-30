@@ -13,3 +13,4 @@ characters:
   ellie:    {voice_id: EXAVITQu4vr4xnSDxMaL, voice_name: Sarah, gain_db: 0.0, note: "Short ADHD; owner: 'Ellie برای Sarah' (2026-12-19)"}
   ben:      {voice_id: bIHbv24MWmeRgasZH58o, voice_name: Will, gain_db: 0.0, note: "Short ADHD; owner: 'Ben برای Will' (2026-12-19)"}
   friend:   {voice_id: UgBBYS2sOqTuMpoF3BR0, voice_name: Mark, gain_db: 0.0, note: "Owen's friend, avoid-what-you-love; proposed from sample 12 (2026-12-26), owner did not object"}
+  mom:      {voice_id: g12yXXabMWeFoLMzxPrF, voice_name: Julie, gain_db: 0.0, note: "Lena's mom, Short nothing-important; owner: 'خوبه' to Julie (2026-12-30); Carol 5u41aNhyCU6hXOcjPPv0 also liked"}
