@@ -1,0 +1,44 @@
+{
+  "video_id": "short-nothing-important",
+  "format": "short",
+  "idea": {
+    "id": "short-nothing-important",
+    "working_title": "Why Your Mom Always Says \"It's Nothing Important\" (Short)",
+    "topic": "how some parents say I miss you through small everyday news",
+    "target_audience": "grown children who live away from home",
+    "viewer_problem": "She calls, I'm busy, and it's never anything important.",
+    "emotional_hook": "Nine voicemails that start with 'It's nothing important.' She never finished one.",
+    "main_takeaway": "Some people can't say 'I miss you', so they tell you it's going to rain.",
+    "storytelling_angle": "Lena clears a full mailbox, hears that Mom stays on the line after 'bye', calls for no reason, Mom panics, Lena answers with Mom's own words",
+    "thumbnail_concept": "Not needed for Shorts.",
+    "format": "short",
+    "estimated_minutes": 0.9,
+    "research_requirements": [],
+    "originality_notes": "Claude's story idea, picked by the owner 2026-12-30. Fiction, no research claims. No guilt-tripping of the viewer.",
+    "evergreen_score": 9,
+    "status": "next",
+    "created_at": "2026-12-30T16:00:00+00:00",
+    "similar_to": []
+  },
+  "stage": "ENGLISH_QC",
+  "created_at": "2026-12-30T14:25:13+00:00",
+  "history": [
+    {
+      "ts": "2026-12-30T14:25:13+00:00",
+      "stage": "IDEA",
+      "event": "project created"
+    },
+    {
+      "ts": "2026-12-30T14:25:14+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/short-nothing-important/scripts/script_v001.md"
+    },
+    {
+      "ts": "2026-12-30T14:25:29+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/short-nothing-important/scripts/script_v001.md"
+    }
+  ]
+}

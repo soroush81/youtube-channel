@@ -42,6 +42,11 @@ Open items first. When one is done, move it to "Done" with the date.
 ## Done
 - 2026-12-16: video 6 thumbnails (MAIN O ChatGPT, TEST N).
 
+### 2026-12-30 · Topic map for January + Short "It's nothing important" (short-nothing-important)
+- Claude's topic map (close relationships, family and childhood, hard feelings first; then self-image, busy mind, habits, change). Owner: "خوبه".
+  January test: two Shorts from each of the first three. Next after this one: "Why You Feel Guilty When You Rest".
+- Script v001 written (Lena + her mom, nine voicemails); waiting for the owner's OK on text, Mom's voice and cost. No guilt-tripping about parents.
+
 ### 2026-12-30 · What the channel is about (owner's definition)
 - Owner: "این یه کانال روانسناسی در باره انسان و‌احساساتش و رفتاراش ... کنک کنه خودشو بهتر بشناسن دلیل رفتاراشونو بدونن دلیل
   رفتارای دیگرانو بدونن". The "50% misjudging others" share was Claude's proposal in Growth Plan v1, wrongly called "our plan"; dropped.
