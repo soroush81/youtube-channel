@@ -28,3 +28,7 @@ title search check waits for vidIQ credits; thumbnail and metadata not started.
 | Transitions | Plain cuts inside voicemail and call; dissolves only when time or place changes |
 | Voicemails | Dog appears with the first words of its line; weather on her tablet, then her face; soup with the pot |
 | Ending | 1 s of silence after "nobody hangs up", then the line over the saved voicemail list; no subscribe graphic |
+
+## Final render with voices (2026-12-30)
+Final QC PASS; 1080x1920, 30 fps, 76.1 s; -16.1 LUFS, peak -1.5 dBFS; soundtrack about 20 dB under the voice; the 2.5 s reveal sits near silence (-38 LUFS).
+No black or frozen parts. All nine plain cuts checked frame by frame: three have one blended frame (1/30 s), not visible at normal speed. Title search volume not checked yet.

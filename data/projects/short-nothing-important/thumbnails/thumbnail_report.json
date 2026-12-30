@@ -1,0 +1,13 @@
+{
+  "file": "/home/user/youtube-channel/data/projects/short-nothing-important/thumbnails/thumbnail.jpg",
+  "small_preview": "/home/user/youtube-channel/data/projects/short-nothing-important/thumbnails/thumbnail_small.png",
+  "text": "NINE VOICEMAILS.",
+  "words": 2,
+  "contrast_ratio": 3.34,
+  "bytes": 65917,
+  "text_height_px_at_168w": 13.5,
+  "issues": [
+    "Low contrast (3.34:1, want ≥ 4.5:1)."
+  ],
+  "passed": false
+}
