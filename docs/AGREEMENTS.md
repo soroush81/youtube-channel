@@ -49,7 +49,9 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-30, later: the owner sent a production brief, then reviewed the character sheet and previews: "Overall, I approve the current art direction and color palette."
   For THIS Short: muted palette `short_film`, Lena with loose shoulder-length hair, Mom (sage cardigan, cream blouse). Asked for: more depth without more saturation, calmer adult
   faces, varied kitchen shots with a purpose, a distinct "Mom doesn't hang up" scene (hesitant, warm, no crying), clear phone screens. "Do not change elements that are already working well."
-  Script v003 uses the owner's wording for that line. NOT approved yet: the script as a whole, Mom's voice, the recording cost.
+  Script v003 uses the owner's wording for that line. Not decided at that point: script, Mom's voice, recording cost.
+- 2026-12-30: script v003 approved, and three Mom voice samples (about 100 credits): "آره، متن خوبه، سه نمونه صدای مامان رو بساز". Samples (eleven_v3): 1 Carol
+  5u41aNhyCU6hXOcjPPv0, 2 Elise Hart 8fwYhwfiWkLjR4FKLHSQ, 3 Julie g12yXXabMWeFoLMzxPrF. Open: the choice, and the full recording cost (about 400-450 credits).
 
 ### 2026-12-30 · What the channel is about (owner's definition)
 - Owner: "این یه کانال روانسناسی در باره انسان و‌احساساتش و رفتاراش ... کنک کنه خودشو بهتر بشناسن دلیل رفتاراشونو بدونن دلیل

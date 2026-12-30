@@ -1,0 +1,23 @@
+{
+  "approvals": {
+    "SCRIPT": {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat 2026-12-30: 'آره، متن خوبه، سه نمونه صدای مامان رو بساز')",
+      "at": "2026-12-30T15:56:13+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-nothing-important/scripts/script_v003.md",
+      "sha256": "9b6d8da7203fc4607f15dc166162f981475685dfb2dc00fa3da6217e9429b726",
+      "notes": ""
+    }
+  },
+  "log": [
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat 2026-12-30: 'آره، متن خوبه، سه نمونه صدای مامان رو بساز')",
+      "at": "2026-12-30T15:56:13+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/short-nothing-important/scripts/script_v003.md",
+      "sha256": "9b6d8da7203fc4607f15dc166162f981475685dfb2dc00fa3da6217e9429b726",
+      "notes": "",
+      "event": "approved"
+    }
+  ]
+}
