@@ -341,3 +341,4 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-31: people-who-prefer-being-single: owner asked for one focused edit of v002 ("The script is already strong"): shorter research, less repetition, a clearer art-show scene. Done as v003, NOT approved yet.
 - 2026-12-31: people-who-prefer-being-single: owner asked for a critical editorial revision (nuanced two-part question, drop research that doesn't earn its place, Lena's established single life, friendship history). Done as v004, NOT approved yet. New Zealand and Polish studies removed.
 - 2026-12-31: people-who-prefer-being-single: owner asked for one final precision pass on v004. Done as v005, NOT approved yet. No visual notes or storyboard yet.
+- 2026-12-31: people-who-prefer-being-single: owner asked for two last line changes and to lock the script ("THE GOAL IS TO LOCK THE SCRIPT, NOT KEEP REWRITING IT"); both studies stay. Done as v006; final approval still to be confirmed.
