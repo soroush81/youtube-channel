@@ -1,0 +1,54 @@
+{
+  "concept": "The relief after a good date can mean two things: coming home to a life you like, or getting away from a hard moment. Being single isn't treated as a problem or as a win.",
+  "pillar": "working-against-ourselves",
+  "viewer_promise": "Know which kind of relief yours is.",
+  "titles": [
+    {
+      "text": "Psychology of People Who Prefer Being Single",
+      "type": "search"
+    },
+    {
+      "text": "Why Some People Are Happier Single",
+      "type": "search"
+    },
+    {
+      "text": "Why You Feel Relieved When the Date Is Over",
+      "type": "browse"
+    }
+  ],
+  "chosen_title": "Psychology of People Who Prefer Being Single",
+  "thumbnails": [
+    {
+      "id": "A",
+      "variant": "safe",
+      "format": "metaphor",
+      "text": "HAPPY ALONE?",
+      "concept": "Closed front door, one relieved person leaning on it, warm room behind"
+    },
+    {
+      "id": "B",
+      "variant": "bold",
+      "format": "before_after",
+      "text": "FREE OR HIDING?",
+      "concept": "Same person, same door: warm room on one side, a phone with an unread text on the other"
+    }
+  ],
+  "hooks": [
+    "The date went well. Nice person. Good laugh. So why did you feel relieved when it was over?",
+    "You're at a wedding. Your aunt is walking toward you. You already know the question.",
+    "Somebody asks if you're seeing anyone. You say no. They say, 'Aw.' You weren't sad until the 'Aw.'"
+  ],
+  "chosen_hook": 0,
+  "opening_scene": [
+    {
+      "t": "0:00-0:06",
+      "visual": "Restaurant window, then a front door clicks shut",
+      "line": "The date went well.",
+      "job": "contradiction"
+    }
+  ],
+  "ctas": [
+    "And send this to someone who's heard one \"aw\" too many. Subscribe, and I'll see you in the next one."
+  ],
+  "why_it_works": "Hypothesis: many viewers know this relief and rarely say it. Search demand has NOT been checked yet (vidIQ costs credits; waiting for the owner's OK)."
+}

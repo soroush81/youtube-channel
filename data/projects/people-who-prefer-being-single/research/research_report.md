@@ -1,0 +1,13 @@
+# Research Report — people-who-prefer-being-single
+
+Updated: 2026-12-31T21:25:27+00:00
+
+| ID | Claim | Source | Evidence | Verified |
+|---|---|---|---|---|
+| S1 | Narrative review of well-being among single people. On average singles report lower life satisfaction than partnered people. US singles who perceived more pressure from family and friends feared being single more (Sprecher & Felmlee 2021, N=616). Lower desire for a partner is consistently associated with better well-being. Single people high in avoidance social goals (motivated to avoid conflict and disagreement with close others) were as happy with their lives as coupled people, in a student sample and >4,000 New Zealanders (Girme et al. 2016). The review suggests that if someone avoids difficulties in relationships generally, the result may be social disconnection. Singles more satisfied with their friendships report greater life satisfaction (Park et al. 2021, N=3,890). Research on chosen singlehood is scant and inconsistent. | [Coping or Thriving? Reviewing Intrapersonal, Interpersonal, and Societal Factors Associated With Well-Being in Singlehood From a Within-Group Perspective](https://doi.org/10.1177/17456916221136119) Perspectives on Psychological Science 18(5), 1097-1120 (2023). Read on PMC10475216: main findings sections and most of the theory section; last part and references not read closely. 2023 | established | yes — Claude (Dec 31 2026) |
+| S2 | Two-year study of 279 first-year university students (98 left at the last wave). Self-esteem moved up and down with friendship quality, and more strongly when people were single than when they were partnered. Friendship quality was estimated to stay steady for singles and to decline for partnered people. Singles were more invested in their closest friendship. Correlational. | [Singlehood and Attunement of Self-Esteem to Friendships](https://pmc.ncbi.nlm.nih.gov/articles/PMC8358568/) Social Psychological and Personality Science (2021). Full text read on PMC8358568. 2021 | emerging | yes — Claude (Dec 31 2026) |
+| S3 | 151 single Polish adults aged 20-26. Those who saw their singlehood as their choice reported less romantic loneliness than those who did not, but the two groups did not differ in positive mental health or mental health problems. | [Voluntary and Involuntary Singlehood and Young Adults' Mental Health: an Investigation of Mediating Role of Romantic Loneliness](https://doi.org/10.1007/s12144-016-9478-3) Current Psychology 36(4), 888-904 (2017). Abstract and most of the discussion read on PMC5696487; methods and results tables not read. 2017 | emerging | yes — Claude (Dec 31 2026) |
+
+## Validation
+
+- OK

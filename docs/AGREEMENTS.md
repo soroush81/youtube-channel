@@ -333,3 +333,6 @@ Open items first. When one is done, move it to "Done" with the date.
   no free full text found: ask the owner for the PDF); Schoetensack et al. on guilt about free-time technology use (researchonline.ljmu.ac.uk eprint 28901). No study found that tests "seeing others achieve causes guilt while resting": don't claim it.
 - 2026-12-30 · short-doing-nothing: audio approved; storyboard v2 (33 shots) and four longer pauses approved by the owner ("خوبه") before any animation. Style: the channel's
   established one (WARM CINEMATIC MODERN, rig v4), not the storybook experiment. Lena moves continuously; camera movement alone does not count as animation.
+- 2026-12-31: people-who-prefer-being-single ("Psychology of People Who Prefer Being Single"): Claude pitched a long video with 3 openings and
+  recommended B (good date, then relief); owner: "خوبه". Script v001 is a draft, NOT approved. Open for the owner: Short first or long now
+  (rule "long videos only from a winning Short"; Claude had not mentioned it in the pitch), and the vidIQ search check (5 credits, not run).
