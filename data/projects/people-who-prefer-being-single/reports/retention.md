@@ -5,7 +5,7 @@ Result: **2 warning(s)** (warnings only; timings estimated at 176 wpm)
 - Estimated length: 6.7 min
 - Hook: 18 words
 - Central question starts at: 0:06
-- Longest research run: 60 words
+- Longest research run: 62 words
 
 ## Items
 - warning [plant] No specific promise in the first ~0:40 (e.g. 'by the end, you'll hear...', 'one word kept showing up. We'll get to it.'). Owner rule: plant something the viewer wants to see, then pay it off.

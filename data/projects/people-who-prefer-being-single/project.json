@@ -108,6 +108,39 @@
       "stage": "ENGLISH_QC",
       "event": "READY_FOR_HUMAN_APPROVAL",
       "script": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v003.md"
+    },
+    {
+      "ts": "2026-12-31T21:57:44+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-31T21:57:45+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "NEEDS_REVISION",
+      "script": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-31T21:58:00+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-31T21:58:01+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v004.md"
+    },
+    {
+      "ts": "2026-12-31T21:58:18+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2026-12-31T21:58:20+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "READY_FOR_HUMAN_APPROVAL",
+      "script": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v004.md"
     }
   ]
 }

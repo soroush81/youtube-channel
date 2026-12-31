@@ -1,6 +1,6 @@
 # Research Report — people-who-prefer-being-single
 
-Updated: 2026-12-31T21:52:13+00:00
+Updated: 2026-12-31T21:58:18+00:00
 
 | ID | Claim | Source | Evidence | Verified |
 |---|---|---|---|---|
@@ -10,4 +10,4 @@ Updated: 2026-12-31T21:52:13+00:00
 
 ## Validation
 
-- **minor** ¶23: mentions research; confirm it is framed as interpretation — “In a study of more than four thousand New Zealanders, some people cared a lot about avoidi”
+- OK

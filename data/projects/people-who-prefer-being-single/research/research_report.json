@@ -10,7 +10,7 @@
    "authors": "Yuthika U. Girme, Yoobin Park, Geoff MacDonald",
    "year": 2023,
    "evidence_level": "established",
-   "notes": "Individual studies are cited as described by this review. The originals (Girme et al. 2016, doi 10.1177/1948550615599828; Sprecher & Felmlee 2021, doi 10.5964/ijpr.6139) could NOT be opened (bot checks / login redirect, tried 2026-12-31): ask the owner for the PDFs before recording. New Zealand sample's age range not confirmed. Avoidance social goals = motivation to avoid conflict and disagreement with close others.",
+   "notes": "Individual studies are cited as described by this review. The originals (Girme et al. 2016, doi 10.1177/1948550615599828; Sprecher & Felmlee 2021, doi 10.5964/ijpr.6139) could NOT be opened (bot checks / login redirect, tried 2026-12-31): ask the owner for the PDFs before recording. New Zealand sample's age range not confirmed. Avoidance social goals = motivation to avoid conflict and disagreement with close others. v004 no longer uses the New Zealand study or the singles-vs-couples average; S1 now supports only the social-pressure line.",
    "verified": true,
    "verified_by": "Claude (Dec 31 2026)"
   },
@@ -36,7 +36,7 @@
    "authors": "Katarzyna Adamczyk",
    "year": 2017,
    "evidence_level": "emerging",
-   "notes": "Correction to v001: 'overall mental health looked about the same' was too broad. The multivariate symptom test was not significant and the author concludes no difference, but Table 2 also shows lower total symptoms (4.26 vs 6.94, p<.01) for the voluntary group. v002 only speaks about well-being.",
+   "notes": "Correction to v001: 'overall mental health looked about the same' was too broad. The multivariate symptom test was not significant and the author concludes no difference, but Table 2 also shows lower total symptoms (4.26 vs 6.94, p<.01) for the voluntary group. v002 only speaks about well-being. Not used from v004 on: it did not say anything about relief or move the story.",
    "verified": true,
    "verified_by": "Claude (Dec 31 2026)"
   }
