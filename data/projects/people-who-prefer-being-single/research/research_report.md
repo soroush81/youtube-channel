@@ -1,6 +1,6 @@
 # Research Report — people-who-prefer-being-single
 
-Updated: 2026-12-31T22:07:13+00:00
+Updated: 2026-12-31T22:10:38+00:00
 
 | ID | Claim | Source | Evidence | Verified |
 |---|---|---|---|---|
@@ -10,4 +10,4 @@ Updated: 2026-12-31T22:07:13+00:00
 
 ## Validation
 
-- **minor** ¶8: mentions research; confirm it is framed as interpretation — “What a study like that can't tell you is why any one person is single.”
+- OK

@@ -343,3 +343,4 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-31: people-who-prefer-being-single: owner asked for one final precision pass on v004. Done as v005, NOT approved yet. No visual notes or storyboard yet.
 - 2026-12-31: people-who-prefer-being-single: owner asked for two last line changes and to lock the script ("THE GOAL IS TO LOCK THE SCRIPT, NOT KEEP REWRITING IT"); both studies stay. Done as v006; final approval still to be confirmed.
 - 2026-12-31: people-who-prefer-being-single: script LOCKED as v007 (owner: "تصمیم نهایی من ... فقط همین دو تغییر را اعمال کنید"). Narration cost not approved yet; the 616-person study's sample wording still needs the original paper.
+- 2026-12-31: people-who-prefer-being-single: owner reopened the locked script: "میخوام کشش بالا داشته و بیننده با حرفا ومپارد اضافه بورد نشده". v008 = v007 with cuts only (social-pressure study out, friendship study shorter). NOT approved yet.

@@ -2,8 +2,8 @@
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-31T22:07:15+00:00
-- Words: 1240 · Estimated narration: 9.3 min
+- Checked: 2026-12-31T22:10:39+00:00
+- Words: 1146 · Estimated narration: 8.6 min
 - Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
@@ -21,12 +21,12 @@
 
 ## Statistics
 
-- Paragraphs: 47
-- Sentences: 175
-- Avg sentence words: 7.1
+- Paragraphs: 46
+- Sentences: 167
+- Avg sentence words: 6.9
 - Longest sentence words: 20
-- Flesch reading ease: 95.1
-- Sections: ['HOOK', 'QUESTION', 'STORY', 'SITUATION', 'INSIGHT', 'SHIFT', 'REFLECTION', 'CONCLUSION']
+- Flesch reading ease: 95.5
+- Sections: ['HOOK', 'QUESTION', 'STORY', 'SITUATION', 'SHIFT', 'INSIGHT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
 
@@ -40,13 +40,13 @@
 
 - [¶5] **Naturalness** — Three sentences in a row start with 'She'. “She sleeps diagonally.” → _Vary the openings (unless it's deliberate repetition)._
 - [¶5] **Naturalness** — Three sentences in a row start with 'She'. “She has cereal for dinner, standing up.” → _Vary the openings (unless it's deliberate repetition)._
-- [¶7] **Naturalness** — 'single' is used 3 times in a short span. “single” → _Use a synonym or restructure._
+- [¶19] **Naturalness** — 'students' is used 3 times in a short span. “students” → _Use a synonym or restructure._
 
 ### Info
 
 - [¶6] **Pronunciation** — Heteronym: two pronunciations exist. “does” → _Listen for this word in the narration._
-- [¶15] **Pronunciation** — Heteronym: two pronunciations exist. “read” → _Listen for this word in the narration._
-- [¶23] **Pronunciation** — Heteronym: two pronunciations exist. “minute” → _Listen for this word in the narration._
+- [¶14] **Pronunciation** — Heteronym: two pronunciations exist. “read” → _Listen for this word in the narration._
+- [¶22] **Pronunciation** — Heteronym: two pronunciations exist. “minute” → _Listen for this word in the narration._
 
 ## Pronunciation notes for narration
 
