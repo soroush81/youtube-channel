@@ -1,6 +1,7 @@
 """Long video "Why You Feel Relieved When the Date Is Over" (people-who-prefer-being-single): 16:9 shots.
 
-STAGE: STORYBOARD ONLY (owner, 2026-12-31: "اول استوری بردو‌که دراوردی بفرست اگه اوکی دادم بساز"). Each shot function draws one real
+STAGE: STORYBOARD v2 (direction notes approved by the owner, 2026-12-31: "اوکیه، قاب‌های اصلاح‌شده رو بکش و بفرست").
+Before that: (owner, 2026-12-31: "اول استوری بردو‌که دراوردی بفرست اگه اوکی دادم بساز"). Each shot function draws one real
 frame in the channel's established look (WARM CINEMATIC MODERN, rig v4, style.brand). The owner allowed a light polish
 ("میتونی سبک‌و بهترش کنیا ولی کلیاتش یکی باشه"): soft light pools, contact shadows and a foreground layer; characters, palette and pipeline
 stay as they are. Movement for each shot is written in responses/storyboard_v1.md and is built only after the owner's OK.
@@ -33,6 +34,15 @@ AUNT = dict(shirt="#b5625a", skin="#e8b896", hair="#8a7a72", grey="#c9bdb4", hai
 GUEST = [dict(shirt="#d9a441", skin="#c68a5e", hair="#2b1d16", hair_style="short", pants="#3b4a63", shoes="#2a2420"),
          dict(shirt="#4f86a8", skin="#f0c7a4", hair="#7a4a2a", hair_style="long", pants="#4a3f45", shoes="#2a2420"),
          dict(shirt="#a8876a", skin="#8a5a3c", hair="#1f1611", hair_style="messy", pants="#3a3f4f", shoes="#2a2420")]
+GUEST += [dict(shirt="#6b8f71", skin="#f0c7a4", hair="#3a2a1e", hair_style="short", pants="#3a3f4f", shoes="#2a2420"),
+          dict(shirt="#7d7672", skin="#d9a07a", hair="#8a7a72", hair_style="bob", pants="#4a3f45", shoes="#2a2420")]      # gallery only
+WED = [dict(shirt="#6b8f71", skin="#e8b896", hair="#b98a4a", hair_style="short", pants="#4a3f45", shoes="#2a2420"),
+       dict(shirt="#e3a48f", skin="#8a5a3c", hair="#1f1611", hair_style="long", pants="#5c4231", shoes="#2a2420")]
+COUPLE = [dict(shirt="#6b8f71", skin="#d9a07a", hair="#3a2a1e", hair_style="messy", pants="#4a3f45", shoes="#2a2420"),
+          dict(shirt="#d98b5f", skin="#f0c7a4", hair="#a8672f", hair_style="bob", pants="#3a3f4f", shoes="#2a2420")]
+STUD = [dict(shirt="#7f9c5a", skin="#c68a5e", hair="#2b1d16", hair_style="bob", pants="#3b4a63", shoes="#2a2420"),
+        dict(shirt="#d98b5f", skin="#f0c7a4", hair="#a8672f", hair_style="messy", pants="#4a3f45", shoes="#2a2420")]
+HOME = {**LENA, "shoes": "#e3b48c"}                                       # bare feet at home
 SOFT = dict(brow_in=3, brow_out=1, eye=.8, smile=.55, open=0)            # content, not grinning
 SHUT = dict(brow_in=3, brow_out=0, eye=.05, smile=.45, open=0)           # eyes closed, breath out
 POLITE = dict(brow_in=3, brow_out=2, eye=.9, smile=.75, open=0)          # the smile she wears for others
@@ -82,7 +92,8 @@ def back(p, x, y, s, up=0.0) -> str:
     if p["hair_style"] == "bun":
         h += E(hx + 3 * k, hy - 66 * k, 30 * k, 29 * k, p["hair"]) + f'<path d="M{hx - 14 * k},{hy - 74 * k} q14,-14 32,-2" stroke="{_shade(p["hair"], .2)}" stroke-width="{4 * k}" fill="none"/>'
     if p["hair_style"] == "curly":
-        h += "".join(E(hx + 60 * k * math.cos(a), hy + 58 * k * math.sin(a), 24 * k, 24 * k, p["hair"]) for a in [i * math.pi / 6 for i in range(12)])
+        h = E(hx, hy, 62 * s, 64 * s, p["hair"]) + "".join(E(hx + 60 * s * math.cos(a), hy + 58 * s * math.sin(a), 21 * s, 21 * s, p["hair"]) for a in [i * math.pi / 6 for i in range(12)])
+        h += "".join(f'<path d="M{hx + dx * s - 11 * s},{hy + dy * s} q{11 * s},{-15 * s} {22 * s},0" stroke="{_shade(p["hair"], .16)}" stroke-width="{4.5 * s}" fill="none" stroke-linecap="round"/>' for dx, dy in ((-38, -34), (0, -52), (38, -34), (-18, -12), (22, -8), (-42, 12), (2, 22), (44, 18)))
     c = p["shirt"]
     strands = "".join(f'<path d="M{hx + d * k},{hy - 60 * k} Q{hx + 1.5 * d * k},{hy - 10 * k} {hx + d * k},{hy + 48 * k}" stroke="{_shade(p["hair"], .12)}" stroke-width="{4 * k}" fill="none" opacity=".6"/>' for d in (-32, -10, 14, 36)) if p["hair_style"] != "curly" else ""
     h += strands
@@ -152,8 +163,8 @@ def couch(x=960, y=560, w=900) -> str:
 
 
 def walls(night=False, floor=820) -> str:
-    o = R(-300, -300, 2520, 1500, "url(#st_wall)") + R(-300, floor - 170, 2520, 170, P["wainscot"]) + R(-300, floor - 176, 2520, 12, P["trim"]) + R(-300, floor, 2520, 700, "url(#st_floor)")
-    return o + "".join(f'<path d="M{x},{floor} L{x + (x - 960) * .22},1160" stroke="{P["floor_line"]}" stroke-width="3" opacity=".5"/>' for x in range(-100, 2200, 210))
+    o = R(-900, -300, 3400, 1500, "url(#st_wall)") + R(-900, floor - 170, 3400, 170, P["wainscot"]) + R(-900, floor - 176, 3400, 12, P["trim"]) + R(-900, floor, 3400, 700, "url(#st_floor)")
+    return o + "".join(f'<path d="M{x},{floor} L{x + (x - 960) * .22},1160" stroke="{P["floor_line"]}" stroke-width="3" opacity=".5"/>' for x in range(-730, 2200, 210))
 
 
 def living(eve=0.0, night=False, lamp=False, floor=820) -> str:
@@ -168,9 +179,9 @@ def side_table(x, y) -> str:
     return E(x, y + 6, 90, 12, INK, .15) + R(x - 74, y - 150, 148, 16, P["wood_top"], 8) + "".join(R(q, y - 136, 10, 140, P["wood_dark"]) for q in (x - 58, x + 48)) + R(x - 50, y - 166, 92, 16, "#c96f65", 3) + R(x - 42, y - 180, 80, 14, "#4f86a8", 3) + f'<path d="M{x + 2},{y - 216} h34 l-4,36 h-26 Z" fill="#fffaf3"/>'
 
 
-def door(x, floor, open_=0.0, h=620, w=330) -> str:
+def door(x, floor, open_=0.0, h=620, w=330, c="#4f86a8") -> str:
     """The front door: the video's motif. open_ 0..1 swings toward us."""
-    y, c = floor - h, "#4f86a8"
+    y = floor - h
     o = R(x - 26, y - 26, w + 52, h + 26, P["wood"], 6)
     if open_:
         o += R(x, y, w, h, "#d9b98c") + glow(x + w / 2, y + 150, 260, .8)
@@ -191,6 +202,22 @@ def hall(warm=True, open_=0.0, coat=True, floor=880) -> str:
     if warm:
         o += f'<path d="M1176,{floor} L1844,{floor} L1500,1160 L700,1160 Z" fill="#ffd48a" opacity=".22"/>' + glow(1480, 520, 620, .5)
     return o
+
+
+PHONE = (604, 631)          # the phone's one place on the counter
+SPOT = (560, 700)           # Lena's place on the kitchen floor, below the phone
+
+
+def counter_phone(up=False, lit=0.0) -> str:
+    x, y = PHONE
+    return (glow(x + 44, y - 4, 200, lit, "gb") if lit else "") + R(x, y, 88, 13, "#2a2f3a", 6) + (R(x + 4, y - 1, 80, 5, "#dce8f4", 2) if up else "")
+
+
+def doorway(warm=1.0, who="") -> str:
+    """Left of the kitchen: the hall and the front door. warm 1 = last Friday comes back, 0 = tonight."""
+    o = R(-446, 124, 432, 726, P["trim"]) + f'<clipPath id="dw">{R(-420, 150, 380, 700, "#fff")}</clipPath><g clip-path="url(#dw)"><g transform="translate(-628,146) scale(.8)">{hall(False, 0, True)}{who}</g>'
+    o += R(-420, 150, 380, 700, "#22304a", 0, .62 * (1 - warm)) + (glow(-240, 380, 460, .3 * warm)) + "</g>"
+    return o + (f'<path d="M-420,850 H-40 L420,1400 H-520 Z" fill="#ffd48a" opacity="{.34 * warm:.2f}"/>' + glow(-60, 700, 700, .5 * warm) if warm else "")
 
 
 def kitchen(night=True, light=1.0, floor=850) -> str:
@@ -232,12 +259,12 @@ def gallery(big=True, floor=840, day=False, left=True) -> str:
     o = R(-300, -300, 2520, 1500, "#efe6da") + R(-300, floor, 2520, 700, "#c9ae90") + R(-300, floor - 16, 2520, 16, "#d9c9b4") + "".join(f'<path d="M{x},{floor} L{x + (x - 960) * .3},1160" stroke="#b3977a" stroke-width="3" opacity=".5"/>' for x in range(-100, 2200, 260))
     o += R(-300, 40, 2520, 12, "#5c4231") + "".join(R(q - 14, 52, 28, 40, "#342b27", 6) + f'<path d="M{q - 12},92 L{q - 190},{floor - 120} H{q + 190} L{q + 12},92 Z" fill="#fff4dc" opacity=".26"/>' for q in (330, 960, 1560))
     if big:
-        o += blue_painting(700, 190, 520, 380)
-    for i, (x, y, w, h, c) in enumerate(((90, 240, 190, 240, "#e6b75a"), (350, 290, 210, 160, "#c96f65"), (1330, 230, 170, 230, "#8ba987"), (1560, 300, 190, 150, "#d9a441"), (1810, 230, 180, 240, "#8271b5"))):
+        o += blue_painting(600, 130, 720, 500)
+    for i, (x, y, w, h, c) in enumerate(((90, 240, 190, 240, "#e6b75a"), (350, 290, 210, 160, "#c96f65"), (1400, 230, 170, 230, "#8ba987"), (1610, 300, 170, 150, "#d9a441"), (1820, 230, 180, 240, "#8271b5"))):
         if i < 2 and not left:
             continue
         o += small_art(x, y, w, h, c, i)
-    o += "".join(R(x, 520, 46, 26, "#fffaf3", 2) + R(x + 7, 528, 32, 4, "#a39486") + R(x + 7, 536, 22, 4, "#a39486") for x in (296, 584, 1520, 1766))
+    o += "".join(R(x, 520, 46, 26, "#fffaf3", 2) + R(x + 7, 528, 32, 4, "#a39486") + R(x + 7, 536, 22, 4, "#a39486") for x in (296, 572, 1336, 1586))
     o += "".join(E(q, floor + 90, 210, 26, "#fff4dc", .4) for q in (330, 960, 1560))
     if day:
         o += '<path d="M1500,-20 L1920,-20 V620 L1180,1080 H700 Z" fill="#fff1c4" opacity=".28"/>'
@@ -246,6 +273,14 @@ def gallery(big=True, floor=840, day=False, left=True) -> str:
 
 def cup(x, y, s=1.0) -> str:
     return f'<path d="M{x - 22 * s},{y - 54 * s} H{x + 22 * s} L{x + 16 * s},{y} H{x - 16 * s} Z" fill="#fffaf3" stroke="#cdb69d" stroke-width="{3 * s}"/>'
+
+
+def coat_on(x, y, s) -> str:
+    return f'<path d="M{x - 70 * s},{y - 26 * s} Q{x},{y - 60 * s} {x + 74 * s},{y - 22 * s} L{x + 60 * s},{y + 250 * s} Q{x},{y + 276 * s} {x - 62 * s},{y + 246 * s} Z" fill="#a8876a"/><path d="M{x + 8 * s},{y - 20 * s} L{x + 2 * s},{y + 250 * s}" stroke="{_shade("#a8876a", -.14)}" stroke-width="{5 * s}"/>'
+
+
+def with_coat(h, s):
+    return coat_on(h[1][0], h[1][1], s)
 
 
 def with_cup(h, s):
@@ -287,12 +322,12 @@ def street_night(shift=0) -> str:
 
 
 def s_bye():
-    o = street_night() + ch(MAN, 500, 440, .56, "happy", pose="wave", look=.4) + ch(LENA, 1180, 330, .86, SOFT, walk=True, t=1.18, look=.25, lean=2)
+    o = street_night() + ch(MAN, 500, 440, .56, "happy", pose="wave", look=.4) + ch(LENA, 1180, 330, .86, SOFT, walk=True, t=1.18, look=.25, lean=2, pose=hands(-108, 285, 40, 170), held=with_coat)
     return doc(o)
 
 
 def s_enter():
-    o = hall(True, 1.0, coat=False) + ch(LENA, 640, 330, .76, "tired", look=.5, pose=hands(-150, 120, 100, 280), walk=True, t=1.2)
+    o = hall(True, .55, coat=False) + ch(LENA, 660, 330, .76, "tired", look=.5, pose=hands(-108, 285, 186, -10), t=1.2, held=with_coat)
     return doc(o)
 
 
@@ -329,10 +364,13 @@ def s_couch():
     return doc(sit_couch(SOFT, k=1.45, cx=1000, cy=600, look=-.3, tilt=7, pose=hands(-30, 150, 40, 170), held=lambda h, s: R(h[0][0] - 50, h[0][1] - 40, 150, 130, "#e6b75a", 30)), "happiness")
 
 
-def kitchen_shoulders(e=SHUT, k=1.55, lit=0.0, **kw) -> str:
-    """SIGNATURE FRAME B: the same pose, same size, same place in frame, but in the kitchen."""
-    o = kitchen(True, .45) + ch(LENA, 500, 372, .70, e, tilt=6, head_dy=10, pose=hands(-108, 292, 108, 292), **kw)
-    return cam(o + R(620, 628, 74, 14, "#2a2f3a", 6) + (glow(656, 628, 190, lit, "gb") if lit else ""), k, 640, 470)
+def kitchen_shoulders(e=None, k=1.55, lit=0.0, up=True, sponge=False, rise=0, **kw) -> str:
+    """SIGNATURE FRAME B: same place in frame as A, but the body falls instead of resting: head forward, brows still tight, flat mouth."""
+    e = e or dict(brow_in=7, brow_out=-1, eye=.05, smile=-.1, open=0)
+    a = dict(tilt=9, head_dy=22, lean=4, pose=hands(-108, 292, 100, 292)) | kw
+    if sponge:
+        a["held"] = lambda h, s: R(h[1][0] - 50 * s, h[1][1] + 6 * s, 100 * s, 42 * s, "#e6b75a", 12)
+    return cam(kitchen(True, .45) + counter_phone(up, lit) + ch(HOME, 500, 372 - rise, .70, e, **a), k, 640, 470)
 
 
 def s_tease():
@@ -340,7 +378,7 @@ def s_tease():
 
 
 def s_morning():
-    o = living(.0) + couch(1130, 540, 760) + ch(LENA, 345, 372, .74, SOFT, look=-.6, tilt=-5, gaze_y=.5, pose=hands(-190, 90, 108, 292), held=lambda h, s: f'<path d="M{h[0][0] - 70},{h[0][1] - 8} h64 v52 h-64 Z M{h[0][0] - 70},{h[0][1] + 6} l-46,-34" fill="#c96f65" stroke="#c96f65" stroke-width="10"/>') + plant(120, 860, 1, 1.7)
+    o = living(.0) + couch(1130, 540, 760) + ch(HOME, 345, 372, .74, SOFT, look=-.6, tilt=-5, gaze_y=.5, pose=hands(-190, 90, 108, 292), held=lambda h, s: f'<path d="M{h[0][0] - 70},{h[0][1] - 8} h64 v52 h-64 Z M{h[0][0] - 70},{h[0][1] + 6} l-46,-34" fill="#c96f65" stroke="#c96f65" stroke-width="10"/>') + plant(120, 860, 1, 1.7)
     return doc(o, "happiness")
 
 
@@ -352,7 +390,7 @@ def s_calendar():
             wk = a > 4
             o += R(436 + a * 153, 286 + b * 144, 138, 130, "#fdeec9" if wk else "#f5ebdd", 10)
     ic = {(5, 0): '<path d="M0,20 q20,-24 40,0 t40,0" stroke="#4f86a8" stroke-width="9" fill="none"/>', (6, 0): R(8, 0, 64, 40, "#8271b5", 8), (5, 1): '<path d="M8,34 h64 l-8,-26 h-48 Z" fill="#c96f65"/>', (6, 1): E(40, 18, 30, 30, "#e6b75a"),
-          (5, 2): R(4, 2, 72, 44, "#2a2f3a", 6), (6, 2): '<path d="M4,30 h72 M10,14 h60" stroke="#8ba987" stroke-width="12" stroke-linecap="round"/>', (5, 3): '<path d="M10,40 L40,-6 L70,40 Z" fill="#8ba987"/>', (6, 3): E(40, 18, 34, 22, "#83b5d2"), (3, 1): '<path d="M40,40 l-26,-26 a16,16 0 0 1 26,-18 a16,16 0 0 1 26,18 Z" fill="#c96f65"/>'}
+          (5, 2): R(4, 2, 72, 44, "#2a2f3a", 6), (6, 2): '<path d="M4,30 h72 M10,14 h60" stroke="#8ba987" stroke-width="12" stroke-linecap="round"/>', (5, 3): '<path d="M10,40 L40,-6 L70,40 Z" fill="#8ba987"/>', (6, 3): E(40, 18, 34, 22, "#83b5d2"), (4, 1): '<path d="M40,40 l-26,-26 a16,16 0 0 1 26,-18 a16,16 0 0 1 26,18 Z" fill="#c96f65"/>'}
     for (a, b), g in ic.items():
         o += f'<g transform="translate({466 + a * 153},{334 + b * 144})">{g}</g>'
     o += _taper((1880, 1180), (1500, 900), 170, 120, LENA["shirt"]) + _hand(1420, 836, 4.4, LENA["skin"], 118, 1) + f'<g transform="translate(1394,800) rotate(-40)">{R(-9, -10, 18, 170, "#e6b75a", 6)}</g>'
@@ -375,7 +413,7 @@ def bowl(h, s):
 
 
 def s_cereal():
-    o = kitchen(True, 1) + ch(LENA, 560, 350, .78, dict(brow_in=3, brow_out=3, eye=.7, smile=.6, open=.25), look=.3, lean=-3, pose=hands(-40, 150, 40, -34), held=lambda h, s: bowl(h, s) + f'<path d="M{h[1][0]},{h[1][1]} l{-34 * s},{-18 * s}" stroke="#9fb0ac" stroke-width="{9 * s}" stroke-linecap="round"/>') + R(820, 520, 100, 126, "#e6b75a", 6) + R(836, 556, 68, 50, "#c96f65", 6)
+    o = kitchen(True, 1) + ch(HOME, 560, 350, .78, dict(brow_in=3, brow_out=3, eye=.7, smile=.6, open=.25), look=.3, lean=-3, pose=hands(-40, 150, 40, -34), held=lambda h, s: bowl(h, s) + f'<path d="M{h[1][0]},{h[1][1]} l{-34 * s},{-18 * s}" stroke="#9fb0ac" stroke-width="{9 * s}" stroke-linecap="round"/>') + R(820, 520, 100, 126, "#e6b75a", 6) + R(836, 556, 68, 50, "#c96f65", 6)
     return doc(cam(o, 1.12, 760, 500), "happiness")
 
 
@@ -405,7 +443,7 @@ def wedding(cx=0) -> str:
 
 
 def s_wedding():
-    o = wedding() + ch(GUEST[1], 760, 440, .56, "laugh", look=.4, pose="wave_r") + ch(GUEST[0], 930, 440, .56, "happy", look=-.4, pose="open") + ch(AUNT, 1300, 372, .74, dict(brow_in=5, brow_out=4, eye=1, smile=.8, open=.2), walk=True, t=1.18, look=-.8, lean=-4, pose="open_l")
+    o = wedding() + ch(WED[1], 760, 440, .56, "laugh", look=.4, pose="wave_r") + ch(WED[0], 930, 440, .56, "happy", look=-.4, pose="open") + ch(AUNT, 1300, 372, .74, dict(brow_in=5, brow_out=4, eye=1, smile=.8, open=.2), walk=True, t=1.18, look=-.8, lean=-4, pose="open_l")
     o += ch(LENA, 420, 330, .86, "happy", look=.6, pose="phone_r", held=with_cup)
     return doc(o, "happiness")
 
@@ -430,8 +468,8 @@ def s_sticker():
 
 
 def s_gallery_wide():
-    o = gallery() + ch(GUEST[1], 300, 372, .66, "happy", look=.5) + ch(GUEST[2], 470, 380, .66, "calm", look=.5, pose="chin") + ch(JESS, 960, 350, .74, "laugh", pose="open", look=-.3) + ch(GUEST[0], 1190, 372, .68, "happy", look=-.6, pose="explain_l") + ch(CAST["nora"], 1360, 380, .66, "happy", look=-.6)
-    o += drinks(1500, 850) + cam(back(LENA, 200, 470, 1.25), 1, 960, 540)
+    o = gallery() + ch(GUEST[1], 300, 372, .66, "happy", look=.5) + ch(GUEST[2], 470, 380, .66, "calm", look=.5, pose="chin") + ch(JESS, 960, 350, .74, "laugh", pose="open", look=-.3) + ch(GUEST[0], 1190, 372, .68, "happy", look=-.6, pose="explain_l") + ch(GUEST[3], 1390, 380, .66, "happy", look=-.6)
+    o += drinks(1530, 850) + cam(back(LENA, 200, 470, 1.25), 1, 960, 540)
     return doc(o, "relationships")
 
 
@@ -445,11 +483,19 @@ def s_midnight():
 
 def s_wave():
     o = cam(gallery(), 1.25, 960, 450) + ch(GUEST[1], 520, 480, .92, "happy", look=.6) + ch(JESS, 960, 430, .96, "happy", pose="wave", look=-.35, tilt=-4) + ch(GUEST[0], 1290, 470, .94, "happy", look=-.8, pose=hands(-250, 90, 108, 292)) + ch(GUEST[2], 1600, 490, .92, "calm", look=-.7)
-    return doc(o + f'<g filter="url(#blur)">{back(GUEST[2], 160, 640, 1.3)}</g>', "relationships")
+    return doc(o + f'<g filter="url(#blur)">{back(GUEST[3], 160, 640, 1.3)}</g>', "relationships")
 
 
-def gwindow() -> str:
-    return gallery(False) + city_window(980, 150, 620, 470, 0, True)
+def gwindow(day=False, rack=((400, 0), (500, 0), (600, 0)), exit_=True) -> str:
+    """The wall opposite the paintings: exit, coat rack, window. No art here: all six paintings hang on the other wall."""
+    o = R(-300, -300, 2520, 1500, "#efe6da") + R(-300, 840, 2520, 700, "#c9ae90") + R(-300, 824, 2520, 16, "#d9c9b4") + "".join(f'<path d="M{x},840 L{x + (x - 960) * .3},1160" stroke="#b3977a" stroke-width="3" opacity=".5"/>' for x in range(-100, 2200, 260)) + R(-300, 40, 2520, 12, "#5c4231")
+    o += city_window(980, 150, 620, 470, 0, not day) + plant(1760, 850, 1, 1.7)
+    o += R(340, 230, 320, 16, "#5c4231", 6) + "".join(f'<g transform="rotate({a} {x} 246)"><path d="M{x},246 v26 l-46,34 h92 l-46,-34" stroke="#5c4231" stroke-width="8" fill="none"/></g>' for x, a in rack)
+    if exit_:
+        o += R(20, 236, 262, 604, P["wood"], 6) + R(44, 260, 214, 580, "#5f93b3") + E(232, 560, 11, 11, "#e6b75a") + txt(151, 214, "EXIT", 40, "#8ba987")
+    if day:
+        o += '<path d="M980,150 H1600 L1300,1080 H380 Z" fill="#fff1c4" opacity=".26"/>'
+    return o
 
 
 def s_gap():
@@ -466,15 +512,18 @@ def s_beachphoto():
 
 
 def s_cup():
-    o = f'<g filter="url(#blur)">{cam(gallery(False), 1.5, 900, 400)}</g>' + ch(LENA, 1400, 470, 1.6, SMALL, look=-.5, gaze_y=1, tilt=-8, pose=hands(-108, 290, 108, 290))
-    o += f'<g filter="url(#sh)"><path d="M360,330 H880 L820,980 Q816,1010 780,1010 H460 Q424,1010 420,980 Z" fill="#fffaf3"/></g>' + E(620, 330, 260, 66, "#e9d7bf") + E(620, 344, 226, 50, "#d2bb9c") + E(620, 366, 120, 20, "#b99a72", .7) + f'<path d="M412,890 H828" stroke="#e9d7bf" stroke-width="8"/>'
-    o += _taper((1060, 1300), (985, 960), 230, 180, LENA["shirt"]) + _taper((970, 930), (890, 720), 170, 190, LENA["skin"]) + "".join(R(560 - 6 * i, 560 + 92 * i, 330, 84, _shade(LENA["skin"], -.03 * i), 42) for i in range(4))
-    return doc(o)
+    def dry(h, s):
+        x, y = (h[0][0] + h[1][0]) / 2, h[0][1] - 6 * s
+        o = f'<path d="M{x - 62 * s},{y - 62 * s} L{x - 40 * s},{y + 62 * s} Q{x},{y + 78 * s} {x + 40 * s},{y + 62 * s} L{x + 62 * s},{y - 62 * s} Z" fill="#fffaf3" stroke="#cdb69d" stroke-width="{3 * s}"/>'
+        o += E(x, y - 62 * s, 64 * s, 40 * s, "#e9d7bf") + E(x, y - 60 * s, 55 * s, 33 * s, "#c9b08e") + E(x, y - 50 * s, 32 * s, 17 * s, "#dcc6a6") + f'<ellipse cx="{x}" cy="{y - 50 * s}" rx="{32 * s}" ry="{17 * s}" fill="none" stroke="#8a6a4c" stroke-width="{4 * s}" stroke-dasharray="{26 * s} {9 * s}"/>'
+        return o + _hand(x - 58 * s, y + 14 * s, 1.15 * s, LENA["skin"], -70, 1) + _hand(x + 58 * s, y + 14 * s, 1.15 * s, LENA["skin"], 70, -1)
+    o = f'<g filter="url(#blur)">{cam(gwindow(), 1.45, 1000, 430)}{ch(GUEST[1], 1500, 480, 1.05, "laugh", look=.6)}{ch(GUEST[0], 1790, 470, 1.05, "happy", look=-.5)}</g>'
+    return doc(o + ch(LENA, 760, 400, 1.45, dict(brow_in=5, brow_out=1, eye=.8, smile=-.02, open=0), look=.05, gaze_y=.95, tilt=-6, pose=hands(-56, 178, 56, 178), held=dry))
 
 
 def s_ten_steps():
-    o = gallery() + ch(GUEST[1], 800, 372, .60, "happy", look=.6) + ch(JESS, 990, 360, .64, "laugh", pose="open", look=.5) + ch(GUEST[0], 1190, 372, .62, "laugh", look=-.6)
-    o += back(LENA, 430, 450, 1.35)
+    o = gallery() + ch(GUEST[1], 730, 372, .60, "happy", look=.6) + ch(JESS, 990, 360, .64, "laugh", pose="open", look=.5) + ch(GUEST[0], 1250, 372, .62, "laugh", look=-.6)
+    o += back(LENA, 400, 450, 1.35)
     return doc(o, "relationships")
 
 
@@ -484,16 +533,13 @@ def s_jess_story():
 
 
 def s_decide():
-    o = cam(gallery(False), 1.45, 1300, 440) + R(1530, 140, 300, 1000, "#765640", 6) + R(1552, 160, 256, 1000, "#5f93b3") + E(1580, 620, 12, 12, "#e6b75a") + txt(1680, 118, "EXIT", 44, "#8ba987")
-    o += ch(LENA, 820, 500, 1.35, SMALL, look=-.75, tilt=-4, lean=3, pose=hands(-190, 90, 108, 290))
+    o = cam(gwindow(), 1.45, 560, 440) + ch(LENA, 1080, 480, 1.3, SMALL, look=.75, tilt=4, lean=-3, pose=hands(-108, 290, 150, 96))
     return doc(o)
 
 
 def s_coat():
-    o = gallery(left=False) + ch(GUEST[1], 860, 380, .60, "happy", look=.5) + ch(JESS, 1020, 368, .64, "laugh", look=.6, tilt=5, pose="open") + ch(GUEST[0], 1190, 380, .62, "laugh", look=-.5)
-    o += R(330, 210, 300, 16, "#5c4231", 6) + "".join(f'<g transform="rotate({a} {x} 226)"><path d="M{x},226 v26 l-46,34 h92 l-46,-34" stroke="#5c4231" stroke-width="8" fill="none"/></g>' for x, a in ((390, 0), (480, 17), (570, 0)))
-    coat = lambda h, s: f'<path d="M{h[1][0] - 70 * s},{h[1][1] - 26 * s} Q{h[1][0]},{h[1][1] - 60 * s} {h[1][0] + 74 * s},{h[1][1] - 22 * s} L{h[1][0] + 60 * s},{h[1][1] + 250 * s} Q{h[1][0]},{h[1][1] + 276 * s} {h[1][0] - 62 * s},{h[1][1] + 246 * s} Z" fill="#a8876a"/>'
-    o += ch(LENA, 200, 340, .84, SMALL, look=-.8, gaze_y=.2, walk=True, t=1.18, lean=-3, pose=hands(-108, 285, 40, 170), held=coat)
+    o = gwindow(rack=((400, 0), (500, 17), (600, 0))) + ch(GUEST[1], 1080, 372, .62, "happy", look=.5) + ch(JESS, 1330, 360, .66, "laugh", look=.55, tilt=5, pose="open") + ch(GUEST[0], 1590, 372, .64, "laugh", look=-.5)
+    o += ch(LENA, 260, 340, .84, SMALL, look=-.8, gaze_y=.2, walk=True, t=1.18, lean=-3, pose=hands(-108, 285, 40, 170), held=with_coat)
     return doc(o)
 
 
@@ -504,14 +550,13 @@ def s_msg():
 
 
 def s_facedown():
-    o = kitchen(False, .3) + ch(LENA, 760, 404, .80, SMALL, look=.75, gaze_y=.2, lean=-4, pose=hands(-196, 240, 108, 292))
-    o += R(556, 632, 92, 12, "#2a2f3a", 6)
-    return doc(cam(o, 1.35, 760, 500))
+    o = kitchen(False, .3) + ch(HOME, 806, 404, .80, SMALL, look=-.7, gaze_y=.6, lean=-4, pose=hands(-196, 240, 108, 292)) + counter_phone()
+    return doc(cam(o, 1.2, 860, 500))
 
 
 def s_clean1():
-    o = kitchen(False, .3) + ch(LENA, 1090, 404, .80, SMALL, look=-.7, gaze_y=.25, lean=5, pose=hands(-100, 270, 200, 236), held=lambda h, s: R(h[1][0] - 50 * s, h[1][1] + 4 * s, 104 * s, 44 * s, "#e6b75a", 14)) + R(556, 632, 92, 12, "#2a2f3a", 6)
-    return doc(cam(o, 1.2, 920, 500))
+    o = kitchen(False, .3) + ch(HOME, 1090, 404, .80, SMALL, look=-.7, gaze_y=.25, lean=5, pose=hands(-100, 270, 200, 236), held=lambda h, s: R(h[1][0] - 50 * s, h[1][1] + 4 * s, 104 * s, 44 * s, "#e6b75a", 14)) + counter_phone()
+    return doc(cam(o, 1.2, 860, 500))
 
 
 def s_delete():
@@ -520,19 +565,33 @@ def s_delete():
 
 
 def s_clean2():
-    o = kitchen(True, .8) + ch(LENA, 1390, 408, .78, dict(brow_in=2, brow_out=-2, eye=.7, smile=-.1, open=0), look=-.3, gaze_y=.6, pose=hands(-200, 236, 100, 270), held=lambda h, s: R(h[0][0] - 50 * s, h[0][1] + 4 * s, 104 * s, 44 * s, "#e6b75a", 14)) + R(556, 632, 92, 12, "#2a2f3a", 6)
+    o = kitchen(True, .8) + ch(HOME, 1390, 408, .78, dict(brow_in=2, brow_out=-2, eye=.7, smile=-.1, open=0), look=-.3, gaze_y=.6, pose=hands(-200, 236, 100, 270), held=lambda h, s: R(h[0][0] - 50 * s, h[0][1] + 4 * s, 104 * s, 44 * s, "#e6b75a", 14)) + counter_phone()
     o += "".join(f'<path d="M{x},{y - 22} L{x + 5},{y - 5} L{x + 22},{y} L{x + 5},{y + 5} L{x},{y + 22} L{x - 5},{y + 5} L{x - 22},{y} L{x - 5},{y - 5} Z" fill="#ffffff"/>' for x, y in ((420, 600), (820, 480), (1010, 720), (1620, 460), (1500, 760)))
     return doc(o)
 
 
+def counter_top() -> str:
+    return R(-50, -50, 2020, 1180, "#c9a27e") + "".join(f'<path d="M-50,{y} q500,14 1000,0 t1020,0" stroke="#b18a66" stroke-width="5" fill="none" opacity=".5"/>' for y in range(290, 1080, 160)) + "".join(R(-20 + a * 200, -30, 190, 190, ("#f3e6d2", "#efdfc6")[a % 2], 6) for a in range(10)) + R(-50, 160, 2020, 14, INK, 0, .14) + E(1610, 330, 130, 116, "#c9736b") + E(1610, 330, 106, 94, "#5c4231") + "".join(f'<ellipse cx="1610" cy="250" rx="26" ry="96" fill="{c}" transform="rotate({a} 1610 330)"/>' for a, c in ((0, "#6b8f71"), (72, "#5f8466"), (144, "#77a07c"), (216, "#6b8f71"), (288, "#5f8466")))
+
+
+def s_buzz():
+    """Face down, where she left it: the light leaks out around the edges."""
+    o = counter_top() + R(-50, -50, 2020, 1180, "#22304a", 0, .52)
+    o += f'<g transform="rotate(-7 900 610)">{glow(900, 610, 620, .95, "gb")}{R(716, 316, 368, 588, "#dcecf8", 60, .9)}{R(730, 330, 340, 560, "#2a2f3a", 50)}{R(764, 366, 104, 104, "#3a4150", 26)}{E(796, 398, 17, 17, "#1b2028")}{E(838, 440, 17, 17, "#1b2028")}</g>'
+    o += "".join(f'<path d="M{x},{y} q{d},60 0,120" stroke="#dcecf8" stroke-width="9" fill="none" stroke-linecap="round" opacity=".7"/>' for x, y, d in ((640, 580, -34), (600, 560, -46), (1176, 500, 34), (1216, 480, 46)))
+    return doc(o + _taper((1720, 1240), (1356, 890), 190, 140, LENA["shirt"]) + _hand(1290, 830, 5, LENA["skin"], 122, 1))
+
+
 def s_stuck():
-    inner = head_row("Jess", "#c96f65") + txt(940, 330, "7:58", 110, INK) + bubble(690, 440, "Stuck at work.|Another day?", size=50)
-    o = R(-50, -50, 2020, 1180, "#3d4a5c") + "".join(f'<path d="M-50,{y} q500,14 1000,0 t1020,0" stroke="#34404f" stroke-width="5" fill="none"/>' for y in range(90, 1080, 160)) + glow(940, 520, 900, .55, "gb")
-    return doc(o + handset(inner, y=110, h=860, hand=False))
+    inner = txt(900, 440, "7:58", 104, INK) + E(806, 520, 22, 22, "#c96f65") + txt(842, 534, "Jess", 36, INK, 900, "start") + bubble(752, 566, "Stuck at work.|Another day?", size=34, w=304)
+    o = counter_top() + R(-50, -50, 2020, 1180, "#22304a", 0, .46) + glow(900, 610, 760, .8, "gb")
+    o += f'<g transform="rotate(-7 900 610)"><g filter="url(#sh)">{R(716, 316, 368, 588, "#2a2f3a", 56)}</g>{R(732, 332, 336, 556, "#fffaf3", 44)}{inner}</g>'
+    o += _taper((1660, 1260), (1262, 922), 190, 140, LENA["shirt"]) + _hand(1190, 850, 5, LENA["skin"], 122, 1)
+    return doc(o)
 
 
 def s_shoulders2():
-    return doc(kitchen_shoulders(lit=.5), None, "#cfd9e4", .35)
+    return doc(kitchen_shoulders(lit=.55, sponge=True), None, "#cfd9e4", .35)
 
 
 def half(svg, x, cid) -> str:
@@ -541,31 +600,32 @@ def half(svg, x, cid) -> str:
 
 def s_split():
     a = cam(hall(True, 0, True) + ch(LENA, 500, 372, .70, SHUT, tilt=6, head_dy=10, pose=hands(-108, 292, 108, 292)), 1.4, 500, 500, dx=-480)
-    b = cam(kitchen(True, .45) + ch(LENA, 500, 372, .70, SHUT, tilt=6, head_dy=10, pose=hands(-108, 292, 108, 292)) + R(620, 628, 74, 14, "#2a2f3a", 6), 1.4, 500, 500, dx=480)
+    b = cam(kitchen(True, .45) + counter_phone(True, .5) + ch(HOME, 500, 364, .70, dict(brow_in=7, brow_out=0, eye=.8, smile=-.15, open=0), look=.6, gaze_y=.7, tilt=3, head_dy=16, lean=3, pose=hands(-104, 288, 104, 288)), 1.4, 500, 500, dx=480)
     return doc(half(a, 0, "ha") + half(b + R(960, 0, 960, 1080, "#5d7f98", 0, .26), 960, "hb") + R(952, 0, 16, 1080, "#fffaf3"))
 
 
 def s_notice():
-    o = kitchen(True, .45) + ch(LENA, 620, 480, 1.1, dict(brow_in=6, brow_out=2, eye=1.05, smile=-.05, open=0), look=.5, gaze_y=.75, tilt=-4, pose=hands(-108, 290, 8, 90)) + R(960, 760, 0, 0, "#000")
-    return doc(cam(o + R(900, 632, 92, 12, "#2a2f3a", 6), 1.15, 760, 500), None, "#cfd9e4", .35)
+    o = kitchen(True, .45) + counter_phone(True, .4) + ch(HOME, 420, 480, 1.1, dict(brow_in=6, brow_out=2, eye=1.05, smile=-.05, open=0), look=.5, gaze_y=.6, tilt=-4, pose=hands(-108, 290, 8, 90))
+    return doc(cam(o, 1.15, 700, 500), None, "#cfd9e4", .35)
 
 
-def s_years():
-    o = R(-50, -50, 2020, 1180, "url(#st_wall)")
-    for i, (e, n, c) in enumerate(((0, False, None), (.45, False, "#c96f65"), (.1, False, "#ffffff"), (1, False, "#8ba987"))):
-        x = 90 + i * 450
-        o += city_window(x, 150, 360, 400, e, n)
-        if c:
-            o += "".join(E(x + 20 + (j * 67) % 330, 170 + (j * 113) % 360, 9, 9, c, .9) for j in range(14))
-        o += R(x + 120, 560, 0, 0, "#000") + ch(LENA, x + 180, 640, .62, (SOFT, "happy", SOFT, SHUT)[i], full=False, look=(-.4, .3, 0, 0)[i], tilt=(3, -4, 5, 5)[i], pose=(hands(-30, 126, 30, 126), "chin", hands(-30, 100, 30, 100), hands(-30, 126, 30, 126))[i], held=None if i == 1 else lambda h, s: mug((h[0][0] + h[1][0]) / 2, h[0][1] + 24 * s, 1, 1, .85 * s))
-        o += R(x - 30, 830, 420, 26, P["wood"], 8)
-    return doc(o + R(-50, 856, 2020, 300, P["wainscot"]), "happiness")
+def s_fridge():
+    """Her own four years: the train ticket (13), a shell from the beach (14), a small photo of the blue painting (20)."""
+    o = walls(floor=1150) + R(800, -60, 1010, 1300, "#dfe7e4", 40) + R(800, 700, 1010, 9, "#b8c7c3") + R(1730, 380, 24, 220, "#9fb0ac", 12) + R(1730, 780, 24, 260, "#9fb0ac", 12) + R(800, -60, 60, 1300, "#c9d6d3", 30)
+    o += f'<g filter="url(#sh)" transform="rotate(-3 1090 400)">{R(930, 310, 320, 180, "#fffaf3", 14)}{R(930, 310, 320, 44, "#c96f65", 14)}{R(1166, 366, 4, 110, "#cdb69d")}</g><g transform="rotate(-3 1090 400)">{R(962, 392, 150, 58, "#4f86a8", 18)}{"".join(R(978 + 44 * i, 404, 32, 20, "#dcecf8", 5) for i in range(3))}{E(992, 454, 9, 9, INK)}{E(1082, 454, 9, 9, INK)}<path d="M1186,412 q10,-12 20,0 t20,0 M1186,436 q10,-12 20,0 t20,0" stroke="#4f8fb0" stroke-width="6" fill="none"/></g>' + E(1092, 316, 17, 17, "#e6b75a")
+    o += '<g transform="rotate(10 1390 330)"><path d="M1330,366 Q1332,276 1390,270 Q1448,276 1450,366 L1414,386 H1366 Z" fill="#f3d3bf"/><path d="M1390,276 V382 M1362,284 L1374,382 M1418,284 L1406,382 M1342,316 L1362,380 M1438,316 L1418,380" stroke="#d9a58c" stroke-width="6" fill="none"/></g>'
+    o += f'<g transform="rotate(4 1540 520)"><g filter="url(#sh)">{R(1400, 430, 270, 226, "#fffaf3", 6)}</g>{blue_painting(1416, 446, 238, 166, False)}{E(1535, 432, 15, 15, "#c96f65")}</g>'
+    return doc(o + ch(LENA, 560, 470, 1.35, dict(brow_in=3, brow_out=2, eye=.9, smile=.3, open=0), look=.75, gaze_y=.05, tilt=5, pose=hands(-108, 290, 258, 30)))
 
 
 def s_married():
-    o = living(1, True, True) + couch(960, 520, 1180) + crossed(1210, 520 + 302 * .74, .74, 0) + ch(GUEST[1], 1210, 520, .74, "sad", full=False, look=-.75, pose=hands(-108, 200, 40, 170)) + ch(GUEST[2], 700, 520, .74, "calm", full=False, look=-.5, gaze_y=.3, pose=hands(-96, 120, 96, 120))
-    o += '<path d="M560,560 L700,582 L840,560 V772 L700,794 L560,772 Z" fill="#fffaf3"/><path d="M700,582 V794" stroke="#d9c9b4" stroke-width="5"/>' + "".join(R(580 + (a * 142), 606 + b * 28, 100, 9, "#8a7d70", 4) for a in range(2) for b in range(5)) + R(500, 806, 900, 80, "#7f9883", 26)
-    return doc(cam(o, 1.12, 960, 560))
+    """Her kitchen window; across the street another couple does what she just did."""
+    room = living(1, True, True) + couch(960, 520, 1100) + crossed(1210, 520 + 302 * .74, .74, 0) + ch(COUPLE[1], 1210, 520, .74, "sad", full=False, look=-.75, pose=hands(-108, 200, 40, 170)) + ch(COUPLE[0], 700, 520, .74, "calm", full=False, look=-.5, gaze_y=.3, pose=hands(-96, 120, 96, 120))
+    room += '<path d="M560,560 L700,582 L840,560 V772 L700,794 L560,772 Z" fill="#fffaf3"/><path d="M700,582 V794" stroke="#d9c9b4" stroke-width="5"/>' + "".join(R(580 + (a * 142), 606 + b * 28, 100, 9, "#8a7d70", 4) for a in range(2) for b in range(5))
+    o = R(-50, -50, 2020, 1180, "#263a57") + E(420, 150, 38, 38, "#f4ead8") + glow(420, 150, 160, .4, "gb") + R(560, 60, 1500, 1100, "#5a4640") + "".join(f'<path d="M560,{y} H2000" stroke="#4e3c37" stroke-width="4"/>' for y in range(90, 1100, 46)) + "".join(R(x, y, 190, 250, "#2b3447", 6) + R(x + 90, y, 9, 250, "#4a3a35") for x, y in ((640, 110), (640, 520), (1690, 110), (1690, 520)))
+    o += R(884, 184, 752, 536, P["wood"], 8) + f'<clipPath id="nb">{R(906, 206, 708, 492, "#fff")}</clipPath><g clip-path="url(#nb)">{cam(room, .62, 960, 600, dx=300, dy=-60)}</g>' + R(1254, 206, 12, 492, P["wood"]) * 0 + glow(1260, 460, 620, .32) + R(860, 716, 800, 24, P["wood_dark"], 6)
+    o += R(-50, -50, 2020, 80, P["wood"]) + R(-50, -50, 110, 1180, P["wood"]) + R(1862, -50, 110, 1180, P["wood"]) + R(700, 0, 22, 960, P["wood"], 0, 1) + R(-50, 930, 2020, 200, P["wood_top"]) + R(-50, 930, 2020, 14, P["light"], 0, .3)
+    return doc(o + back(LENA, 330, 520, 1.5))
 
 
 def s_campus():
@@ -573,49 +633,64 @@ def s_campus():
     for x, c in ((130, "#d9a441"), (1790, "#c96f65")):
         o += R(x - 16, 520, 32, 260, "#765640") + E(x, 430, 170, 170, c) + E(x - 60, 380, 90, 90, _shade(c, .12))
     o += '<path d="M700,1130 Q900,760 960,650 Q1040,780 1300,1130 Z" fill="#efe0c8"/>' + R(420, 790, 1080, 30, "#96745a", 8) + R(420, 690, 1080, 26, "#96745a", 8) + "".join(R(x, 700, 22, 260, "#5c4231") for x in (470, 1430))
-    o += ch(CAST["nora"], 780, 520, .78, "laugh", sit=True, full=False, look=.7, tilt=5, pose="table") + ch(GUEST[0], 1080, 520, .78, "happy", sit=True, full=False, look=-.7, tilt=-5, pose="explain_l")
+    o += ch(STUD[0], 780, 520, .78, "laugh", sit=True, full=False, look=.7, tilt=5, pose=hands(40, 120, 178, 70)) + ch(STUD[1], 1060, 520, .78, "happy", sit=True, full=False, look=-.7, tilt=-5, pose=hands(-130, 128, 70, 210), held=lambda h, s: phone_held(h[0][0] - 20 * s, h[0][1] - 100 * s, s, .8))
     return doc(o + "".join(f'<path d="M{(i * 251) % 1900},{(i * 167) % 700} q14,-12 26,2 q-12,14 -26,-2 Z" fill="{("#d9a441", "#c96f65")[i % 2]}"/>' for i in range(16) if not (680 < (i * 251) % 1900 < 1180 and (i * 167) % 700 > 330)), "relationships")
 
 
 def s_studio():
-    o = walls(floor=860) + city_window(120, 120, 380, 380, 0, True) + floor_lamp(620, 900, True) + "".join(R(1660 + 22 * i, 540 + 14 * i, 190, 330, c, 4) for i, c in enumerate(("#8ba987", "#e6b75a", "#c96f65")))
-    o += '<path d="M1010,960 L1110,200 M1500,960 L1400,200" stroke="#96745a" stroke-width="22"/>' + R(960, 700, 590, 24, "#96745a", 6) + blue_painting(980, 250, 550, 430, False) + ch(JESS, 760, 380, .86, "hopeful", look=.7, pose=hands(-108, 292, 130, 10), held=lambda h, s: f'<g transform="rotate(4 {h[1][0]} {h[1][1]})">{R(h[1][0] - 24, h[1][1] - 74, 62, 116, "#2a2f3a", 12)}</g>')
-    o += "".join(E(700 + dx, 520 + dy, r, r * .8, "#5b9bc4") for dx, dy, r in ((0, 0, 13), (44, 60, 9), (90, 20, 7)))
-    return doc(o + bubble(1120, 80, "Done?", size=54), "relationships")
+    """One midnight, two ends: the same split line as the call later (49), but here they are close."""
+    a = R(-50, -50, 2020, 1180, "#26344c") + R(180, 380, 1100, 460, "#4a4368", 50) + R(400, 450, 660, 210, "#cfc6e2", 80) + ch(LENA, 740, 620, 1.05, dict(brow_in=3, brow_out=4, eye=.85, smile=.75, open=0), full=False, look=.2, gaze_y=.7, tilt=10, pose=hands(-60, 170, 34, 120), held=with_phone) + '<path d="M100,850 Q740,760 1420,850 V1130 H100 Z" fill="#5f6fa0"/><path d="M100,850 Q740,760 1420,850" stroke="#8ea0cc" stroke-width="18" fill="none"/>' + glow(790, 680, 400, .5, "gb")
+    b = walls(floor=860) + floor_lamp(500, 900, True) + '<path d="M1000,980 L1110,110 M1600,980 L1490,110" stroke="#96745a" stroke-width="22"/>' + R(860, 756, 880, 24, "#96745a", 6) + blue_painting(880, 175, 837, 581, False) + ch(JESS, 670, 380, .86, dict(brow_in=2, brow_out=5, eye=1, smile=.7, open=.2), look=.5, tilt=4, pose=hands(-108, 292, 132, 10), held=lambda h, s: f'<g transform="rotate(4 {h[1][0]} {h[1][1]})">{R(h[1][0] - 24, h[1][1] - 74, 62, 116, "#2a2f3a", 12)}</g>')
+    b += "".join(E(630 + dx, 520 + dy, q, q * .8, "#5b9bc4") for dx, dy, q in ((0, 0, 13), (44, 60, 9), (70, 20, 7)))
+    return doc(half(cam(a, 1.0, 740, 560, dx=-480), 0, "ha") + half(cam(b, .78, 1100, 520, dx=480, dy=-30), 960, "hb") + R(953, 0, 14, 1080, "#fffaf3"), "relationships")
 
 
-def floor_scene(e, k=1.0, cx=900, cy=640, tint="#cfd9e4", to=.28, x=860, y=560, extra="", warm=False, **kw) -> str:
-    s = .72
-    o = kitchen(True, .5) + crossed(x, y + 302 * s, s, 0) + ch(LENA, x, y, s, e, full=False, **kw) + extra
-    return doc(cam(o, k, cx, cy), None, None if warm else tint, to)
+def lena_floor(e, **kw) -> str:
+    x, y = SPOT
+    return crossed(x, y + 302 * .72, .72, 0) + ch(LENA, x, y, .72, e, full=False, **kw)
+
+
+def floor_room(warm=0.0, k=.95, cx=440, cy=590, light=.5, tint=None, to=.3, who="", phone=True, lit=.35, extra="", fig="") -> str:
+    """The whole sequence plays in one room: the way home on the left, the phone above her on the right."""
+    o = kitchen(True, light) + doorway(warm, who) + (counter_phone(True, lit) if phone else "") + fig + extra
+    return doc(cam(o, k, cx, cy), None, tint, to)
 
 
 def s_floor():
-    return floor_scene(SMALL, 1.05, 900, 580, look=.2, gaze_y=.4, tilt=4, pose=hands(-120, 270, 120, 270), extra=E(640, 960, 120, 10, "#fff", .5) + E(1200, 990, 160, 12, "#fff", .4))
-
-
-def thought(x, y, rx, ry, inner, cid) -> str:
-    return f'<g filter="url(#sh)">{E(x, y, rx + 12, ry + 12, "#fffaf3")}</g><clipPath id="{cid}">{E(x, y, rx, ry, "#fff")}</clipPath><g clip-path="url(#{cid})">{inner}</g>'
+    return floor_room(.25, tint="#cfd9e4", to=.28, fig=lena_floor(SMALL, look=-.65, gaze_y=.05, tilt=-5, pose=hands(-120, 270, 120, 270)), extra=E(760, 985, 120, 10, "#fff", .45) + E(330, 1010, 140, 11, "#fff", .4))
 
 
 def s_q_home():
-    inner = cam(living(1, True, True) + couch(960, 540), .62, 960, 560, dx=440, dy=-200)
-    return floor_scene(SOFT, 1.0, 960, 540, warm=True, x=560, look=.6, gaze_y=-.35, tilt=4, pose=hands(-120, 270, 40, 200), extra=thought(1400, 340, 440, 250, inner, "th1") + E(880, 470, 26, 26, "#fffaf3") + E(800, 520, 15, 15, "#fffaf3"))
+    ghost = ch(LENA, 500, 372, .70, SHUT, tilt=6, head_dy=10, pose=hands(-108, 292, 108, 292))
+    return floor_room(1.0, light=.7, who=ghost, lit=.1, fig=lena_floor(SOFT, look=-.8, tilt=-6, pose=hands(-130, 262, 130, 262)))
 
 
 def s_q_man():
-    inner = R(900, 60, 1000, 600, "#7a4d40") + glow(1500, 160, 400, .7) + ch(MAN, 1400, 340, .95, dict(brow_in=6, brow_out=-1, eye=.95, smile=.2, open=0), full=False, look=-.5, tilt=-4)
-    return floor_scene(dict(brow_in=7, brow_out=0, eye=.8, smile=.12, open=0), 1.0, 960, 540, warm=True, x=560, look=-.4, gaze_y=.5, tilt=-7, pose=hands(-120, 270, 60, -20), extra=thought(1400, 340, 440, 250, inner, "th2") + E(880, 470, 26, 26, "#fffaf3") + E(800, 520, 15, 15, "#fffaf3"))
+    """The end of the dinner in shot 1: he is about to ask her out again."""
+    o = R(-50, -50, 2020, 1180, "#7a4d40") + R(-50, 760, 2020, 400, "#5a3b34") + R(1390, 90, 430, 380, "#4a3128", 8) + city_window(1410, 110, 390, 340, 0, True) + "".join(E(80 + k * 150, 88 + 24 * math.sin(k), 11, 11, "#ffd58a") + glow(80 + k * 150, 88 + 24 * math.sin(k), 90, .5) for k in range(13)) + picture(170, 180, 260, 190, "#c96f65")
+    o += ch(LENA, 700, 520, 1.0, dict(brow_in=7, brow_out=2, eye=1, smile=.6, open=0), full=False, look=.5, tilt=-5, lean=-4, pose=hands(-60, 196, 74, 196)) + ch(MAN, 1180, 520, 1.0, dict(brow_in=6, brow_out=5, eye=1.05, smile=.55, open=.2), full=False, look=-.8, tilt=-5, lean=-6, pose=hands(-150, 180, 60, 190))
+    o += R(330, 726, 1260, 34, "#96745a", 12) + R(370, 760, 1180, 330, "#765640") + R(938, 660, 40, 66, "#fffaf3", 8) + E(958, 642, 9, 17, "#ffcf5c") + glow(958, 640, 260, .75)
+    o += '<path d="M690,734 L742,690 L770,712 L800,684 L832,730 Z" fill="#fffaf3"/><path d="M742,690 L752,730 M800,684 L786,730" stroke="#d9c9b4" stroke-width="4"/>' + _hand(774, 708, 1.25, LENA["skin"], 20, 1) + E(560, 724, 100, 13, "#fffaf3") + E(1370, 724, 110, 14, "#fffaf3")
+    return doc(cam(o, 1.35, 930, 500), "relationships")
+
+
+def s_bothof():
+    return floor_room(.85, 1.75, 520, 750, light=.7, lit=.1, fig=lena_floor(dict(brow_in=4, brow_out=1, eye=.85, smile=.28, open=0), look=-.6, gaze_y=.1, tilt=-6, pose=hands(-120, 270, 96, 150)))
 
 
 def s_tonight():
-    o = kitchen(True, .25) + crossed(985, 660 + 302 * .5, .5, 0) + ch(LENA, 985, 660, .5, SMALL, full=False, look=-.8, gaze_y=-.1, pose=hands(-60, 240, 60, 240))
-    return doc(o, None, "#aebfd0", .55)
+    sponge = lambda h, s: R(h[1][0] - 50 * s, h[1][1] + 2 * s, 100 * s, 42 * s, "#e6b75a", 12)
+    ref = f'<g transform="translate(0,1850) scale(1,-1)" opacity=".13">{lena_floor(SMALL, look=-.8, tilt=-3, pose=hands(-120, 270, 60, 236))}</g>'
+    return floor_room(0, light=.15, tint="#aebfd0", to=.5, lit=.5, extra="", fig=ref + lena_floor(SMALL, look=-.8, tilt=-3, pose=hands(-120, 270, 60, 236), held=sponge))
 
 
 def s_jess_hurt():
-    o = R(-50, -50, 2020, 1180, "#efe6da") + glow(960, 120, 800, .6) + f'<g filter="url(#blur)">{cam(blue_painting(500, 100, 920, 560), 1, 960, 540)}</g>' + ch(JESS, 960, 660, 1.75, HURT, look=-.3, gaze_y=.35, tilt=-4)
+    o = R(-50, -50, 2020, 1180, "#efe6da") + f'<g filter="url(#blur)">{blue_painting(110, -330, 1700, 1180)}</g><path d="M860,-50 H1060 L1500,1130 H420 Z" fill="#fff4dc" opacity=".2"/>' + ch(JESS, 960, 600, 1.75, dict(brow_in=8, brow_out=-3, eye=.95, smile=-.2, open=.16), look=-.1, gaze_y=.1, tilt=-4)
     return doc(o)
+
+
+def s_reach():
+    return floor_room(0, 1.35, 560, 700, light=.3, tint="#cfd9e4", to=.35, fig=lena_floor(dict(brow_in=6, brow_out=0, eye=.6, smile=-.05, open=0), look=-.1, gaze_y=.6, tilt=-4, pose=hands(-110, 272, 120, -78)))
 
 
 def s_hover():
@@ -631,9 +706,9 @@ def store(k=1.0) -> str:
 
 def call_split(le, je, lk=None, jk=None, line=True) -> str:
     lk, jk = lk or {}, jk or {}
-    a = kitchen(True, .5) + crossed(860, 560 + 302 * .72, .72, 0) + ch(LENA, 860, 560, .72, le, full=False, pose=lk.pop("pose", hands(-120, 270, 84, -62)), held=ear(0), **lk)
+    a = kitchen(True, .5) + lena_floor(le, pose=lk.pop("pose", hands(-120, 270, 84, -62)), held=ear(0), **lk)
     b = store() + ch(JESS, 860, 540, .84, je, pose=jk.pop("pose", hands(-108, 292, 84, -62)), held=ear(0), **jk) + R(300, 840, 1200, 40, "#96745a", 8) + R(300, 880, 1200, 300, "#765640") + R(420, 770, 150, 72, "#d9b98c", 6)
-    return half(cam(a, 1.35, 860, 610, dx=-480), 0, "ha") + half(cam(b, 1.25, 860, 560, dx=480), 960, "hb") + R(953, 0, 14, 1080, "#fffaf3")
+    return half(cam(a, 1.35, 580, 730, dx=-480), 0, "ha") + half(cam(b, 1.25, 860, 560, dx=480), 960, "hb") + R(953, 0, 14, 1080, "#fffaf3")
 
 
 def s_call():
@@ -642,18 +717,17 @@ def s_call():
 
 def on_phone(e, k, cx, cy, to=.2, hand=(-120, 270), **kw) -> str:
     """Lena on the kitchen floor with the phone at her ear: same place as the split call, closer."""
-    o = kitchen(True, .5) + crossed(860, 560 + 302 * .72, .72, 0) + ch(LENA, 860, 560, .72, e, full=False, pose=hands(*hand, 84, -62), held=ear(0), **kw)
-    return doc(cam(o, k, cx, cy), None, "#dfe4ea", to)
+    return floor_room(0, k, cx, cy, tint="#dfe4ea", to=to, phone=False, fig=lena_floor(e, pose=hands(*hand, 84, -62), held=ear(0), **kw))
 
 
 def s_admit():
-    return on_phone(dict(brow_in=8, brow_out=-1, eye=.85, smile=-.1, open=.25), 2.1, 900, 600, .3, (-40, 230), look=-.35, gaze_y=.55, tilt=6)
+    return on_phone(dict(brow_in=8, brow_out=-1, eye=.85, smile=-.1, open=.25), 2.1, 600, 740, .3, (-40, 230), look=-.35, gaze_y=.55, tilt=6)
 
 
 def s_speech():
     o = gallery() + ch(JESS, 960, 350, .76, dict(brow_in=6, brow_out=3, eye=1.05, smile=.35, open=.2), look=-.8, tilt=-3, pose=hands(-108, 292, 30, 90), held=lambda h, s: R(h[1][0] - 40, h[1][1] - 46, 78, 54, "#fffaf3", 4))
     for i, x in enumerate((150, 430, 1180, 1470, 1760)):
-        o += back((GUEST * 2)[i], x, 700, 1.05)
+        o += back(GUEST[(0, 1, 2, 3, 4)[i]], x, 700, 1.05)
     o += E(800, 960, 130, 24, "#fff4dc", .85) + glow(800, 940, 260, .8)
     return doc(o, "loneliness")
 
@@ -664,11 +738,11 @@ def s_mad():
 
 
 def s_explain():
-    return on_phone(dict(brow_in=6, brow_out=2, eye=.95, smile=-.05, open=.3), 1.6, 860, 620, .3, (-220, 60), look=-.5, tilt=-4)
+    return on_phone(dict(brow_in=6, brow_out=2, eye=.95, smile=-.05, open=.3), 1.6, 570, 760, .3, (-220, 60), look=-.5, tilt=-4)
 
 
 def s_fair():
-    return on_phone(dict(brow_in=6, brow_out=-1, eye=.55, smile=.05, open=0), 2.6, 880, 560, look=-.1, gaze_y=.7, tilt=5)
+    return on_phone(dict(brow_in=6, brow_out=-1, eye=.55, smile=.05, open=0), 2.6, 585, 700, look=-.1, gaze_y=.7, tilt=5)
 
 
 def s_quiet():
@@ -679,18 +753,37 @@ def s_blueone():
     return doc(call_split(dict(brow_in=7, brow_out=0, eye=.03, smile=-.1, open=0), dict(brow_in=3, brow_out=4, eye=.9, smile=.12, open=0), dict(look=.1, tilt=8, head_dy=8), dict(look=-.5, tilt=5)))
 
 
+WOMAN = GUEST[1]              # from the group in shot 22: she comes home the same evening
+
+
+def her_hall(extra="", lit=1.0) -> str:
+    o = walls(floor=880) + door(760, 880, 0, c="#e6b75a") + R(1220, 300, 210, 16, P["wood_dark"], 6) + "".join(R(1250 + 66 * i, 312, 12, 34, "#e6b75a", 6) for i in range(3)) + R(1200, 700, 360, 26, P["wood_top"], 8) + "".join(R(q, 726, 18, 160, P["wood"]) for q in (1216, 1526)) + R(1600, 870, 74, 26, "#4a3f45", 10) + R(1690, 870, 74, 26, "#4a3f45", 10) + picture(1290, 450, 200, 150, "#8ba987")
+    o += R(20, 110, 560, 770, P["trim"]) + f'<clipPath id="hr">{R(46, 136, 508, 744, "#fff")}</clipPath><g clip-path="url(#hr)">{R(46, 136, 508, 744, "#ead0a8")}{R(46, 740, 508, 140, "#b98f6a")}{glow(330, 340, 420, .9)}{shelf(80, 330, 300)}{R(60, 560, 330, 240, "#b5625a", 50)}{R(50, 690, 350, 110, "#c96f65", 30)}{floor_lamp(460, 800, True)}</g>'
+    return o + f'<path d="M46,880 H554 L900,1160 H20 Z" fill="#ffd48a" opacity="{.25 * lit}"/>' + extra
+
+
+def bag(x, y, s) -> str:
+    return f'<path d="M{x - 70 * s},{y + 20 * s} L{x + 96 * s},{y + 210 * s}" stroke="#765640" stroke-width="{11 * s}"/>' + R(x + 62 * s, y + 200 * s, 92 * s, 104 * s, "#96745a", 18 * s)
+
+
 def s_doors():
-    o = R(-50, -50, 2020, 1180, "url(#st_wall)") + R(-50, 880, 2020, 300, "url(#st_floor)")
-    for i, (p, c) in enumerate(((GUEST[0], "#8ba987"), (CAST["nora"], "#e6b75a"), (GUEST[2], "#c96f65"))):
-        x = 330 + i * 630
-        o += R(x - 205, 90, 410, 794, P["wood"], 6) + R(x - 180, 116, 360, 768, c) + R(x - 140, 160, 280, 260, _shade(c, -.1), 8) + R(x - 140, 480, 280, 330, _shade(c, -.1), 8) + E(x + 146, 510, 13, 13, "#fdeec9") + glow(x, 260, 330, .45) + ch(p, x, 366, .70, SHUT, tilt=(6, -5, 4)[i], head_dy=8, pose=hands(-108, 292, 108, 292))
-    return doc(o, "happiness")
+    o = her_hall() + ch(WOMAN, 925, 372, .72, SHUT, tilt=5, head_dy=10, pose=hands(-108, 292, 108, 292)) + bag(925, 372, .72)
+    return doc(cam(o, 1.2, 900, 520), "happiness")
+
+
+def s_two():
+    o = her_hall() + ch(WOMAN, 925, 366, .72, dict(brow_in=6, brow_out=1, eye=.95, smile=.12, open=0), look=-.7, tilt=-3, pose=hands(-108, 292, 78, 262)) + bag(925, 366, .72) + glow(985, 556, 130, .8, "gb") + _hand(982, 556, .86, WOMAN["skin"], 10, 1)
+    return doc(cam(o, 1.45, 800, 500), "relationships")
 
 
 def s_worthcall():
-    o = R(-50, -50, 2020, 1180, "#c9a27e") + "".join(f'<path d="M-50,{y} q500,14 1000,0 t1020,0" stroke="#b18a66" stroke-width="5" fill="none" opacity=".5"/>' for y in range(90, 1080, 160)) + glow(960, 460, 760, .7)
-    inner = R(660, 90, 560, 800, "#5d7f98") + E(940, 330, 110, 110, "#c96f65") + ch(JESS, 940, 360, .62, "calm", full=False, pose="down") * 0 + txt(940, 356, "J", 110, "#ffffff") + txt(940, 520, "Jess", 72, "#ffffff") + txt(940, 610, "2:04", 60, "#dce8ec") + E(940, 770, 60, 60, "#c0553f") + R(908, 760, 64, 20, "#ffffff", 10)
-    return doc(o + handset(inner, y=70, h=840, hand=False) + mug(1530, 640, 1, 1, 1.7))
+    o = her_hall(lit=.6) + ch(WOMAN, 1380, 462, .72, dict(brow_in=7, brow_out=1, eye=.9, smile=.05, open=0), sit=True, look=-.4, gaze_y=.3, tilt=4, pose=hands(-60, 230, 84, -62), held=ear(0)) + R(1500, 612, 78, 88, "#96745a", 16)
+    return doc(cam(o, 1.35, 1180, 560), "relationships")
+
+
+def s_aftercall():
+    ph = f'<g transform="translate(700,955) skewX(-28)">{R(0, 0, 120, 46, "#2a2f3a", 10)}{R(6, 5, 108, 34, "#7f9ab0", 6)}</g>'
+    return floor_room(.3, 1.45, 590, 740, tint="#dfe4ea", to=.2, phone=False, extra=ph, fig=lena_floor(dict(brow_in=6, brow_out=0, eye=.7, smile=.05, open=.12), look=.35, gaze_y=.75, tilt=5, pose=hands(-110, 272, 160, 262)))
 
 
 def s_sunday_wide():
@@ -700,49 +793,38 @@ def s_sunday_wide():
 
 def s_side():
     """Seen from the painting: both look past us at it; its blue light is on their faces."""
-    o = gallery(False, day=True)
-    o = f'<g filter="url(#blur)">{cam(o, 1.2, 960, 500)}</g>' + ch(LENA, 700, 510, 1.15, SMALL, look=.15, gaze_y=-.4, pose=hands(-108, 290, 108, 290)) + ch(JESS, 1230, 500, 1.15, dict(brow_in=-1, brow_out=1, eye=.85, smile=-.05, open=0), look=-.1, gaze_y=-.4, pose=hands(46, 118, -46, 132))
+    o = gwindow(True)
+    o = f'<g filter="url(#blur)">{cam(o, 1.2, 960, 500)}</g>' + ch(LENA, 740, 510, 1.15, SMALL, look=.15, gaze_y=-.4, pose=hands(-108, 290, 108, 290)) + ch(JESS, 1200, 500, 1.15, dict(brow_in=-1, brow_out=1, eye=.85, smile=-.05, open=0), look=-.1, gaze_y=-.4, pose=hands(46, 118, -46, 132))
     return doc(o + glow(960, 1150, 900, .22, "gb"))
 
 
 def s_corner():
-    o = gallery(False, day=True, left=False) + R(-300, 52, 1500, 700, "#efe6da") + blue_painting(150, 120, 900, 560) + ch(JESS, 1290, 380, .92, dict(brow_in=2, brow_out=3, eye=.95, smile=.3, open=.2), look=-.75, pose=hands(-250, 150, 108, 292)) + ch(LENA, 1600, 392, .90, dict(brow_in=5, brow_out=3, eye=1, smile=.2, open=0), look=-.8, lean=-3)
+    o = gallery(False, day=True, left=False) + R(-300, 52, 1500, 700, "#efe6da") + blue_painting(150, 105, 895, 622) + ch(JESS, 1290, 380, .92, dict(brow_in=2, brow_out=3, eye=.95, smile=.3, open=.2), look=-.75, pose=hands(-214, 246, 108, 292)) + ch(LENA, 1600, 392, .90, dict(brow_in=5, brow_out=3, eye=1, smile=.2, open=0), look=-.8, lean=-3)
     return doc(o, "reflection")
 
 
 def s_lean():
-    o = R(-50, -50, 2020, 1180, "#efe6da") + blue_painting(-700, -760, 2100, 1500) + f'<g transform="rotate(-7 1560 1100)">{back(LENA, 1560, 640, 1.35)}</g>' + back(JESS, 760, 700, 1.35)
+    o = R(-50, -50, 2020, 1180, "#efe6da") + blue_painting(0, -232, 1400, 972) + f'<g transform="rotate(-7 1560 1100)">{back(LENA, 1560, 640, 1.35)}</g>' + back(JESS, 760, 700, 1.35)
     return doc(o, "reflection")
 
 
 def s_dorm():
     o = walls(floor=860) + city_window(1180, 150, 440, 380, .0, True) + shelf(260, 330, 360) + picture(720, 170, 200, 150, "#8ba987") + glow(560, 560, 520, .7)
-    o += ch(CAST["nora"], 860, 470, 1.0, dict(brow_in=3, brow_out=4, eye=.95, smile=.7, open=0), full=False, look=.35, gaze_y=.4, tilt=5, pose=hands(-70, 236, 60, 130), held=with_phone)
+    o += ch(STUD[0], 860, 470, 1.0, dict(brow_in=3, brow_out=4, eye=.95, smile=.7, open=0), full=False, look=.35, gaze_y=.4, tilt=5, pose=hands(-70, 236, 60, 130), held=with_phone)
     o += R(330, 770, 1160, 34, P["wood_top"], 10) + R(370, 804, 1080, 300, P["wood"]) + R(460, 560, 12, 208, P["wood_dark"]) + '<path d="M420,570 l40,-70 h60 l40,70 Z" fill="#ffe2a0"/>' + R(1120, 744, 220, 26, "#c96f65", 4) + R(1134, 720, 190, 24, "#4f86a8", 4) + mug(640, 768, 1, 1, .9)
     return doc(o, "happiness")
 
 
 def s_empty_spot():
-    """From the front of the room, over Jess's shoulder: everybody she knows, and one empty place."""
-    o = gwindow() + E(1130, 930, 170, 34, "#fff4dc", .9) + glow(1130, 900, 330, .8)
-    for i, x in enumerate((760, 930, 1330, 1510, 1700)):
-        o += ch((GUEST * 2)[i], x, 380, .68, ("happy", "calm", "smile", "happy", "calm")[i], look=-.5)
-    return doc(o + back(JESS, 360, 480, 1.35), "loneliness")
-
-
-def pill(x, y, s) -> str:
-    w = len(s) * 28 + 90
-    return R(x - w / 2, y - 44, w, 88, INK, 44) + txt(x, y + 17, s, 48, "#fffaf3")
-
-
-def s_two():
-    a = cam(living(1, True, True) + couch(960, 540), .95, 1230, 560, dx=-480)
-    b = R(960, -50, 1000, 1180, "#3d4a5c") + glow(1440, 560, 620, .5, "gb") + f'<g transform="rotate(7 1440 580)"><g filter="url(#sh)">{R(1270, 270, 340, 600, "#2a2f3a", 44)}</g>{R(1286, 286, 308, 568, "#fffaf3", 32)}{E(1440, 470, 64, 64, "#8ba987")}{bubble(1308, 590, "Can we|talk?", size=52)}</g>'
-    return doc(half(a, 0, "ha") + half(b, 960, "hb") + R(952, 0, 16, 1080, "#fffaf3") + pill(480, 110, "GET BACK TO?") + pill(1440, 110, "GET AWAY FROM?"))
+    """From the front of the room, over Jess's shoulder: everybody she knows, and one empty place (mirror image of 51)."""
+    o = gwindow(exit_=False) + E(1290, 930, 150, 30, "#fff4dc", .9) + glow(1290, 900, 310, .8)
+    for x, g, e in ((690, 4, "calm"), (880, 3, "happy"), (1070, 2, "smile"), (1510, 1, "calm"), (1700, 0, "happy")):
+        o += ch(GUEST[g], x, 380, .68, e, look=-.5)
+    return doc(o + back(JESS, 330, 480, 1.35), "loneliness")
 
 
 def s_ask():
-    return doc(sit_couch("smile", k=1.75, cx=990, cy=610, look=0, tilt=4, pose=hands(-30, 126, 30, 126), held=lambda h, s: mug((h[0][0] + h[1][0]) / 2, h[0][1] + 24 * s, 1, 1, .9 * s)), "happiness")
+    return doc(sit_couch("smile", extra='<g transform="translate(1165,742) skewX(-24)">' + R(0, 0, 96, 30, "#2a2f3a", 8) + "</g>", k=1.75, cx=990, cy=610, look=0, tilt=4, pose=hands(-30, 126, 30, 126), held=lambda h, s: mug((h[0][0] + h[1][0]) / 2, h[0][1] + 24 * s, 1, 1, .9 * s)), "happiness")
 
 
 def s_nodate():
@@ -758,11 +840,13 @@ def s_stomach():
 
 
 def s_home_door():
-    return shoulders(SHUT, 1.55, True, True, False)
+    """The same door at the end: not leaning, not hiding. Eyes open, already turning to the lamp."""
+    o = hall(True, 0, False) + ch(LENA, 712, 366, .70, dict(brow_in=2, brow_out=2, eye=.95, smile=.5, open=0), look=.8, tilt=4, lean=2, pose=hands(-118, 262, 60, 168), held=with_coat)
+    return doc(cam(o, 1.55, 700, 470), "happiness")
 
 
 def s_home_wide():
-    return doc(sit_couch(SOFT, look=-.2, tilt=5, pose=hands(-30, 126, 30, 126), held=lambda h, s: mug((h[0][0] + h[1][0]) / 2, h[0][1] + 24 * s, 1, 1, .9 * s)), "happiness")
+    return doc(sit_couch(extra=f'<g transform="translate(1165,742) skewX(-24)">{R(0, 0, 96, 30, "#2a2f3a", 8)}</g>', e=SOFT, look=-.2, tilt=5, pose=hands(-30, 126, 30, 126), held=lambda h, s: mug((h[0][0] + h[1][0]) / 2, h[0][1] + 24 * s, 1, 1, .9 * s)), "happiness")
 
 
 def s_end():
@@ -770,49 +854,79 @@ def s_end():
     return doc(cam(o, 1.0, 960, 540) + R(1130, 120, 660, 371, "#342b27", 22, .22) + txt(1460, 322, "end screen", 46, "#fffaf3", 800), "happiness")
 
 
-# (section, start, end, framing, drawing)
+# (number, start, end, framing, drawing). Numbers follow storyboard v1; "a"/"b" are two moments of one shot. * = redrawn in v2
 SHOTS = [
-    (0.0, 2.9, "medium two-shot", s_date), (2.9, 7.5, "wide", s_bye), (7.5, 10.2, "wide", s_enter), (10.2, 15.0, "medium - FRAME A", s_shoulders1), (15.0, 20.4, "close, mirror", s_mirror), (20.4, 26.1, "insert", s_dooralone),
-    (26.1, 29.8, "medium", s_couch), (29.8, 36.5, "medium - FRAME B", s_tease), (36.5, 42.2, "wide", s_morning), (42.2, 48.3, "insert", s_calendar), (48.3, 50.0, "top-down", s_bed), (50.0, 53.0, "medium", s_cereal),
-    (53.0, 59.4, "medium", s_train), (59.4, 62.2, "wide", s_beach), (62.2, 69.6, "wide", s_wedding), (69.6, 73.0, "medium two-shot", s_aw), (73.0, 76.4, "close", s_after_aw), (76.4, 86.2, "medium", s_sticker),
-    (86.2, 93.6, "wide, over shoulder", s_gallery_wide), (93.6, 101.6, "medium + phone", s_midnight), (101.6, 110.5, "medium", s_wave), (110.5, 117.0, "wide", s_gap), (117.0, 125.0, "medium", s_beachphoto), (125.0, 128.9, "close insert", s_cup),
-    (128.9, 134.0, "over shoulder", s_ten_steps), (134.0, 136.8, "medium, her view", s_jess_story), (136.8, 146.9, "close", s_decide), (146.9, 148.3, "wide", s_coat), (148.3, 156.6, "phone", s_msg), (156.6, 158.5, "medium", s_facedown),
-    (158.5, 160.0, "medium", s_clean1), (160.0, 163.0, "phone", s_delete), (163.0, 165.3, "wide", s_clean2), (165.3, 170.0, "insert", s_stuck), (170.0, 174.1, "medium - FRAME B", s_shoulders2), (174.1, 181.0, "split A | B", s_split),
-    (181.0, 185.4, "medium", s_notice), (185.4, 191.6, "four windows", s_years), (191.6, 198.6, "wide", s_married), (198.6, 203.0, "wide", s_campus), (203.0, 211.4, "medium", s_dorm), (211.4, 218.9, "wide", s_studio), (218.9, 228.7, "medium", s_floor),
-    (228.7, 237.0, "medium + thought", s_q_home), (237.0, 248.6, "medium + thought", s_q_man), (248.6, 257.5, "very wide", s_tonight), (257.5, 262.5, "close", s_jess_hurt), (262.5, 271.0, "phone", s_hover), (271.0, 279.4, "split call", s_call),
-    (279.4, 286.4, "close", s_admit), (286.4, 289.8, "wide, memory", s_speech), (289.8, 292.6, "close", s_mad), (292.6, 297.7, "medium", s_explain), (297.7, 301.2, "over shoulder, memory", s_empty_spot), (301.2, 305.4, "close", s_fair), (305.4, 308.2, "split call", s_quiet),
-    (308.2, 317.1, "split call", s_blueone), (317.1, 320.3, "three doors", s_doors), (320.3, 328.4, "split", s_two), (328.4, 338.8, "insert", s_worthcall), (338.8, 346.7, "wide", s_sunday_wide), (346.7, 354.4, "medium, from painting", s_side), (354.4, 361.2, "medium", s_corner),
-    (361.2, 364.0, "close, from behind", s_lean), (364.0, 369.3, "wide", s_nodate), (369.3, 378.3, "medium", s_stomach), (378.3, 383.8, "medium - FRAME A", s_home_door), (383.8, 392.4, "wide", s_home_wide), (392.4, 398.4, "close", s_ask), (398.4, 404.5, "wide + end screen", s_end),
+    ("1", 0.0, 2.9, "medium two-shot", s_date), ("2*", 2.9, 7.5, "wide", s_bye), ("3*", 7.5, 10.2, "wide", s_enter), ("4", 10.2, 15.0, "medium - HOME", s_shoulders1), ("5", 15.0, 20.4, "close, mirror", s_mirror), ("6", 20.4, 26.1, "insert", s_dooralone),
+    ("7", 26.1, 29.8, "medium", s_couch), ("8*", 29.8, 36.5, "medium, tease", s_tease), ("9*", 36.5, 42.2, "wide", s_morning), ("10*", 42.2, 48.3, "insert", s_calendar), ("11", 48.3, 50.0, "top-down", s_bed), ("12*", 50.0, 53.0, "medium", s_cereal),
+    ("13", 53.0, 59.4, "medium", s_train), ("14", 59.4, 62.2, "wide", s_beach), ("15*", 62.2, 69.6, "wide", s_wedding), ("16", 69.6, 73.0, "medium two-shot", s_aw), ("17", 73.0, 76.4, "close", s_after_aw), ("18", 76.4, 86.2, "medium", s_sticker),
+    ("19*", 86.2, 93.6, "wide, over shoulder", s_gallery_wide), ("20", 93.6, 101.6, "medium + phone", s_midnight), ("21*", 101.6, 110.5, "medium", s_wave), ("22*", 110.5, 117.0, "wide", s_gap), ("23*", 117.0, 125.0, "medium", s_beachphoto), ("24*", 125.0, 128.9, "medium to cup", s_cup),
+    ("25*", 128.9, 134.0, "over shoulder", s_ten_steps), ("26*", 134.0, 136.8, "medium, her view", s_jess_story), ("27*", 136.8, 146.4, "medium", s_decide), ("28*", 146.4, 148.3, "wide", s_coat), ("29", 148.3, 156.6, "phone", s_msg), ("30a*", 156.6, 160.0, "medium, one take", s_facedown),
+    ("30b*", 156.6, 160.0, "same take, end", s_clean1), ("32", 160.0, 163.0, "phone", s_delete), ("33*", 163.0, 165.3, "wide", s_clean2), ("34a*", 165.3, 170.0, "insert", s_buzz), ("34b*", 165.3, 170.0, "insert, turned", s_stuck), ("35*", 170.0, 174.1, "medium - ESCAPE", s_shoulders2),
+    ("36*", 174.1, 181.0, "split", s_split), ("37*", 181.0, 185.4, "medium", s_notice), ("38*", 185.4, 191.4, "medium, fridge", s_fridge), ("39*", 191.4, 199.8, "over shoulder", s_married), ("40*", 199.8, 205.3, "wide", s_campus), ("41*", 205.3, 213.2, "medium", s_dorm),
+    ("42*", 213.2, 218.8, "split, midnight", s_studio), ("43*", 218.8, 228.7, "wide", s_floor), ("44*", 228.7, 236.3, "same frame, warm", s_q_home), ("45A*", 236.3, 243.8, "two-shot, memory", s_q_man), ("45B*", 243.8, 248.5, "close", s_bothof), ("46*", 248.5, 255.7, "same frame, cold", s_tonight),
+    ("47*", 255.7, 262.4, "close", s_jess_hurt), ("48a*", 262.4, 271.0, "medium", s_reach), ("48b", 262.4, 271.0, "insert", s_hover), ("49*", 271.0, 279.4, "split call", s_call), ("50*", 279.4, 286.4, "close", s_admit), ("51*", 286.4, 289.8, "wide, memory", s_speech),
+    ("52", 289.8, 292.6, "close", s_mad), ("53*", 292.6, 297.7, "medium", s_explain), ("54*", 297.7, 301.2, "over shoulder, memory", s_empty_spot), ("55*", 301.2, 305.4, "close", s_fair), ("56a*", 305.4, 317.1, "split call, one take", s_quiet), ("56b*", 305.4, 317.1, "same take, later", s_blueone),
+    ("58*", 317.1, 320.9, "medium", s_doors), ("59*", 320.9, 328.0, "same take", s_two), ("60A*", 328.0, 333.1, "medium", s_worthcall), ("60B*", 333.1, 338.8, "medium", s_aftercall), ("61*", 338.8, 346.7, "wide", s_sunday_wide), ("62*", 346.7, 354.4, "medium, from painting", s_side),
+    ("63*", 354.4, 361.2, "medium", s_corner), ("64*", 361.2, 364.0, "close, from behind", s_lean), ("65", 364.0, 369.3, "wide", s_nodate), ("66", 369.3, 378.3, "medium", s_stomach), ("67*", 378.3, 383.8, "medium - RETURN", s_home_door), ("68*", 383.8, 392.4, "wide", s_home_wide),
+    ("69*", 392.4, 398.4, "close", s_ask), ("70", 398.4, 404.5, "wide + end screen", s_end),
 ]
 
 
-def board(prefix, lo=1, hi=99, cols=3, cw=640, per=12) -> list[Path]:
-    """Contact sheets of real frames (one still per shot), numbered and timed."""
-    import tempfile
+def moves():
+    """The three shoulder drops, three moments each (before, the drop, after): one motif, three meanings."""
+    H1, H2 = hands(-104, 286, 104, 286), hands(-108, 292, 108, 292)
+    a = lambda e, up, **kw: doc(cam(hall(True, 0, True) + ch(LENA, 500, 372 - up, .70, e, **kw), 1.55, 640, 470), "happiness")
+    b = lambda e, up, lit=.55, **kw: doc(kitchen_shoulders(e, lit=lit, sponge=True, rise=up, **kw), None, "#cfd9e4", .35)
+    c = lambda e, up, x, coat, **kw: doc(cam(hall(True, 0, False) + ch(LENA, x, 366 - up, .70, e, held=with_coat, **kw), 1.55, 700, 470), "happiness")
+    tense = dict(brow_in=7, brow_out=2, eye=1.1, smile=-.2, open=0)
+    return [("4  before: breath in", a("tired", 12, head_dy=14, pose=H1)), ("4  the drop: slow, eyes close", a(SHUT, 0, head_dy=10, tilt=6, pose=H2)), ("4  after: stays, rests on the door", a(SHUT, -4, head_dy=14, tilt=8, pose=H2)),
+            ("35  before: shoulders at her ears", b(tense, 18, head_dy=24, tilt=0, lean=5, look=.6, gaze_y=.7, pose=hands(-100, 276, 96, 262))), ("35  the drop: sudden, head falls", b(None, 0)), ("35  after: creeps up, looks at phone", b(dict(brow_in=7, brow_out=0, eye=.85, smile=-.15, open=0), 9, head_dy=16, tilt=3, look=.6, gaze_y=.7)),
+            ("67  before: hand on the knob", c(dict(brow_in=2, brow_out=1, eye=.8, smile=.2, open=0), 8, 712, 1, head_dy=8, look=.2, pose=hands(-118, 262, 60, 168))), ("67  the drop: small, eyes open", c(dict(brow_in=2, brow_out=2, eye=.95, smile=.5, open=0), 0, 712, 1, look=.8, tilt=4, pose=hands(-118, 262, 60, 168))), ("67  after: walks to the lamp", c(SOFT, 0, 830, 1, look=.8, tilt=5, lean=3, walk=True, t=1.18, pose=hands(-108, 285, 60, 168)))]
 
+
+def check() -> None:
+    prev, seen = 0.0, None
+    for n, a, b, *_ in SHOTS:
+        if (a, b) != seen:
+            assert abs(a - prev) < .01 and 0 < b - a <= 12, (n, a, b, prev)
+            prev, seen = b, (a, b)
+    assert abs(prev - 404.5) < .1
+
+
+def sheets(items, prefix, cols=3, cw=640, per=12) -> list[Path]:
+    """items = [(label, png path)] -> numbered contact sheets."""
     from PIL import Image, ImageDraw, ImageFont
-
-    from modules.illustration_kit import render_svg
-    sel = [(i, *s) for i, s in enumerate(SHOTS, 1) if lo <= i <= hi]
     hh, bar, out = cw * 9 // 16, 50, []
     font = ImageFont.truetype(str(ROOT / "assets/fonts/Nunito-900.ttf"), 26)
-    with tempfile.TemporaryDirectory() as td:
-        with ThreadPoolExecutor(4) as ex:
-            files = list(ex.map(lambda q: render_svg(q[4](), Path(td) / f"{q[0]}.png", W, H), sel))
-        for n in range(0, len(sel), per):
-            part = list(zip(sel, files))[n:n + per]
-            sheet = Image.new("RGB", (cols * (cw + 14) + 14, -(-len(part) // cols) * (hh + bar + 14) + 14), "#f5ebdd")
-            d = ImageDraw.Draw(sheet)
-            for k, (q, f) in enumerate(part):
-                x, y = 14 + (k % cols) * (cw + 14), 14 + (k // cols) * (hh + bar + 14)
-                sheet.paste(Image.open(f).convert("RGB").resize((cw, hh), Image.LANCZOS), (x, y + bar))
-                d.text((x + 4, y + 8), f"{q[0]}  {int(q[1] // 60)}:{q[1] % 60:04.1f}  {q[3]}", font=font, fill=INK)
-            p = Path(f"{prefix}_{n // per + 1}.png")
-            p.parent.mkdir(parents=True, exist_ok=True)
-            sheet.save(p)
-            out.append(p)
+    for n in range(0, len(items), per):
+        part = items[n:n + per]
+        sheet = Image.new("RGB", (cols * (cw + 14) + 14, -(-len(part) // cols) * (hh + bar + 14) + 14), "#f5ebdd")
+        d = ImageDraw.Draw(sheet)
+        for k, (label, f) in enumerate(part):
+            x, y = 14 + (k % cols) * (cw + 14), 14 + (k // cols) * (hh + bar + 14)
+            sheet.paste(Image.open(f).convert("RGB").resize((cw, hh), Image.LANCZOS), (x, y + bar))
+            d.text((x + 4, y + 8), label, font=font, fill="#b5462a" if "*" in label else INK)
+        out.append(Path(f"{prefix}_{n // per + 1}.png"))
+        out[-1].parent.mkdir(parents=True, exist_ok=True)
+        sheet.save(out[-1])
     return out
 
 
+def board(prefix) -> None:
+    """All shots, the redrawn shots alone, and the shoulder-drop sheet."""
+    import tempfile
+
+    from modules.illustration_kit import render_svg
+    check()
+    jobs = [(f"{n}  {int(a // 60)}:{a % 60:04.1f}  {fr}", fn()) for n, a, b, fr, fn in SHOTS]
+    with tempfile.TemporaryDirectory() as td:
+        with ThreadPoolExecutor(4) as ex:
+            done = list(ex.map(lambda q: (q[1][0], render_svg(q[1][1], Path(td) / f"{q[0]}.png", W, H)), enumerate(jobs + moves())))
+        shots, mv = done[:len(jobs)], done[len(jobs):]
+        sheets(shots, f"{prefix}_all")
+        sheets([q for q in shots if "*" in q[0]], f"{prefix}_changed")
+        sheets(mv, f"{prefix}_shoulders")
+
+
 if __name__ == "__main__":
-    print(board(sys.argv[2], *map(int, sys.argv[3:5])))
+    board(sys.argv[2])

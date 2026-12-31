@@ -348,3 +348,4 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-31: people-who-prefer-being-single: owner chose narration tempo 1.15 ("۱.۱۵") after hearing 1.15 / 1.20 / 1.25. Recording the rest (~2,610 credits) not approved yet.
 - 2026-12-31: people-who-prefer-being-single: owner approved recording the rest of the narration (~2,610 credits): "اره".
 - 2026-12-31: people-who-prefer-being-single: narration recorded (tempo 1.15, fast lines slowed individually, 6:45). Waiting for the owner to listen.
+- 2026-12-31: people-who-prefer-being-single: owner approved the storyboard direction notes ("اوکیه، قاب‌های اصلاح‌شده رو بکش و بفرست"). Storyboard v2 (corrected still frames) drawn and sent. No animation until the owner approves v2; then a moving sample of shots 3, 4, 35, 36 first.
