@@ -2,8 +2,8 @@
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-31T21:58:20+00:00
-- Words: 1162 · Estimated narration: 8.7 min
+- Checked: 2026-12-31T22:02:30+00:00
+- Words: 1233 · Estimated narration: 9.2 min
 - Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
@@ -21,11 +21,11 @@
 
 ## Statistics
 
-- Paragraphs: 43
-- Sentences: 169
-- Avg sentence words: 6.9
+- Paragraphs: 47
+- Sentences: 175
+- Avg sentence words: 7.0
 - Longest sentence words: 20
-- Flesch reading ease: 95.5
+- Flesch reading ease: 95.3
 - Sections: ['HOOK', 'QUESTION', 'STORY', 'SITUATION', 'INSIGHT', 'SHIFT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
@@ -34,12 +34,13 @@
 - LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only
 - Editor review (LLM or human): complete
 
-## Issues — 0 critical · 0 major · 2 minor · 3 info
+## Issues — 0 critical · 0 major · 3 minor · 3 info
 
 ### Minor
 
 - [¶5] **Naturalness** — Three sentences in a row start with 'She'. “She sleeps diagonally.” → _Vary the openings (unless it's deliberate repetition)._
 - [¶5] **Naturalness** — Three sentences in a row start with 'She'. “She has cereal for dinner, standing up.” → _Vary the openings (unless it's deliberate repetition)._
+- [¶7] **Naturalness** — 'single' is used 3 times in a short span. “single” → _Use a synonym or restructure._
 
 ### Info
 
