@@ -180,14 +180,14 @@ def side_table(x, y) -> str:
 
 
 def door(x, floor, open_=0.0, h=620, w=330, c="#4f86a8") -> str:
-    """The front door: the video's motif. open_ 0..1 swings toward us."""
+    """The front door: the video's motif. open_ 0..1 swings toward us; the panels turn with the leaf, so it can close on screen."""
     y = floor - h
+    leaf = R(x, y, w, h, c, 4) + "".join(R(x + 40, y + a, w - 80, b, _shade(c, -.1), 8) + R(x + 48, y + a + 8, w - 96, b - 16, _shade(c, .05), 6) for a, b in ((50, 210), (330, 220))) + E(x + w - 36, y + h * .5, 14, 14, "#e6b75a") + E(x + w / 2, y + 160, 9, 9, "#e6b75a")
     o = R(x - 26, y - 26, w + 52, h + 26, P["wood"], 6)
-    if open_:
-        o += R(x, y, w, h, "#d9b98c") + glow(x + w / 2, y + 150, 260, .8)
-        k = w * (1 - .62 * open_)
-        return o + f'<path d="M{x},{y} L{x + k},{y + 26 * open_} V{floor + 30 * open_} L{x},{floor} Z" fill="{_shade(c, -.06)}"/>' + E(x + k - 26, y + h * .54, 11, 13, "#e6b75a")
-    return o + R(x, y, w, h, c, 4) + "".join(R(x + 40, y + a, w - 80, b, _shade(c, -.1), 8) + R(x + 48, y + a + 8, w - 96, b - 16, _shade(c, .05), 6) for a, b in ((50, 210), (330, 220))) + E(x + w - 36, y + h * .5, 14, 14, "#e6b75a") + E(x + w / 2, y + 160, 9, 9, "#e6b75a")
+    if open_ <= .001:
+        return o + leaf
+    k, sk = 1 - .62 * open_, 28 * open_ / w
+    return o + R(x, y, w, h, "#d9b98c") + glow(x + w / 2, y + 150, 260, .8 * min(1, open_ * 3)) + f'<g transform="translate({x},{y}) matrix({k:.4f},{sk:.4f},0,1,0,0) translate({-x},{-y})">{leaf}{R(x, y, w, h, INK, 4, round(.10 * open_, 3))}</g>'
 
 
 def hall(warm=True, open_=0.0, coat=True, floor=880) -> str:

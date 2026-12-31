@@ -1,6 +1,6 @@
 # Storyboard v2: "Why You Feel Relieved When the Date Is Over"
 
-Status: WAITING FOR OWNER APPROVAL. Still frames only; nothing is animated yet.
+Status: APPROVED by the owner (2026-12-31: "اوکیه، نمونهٔ متحرک رو بساز"). Still frames only.
 The owner approved the changes in `storyboard_v1_direction_notes.md` (2026-12-31: "اوکیه، قاب‌های اصلاح‌شده رو بکش و بفرست").
 
 - Frames: `exports/previews/people-who-prefer-being-single_storyboard_v2_changed_*.png` (redrawn shots, red titles with *), `_all_*.png` (full board),
