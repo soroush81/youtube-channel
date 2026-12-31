@@ -346,3 +346,5 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2026-12-31: people-who-prefer-being-single: owner reopened the locked script: "میخوام کشش بالا داشته و بیننده با حرفا ومپارد اضافه بورد نشده". v008 = v007 with cuts only (social-pressure study out, friendship study shorter). NOT approved yet.
 - 2026-12-31: people-who-prefer-being-single: owner approved script v008 and the title "Why You Feel Relieved When the Date Is Over" ("خوبه، نسخهٔ ۸ و عنوان تأییده، کلیپ‌های سرعت رو بفرست"). v009 = same words + title + delivery cues. Only the speed-test clips may be recorded so far; full recording waits for the owner's tempo choice and go-ahead.
 - 2026-12-31: people-who-prefer-being-single: owner chose narration tempo 1.15 ("۱.۱۵") after hearing 1.15 / 1.20 / 1.25. Recording the rest (~2,610 credits) not approved yet.
+- 2026-12-31: people-who-prefer-being-single: owner approved recording the rest of the narration (~2,610 credits): "اره".
+- 2026-12-31: people-who-prefer-being-single: narration recorded (tempo 1.15, fast lines slowed individually, 6:45). Waiting for the owner to listen.
