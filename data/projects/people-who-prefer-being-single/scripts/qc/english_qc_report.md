@@ -1,8 +1,8 @@
-# English Quality Report — Psychology of People Who Prefer Being Single
+# English Quality Report — Why You Feel Relieved When the Date Is Over
 
 - **Status:** `READY_FOR_HUMAN_APPROVAL`
   - All automated and editor checks passed. Waiting for explicit human approval.
-- Checked: 2026-12-31T22:10:39+00:00
+- Checked: 2026-12-31T22:12:55+00:00
 - Words: 1146 · Estimated narration: 8.6 min
 - Editor review: complete
 

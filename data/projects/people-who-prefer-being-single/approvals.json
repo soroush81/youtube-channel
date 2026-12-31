@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-31T22:07:25+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v007.md",
-      "sha256": "ee0434811985df40891895ece0c566fbdb4a56e6fe8ff6838ca94639255e7bb6",
-      "notes": "Owner: 'تصمیم نهایی من فقط همین دو تغییر را اعمال کنید' (2026-12-31); both changes applied word for word in v007. Open: the original social-pressure paper (S1, 616 people) is unread; sample wording to confirm before recording."
+      "at": "2026-12-31T22:12:55+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v009.md",
+      "sha256": "f77e2aa872340bfb4a909a4737b15440d55692d76ec914ff278fa35f0dbbc1c8",
+      "notes": "Owner: 'خوبه، نسخهٔ ۸ و عنوان تأییده، کلیپ‌های سرعت رو بفرست' (2026-12-31). v009 = v008 with the approved title and delivery cues; spoken words identical."
     }
   },
   "log": [
@@ -17,6 +17,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v007.md",
       "sha256": "ee0434811985df40891895ece0c566fbdb4a56e6fe8ff6838ca94639255e7bb6",
       "notes": "Owner: 'تصمیم نهایی من فقط همین دو تغییر را اعمال کنید' (2026-12-31); both changes applied word for word in v007. Open: the original social-pressure paper (S1, 616 people) is unread; sample wording to confirm before recording.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2026-12-31T22:12:55+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v009.md",
+      "sha256": "f77e2aa872340bfb4a909a4737b15440d55692d76ec914ff278fa35f0dbbc1c8",
+      "notes": "Owner: 'خوبه، نسخهٔ ۸ و عنوان تأییده، کلیپ‌های سرعت رو بفرست' (2026-12-31). v009 = v008 with the approved title and delivery cues; spoken words identical.",
       "event": "approved"
     }
   ]
