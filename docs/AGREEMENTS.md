@@ -338,3 +338,4 @@ Open items first. When one is done, move it to "Done" with the date.
   (rule "long videos only from a winning Short"; Claude had not mentioned it in the pitch), and the vidIQ search check (5 credits, not run).
 - 2026-12-31: people-who-prefer-being-single: owner pasted a revision brief (keep the concept, concrete Jess event, less easy resolution, no diagnosis, precise
   research, no visual notes yet). Done as script v002, NOT approved yet. Originals of the New Zealand and family-pressure studies still to be read (PDFs needed).
+- 2026-12-31: people-who-prefer-being-single: owner asked for one focused edit of v002 ("The script is already strong"): shorter research, less repetition, a clearer art-show scene. Done as v003, NOT approved yet.
