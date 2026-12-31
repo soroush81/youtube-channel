@@ -3,14 +3,14 @@
  "sources": [
   {
    "id": "S1",
-   "claim": "Narrative review of well-being among single people. On average singles report lower life satisfaction than partnered people. US singles who perceived more pressure from family and friends feared being single more (Sprecher & Felmlee 2021, N=616). Lower desire for a partner is consistently associated with better well-being. Single people high in avoidance social goals (motivated to avoid conflict and disagreement with close others) were as happy with their lives as coupled people, in a student sample and >4,000 New Zealanders (Girme et al. 2016). The review suggests that if someone avoids difficulties in relationships generally, the result may be social disconnection. Singles more satisfied with their friendships report greater life satisfaction (Park et al. 2021, N=3,890). Research on chosen singlehood is scant and inconsistent.",
+   "claim": "Narrative review of well-being among single people. On average singles report lower life satisfaction than partnered people. Singles who perceived more pressure from family and friends feared being single more (Sprecher & Felmlee 2021, N=616, correlational; ages 18-30 and 'primarily from the U.S.' come from a web-search summary of that paper, not from reading it). Lower desire for a partner is consistently associated with better well-being. Single people high in avoidance social goals (motivated to avoid conflict and disagreement with close others) were as happy with their lives as coupled people, in a student sample and >4,000 New Zealanders (Girme et al. 2016). The New Zealand study is NOT evidence that avoiding conversations causes disconnection; that claim was removed in v002. Singles more satisfied with their friendships report greater life satisfaction (Park et al. 2021, N=3,890). Research on chosen singlehood is scant and inconsistent.",
    "source_title": "Coping or Thriving? Reviewing Intrapersonal, Interpersonal, and Societal Factors Associated With Well-Being in Singlehood From a Within-Group Perspective",
    "url": "https://doi.org/10.1177/17456916221136119",
    "publisher": "Perspectives on Psychological Science 18(5), 1097-1120 (2023). Read on PMC10475216: main findings sections and most of the theory section; last part and references not read closely.",
    "authors": "Yuthika U. Girme, Yoobin Park, Geoff MacDonald",
    "year": 2023,
    "evidence_level": "established",
-   "notes": "Individual studies are cited as described by this review; the original papers were NOT read. Mostly correlational, mostly Western samples. 'Disconnection' is the authors' suggestion: say 'may'.",
+   "notes": "Individual studies are cited as described by this review. The originals (Girme et al. 2016, doi 10.1177/1948550615599828; Sprecher & Felmlee 2021, doi 10.5964/ijpr.6139) could NOT be opened (bot checks / login redirect, tried 2026-12-31): ask the owner for the PDFs before recording. New Zealand sample's age range not confirmed. Avoidance social goals = motivation to avoid conflict and disagreement with close others.",
    "verified": true,
    "verified_by": "Claude (Dec 31 2026)"
   },
@@ -29,14 +29,14 @@
   },
   {
    "id": "S3",
-   "claim": "151 single Polish adults aged 20-26. Those who saw their singlehood as their choice reported less romantic loneliness than those who did not, but the two groups did not differ in positive mental health or mental health problems.",
+   "claim": "151 single, heterosexual, never-married Polish adults aged 20-26 (mostly university students), cross-sectional questionnaires. 81 said being single was their own decision, 70 said external circumstances. The first group reported less romantic loneliness (18.95 vs 24.32). Total well-being did not differ significantly (38.31 vs 35.37).",
    "source_title": "Voluntary and Involuntary Singlehood and Young Adults' Mental Health: an Investigation of Mediating Role of Romantic Loneliness",
    "url": "https://doi.org/10.1007/s12144-016-9478-3",
-   "publisher": "Current Psychology 36(4), 888-904 (2017). Abstract and most of the discussion read on PMC5696487; methods and results tables not read.",
+   "publisher": "Current Psychology 36(4), 888-904 (2017). Abstract, method, first part of the results incl. Table 2, and most of the discussion read on PMC5696487.",
    "authors": "Katarzyna Adamczyk",
    "year": 2017,
    "evidence_level": "emerging",
-   "notes": "Small, young, one country. The regression part found weak links between involuntary singlehood and some symptoms: say 'overall mental health looked about the same'.",
+   "notes": "Correction to v001: 'overall mental health looked about the same' was too broad. The multivariate symptom test was not significant and the author concludes no difference, but Table 2 also shows lower total symptoms (4.26 vs 6.94, p<.01) for the voluntary group. v002 only speaks about well-being.",
    "verified": true,
    "verified_by": "Claude (Dec 31 2026)"
   }
