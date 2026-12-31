@@ -1,6 +1,6 @@
 # Moving sample v1: shots 3, 4, 35, 36
 
-Status: WAITING FOR OWNER APPROVAL. File: `exports/previews/people-who-prefer-being-single_motion_sample_v1.mp4` (18.9 s, 1080p, narration + captions).
+Status: APPROVED by the owner 2026-12-31 ("اوکیه، بقیهٔ شات‌ها رو هم بساز"). File: `exports/previews/people-who-prefer-being-single_motion_sample_v1.mp4` (18.9 s, 1080p, narration + captions).
 Drawn by `stories/single_life_motion.py`. No paid calls. The sample joins 0:07.5-0:15.0 and 2:49.6-3:01.0 with one hard cut.
 
 | Shot | What moves | On the words |
