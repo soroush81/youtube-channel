@@ -1,6 +1,6 @@
 # Research Report — people-who-prefer-being-single
 
-Updated: 2026-12-31T22:05:26+00:00
+Updated: 2026-12-31T22:07:13+00:00
 
 | ID | Claim | Source | Evidence | Verified |
 |---|---|---|---|---|
