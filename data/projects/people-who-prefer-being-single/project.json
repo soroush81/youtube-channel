@@ -220,5 +220,6 @@
       "event": "approved by Channel owner (approved in chat)",
       "script": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v009.md"
     }
-  ]
+  ],
+  "narration_tempo": 1.15
 }
