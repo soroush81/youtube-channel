@@ -114,9 +114,9 @@ def s9(t):
 
 
 def s10(t):
-    """She gives loneliness every chance. The clock runs, nothing comes."""
+    """She gives loneliness every chance. The clock runs, nothing comes. (Before the big plant: no plant yet.)"""
     run = K(t, (41.2, 0), (44.8, 1), fn=lambda u: u)
-    o = home() + E(1196, 176, 50, 50, P["wood"]) + E(1196, 176, 40, 40, "#fffaf3") + turn(R(1193, 148, 6, 30, INK, 3), 1440 * run, 1196, 176) + turn(R(1193, 156, 7, 22, INK, 3), 120 + 120 * run, 1196, 176) + couch(960, 540)
+    o = living(1, True, True) + E(1196, 176, 50, 50, P["wood"]) + E(1196, 176, 40, 40, "#fffaf3") + turn(R(1193, 148, 6, 30, INK, 3), 1440 * run, 1196, 176) + turn(R(1193, 156, 7, 22, INK, 3), 120 + 120 * run, 1196, 176) + couch(960, 540)
     sh = bump(t, 44.4, 45.0, .5)
     e = K(t, (42.9, CALM), (43.5, ex(5, 5, 1.1, 0)), (44.3, ex(7, 4, 1.05, .05)), (44.8, ex(5, 6, 1, .5)))
     o += sit(LENA, 960, 545, .62, e, look=[(41, .1), (42.9, .55), (43.5, -.6), (44.1, .6), (44.5, 0)], gaze_y=K(t, (42.9, 0), (43.2, -.5), (44.4, 0)), up=16 * sh, tilt=7 * sh, pose=(-90 - 70 * sh, 215 - 90 * sh, 90 + 70 * sh, 215 - 90 * sh))
@@ -176,7 +176,7 @@ def typed(s, t, a, b):
 
 
 def box(s, t, x=680, y=690):
-    n = sum(.33 if c in " ,.'!lit" else .62 for c in s) * 42
+    n = sum(.27 if c in " ,.'!lit" else .565 for c in s) * 42
     return R(x, y, 480, 90, "#ffffff", 45) + txt(x + 36, y + 60, s, 42, INK, 800, "start") + (R(x + 42 + n, y + 20, 5, 50, "#8271b5") if int(t * 2.4) % 2 == 0 else "")
 
 
@@ -226,7 +226,7 @@ def s26(t):
     go = 110 < t < 111.4
     d = R(-50, -50, 2020, 1180, "#fbf3e6") + E(330, 720, 210, 210, "#ffffff") + E(330, 720, 150, 150, "#f1e5d3") + '<path d="M270,770 L330,640 L400,770 Z" fill="#fffaf3"/><path d="M262,770 h146 v24 h-146 Z" fill="#e9b8a8"/>' + "".join(E(x, y, 16, 16, c) for x, y, c in ((1560, 300, "#c96f65"), (1620, 340, "#8271b5"), (1580, 380, "#e6b75a")))
     press = bump(t, 111.6, 111.8, .2)
-    up = 900 * (1 - K(t, (109.2, 0), (110, 1)))
+    up = 900 * (1 - K(t, (108.7, 0), (109.7, 1)))
     inner = bubble(690, 240, "Dinner again|next Friday?", size=44) + pp(bubble(760, 420, "Friday sounds|great!", True, 46), t, 111.75, 1150, 560, .35) + box(s, t)
     ph = S.handset(S.head_row("Adam", MAN["shirt"]) + inner, thumb=(960 + 40 * sin(t * 7) * go + 120 * press, 900 + 22 * abs(sin(t * 11)) * go - 120 * press))
     return doc(cam(d + move(ph, 0, up), lin(t, 108.9, 113.2, 1.04, 1.1), 960, 560))
@@ -384,7 +384,7 @@ def s41(t):
     o = R(-50, -50, 2020, 1180, "#f5ebdd")
     for g in range(10):
         cx, cy = 230 + 365 * (g % 5), 270 + 370 * (g // 5)
-        a = 192.5 + .16 * g
+        a = 192.0 + .2 * g
         b = E(cx, cy + 30, 160, 135, "#e9d7bf") + "".join(V.mini(cx - 88 + 58 * (i % 4) + 28 * (i // 4 % 2), cy - 40 + 62 * (i // 4) - 7 * abs(sin(t * 3 + g + i * 1.7)) * bump(t, 195.3, 198.9, .6), .72, *V.PEOPLE[(g * 7 + i * 3) % 130]) for i in range(11))
         o += pp(b, t, a, cx, cy + 30)
     o += pp(f'<g filter="url(#sh)">{R(640, 390, 640, 110, "#fffaf3", 55)}</g>' + txt(960, 464, "nearly 6,000 single adults", 46, INK), t, 195.2, 960, 445)
@@ -482,7 +482,7 @@ def s48(t):
 def s49a(t):
     q = K(t, (244.5, 0), (246.1, 1), fn=M.ease_io)
     e = K(t, (243.3, ex(3, 4, .95, .55)), (244.3, ex(4, 2, .9, .3)), (245.4, ex(7, 0, .5, .05)))
-    o = hall2(0, False) + coat(*HOOK, 1) + fig(t, LENA, 920, 390, .78, e, look=[(243, .3), (244.6, -.2)], gaze_y=.3 * q, feet=[(850, 950), (1010, 950)], sink=250 * q, nod=4 * q, pose=(-120 - 20 * sin(pi * q), 270 - 40 * sin(pi * q), 84, -62), held=S.ear(0), talk=(243.0, 244.3))
+    o = hall2(0, False) + coat(*HOOK, 1) + fig(t, LENA, 920, 390, .78, e, look=[(243, .3), (244.6, -.2)], gaze_y=.3 * q, feet=[(850, 950), (1010, 950)], sink=205 * q, nod=4 * q, pose=(-120 - 20 * sin(pi * q), 270 - 40 * sin(pi * q), 84, -62), held=S.ear(0), talk=(243.0, 244.3))
     return doc(push(o, t, 243.1, 246.3, 1.2, 1.3, (900, 560), (900, 620)))
 
 
@@ -554,7 +554,7 @@ def s54(t):
     for i, (v, q, a) in enumerate(((V.V_BED, "Where do you wake up?", 275.5), (ph, "Who do you text?", 276.9), (di, "What's for dinner?", 278.3))):
         lift = -14 * bump(t, a, a + 1.4, .4)
         dashed = f'<rect x="{110 + 600 * i}" y="230" width="500" height="375" rx="20" fill="none" stroke="#cdbfa9" stroke-width="7" stroke-dasharray="24 16"/>'
-        o += op(dashed, lin(t, 273.7 + .3 * i, 274.1 + .3 * i) * (t < a + .1)) + pp(move(card(110 + 600 * i, 230, 500, 375, v, (-2, 1.5, -1)[i], f"q{i}"), 0, lift), t, a, 360 + 600 * i, 420) + op(txt(360 + 600 * i, 730, q, 46, INK), lin(t, a, a + .3))
+        o += op(dashed, lin(t, 273.5 + .2 * i, 273.8 + .2 * i) * (t < a + .1)) + pp(move(card(110 + 600 * i, 230, 500, 375, v, (-2, 1.5, -1)[i], f"q{i}"), 0, lift), t, a, 360 + 600 * i, 420) + op(txt(360 + 600 * i, 730, q, 46, INK), lin(t, a, a + .3))
     return doc(push(o, t, 273.6, 279.8, 1.0, 1.03))
 
 
@@ -669,7 +669,7 @@ def s69(t):
     lit = t > 352.5
     r = K(t, (351.9, 0), (352.4, 1), (352.9, 1), (353.6, 0))
     o = home(1, True, lit) + couch(960, 540) + fig(t, LENA, 1440, 380, .78, K(t, (352.2, CALM), (353, SOFT), (355.2, ex(3, 4, .9, .9))), look=[(351, .5), (352.9, -.6)], tilt=K(t, (353, 0), (354.5, 4)), pose=(-108, 290, 106 + 64 * r, 290 - 250 * r)) + R(-50, -50, 2020, 1180, "#2a2f45", 0, 0 if lit else .30)
-    return doc(cam(o, K(t, (351.8, 1.45), (352.9, 1.4), (353.7, 1.3), (354.4, 1.35), (355.3, 1.55)), K(t, (351.8, 1400), (352.8, 1380), (353.6, 1000), (354.2, 960), (355.3, 620)), K(t, (351.8, 560), (353.6, 600), (355.3, 620))), "happiness")
+    return doc(cam(o, K(t, (351.8, 1.45), (352.9, 1.4), (353.7, 1.3), (354.4, 1.35), (355.3, 1.55)), K(t, (351.8, 1300), (352.8, 1270), (353.6, 1000), (354.2, 960), (355.3, 620)), K(t, (351.8, 560), (353.6, 600), (355.3, 620))), "happiness")
 
 
 def s70(t):
