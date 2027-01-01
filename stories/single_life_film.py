@@ -17,6 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+import modules.character as _ch  # noqa: E402
 from modules.character import _hand, _shade, _taper, character as rig  # noqa: E402
 from modules.style import P, picture, shelf  # noqa: E402
 from modules.svg_anim import pop, scaled  # noqa: E402
@@ -56,6 +57,29 @@ def P4(t, *keys):
     return tuple(K(t, *[(a, v[i]) for a, v in keys]) for i in range(4))
 
 
+_arms = _ch.arms_for                                                       # only inside this file: "@~" poses get an elbow that never jumps
+
+
+def _soft_arms(pose, x, y, s, t=0.0, swing=0.0, rest="table"):
+    """The elbow changes side by swinging toward us (it gets short, then long again) instead of jumping in one frame."""
+    if not pose.startswith("@~"):
+        return _arms(pose, x, y, s, t, swing, rest)
+    v, out, L1, L2 = [float(q) for q in pose[2:].split(",")], [], 128, 112
+    for d, hx, hy in ((-1, v[0], v[1]), (1, v[2], v[3])):
+        dx, dy = d * hx - 92, hy - 34                                      # from the shoulder; +x = away from the body
+        n = math.hypot(dx, dy) or 1e-6
+        c = max(L1 - L2 + 1, min(L1 + L2 - .5, n))
+        dx, dy, a = dx / n, dy / n, (L1 * L1 - L2 * L2 + c * c) / (2 * c)
+        k = max(-1.0, min(1.0, sin(math.atan2(dy, dx) - math.radians(68)) / .24))
+        h = math.sqrt(max(0.0, L1 * L1 - a * a)) * sin(k * pi / 2)
+        at = lambda ux, uy: (x + d * (92 + ux) * s, y + (34 + uy) * s)  # noqa: E731
+        out.append((at(0, 0), at(dx * a + dy * h, dy * a - dx * h), at(dx * c, dy * c)))
+    return out
+
+
+_ch.arms_for = _soft_arms
+
+
 def fig(t, p, x, y, s, e, up=0.0, nod=0.0, sink=0.0, pose=DOWN, feet=None, half_=False, sit=False, held=None, seed=None, ground=None, **kw) -> str:
     """One person. up = shoulders (units of s), nod = head down, half_ = upper body only (behind a table, on the floor)."""
     yy = y + sink * s
@@ -68,7 +92,7 @@ def fig(t, p, x, y, s, e, up=0.0, nod=0.0, sink=0.0, pose=DOWN, feet=None, half_
     if sit:
         from modules.character import legs as rig_legs
         o = rig_legs(x, yy, s, p, "sit")
-    o += rig(p, x, yy - up * s, s, t, expr=e, head_dy=nod + .68 * up, pose=hands(*pose), full=False, shadow=False, seed=seed, held=held, **kw)
+    o += rig(p, x, yy - up * s, s, t, expr=e, head_dy=nod + .68 * up, pose=hands(*pose).replace("@", "@~"), full=False, shadow=False, seed=seed, held=held, **kw)
     return f'<g filter="url(#lift)">{o}</g>'
 
 
@@ -184,15 +208,14 @@ def s6(t):
     return doc(push(o, t, 20.4, 26.1, 1.42, 1.62, (620, 600), (600, 650)))
 
 
-def on_couch(t, e, x=960, y=545, wig=0.0, **kw) -> str:
-    return couch(960, 540) + fig(t, LENA, x, y, .62, e, half_=True, **kw) + crossed(x, y + 302 * .62, .62, wig)
+def on_couch(t, e, x=960, y=545, wig=0.0, under="", **kw) -> str:
+    return couch(960, 540) + under + fig(t, LENA, x, y, .62, e, half_=True, **kw) + crossed(x, y + 302 * .62, .62, wig)
 
 
 def s7(t):
     dy = K(t, (26.1, -70), (26.45, 12), (26.75, 0), fn=lambda u: u * (2 - u))
-    q = K(t, (27.0, 0), (27.7, 1))
-    pil = lambda h, s: R(h[0][0] - 50, h[0][1] - 40, 150, 130, "#e6b75a", 30) if q > .02 else ""  # noqa: E731
-    o = living(1, True, True) + on_couch(t, K(t, (26.2, ex(1, 0, .6, .2)), (27.6, SOFT), (28.9, SOFT), (29.3, FINALLY)), y=545 + dy, wig=K(t, (27.4, 0), (28.0, 1.2), (28.5, .4)), up=K(t, (27.9, 0), (28.4, 12), (28.6, 12), (29.3, -5)), look=[(26, .2), (27, -.5), (28.2, 0)],
+    pil = lambda h, s: R(h[0][0] - 50, h[0][1] - 40, 150, 130, "#e6b75a", 30) if t >= 27.05 else ""  # noqa: E731
+    o = living(1, True, True) + on_couch(t, K(t, (26.2, ex(1, 0, .6, .2)), (27.6, SOFT), (28.9, SOFT), (29.3, FINALLY)), under=R(805, 604, 150, 130, "#e6b75a", 30) if t < 27.05 else "", y=545 + dy, wig=K(t, (27.4, 0), (28.0, 1.2), (28.5, .4)), up=K(t, (27.9, 0), (28.4, 12), (28.6, 12), (29.3, -5)), look=[(26, .2), (27, -.5), (28.2, 0)],
                                           tilt=K(t, (27.5, 0), (28.6, 8)), pose=P4(t, (26.5, (-110, 200, 110, 200)), (27.05, (-170, 160, 110, 200)), (27.8, (-30, 150, 40, 170))), held=pil)
     return doc(push(o, t, 26.1, 29.8, 1.38, 1.5, (1000, 600)), "happiness")
 
@@ -459,7 +482,7 @@ def s27(t):
     """The hand that wanted to wave stops at the ribs, and sinks. Then the exit."""
     go = K(t, (145.0, 0), (146.4, 1))
     e = K(t, (137.4, SMALL), (138.6, ex(6, 0, .9, .25)), (140.6, ex(5, 0, .9, .2)), (142.4, ex(7, -1, .85, -.05)), (143.8, ex(7, -1, .85, -.1)), (144.1, ex(8, -2, .6, -.32)), (145.4, SMALL))
-    o = cam(gwindow(), 1.45, 560, 440) + fig(t, LENA, 1080 - 60 * go, 480, 1.3, e, look=[(136, .8), (144.2, .2), (145.0, -.8)], gaze_y=K(t, (143.9, 0), (144.3, .6), (145, .1)), tilt=K(t, (137.5, 0), (138.8, 5), (143.8, 5), (144.6, -3)), lean=-1 - 5 * go, up=K(t, (136.8, 10), (139, 5), (143.8, 5), (144.0, 12), (145.2, -4)), pose=P4(t, (136.8, (-108, 290, 130, 180)), (137.6, (-108, 290, 150, 92)), (139.6, (-108, 290, 150, 94)), (141.6, (-108, 290, 46, 150)), (144.1, (-108, 290, 44, 156)), (145.2, (-108, 290, 108, 290))))
+    o = cam(gwindow(), 1.45, 560, 440) + fig(t, LENA, 1080 - 60 * go, 480, 1.3, e, look=[(136, .8), (144.2, .2), (145.0, -.8)], gaze_y=K(t, (143.9, 0), (144.3, .6), (145, .1)), tilt=K(t, (137.5, 0), (138.8, 5), (143.8, 5), (144.6, -3)), lean=-1 - 5 * go, up=K(t, (136.8, 10), (139, 5), (143.8, 5), (144.0, 12), (145.2, -4)), pose=P4(t, (136.8, (-108, 290, 130, 180)), (137.6, (-108, 290, 150, 92)), (139.6, (-108, 290, 150, 94)), (140.5, (-108, 290, 112, 190)), (141.7, (-108, 290, 46, 150)), (144.1, (-108, 290, 44, 156)), (145.2, (-108, 290, 108, 290))))
     return doc(push(o, t, 136.8, 146.4, 1.0, 1.12, (960, 540), (1000, 500)))
 
 
@@ -509,7 +532,7 @@ def s30(t):
     def held(h, q):
         o = ""
         if t < 157.95:
-            o += turn(R(h[0][0] - 26 * q, h[0][1] - 88 * q, 70 * q, 126 * q, "#2a2f3a", 12 * q), -4 - 80 * down, *h[0])
+            o += turn(R(h[0][0] - 26 * q + 44 * q * down, h[0][1] - 88 * q, (70 - 54 * down) * q, 126 * q, "#2a2f3a", (12 - 5 * down) * q), -4 - 82 * down, *h[0])
         if t > 158.95:
             o += sponge(1)(h, q)
         return o
@@ -619,13 +642,13 @@ def s40(t):
 def s41(t):
     """Alone at the desk, shoulders low; a friend's message; she sits up and goes back to work lighter."""
     lit = K(t, (206.0, 0), (206.2, 1), (209.2, 1), (209.8, 0))
-    ph = K(t, (206.2, 0), (206.9, 1), (209.0, 1), (209.6, 0))
+    ph = K(t, (206.5, 0), (207.0, 1), (209.0, 1), (209.4, 0))
     upr = K(t, (207.6, 0), (208.6, 1))
     e = K(t, (206.0, ex(4, -2, .5, -.2)), (206.6, ex(3, 1, .9, 0)), (207.5, ex(3, 4, .95, .7)), (209.6, ex(1, 1, .75, .4)))
-    held = (lambda h, s: S.with_phone(h, s)) if ph > .5 else (lambda h, s: turn(R(h[1][0] - 6, h[1][1] - 40, 9, 70, "#e6b75a", 3), 30, *h[1]))
+    held = (lambda h, s: S.with_phone(h, s)) if 206.5 <= t < 209.4 else (lambda h, s: turn(R(h[1][0] - 6, h[1][1] - 40, 9, 70, "#e6b75a", 3), 30, *h[1]))
     wr = 14 * sin(t * 10) * (1 - ph) * (t > 210 or t < 206)
     o = walls(floor=860) + city_window(1180, 150, 440, 380, .0, True) + shelf(260, 330, 360) + picture(720, 170, 200, 150, "#8ba987") + glow(560, 560, 520, .7)
-    o += fig(t, STUD[0], 860, 500 - 30 * upr, 1.0, e, half_=True, look=.25, gaze_y=.6, tilt=K(t, (206.4, -3), (207.5, 6), (209.5, 2)), nod=14 * (1 - upr), lean=4 * (1 - upr), up=-4 + 4 * upr, pose=(-70, 236, 96 - 36 * ph + wr, 236 - 106 * ph), held=held)
+    o += fig(t, STUD[0], 860, 500 - 30 * upr, 1.0, e, half_=True, look=.25, gaze_y=.6, tilt=K(t, (206.4, -3), (207.5, 6), (209.5, 2)), nod=14 * (1 - upr), lean=4 * (1 - upr), up=-4 + 4 * upr, pose=(-70, 236, 96 - 36 * ph + wr, K(t, (206.2, 236), (206.5, 300), (207.0, 130), (209.0, 130), (209.4, 300), (209.8, 236))), held=held)
     o += R(330, 770, 1160, 34, P["wood_top"], 10) + R(370, 804, 1080, 300, P["wood"]) + R(460, 560, 12, 208, P["wood_dark"]) + '<path d="M420,570 l40,-70 h60 l40,70 Z" fill="#ffe2a0"/>' + f'<path d="M{850},{762} l190,-6 l14,14 h-216 Z" fill="#fffaf3"/>' + R(1120 + 60 * (1 - upr), 744, 220, 26, "#c96f65", 4) + R(1134 + 60 * (1 - upr), 720, 190, 24, "#4f86a8", 4) + mug(640, 768, t, 1, .9)
     return doc(push(o + (glow(930, 560, 240, .28 * lit, "gb") if lit else ""), t, 205.3, 213.2, 1.02, 1.16, (940, 540), (920, 520)), "happiness")
 
@@ -751,7 +774,7 @@ def s48a(t):
     feel = 9 * sin(t * 9) * bump(t, 264.8, 265.3, .2)
     r = (120 + (X - 120) * reach + (30 - X) * lap + feel, 270 + (Y - 270) * reach + (190 - Y) * lap)
     on = t < 265.35
-    held = None if on else (lambda h, s: turn(R(h[1][0] - 22 * s, h[1][1] - 80 * s, 64 * s, 112 * s, "#2a2f3a", 11 * s), -86 + 80 * lap, *h[1]))
+    held = None if on else (lambda h, s: turn(R(h[1][0] - 22 * s * lap - 8 * s, h[1][1] - 80 * s, (16 + 48 * lap) * s, 112 * s, "#2a2f3a", (6 + 5 * lap) * s), -86 + 80 * lap, *h[1]))
     me = sitter(t, K(t, (263.4, ex(8, -2, .1, -.2)), (264.4, ex(6, 0, .6, -.05)), (265.6, ex(5, 1, .85, 0))), look=[(262, -.1), (265.7, .2)], gaze_y=K(t, (264, .2), (265.4, .2), (266, .8)), tilt=K(t, (263.8, 4), (264.8, -4), (266, 2)), up=K(t, (263, 0), (263.7, 12), (264.6, 2)), pose=(-110, 272, *r), held=held)
     return room(t, me, 0, lin(t, 262.4, 266.6, 1.3, 1.42), (560, 700), light=.3, tint="#cfd9e4", to=.35, lit=.4 if on else 0, phone=on)
 
@@ -871,8 +894,8 @@ def s60b(t):
     a = K(t, (336.6, 0), (337.5, 1))
     up = K(t, (333.6, 0), (334.2, 12), (334.7, 5), (335.0, 8), (335.9, -5))
     e = K(t, (334, ex(6, 0, .7, -.05, .05)), (334.8, ex(6, 0, .55, 0, .12)), (336, ex(5, 0, .7, .08)), (338, ex(4, 1, .8, .14)))
-    ph = lambda k: f'<g transform="translate(700,955) skewX(-28)">{R(0, 0, 120, 46, "#2a2f3a", 10)}{R(6, 5, 108, 34, "#7f9ab0" if t < 338 else "#4a5a6a", 6)}</g>'  # noqa: E731
-    held = None if a >= 1 else (lambda h, s: turn(R(h[1][0] - 22 * s, h[1][1] - 74 * s, 64 * s, 112 * s, "#2a2f3a", 11 * s), 6 + 70 * a, *h[1]))
+    ph = lambda k: f'<g transform="translate(700,955) skewX(-28)">{R(0, 0, 120, 46, "#2a2f3a", 10)}{R(6, 5, 108, 34, "#4a5a6a", 6)}{R(6, 5, 108, 34, "#7f9ab0", 6, round(K(t, (337.8, 1), (338.4, 0)), 3))}</g>'  # noqa: E731
+    held = None if a >= 1 else (lambda h, s: turn(R(h[1][0] - 22 * s * (1 - a), h[1][1] - 74 * s, (64 - 34 * a) * s, 112 * s, "#2a2f3a", 11 * s), 6 + 80 * a, *h[1]))
     me = sitter(t, e, look=[(333, .1), (336.7, .45), (337.9, -.2)], gaze_y=K(t, (336, .75), (337.6, .8), (338.2, .1)), tilt=5, lean=7 * bump(t, 336.9, 337.7, .5), up=up, pose=(-110, 272, 20 + 150 * a - 40 * K(t, (337.7, 0), (338.3, 1)), 190 + 82 * a), held=held)
     return room(t, me, .3, lin(t, 333.1, 338.8, 1.42, 1.3), (590, 740), tint="#dfe4ea", to=.2, phone=False, extra=ph(1) if a >= 1 else "")
 
