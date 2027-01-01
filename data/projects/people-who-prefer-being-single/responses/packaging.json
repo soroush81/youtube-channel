@@ -20,17 +20,21 @@
   "thumbnails": [
     {
       "id": "A",
-      "variant": "safe",
-      "format": "metaphor",
-      "text": "HAPPY ALONE?",
-      "concept": "Closed front door, one relieved person leaning on it, warm room behind"
+      "variant": "bold",
+      "role": "main",
+      "format": "emotion",
+      "text": "GLAD IT'S OVER?",
+      "concept": "After the date: Lena breathes out, drained and relieved, while Adam still waves kindly behind her",
+      "file": "data/projects/people-who-prefer-being-single/thumbnails/ai/relief_slump_thumb_v2.png"
     },
     {
       "id": "B",
-      "variant": "bold",
-      "format": "before_after",
+      "variant": "safe",
+      "role": "test",
+      "format": "metaphor",
       "text": "WHO'S MISSING?",
-      "concept": "Same woman, two sides: how the aunt sees her (grey, an empty chair beside her) and how she feels (warm room, happy on her couch)"
+      "concept": "Lena happy on her couch, a dashed empty outline beside her",
+      "file": "data/projects/people-who-prefer-being-single/thumbnails/ai/metaphor_thumb_v2.png"
     }
   ],
   "hooks": [
