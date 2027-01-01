@@ -18,7 +18,7 @@ from modules.svg_anim import pop, scaled  # noqa: E402
 from stories import single_life_film as F  # noqa: E402
 from stories import single_life_motion as M  # noqa: E402
 from stories import single_life_v11 as V  # noqa: E402
-from stories.single_life_film import CALM, HAPPY, LAUGH, P4, blur, bump, candle, ex, fig, lin, move, ocean, push, restaurant, turn, walk  # noqa: E402
+from stories.single_life_film import CALM, HAPPY, LAUGH, P4, blur, bump, candle, ex, fig, lin, move, ocean, push, restaurant, turn  # noqa: E402
 from stories.single_life_motion import HOOK, K, coat, damped  # noqa: E402
 from stories.single_life_v11 import (AUNT, GUEST, HOME, INK, JESS, LENA, MAN, P, POLITE, SOFT, STUD, TWO, WED, E, R, S, back, bubble, cam, card, carriage, chair, couch, doc,  # noqa: E402
                                      facade, glow, hall2, home, living, mug, night_street, party, plate, sit, table, txt, walls)
@@ -32,6 +32,49 @@ def _hall(warm=True, open_=0.0, coat=True, floor=880):
 
 
 M.hall = _hall                                                              # the enormous plant also stands behind the door shots
+
+
+_WAY = [-1]                                                                 # which way the walker goes: the knees bend that way
+_walk0 = F.walk
+
+
+def _legs(p, x, y, s, feet) -> str:
+    """M.legs, but the knees bend the way the person walks (they always bent to the left, so walking right looked like walking backwards)."""
+    c, w = p["pants"], _WAY[0]
+    o = f'<path d="M{x - 88 * s},{y + 284 * s} H{x + 88 * s} L{x + 82 * s},{y + 372 * s} Q{x},{y + 392 * s} {x - 82 * s},{y + 372 * s} Z" fill="{c}"/>'
+    for d, (fx, fy) in zip((-1, 1), feet):
+        hx, hy, col = x + d * 46 * s, y + 318 * s, c if d > 0 else M._shade(c, -.12)
+        dx, dy = fx - hx, fy - hy
+        q = M.math.hypot(dx, dy)
+        n = min(q, 419.9 * s)
+        a = (215 ** 2 - 205 ** 2) * s * s / (2 * n) + n / 2
+        b = M.math.sqrt(max(0, (215 * s) ** 2 - a * a))
+        side = min(1, abs(dx - d * 12 * s) / (60 * s))
+        b = w * b * side - d * min(9 * s, b * side + 6 * s) * (1 - side)
+        kx, ky = hx + dx / q * a + dy / q * b, hy + dy / q * a - dx / q * b
+        o += M._taper((hx, hy), (kx, ky), 76 * s, 58 * s, col) + M._taper((kx, ky), (fx, fy), 58 * s, 54 * s, col)
+        o += R(fx - 30 * s, fy - 10 * s, 60 * s, 12 * s, M._shade(c, -.2), 5 * s, .55) + M._shoe(fx, fy + 4 * s, s, d, p["shoes"])
+    return o
+
+
+def walk(t, p, x, y, s, e, d, amp=1.0, way=1, **kw) -> str:
+    _WAY[0] = way
+    try:
+        return _walk0(t, p, x, y, s, e, d, amp, way, **kw)
+    finally:
+        _WAY[0] = -1
+
+
+def s3(t):
+    """She steps in to the right: the approved door shot with the knees the right way round."""
+    _WAY[0] = 1
+    try:
+        return M.shot3(t)
+    finally:
+        _WAY[0] = -1
+
+
+M.legs, F.walk = _legs, walk
 
 
 def at(f, *keys):
@@ -364,7 +407,7 @@ def s39(t):
         a = 183.9 + .22 * i
         side = -1 if x < 960 else 1
         go = 620 * (1 - K(t, (a, 0), (a + .9, 1)))
-        o += walk(t, p, x + side * go, 1080 - 660 * s, s, K(t, (186.6, CALM), (187.0 + .1 * i, ex(6, 5, 1, .5, .1))), go, min(1, go / 60), -side, look=lk, lean=-side * 4 * K(t, (186.6, 0), (187.1, 1)), talk=(186.9 + .08 * i, 188.1), words=None)
+        o += walk(t, p, x + side * go, 1080 - 660 * s, s, K(t, (186.6, CALM), (187.0 + .1 * i, ex(6, 5, 1, .5, .1))), 620 - go, min(1, go / 60), -side, look=lk, lean=-side * 4 * K(t, (186.6, 0), (187.1, 1)), talk=(186.9 + .08 * i, 188.1), words=None)
     for i, (x, y) in enumerate(((70, 150), (420, 40), (1060, 60), (1400, 170))):
         o += pp(f'<g filter="url(#sh)">{R(x, y, 468, 117, "#fffaf3", 45)}</g>' + txt(x + 234, y + 72, "Are you seeing anyone?", 39, INK), t, 186.9 + .15 * i, x + 234, y + 117, .35)
     sq = K(t, (186.8, 0), (187.6, 1))
@@ -697,7 +740,7 @@ def s72(t):
 
 
 END = 374.0
-SHOTS = [("1", 0, at(F.s1, (0, 0), (1.9, 1.7), (2.8, 2.4), (3.7, 2.9))), ("2", 3.7, at(F.s2, (3.7, 2.9), (7.5, 6.9))), ("3", 7.5, M.shot3), ("4", 10.3, M.shot4), ("5", 15.0, s5), ("6", 20.1, s6),
+SHOTS = [("1", 0, at(F.s1, (0, 0), (1.9, 1.7), (2.8, 2.4), (3.7, 2.9))), ("2", 3.7, at(F.s2, (3.7, 2.9), (7.5, 6.9))), ("3", 7.5, s3), ("4", 10.3, M.shot4), ("5", 15.0, s5), ("6", 20.1, s6),
          ("7", 23.9, at(F.s5, (23.9, 15.0), (29.6, 20.4))), ("8", 29.6, s8), ("9", 35.5, s9), ("10", 41.0, s10), ("11", 45.2, s11), ("12", 47.6, at(F.s11, (47.6, 48.3), (49.1, 49.9))), ("13", 49.1, at(F.s12, (49.1, 50), (52.1, 53))),
          ("14", 52.1, s14), ("15", 56.3, at(F.s13, (56.3, 54.6), (58.5, 57.6))), ("16", 58.5, at(F.s14, (58.5, 59.5), (60.9, 61.9))), ("17", 60.9, s17), ("18", 65.8, s18), ("19", 71.5, s19),
          ("20", 74.2, at(F.s15, (74.2, 62.2), (76.0, 64.2), (78.3, 66.3), (79.3, 67.3), (80.1, 68.1))), ("21", 80.1, at(F.s16, (80.1, 69.6), (82.2, 70.0), (83.2, 70.95), (83.6, 71.35), (85.1, 72.9))), ("22", 85.1, at(F.s17, (85.1, 73), (87.0, 74.9), (88.3, 75.9), (89.6, 76.4))),
