@@ -3,10 +3,10 @@
     "SCRIPT": {
       "gate": "SCRIPT",
       "approved_by": "Channel owner (approved in chat)",
-      "at": "2026-12-31T22:12:55+00:00",
-      "artifact": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v009.md",
-      "sha256": "f77e2aa872340bfb4a909a4737b15440d55692d76ec914ff278fa35f0dbbc1c8",
-      "notes": "Owner: 'خوبه، نسخهٔ ۸ و عنوان تأییده، کلیپ‌های سرعت رو بفرست' (2026-12-31). v009 = v008 with the approved title and delivery cues; spoken words identical."
+      "at": "2027-01-01T14:34:45+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v011.md",
+      "sha256": "b16cf7aaef3d9a29e5fd4361f9c2147c740a7fe2c79ca9b35235e34e8154f6f1",
+      "notes": "Script v011 and title approved: \"خوبه\" (2027-01-01). Recording cost not approved yet."
     }
   },
   "log": [
@@ -26,6 +26,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v009.md",
       "sha256": "f77e2aa872340bfb4a909a4737b15440d55692d76ec914ff278fa35f0dbbc1c8",
       "notes": "Owner: 'خوبه، نسخهٔ ۸ و عنوان تأییده، کلیپ‌های سرعت رو بفرست' (2026-12-31). v009 = v008 with the approved title and delivery cues; spoken words identical.",
+      "event": "approved"
+    },
+    {
+      "gate": "SCRIPT",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2027-01-01T14:34:45+00:00",
+      "artifact": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v011.md",
+      "sha256": "b16cf7aaef3d9a29e5fd4361f9c2147c740a7fe2c79ca9b35235e34e8154f6f1",
+      "notes": "Script v011 and title approved: \"خوبه\" (2027-01-01). Recording cost not approved yet.",
       "event": "approved"
     }
   ]

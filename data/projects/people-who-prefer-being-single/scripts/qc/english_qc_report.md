@@ -1,20 +1,20 @@
 # English Quality Report — Why You Feel Relieved When a Good Date Ends
 
-- **Status:** `AWAITING_EDITOR_REVIEW`
-  - Automated checks passed. An editor review (LLM via script_review.py, or a human) is still required before human approval.
-- Checked: 2027-01-01T08:36:34+00:00
+- **Status:** `READY_FOR_HUMAN_APPROVAL`
+  - All automated and editor checks passed. Waiting for explicit human approval.
+- Checked: 2027-01-01T14:34:45+00:00
 - Words: 1001 · Estimated narration: 7.5 min
-- Editor review: pending
+- Editor review: complete
 
 ## Scores (0–100, target ≥ 90)
 
 | Category | Score | Result |
 |---|---|---|
-| Grammar | 100.0 | PASS |
-| Naturalness (native fluency) | 95.5 | PASS |
+| Grammar | 99.0 | PASS |
+| Naturalness (native fluency) | 95.0 | PASS |
 | American English | 100.0 | PASS |
-| Spoken fluency | 100.0 | PASS |
-| Tone | 100.0 | PASS |
+| Spoken fluency | 97.0 | PASS |
+| Tone | 97.0 | PASS |
 | Pronunciation (100 = no risk) | 99.0 | PASS |
 
 **Pronunciation risk score:** 1.0 / 100 (lower is better)
@@ -32,7 +32,7 @@
 
 - Rule engine: 59 grammar/fluency patterns, 1472 British spellings, 55 pronunciation entries
 - LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only
-- Editor review (LLM or human): pending
+- Editor review (LLM or human): complete
 
 ## Issues — 0 critical · 0 major · 3 minor · 1 info
 
