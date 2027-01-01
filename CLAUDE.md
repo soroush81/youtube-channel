@@ -195,6 +195,9 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **One thread per story** (owner, 2026-12-26: "قاطی کردم موضوع گیتار بود یا نقاشی"): one main character and one object from
   hook to ending; the viewer's own version gets one line, not a parallel story. A callback must make sense on its own:
   don't refer mid-video to a detail (the rusty knife) the viewer may have forgotten.
+- **One question, one meaning per script** (owner, 2027-01-01, after seeing the animated single-life video: "انگار دو تا روایت ... قاطی شده"):
+  before sending a script, write its message in one sentence and check every scene against it. A scene with a different message
+  (there: avoiding a friend, in a video about liking single life) goes into another video, even if it is a good scene.
 - **The feeling is the subject, not a funny prop** (owner, 2026-12-26, dog Short: "به جای با مزه بودن ... موضوعو از سگ برداری
   بذاری رو اینکه اون برای دل خودش میکشید"): before writing, name the emotional core in one sentence (he painted for himself,
   praise made him serious, perfectionism took the joy). If a cute detail gets more attention than that core, cut the detail.

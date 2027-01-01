@@ -1,12 +1,15 @@
-# Script brief: people-who-prefer-being-single (script_v009, draft)
+# Script brief: people-who-prefer-being-single (script_v010, draft)
 
-1. **Hooks:** see packaging.json. 2. **Chosen:** the good date and the relief (recommended by Claude; owner replied "خوبه" to the pitch).
-3. **Script:** `scripts/script_v009.md` (no visual notes yet, at the owner's request). 4. **Visuals:** the front door click and one breath of light that splits into two colors; the aunt's "Aw."; two boats; Lena and Jess on the phone.
-5. **Transitions:** door -> aunt -> Saturday -> art show -> same relief (twist) -> the question -> the call -> the blue painting -> door again.  
+1. **Hooks:** see packaging.json. 2. **Chosen:** the good date and the relief (the owner liked it from the start).
+3. **Script:** `scripts/script_v010.md`; reading copy with Persian: `responses/script_v010_read.html`.
+   Rewritten because the owner found two stories mixed together (liking single life / running from a hard talk). Only the first one is left.
+4. **Visuals:** the door and the dropped shoulders (three times, same framing); the sticky "aw" label; the ocean train; dinner two, where
+   Lena tells her Saturday and it is drawn around her; two identical apartments seen from the hallway; the "aw" label that falls off.
+5. **Transitions:** relief -> doubt (aunt) -> second date -> "There's nobody else in it" (turn) -> homesick (answer) -> the question to borrow -> home.
 6. **Sound:** soft room tone, door click as a recurring sound, light piano; original or licence-free only.
-7. **Duration:** see the retention report.
-8. **Retention:** gap = "she was right. Mostly."; twist = the same relief with her best friend; payoff = the call and the last door click.
-   No mid-video CTA (the owner removed it in the overthinking video).
+7. **Duration:** about 1,020 words, about 6 minutes at the channel's speed.
+8. **Retention:** gap = what kind of person can't wait to go home; turn = his line at dinner two; payoffs = "homesick", "when you got to the train", the "aw" that doesn't stick.
 9. **Titles:** see packaging.json.
 
-**Open:** search check not run; "long videos only from a winning Short" not decided for this one; Girme et al. (2016) not read directly.
+**Invented for the story:** everyone in it, both dinners, the aunt, the breakup. "Homesick" and the two apartments are our way to put it, not research.
+**Open:** search check not run (5 vidIQ credits, ask first); the date (Adam) needs his own voice, chosen from short samples.
