@@ -54,5 +54,38 @@
   "ctas": [
     "And send this to someone who's heard one \"aw\" too many. Subscribe, and I'll see you in the next one."
   ],
-  "why_it_works": "Hypothesis: many viewers know this relief and rarely say it. Search demand has NOT been checked yet (vidIQ costs credits; waiting for the owner's OK)."
+  "why_it_works": "Hypothesis: many viewers know this relief and rarely say it. 'Being single' has search demand (vidIQ estimate, 2027-01-01).",
+  "search_check": {
+    "keyword": "being single",
+    "monthly_searches": 201043,
+    "competition": 61,
+    "source": "vidIQ keyword research (mode research, seed 'happy being single'), 2027-01-01, 5 credits, approved by the owner",
+    "related": {
+      "single life": [
+        447096,
+        42
+      ],
+      "happy being single": [
+        16447,
+        43
+      ],
+      "single and happy": [
+        13378,
+        39
+      ],
+      "single by choice": [
+        10167,
+        36
+      ],
+      "how to be single": [
+        21712,
+        56
+      ],
+      "single and lonely": [
+        29905,
+        39
+      ]
+    },
+    "note": "vidIQ estimates, [monthly searches, competition]. Top countries for 'being single': US 29%, VN 12%, PK 11%. Searches for 'happy being single' fell 35%. The approved title has no search words on purpose (browse title); the words go into the description and tags."
+  }
 }
