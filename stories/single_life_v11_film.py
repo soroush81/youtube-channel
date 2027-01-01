@@ -553,7 +553,7 @@ def s54(t):
     di = R(0, 0, 400, 300, "#96745a") + E(200, 160, 120, 110, "#fffaf3") + E(200, 160, 84, 76, "#f1e5d3") + steam + R(40, 80, 12, 160, "#dfe7e4", 5) + R(346, 80, 12, 160, "#dfe7e4", 5)
     for i, (v, q, a) in enumerate(((V.V_BED, "Where do you wake up?", 275.5), (ph, "Who do you text?", 276.9), (di, "What's for dinner?", 278.3))):
         lift = -14 * bump(t, a, a + 1.4, .4)
-        dashed = f'<rect x="{110 + 600 * i}" y="230" width="500" height="375" rx="20" fill="none" stroke="#cdbfa9" stroke-width="7" stroke-dasharray="24 16"/>'
+        dashed = f'<rect x="{110 + 600 * i}" y="230" width="500" height="375" rx="20" fill="none" stroke="#cdbfa9" stroke-width="9" stroke-dasharray="24 16" stroke-dashoffset="{-45 * (t - 273.6):.1f}"/>'
         o += op(dashed, lin(t, 273.5 + .2 * i, 273.8 + .2 * i) * (t < a + .1)) + pp(move(card(110 + 600 * i, 230, 500, 375, v, (-2, 1.5, -1)[i], f"q{i}"), 0, lift), t, a, 360 + 600 * i, 420) + op(txt(360 + 600 * i, 730, q, 46, INK), lin(t, a, a + .3))
     return doc(push(o, t, 273.6, 279.8, 1.0, 1.03))
 
