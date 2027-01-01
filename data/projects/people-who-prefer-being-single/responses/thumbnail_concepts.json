@@ -55,6 +55,44 @@
    "line1": "GLAD",
    "line2": "IT'S OVER?",
    "references": []
+  },
+  {
+   "key": "relief_chest",
+   "type": "emotion-driven",
+   "idea": "Drained after hours of being polite; now it is over and she breathes out.",
+   "scene": "In the LEFT half of the frame, a young woman with light tan skin and dark brown hair in a messy bun with a few loose strands falling out, wearing a plain lavender sweater and dark trousers, large in the foreground, seen from the waist up. She is exhausted and only now relaxes: NOT smiling, NOT laughing, no open grin. Eyes gently closed with tired shadows under them, eyebrows slanted up in the middle, lips rounded into a small 'o' as she lets out a long breath, one small sweat drop on her temple, shoulders dropped and slumped. One hand rests flat on her chest. Small in the background at the far left edge, a friendly young man with short red hair and a sage green sweater stands under a warm street lamp and waves goodbye. Dark navy night street. The right half of the frame is an empty plain dark navy night sky, no shelf.",
+   "line1": "GLAD",
+   "line2": "IT'S OVER?",
+   "references": []
+  },
+  {
+   "key": "relief_forehead",
+   "type": "emotion-driven",
+   "idea": "Drained after hours of being polite; now it is over and she breathes out.",
+   "scene": "In the LEFT half of the frame, a young woman with light tan skin and dark brown hair in a messy bun with a few loose strands falling out, wearing a plain lavender sweater and dark trousers, large in the foreground, seen from the waist up. She is exhausted and only now relaxes: NOT smiling, NOT laughing, no open grin. Eyes gently closed with tired shadows under them, eyebrows slanted up in the middle, lips rounded into a small 'o' as she lets out a long breath, one small sweat drop on her temple, shoulders dropped and slumped. The back of one hand wipes her forehead. Small in the background at the far left edge, a friendly young man with short red hair and a sage green sweater stands under a warm street lamp and waves goodbye. Dark navy night street. The right half of the frame is an empty plain dark navy night sky, no shelf.",
+   "line1": "GLAD",
+   "line2": "IT'S OVER?",
+   "references": []
+  },
+  {
+   "key": "relief_slump",
+   "type": "emotion-driven",
+   "idea": "Drained after hours of being polite; now it is over and she breathes out.",
+   "scene": "In the LEFT half of the frame, a young woman with light tan skin and dark brown hair in a messy bun with a few loose strands falling out, wearing a plain lavender sweater and dark trousers, large in the foreground, seen from the waist up. She is drained after hours of being polite: head tipped back, eyes closed, mouth a small round 'o' breathing out a long sigh, a small puff of white breath right in front of her lips, eyebrows slanted up in the middle, tired shadows under her eyes, one sweat drop, arms hanging down limp. NOT smiling, NOT laughing. Small in the background at the far left edge, a friendly young man with short red hair and a sage green sweater stands under a warm street lamp and waves goodbye. Dark navy night street. The right half of the frame is an empty plain dark navy night sky, no shelf.",
+   "line1": "GLAD",
+   "line2": "IT'S OVER?",
+   "references": []
+  },
+  {
+   "key": "relief_edit",
+   "type": "emotion-driven",
+   "idea": "Drained after hours of being polite; now it is over and she breathes out.",
+   "scene": "Keep this picture the same: same woman, same pose, same man, same street lamp, same colours. Change only her face: She is exhausted and only now relaxes: NOT smiling, NOT laughing, no open grin. Eyes gently closed with tired shadows under them, eyebrows slanted up in the middle, lips rounded into a small 'o' as she lets out a long breath, one small sweat drop on her temple, shoulders dropped and slumped.",
+   "line1": "GLAD",
+   "line2": "IT'S OVER?",
+   "references": [
+    "data/projects/people-who-prefer-being-single/thumbnails/ai/glad_street_art_v1_clean.png"
+   ]
   }
  ]
 }

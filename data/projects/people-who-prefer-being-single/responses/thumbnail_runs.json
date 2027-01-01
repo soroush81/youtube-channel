@@ -118,5 +118,65 @@
    "title_area_calm": true
   },
   "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: Everything sits in the LEFT half of the frame; the right half is an empty plain dark navy wall. a young woman with light tan skin and dark brown hair in a messy bun, wearing a plain lavender sweater and dark trousers, large, has just flopped down onto a sage green couch, arms spread wide over the back of the couch, legs stretched out, head back, eyes closed, a huge blissful smile of relief. One high heel shoe flies through the air from her foot, the other lies on the floor beside a dropped bunch of red roses. Dark navy living room at night, warm lamp at the far left edge. Nobody else in the picture. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "relief_chest",
+  "type": "emotion-driven",
+  "art": "data/projects/people-who-prefer-being-single/thumbnails/ai/relief_chest_art_v1.png",
+  "thumb": "data/projects/people-who-prefer-being-single/thumbnails/ai/relief_chest_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.097,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0005,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: In the LEFT half of the frame, a young woman with light tan skin and dark brown hair in a messy bun with a few loose strands falling out, wearing a plain lavender sweater and dark trousers, large in the foreground, seen from the waist up. She is exhausted and only now relaxes: NOT smiling, NOT laughing, no open grin. Eyes gently closed with tired shadows under them, eyebrows slanted up in the middle, lips rounded into a small 'o' as she lets out a long breath, one small sweat drop on her temple, shoulders dropped and slumped. One hand rests flat on her chest. Small in the background at the far left edge, a friendly young man with short red hair and a sage green sweater stands under a warm street lamp and waves goodbye. Dark navy night street. The right half of the frame is an empty plain dark navy night sky, no shelf. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "relief_forehead",
+  "type": "emotion-driven",
+  "art": "data/projects/people-who-prefer-being-single/thumbnails/ai/relief_forehead_art_v1.png",
+  "thumb": "data/projects/people-who-prefer-being-single/thumbnails/ai/relief_forehead_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.098,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0002,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: In the LEFT half of the frame, a young woman with light tan skin and dark brown hair in a messy bun with a few loose strands falling out, wearing a plain lavender sweater and dark trousers, large in the foreground, seen from the waist up. She is exhausted and only now relaxes: NOT smiling, NOT laughing, no open grin. Eyes gently closed with tired shadows under them, eyebrows slanted up in the middle, lips rounded into a small 'o' as she lets out a long breath, one small sweat drop on her temple, shoulders dropped and slumped. The back of one hand wipes her forehead. Small in the background at the far left edge, a friendly young man with short red hair and a sage green sweater stands under a warm street lamp and waves goodbye. Dark navy night street. The right half of the frame is an empty plain dark navy night sky, no shelf. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "relief_slump",
+  "type": "emotion-driven",
+  "art": "data/projects/people-who-prefer-being-single/thumbnails/ai/relief_slump_art_v1.png",
+  "thumb": "data/projects/people-who-prefer-being-single/thumbnails/ai/relief_slump_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.103,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0005,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: In the LEFT half of the frame, a young woman with light tan skin and dark brown hair in a messy bun with a few loose strands falling out, wearing a plain lavender sweater and dark trousers, large in the foreground, seen from the waist up. She is drained after hours of being polite: head tipped back, eyes closed, mouth a small round 'o' breathing out a long sigh, a small puff of white breath right in front of her lips, eyebrows slanted up in the middle, tired shadows under her eyes, one sweat drop, arms hanging down limp. NOT smiling, NOT laughing. Small in the background at the far left edge, a friendly young man with short red hair and a sage green sweater stands under a warm street lamp and waves goodbye. Dark navy night street. The right half of the frame is an empty plain dark navy night sky, no shelf. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "relief_edit",
+  "type": "emotion-driven",
+  "art": "data/projects/people-who-prefer-being-single/thumbnails/ai/relief_edit_art_v1.png",
+  "thumb": "data/projects/people-who-prefer-being-single/thumbnails/ai/relief_edit_thumb_v1.png",
+  "neurons_estimated": 161.67,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.122,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0012,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: Keep this picture the same: same woman, same pose, same man, same street lamp, same colours. Change only her face: She is exhausted and only now relaxes: NOT smiling, NOT laughing, no open grin. Eyes gently closed with tired shadows under them, eyebrows slanted up in the middle, lips rounded into a small 'o' as she lets out a long breath, one small sweat drop on her temple, shoulders dropped and slumped. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
  }
 ]
