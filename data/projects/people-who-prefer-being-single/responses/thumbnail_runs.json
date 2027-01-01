@@ -1,0 +1,77 @@
+[
+ {
+  "key": "character",
+  "type": "character-driven",
+  "art": "data/projects/people-who-prefer-being-single/thumbnails/ai/character_art_v1.png",
+  "thumb": "data/projects/people-who-prefer-being-single/thumbnails/ai/character_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.083,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0002,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: a young woman with light tan skin and dark brown hair in a messy bun, wearing a plain lavender sweater and dark trousers, leans with her back against a closed blue front door, seen from the waist up, large in the left half of the frame. Her eyes are closed, shoulders dropped, a small deeply relieved smile, one hand on her chest. Dark navy hallway at night, a warm lamp glowing at the far left edge. Nobody else in the picture. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "metaphor",
+  "type": "symbolic metaphor",
+  "art": "data/projects/people-who-prefer-being-single/thumbnails/ai/metaphor_art_v1.png",
+  "thumb": "data/projects/people-who-prefer-being-single/thumbnails/ai/metaphor_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.159,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0026,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: a young woman with light tan skin and dark brown hair in a messy bun, wearing a plain lavender sweater and dark trousers, sits smiling peacefully on a big soft couch in the left half of the frame, legs crossed, holding a warm mug. Right beside her on the couch is one clearly EMPTY place lit by a soft round warm light, with a dashed white outline of a person sitting there. Dark navy living room at night, a warm lamp at the far left edge. Nobody else in the picture. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "emotion",
+  "type": "emotion-driven",
+  "art": "data/projects/people-who-prefer-being-single/thumbnails/ai/emotion_art_v1.png",
+  "thumb": "data/projects/people-who-prefer-being-single/thumbnails/ai/emotion_thumb_v1.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.077,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0006,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: Medium close-up, placed in the far LEFT third of the frame only, of a young woman with light tan skin and dark brown hair in a messy bun, wearing a plain lavender sweater and dark trousers, in a dark navy room at night, warm lamp glow on her face. She holds one red rose and looks sideways with one eyebrow raised and a small guilty, relieved half smile. Nobody else in the picture. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "metaphor",
+  "type": "symbolic metaphor",
+  "art": "data/projects/people-who-prefer-being-single/thumbnails/ai/metaphor_art_v2.png",
+  "thumb": "data/projects/people-who-prefer-being-single/thumbnails/ai/metaphor_thumb_v2.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.102,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0007,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: Everything sits in the far LEFT half of the frame; the right half is an empty plain dark navy wall. A small two-seat sage green couch at the left. a young woman with light tan skin and dark brown hair in a messy bun, wearing a plain lavender sweater and dark trousers, sits on its left seat, smiling peacefully and holding a warm mug. Close beside her, on the right seat of the same small couch, is an EMPTY place with a simple glowing white dashed outline of a sitting person. Dark navy living room at night, warm lamp at the far left edge. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ },
+ {
+  "key": "emotion",
+  "type": "emotion-driven",
+  "art": "data/projects/people-who-prefer-being-single/thumbnails/ai/emotion_art_v2.png",
+  "thumb": "data/projects/people-who-prefer-being-single/thumbnails/ai/emotion_thumb_v2.png",
+  "neurons_estimated": 156.3,
+  "checks": {
+   "size_ok": true,
+   "title_area_luminance": 0.085,
+   "title_area_dark": true,
+   "title_area_busyness": 0.0009,
+   "title_area_calm": true
+  },
+  "prompt": "Flat 2D vector cartoon illustration, modern minimalist YouTube thumbnail art, soft flat shapes with gentle shading, no outlines, simple cute character with dark oval eyes with a white highlight, small eyebrows and a tiny mouth, clear readable emotion, smooth clean edges, limited palette of deep navy blue with warm yellow lamp light and one soft accent colour. Not photorealistic, not 3D, not anime, not Pixar. Scene: Medium close-up, placed in the far LEFT third of the frame only, of a young woman with light tan skin and dark brown hair in a messy bun, wearing a plain lavender sweater and dark trousers, in a dark navy room at night, warm lamp glow on her face. She is clearly HAPPY and relieved: a big relaxed smile, cheeks raised, one eyebrow up, looking at the viewer a little guilty, as if sharing a funny secret. She holds one red rose. Not sad. Nobody else in the picture. Composition: the character, the lamp and every object stay in the LEFT 55% of the frame; the RIGHT 45% is a calm, plain, dark navy wall with only a small shelf silhouette near the top right corner, left empty for a title. Absolutely no text, no letters, no words, no numbers, no logos anywhere in the image."
+ }
+]

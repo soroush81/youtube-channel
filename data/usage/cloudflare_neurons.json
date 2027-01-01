@@ -290,5 +290,61 @@
     "seconds": 3.1
    }
   ]
+ },
+ "2027-01-01": {
+  "neurons_estimated": 781.5,
+  "images": 5,
+  "calls": [
+   {
+    "time": "2027-01-01T22:08:19+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/people-who-prefer-being-single/thumbnails/ai/character_art_v1.png",
+    "ok": true,
+    "seconds": 4.9
+   },
+   {
+    "time": "2027-01-01T22:08:25+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/people-who-prefer-being-single/thumbnails/ai/metaphor_art_v1.png",
+    "ok": true,
+    "seconds": 2.8
+   },
+   {
+    "time": "2027-01-01T22:08:30+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/people-who-prefer-being-single/thumbnails/ai/emotion_art_v1.png",
+    "ok": true,
+    "seconds": 3.6
+   },
+   {
+    "time": "2027-01-01T22:08:49+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/people-who-prefer-being-single/thumbnails/ai/metaphor_art_v2.png",
+    "ok": true,
+    "seconds": 3.1
+   },
+   {
+    "time": "2027-01-01T22:08:54+00:00",
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": "1280x720",
+    "inputs": 0,
+    "neurons_estimated": 156.3,
+    "out": "data/projects/people-who-prefer-being-single/thumbnails/ai/emotion_art_v2.png",
+    "ok": true,
+    "seconds": 2.2
+   }
+  ]
  }
 }
