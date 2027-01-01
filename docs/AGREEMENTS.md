@@ -367,3 +367,4 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2027-01-01: same thumbnail, picture v2. Owner: "این بهتر شد ولی میخنده نباید خنده خوشحالی باشه باید نشون بده که اذیت بپذه و الان راحت شده". New face in v3: drained, eyes closed, a long breath out, no smile (`stories/single_life_thumbnail_v2.py`). Waiting for the owner's OK.
 - 2027-01-01: people-who-prefer-being-single thumbnails chosen: MAIN = "GLAD IT'S OVER?" v3 (Lena breathes out), TEST = "WHO'S MISSING?" (owner: "اره خوبه به تظرم").
 - 2027-01-01: people-who-prefer-being-single: no music (owner left it to Claude: "هر جور بهتره به نظرت"; Claude chose none: calm story, the voice is enough). Title stays; "being single" goes into the description and tags.
+- 2027-01-01: people-who-prefer-being-single: final 1080p film made (6:14), final QC PASS, sent as 720p for the last look. NOT final-approved yet.

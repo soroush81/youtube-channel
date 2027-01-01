@@ -766,13 +766,25 @@ F.SHOTS = [(n, a, b, Shot(n)) for (n, a, _), b in zip(SHOTS, [a for _, a, _ in S
 
 def _whole_frame_tiles():
     """At 2x, Chromium drew blurred backgrounds tile by tile and sometimes lost one (black bars for one frame). One tile per frame avoids it."""
-    from playwright.sync_api import BrowserType
+    from playwright.sync_api import BrowserType, Page
     launch = BrowserType.launch
 
     def go(self, *a, **kw):
         kw["args"] = [*(kw.get("args") or []), "--default-tile-width=4096", "--default-tile-height=4096", "--force-gpu-mem-available-mb=2048"]
         return launch(self, *a, **kw)
     BrowserType.launch = go
+    shot = Page.screenshot
+
+    def sure(self, **kw):
+        """Accept a frame only when two drawings in a row are the same."""
+        last = shot(self, **kw)
+        for _ in range(6):
+            new = shot(self, **kw)
+            if new == last:
+                return new
+            last = new
+        raise RuntimeError("the frame is drawn differently every time")
+    Page.screenshot = sure
 
 
 _whole_frame_tiles()
