@@ -28,6 +28,33 @@
    "line1": "GLAD",
    "line2": "IT'S OVER?",
    "references": []
+  },
+  {
+   "key": "glad_door",
+   "type": "emotion-driven",
+   "idea": "The door between them: Adam waves outside, Lena leans on the inside of the door and breathes out.",
+   "scene": "Everything sits in the LEFT half of the frame; the right half is an empty plain dark navy wall. A closed blue front door in side cutaway view stands at the left. On its left side, outside in the night, a friendly young man with short red hair and a sage green sweater stands small, smiling and waving goodbye, holding a small bunch of flowers. On its right side, inside, a young woman with light tan skin and dark brown hair in a messy bun, wearing a plain lavender sweater and dark trousers, large, leans with her back against the door, eyes closed, head tipped back, shoulders dropped, with a huge blissful smile of relief. Warm lamp light on her.",
+   "line1": "GLAD",
+   "line2": "IT'S OVER?",
+   "references": []
+  },
+  {
+   "key": "glad_street",
+   "type": "emotion-driven",
+   "idea": "Lena walks toward us with a huge relieved smile; far behind, Adam still waves.",
+   "scene": "In the LEFT half of the frame, a young woman with light tan skin and dark brown hair in a messy bun, wearing a plain lavender sweater and dark trousers, large in the foreground, seen from the waist up, walks toward the viewer with her back to the man behind her. Her eyes are closed, a huge blissful smile of relief, a small white puff of breath leaves her mouth, one hand wiping her forehead. Small in the background at the far left edge, a friendly young man with short red hair and a sage green sweater stands under a warm street lamp and waves goodbye happily. Dark navy night street. The right half of the frame is an empty plain dark navy sky.",
+   "line1": "GLAD",
+   "line2": "IT'S OVER?",
+   "references": []
+  },
+  {
+   "key": "glad_couch",
+   "type": "emotion-driven",
+   "idea": "Home from the date: nice shoes kicked off, flowers dropped, Lena collapses on her couch in bliss.",
+   "scene": "Everything sits in the LEFT half of the frame; the right half is an empty plain dark navy wall. a young woman with light tan skin and dark brown hair in a messy bun, wearing a plain lavender sweater and dark trousers, large, has just flopped down onto a sage green couch, arms spread wide over the back of the couch, legs stretched out, head back, eyes closed, a huge blissful smile of relief. One high heel shoe flies through the air from her foot, the other lies on the floor beside a dropped bunch of red roses. Dark navy living room at night, warm lamp at the far left edge. Nobody else in the picture.",
+   "line1": "GLAD",
+   "line2": "IT'S OVER?",
+   "references": []
   }
  ]
 }
