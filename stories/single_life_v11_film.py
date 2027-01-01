@@ -764,6 +764,19 @@ class Shot:
 FN = {n: f for n, _, f in SHOTS}
 F.SHOTS = [(n, a, b, Shot(n)) for (n, a, _), b in zip(SHOTS, [a for _, a, _ in SHOTS[1:]] + [END])]
 
+def _whole_frame_tiles():
+    """At 2x, Chromium drew blurred backgrounds tile by tile and sometimes lost one (black bars for one frame). One tile per frame avoids it."""
+    from playwright.sync_api import BrowserType
+    launch = BrowserType.launch
+
+    def go(self, *a, **kw):
+        kw["args"] = [*(kw.get("args") or []), "--default-tile-width=4096", "--default-tile-height=4096", "--force-gpu-mem-available-mb=2048"]
+        return launch(self, *a, **kw)
+    BrowserType.launch = go
+
+
+_whole_frame_tiles()
+
 if __name__ == "__main__":
     if sys.argv[1] == "sheet":
         F.sheet(sys.argv[2], sys.argv[3:])
