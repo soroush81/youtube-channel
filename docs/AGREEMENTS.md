@@ -356,3 +356,5 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2027-01-01: people-who-prefer-being-single: owner said yes ("اره") to Claude's edits after an outside review: friendship study out, clearer two apartments, "maybe her aunt had a point", "ten different groups", new title "Why You Feel Relieved When a Good Date Ends". Done as script v011; the full script is NOT approved yet, no recording.
 - 2027-01-01: people-who-prefer-being-single: owner approved script v011 and the title "Why You Feel Relieved When a Good Date Ends" ("خوبه"). Next: owner picks a voice for Adam; recording (~2,650 credits) not approved yet.
 - 2027-01-01: people-who-prefer-being-single: owner chose voice 4 (Ryan) for Adam ("۴"). Voice samples approved before ("اوکی"), about 238 credits. Full recording not confirmed yet.
+- 2027-01-01: people-who-prefer-being-single: owner approved the full recording of v011 (~2,640 credits): "اره، ضبط کامل رو شروع کن".
+- 2027-01-01: people-who-prefer-being-single: v011 recorded (tempo 1.15; fast sentences slowed one by one for free). Waiting for the owner to listen; no storyboard yet.

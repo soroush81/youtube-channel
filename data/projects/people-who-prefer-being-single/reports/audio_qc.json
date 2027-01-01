@@ -1,14 +1,14 @@
 {
   "file": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/audio/narration.wav",
-  "checked_at": "2026-12-31T22:21:07+00:00",
-  "duration_s": 404.535,
+  "checked_at": "2027-01-01T15:33:14+00:00",
+  "duration_s": 372.561,
   "sample_rate": 44100,
   "channels": 1,
-  "peak_dbfs": -1.49307,
-  "rms_dbfs": -17.056032,
-  "integrated_lufs": -16.11,
+  "peak_dbfs": -1.491496,
+  "rms_dbfs": -17.016253,
+  "integrated_lufs": -16.18,
   "true_peak_dbtp": -1.49,
-  "loudness_range_lu": 4.6,
+  "loudness_range_lu": 4.3,
   "leading_silence_s": 0.0,
   "trailing_silence_s": 0.0,
   "internal_silences": [
@@ -44,817 +44,727 @@
     },
     {
       "start": 14.5684,
-      "end": 15.0612,
-      "duration": 0.492834
+      "end": 15.0619,
+      "duration": 0.493447
     },
     {
-      "start": 16.2832,
-      "end": 16.7481,
-      "duration": 0.464921
+      "start": 18.0533,
+      "end": 18.4318,
+      "duration": 0.378526
     },
     {
-      "start": 18.3655,
-      "end": 18.9334,
-      "duration": 0.567846
+      "start": 19.6141,
+      "end": 20.1229,
+      "duration": 0.508753
     },
     {
-      "start": 20.302,
-      "end": 20.9777,
-      "duration": 0.675624
+      "start": 21.4398,
+      "end": 22.4697,
+      "duration": 1.02991
     },
     {
-      "start": 22.1778,
-      "end": 22.6526,
-      "duration": 0.474807
+      "start": 23.7264,
+      "end": 24.6054,
+      "duration": 0.879025
     },
     {
-      "start": 23.905,
-      "end": 24.7125,
-      "duration": 0.807506
+      "start": 29.1898,
+      "end": 29.7012,
+      "duration": 0.511383
     },
     {
-      "start": 25.6576,
-      "end": 26.183,
-      "duration": 0.525397
+      "start": 32.4273,
+      "end": 33.0473,
+      "duration": 0.62
     },
     {
-      "start": 28.0894,
-      "end": 28.5791,
-      "duration": 0.489683
+      "start": 34.9657,
+      "end": 35.5079,
+      "duration": 0.542222
     },
     {
-      "start": 29.2936,
-      "end": 30.03,
-      "duration": 0.736417
+      "start": 37.3056,
+      "end": 37.7782,
+      "duration": 0.472608
     },
     {
-      "start": 32.9346,
-      "end": 33.5572,
-      "duration": 0.622608
+      "start": 39.4559,
+      "end": 40.2985,
+      "duration": 0.842653
     },
     {
-      "start": 34.2471,
-      "end": 34.6827,
-      "duration": 0.435601
+      "start": 40.8779,
+      "end": 41.6054,
+      "duration": 0.727506
     },
     {
-      "start": 36.0137,
-      "end": 36.5729,
-      "duration": 0.559184
+      "start": 42.7896,
+      "end": 43.4156,
+      "duration": 0.626032
     },
     {
-      "start": 38.8446,
-      "end": 39.4706,
-      "duration": 0.626009
+      "start": 45.0812,
+      "end": 45.8488,
+      "duration": 0.767642
     },
     {
-      "start": 42.1278,
-      "end": 42.6505,
-      "duration": 0.522608
+      "start": 47.1379,
+      "end": 47.7166,
+      "duration": 0.578685
     },
     {
-      "start": 47.7019,
-      "end": 48.5283,
-      "duration": 0.826372
+      "start": 48.9645,
+      "end": 49.5002,
+      "duration": 0.535646
     },
     {
-      "start": 49.6336,
-      "end": 50.1006,
-      "duration": 0.467052
+      "start": 51.4272,
+      "end": 52.454,
+      "duration": 1.02685
     },
     {
-      "start": 52.3222,
-      "end": 53.4183,
-      "duration": 1.09605
+      "start": 56.1039,
+      "end": 56.4951,
+      "duration": 0.391134
     },
     {
-      "start": 59.066,
-      "end": 59.8649,
-      "duration": 0.798912
+      "start": 58.3538,
+      "end": 59.0394,
+      "duration": 0.685556
     },
     {
-      "start": 61.3503,
-      "end": 62.2626,
-      "duration": 0.912222
+      "start": 60.4624,
+      "end": 61.018,
+      "duration": 0.555601
     },
     {
-      "start": 64.1681,
-      "end": 64.8146,
-      "duration": 0.64644
+      "start": 61.9221,
+      "end": 62.4137,
+      "duration": 0.491542
     },
     {
-      "start": 67.6887,
-      "end": 68.2019,
-      "duration": 0.513175
+      "start": 62.7134,
+      "end": 63.1603,
+      "duration": 0.446825
     },
     {
-      "start": 68.9451,
-      "end": 69.8317,
-      "duration": 0.886553
+      "start": 65.5774,
+      "end": 66.2166,
+      "duration": 0.639252
     },
     {
-      "start": 70.9457,
-      "end": 71.5885,
-      "duration": 0.642789
+      "start": 68.7803,
+      "end": 69.1546,
+      "duration": 0.374331
     },
     {
-      "start": 72.3,
-      "end": 73.0726,
-      "duration": 0.772608
+      "start": 69.9214,
+      "end": 70.5786,
+      "duration": 0.657234
     },
     {
-      "start": 75.8396,
-      "end": 76.4569,
-      "duration": 0.617324
+      "start": 71.0928,
+      "end": 71.5641,
+      "duration": 0.471315
     },
     {
-      "start": 79.2605,
-      "end": 80.0738,
-      "duration": 0.813356
+      "start": 73.8664,
+      "end": 74.86,
+      "duration": 0.993628
     },
     {
-      "start": 81.6975,
-      "end": 82.3484,
-      "duration": 0.650907
+      "start": 75.8169,
+      "end": 76.19,
+      "duration": 0.373084
     },
     {
-      "start": 85.7173,
-      "end": 86.2391,
-      "duration": 0.521746
+      "start": 77.1387,
+      "end": 77.8719,
+      "duration": 0.733175
     },
     {
-      "start": 89.3736,
-      "end": 89.9819,
-      "duration": 0.608299
+      "start": 79.8236,
+      "end": 80.39,
+      "duration": 0.566327
     },
     {
-      "start": 92.0711,
-      "end": 92.5939,
-      "duration": 0.522744
+      "start": 81.1664,
+      "end": 82.1315,
+      "duration": 0.96517
     },
     {
-      "start": 93.9076,
-      "end": 94.5109,
-      "duration": 0.603311
+      "start": 83.1735,
+      "end": 83.8824,
+      "duration": 0.708866
     },
     {
-      "start": 98.0769,
-      "end": 98.9798,
-      "duration": 0.902925
+      "start": 84.5535,
+      "end": 85.1476,
+      "duration": 0.594059
     },
     {
-      "start": 101.169,
-      "end": 101.673,
-      "duration": 0.503923
+      "start": 88.321,
+      "end": 89.6629,
+      "duration": 1.3419
     },
     {
-      "start": 104.266,
-      "end": 104.876,
-      "duration": 0.610204
+      "start": 92.3656,
+      "end": 92.7854,
+      "duration": 0.419773
     },
     {
-      "start": 106.083,
-      "end": 107.174,
-      "duration": 1.0912
+      "start": 93.9403,
+      "end": 94.3885,
+      "duration": 0.448163
     },
     {
-      "start": 108.494,
-      "end": 109.009,
-      "duration": 0.514875
+      "start": 99.6295,
+      "end": 100.41,
+      "duration": 0.780703
     },
     {
-      "start": 110.049,
-      "end": 110.583,
-      "duration": 0.534785
+      "start": 102.036,
+      "end": 102.637,
+      "duration": 0.60127
     },
     {
-      "start": 117.267,
-      "end": 117.667,
-      "duration": 0.399751
+      "start": 103.869,
+      "end": 104.407,
+      "duration": 0.537846
     },
     {
-      "start": 118.219,
-      "end": 118.859,
-      "duration": 0.639569
+      "start": 105.985,
+      "end": 106.769,
+      "duration": 0.783583
     },
     {
-      "start": 120.805,
-      "end": 121.639,
-      "duration": 0.833991
+      "start": 108.602,
+      "end": 109.563,
+      "duration": 0.960839
     },
     {
-      "start": 124.227,
-      "end": 124.99,
-      "duration": 0.76322
+      "start": 112.742,
+      "end": 113.323,
+      "duration": 0.581451
     },
     {
-      "start": 126.337,
-      "end": 127.023,
-      "duration": 0.686349
+      "start": 114.386,
+      "end": 115.15,
+      "duration": 0.7639
     },
     {
-      "start": 128.376,
-      "end": 128.975,
-      "duration": 0.599365
+      "start": 117.456,
+      "end": 118.2,
+      "duration": 0.744014
     },
     {
-      "start": 131.183,
-      "end": 131.907,
-      "duration": 0.724195
+      "start": 120.913,
+      "end": 121.448,
+      "duration": 0.534966
     },
     {
-      "start": 132.902,
-      "end": 133.712,
-      "duration": 0.810159
+      "start": 123.617,
+      "end": 124.554,
+      "duration": 0.937098
     },
     {
-      "start": 136.821,
-      "end": 137.268,
-      "duration": 0.44678
+      "start": 125.373,
+      "end": 125.92,
+      "duration": 0.546803
     },
     {
-      "start": 137.926,
-      "end": 138.499,
-      "duration": 0.573424
+      "start": 133.683,
+      "end": 134.261,
+      "duration": 0.578254
     },
     {
-      "start": 139.418,
-      "end": 140.51,
-      "duration": 1.09202
+      "start": 135.332,
+      "end": 135.796,
+      "duration": 0.464354
     },
     {
-      "start": 141.315,
-      "end": 142.005,
-      "duration": 0.690113
+      "start": 136.873,
+      "end": 137.354,
+      "duration": 0.481587
     },
     {
-      "start": 143.754,
-      "end": 144.122,
-      "duration": 0.36839
+      "start": 137.865,
+      "end": 138.256,
+      "duration": 0.391338
     },
     {
-      "start": 144.562,
-      "end": 145.111,
-      "duration": 0.548957
+      "start": 140.599,
+      "end": 140.999,
+      "duration": 0.399977
     },
     {
-      "start": 146.506,
-      "end": 147.052,
-      "duration": 0.545805
+      "start": 142.138,
+      "end": 142.626,
+      "duration": 0.488118
     },
     {
-      "start": 147.863,
-      "end": 148.438,
-      "duration": 0.575079
+      "start": 144.876,
+      "end": 145.515,
+      "duration": 0.639819
     },
     {
-      "start": 150.608,
-      "end": 151.02,
-      "duration": 0.411247
+      "start": 148.8,
+      "end": 149.373,
+      "duration": 0.572902
     },
     {
-      "start": 152.37,
-      "end": 153.32,
-      "duration": 0.949841
+      "start": 154.681,
+      "end": 156.437,
+      "duration": 1.75637
     },
     {
-      "start": 154.38,
-      "end": 155.312,
-      "duration": 0.932154
+      "start": 158.261,
+      "end": 158.857,
+      "duration": 0.595964
     },
     {
-      "start": 156.16,
-      "end": 156.728,
-      "duration": 0.567823
-    },
-    {
-      "start": 158.421,
-      "end": 159.054,
-      "duration": 0.633107
-    },
-    {
-      "start": 159.93,
-      "end": 160.371,
-      "duration": 0.441224
-    },
-    {
-      "start": 160.865,
-      "end": 161.317,
-      "duration": 0.452109
-    },
-    {
-      "start": 161.995,
-      "end": 162.46,
-      "duration": 0.464717
+      "start": 160.354,
+      "end": 160.985,
+      "duration": 0.631565
     },
     {
       "start": 163.05,
-      "end": 163.77,
-      "duration": 0.720249
+      "end": 163.59,
+      "duration": 0.540272
     },
     {
-      "start": 164.921,
-      "end": 165.476,
-      "duration": 0.55542
+      "start": 167.529,
+      "end": 168.068,
+      "duration": 0.538957
     },
     {
-      "start": 169.534,
-      "end": 170.081,
-      "duration": 0.546576
+      "start": 170.071,
+      "end": 170.588,
+      "duration": 0.517143
     },
     {
-      "start": 171.255,
-      "end": 171.996,
-      "duration": 0.740159
+      "start": 171.583,
+      "end": 172.05,
+      "duration": 0.466327
     },
     {
-      "start": 172.511,
-      "end": 174.27,
-      "duration": 1.7581
+      "start": 172.757,
+      "end": 173.584,
+      "duration": 0.826893
     },
     {
-      "start": 175.392,
-      "end": 175.927,
-      "duration": 0.535057
+      "start": 174.304,
+      "end": 174.831,
+      "duration": 0.526667
     },
     {
-      "start": 177.517,
-      "end": 178.049,
-      "duration": 0.531837
+      "start": 176.217,
+      "end": 177.418,
+      "duration": 1.20084
     },
     {
-      "start": 180.514,
-      "end": 181.511,
+      "start": 178.578,
+      "end": 179.465,
+      "duration": 0.886871
+    },
+    {
+      "start": 180.459,
+      "end": 181.394,
+      "duration": 0.935238
+    },
+    {
+      "start": 181.912,
+      "end": 182.325,
+      "duration": 0.412653
+    },
+    {
+      "start": 183.273,
+      "end": 183.783,
+      "duration": 0.510113
+    },
+    {
+      "start": 186.75,
+      "end": 187.234,
+      "duration": 0.48356
+    },
+    {
+      "start": 188.12,
+      "end": 188.658,
+      "duration": 0.537392
+    },
+    {
+      "start": 190.237,
+      "end": 190.829,
+      "duration": 0.592313
+    },
+    {
+      "start": 191.598,
+      "end": 192.238,
+      "duration": 0.640431
+    },
+    {
+      "start": 194.692,
+      "end": 195.186,
+      "duration": 0.494127
+    },
+    {
+      "start": 197.493,
+      "end": 198.531,
+      "duration": 1.03757
+    },
+    {
+      "start": 200.448,
+      "end": 200.847,
+      "duration": 0.399093
+    },
+    {
+      "start": 202.028,
+      "end": 202.686,
+      "duration": 0.657506
+    },
+    {
+      "start": 203.942,
+      "end": 204.326,
+      "duration": 0.383719
+    },
+    {
+      "start": 206.684,
+      "end": 207.201,
+      "duration": 0.516531
+    },
+    {
+      "start": 208.175,
+      "end": 208.55,
+      "duration": 0.375057
+    },
+    {
+      "start": 209.778,
+      "end": 210.407,
+      "duration": 0.628889
+    },
+    {
+      "start": 213.039,
+      "end": 213.458,
+      "duration": 0.418707
+    },
+    {
+      "start": 215.001,
+      "end": 215.508,
+      "duration": 0.507029
+    },
+    {
+      "start": 216.876,
+      "end": 217.314,
+      "duration": 0.437687
+    },
+    {
+      "start": 219.765,
+      "end": 220.596,
+      "duration": 0.830431
+    },
+    {
+      "start": 223.207,
+      "end": 223.889,
+      "duration": 0.681542
+    },
+    {
+      "start": 224.408,
+      "end": 224.865,
+      "duration": 0.456803
+    },
+    {
+      "start": 226.037,
+      "end": 227.035,
       "duration": 0.997438
     },
     {
-      "start": 183.998,
-      "end": 184.448,
-      "duration": 0.450499
+      "start": 229.212,
+      "end": 229.763,
+      "duration": 0.550295
     },
     {
-      "start": 185.017,
-      "end": 185.49,
-      "duration": 0.473515
+      "start": 231.52,
+      "end": 232.198,
+      "duration": 0.678277
     },
     {
-      "start": 186.875,
-      "end": 187.564,
-      "duration": 0.689093
+      "start": 233.988,
+      "end": 235.122,
+      "duration": 1.13385
     },
     {
-      "start": 187.893,
-      "end": 188.512,
-      "duration": 0.619773
+      "start": 236.602,
+      "end": 237.199,
+      "duration": 0.596893
     },
     {
-      "start": 191.181,
-      "end": 191.994,
-      "duration": 0.813107
+      "start": 239.074,
+      "end": 239.598,
+      "duration": 0.524603
     },
     {
-      "start": 195.833,
-      "end": 196.728,
-      "duration": 0.895125
+      "start": 241.459,
+      "end": 241.893,
+      "duration": 0.434354
     },
     {
-      "start": 197.962,
-      "end": 198.673,
-      "duration": 0.711338
+      "start": 242.48,
+      "end": 243.188,
+      "duration": 0.707256
     },
     {
-      "start": 199.713,
-      "end": 200.411,
-      "duration": 0.697755
+      "start": 248.793,
+      "end": 249.36,
+      "duration": 0.567438
     },
     {
-      "start": 202.662,
-      "end": 203.213,
-      "duration": 0.551315
+      "start": 251.157,
+      "end": 251.704,
+      "duration": 0.547574
     },
     {
-      "start": 204.945,
-      "end": 205.317,
-      "duration": 0.371066
+      "start": 253.775,
+      "end": 254.286,
+      "duration": 0.511247
     },
     {
-      "start": 207.022,
-      "end": 207.541,
-      "duration": 0.518753
+      "start": 256.244,
+      "end": 256.863,
+      "duration": 0.619116
     },
     {
-      "start": 209.897,
-      "end": 210.739,
-      "duration": 0.84229
+      "start": 258.792,
+      "end": 259.649,
+      "duration": 0.857211
     },
     {
-      "start": 212.829,
-      "end": 213.451,
-      "duration": 0.621565
+      "start": 261.998,
+      "end": 262.461,
+      "duration": 0.462971
     },
     {
-      "start": 215.096,
-      "end": 215.662,
-      "duration": 0.565238
+      "start": 263.484,
+      "end": 263.944,
+      "duration": 0.459184
     },
     {
-      "start": 218.51,
-      "end": 218.979,
-      "duration": 0.469025
+      "start": 266.069,
+      "end": 266.972,
+      "duration": 0.902993
     },
     {
-      "start": 222.062,
-      "end": 222.498,
-      "duration": 0.435578
+      "start": 269.055,
+      "end": 269.567,
+      "duration": 0.512177
     },
     {
-      "start": 225.651,
-      "end": 226.437,
-      "duration": 0.785737
+      "start": 273.288,
+      "end": 274.238,
+      "duration": 0.950771
     },
     {
-      "start": 228.004,
-      "end": 228.806,
-      "duration": 0.801905
+      "start": 275.173,
+      "end": 275.979,
+      "duration": 0.806259
     },
     {
-      "start": 230.006,
-      "end": 230.979,
-      "duration": 0.973175
+      "start": 276.827,
+      "end": 277.465,
+      "duration": 0.638277
     },
     {
-      "start": 232.429,
-      "end": 233.291,
-      "duration": 0.861769
+      "start": 278.29,
+      "end": 278.954,
+      "duration": 0.664603
     },
     {
-      "start": 233.977,
-      "end": 234.356,
-      "duration": 0.378957
+      "start": 279.604,
+      "end": 280.526,
+      "duration": 0.922358
     },
     {
-      "start": 234.926,
-      "end": 235.425,
-      "duration": 0.499478
+      "start": 281.472,
+      "end": 282.296,
+      "duration": 0.824376
     },
     {
-      "start": 236.208,
-      "end": 237.413,
-      "duration": 1.20494
+      "start": 283.472,
+      "end": 284.148,
+      "duration": 0.676009
     },
     {
-      "start": 238.246,
-      "end": 239.415,
-      "duration": 1.16871
+      "start": 285.915,
+      "end": 286.47,
+      "duration": 0.555057
     },
     {
-      "start": 241.329,
-      "end": 241.808,
-      "duration": 0.479592
+      "start": 286.794,
+      "end": 287.331,
+      "duration": 0.536553
     },
     {
-      "start": 243.531,
-      "end": 244.498,
-      "duration": 0.966893
+      "start": 289.84,
+      "end": 290.624,
+      "duration": 0.784082
     },
     {
-      "start": 245.495,
-      "end": 245.913,
-      "duration": 0.418481
+      "start": 292.876,
+      "end": 293.539,
+      "duration": 0.662834
     },
     {
-      "start": 246.61,
-      "end": 246.989,
-      "duration": 0.378254
+      "start": 294.353,
+      "end": 295.011,
+      "duration": 0.658277
     },
     {
-      "start": 248.188,
-      "end": 248.695,
-      "duration": 0.507052
+      "start": 297.218,
+      "end": 298.017,
+      "duration": 0.798685
     },
     {
-      "start": 249.703,
-      "end": 250.557,
-      "duration": 0.853968
+      "start": 298.874,
+      "end": 299.262,
+      "duration": 0.387574
     },
     {
-      "start": 251.691,
-      "end": 252.181,
-      "duration": 0.490794
+      "start": 300.221,
+      "end": 300.725,
+      "duration": 0.503492
     },
     {
-      "start": 252.616,
-      "end": 253.385,
-      "duration": 0.769615
+      "start": 302.503,
+      "end": 302.988,
+      "duration": 0.485215
     },
     {
-      "start": 255.694,
-      "end": 256.656,
-      "duration": 0.961497
+      "start": 304.858,
+      "end": 305.394,
+      "duration": 0.536259
     },
     {
-      "start": 257.669,
-      "end": 258.7,
-      "duration": 1.03086
+      "start": 312.242,
+      "end": 312.784,
+      "duration": 0.541497
     },
     {
-      "start": 259.438,
-      "end": 260.167,
-      "duration": 0.728141
+      "start": 319.084,
+      "end": 319.633,
+      "duration": 0.549138
     },
     {
-      "start": 262.044,
-      "end": 262.583,
-      "duration": 0.539501
+      "start": 321.141,
+      "end": 321.928,
+      "duration": 0.787166
     },
     {
-      "start": 263.4,
-      "end": 264.398,
-      "duration": 0.997551
+      "start": 323.285,
+      "end": 323.919,
+      "duration": 0.6339
     },
     {
-      "start": 266.533,
-      "end": 267.71,
-      "duration": 1.17705
+      "start": 326.176,
+      "end": 326.57,
+      "duration": 0.393991
     },
     {
-      "start": 269.407,
-      "end": 269.902,
-      "duration": 0.494626
+      "start": 331.931,
+      "end": 332.971,
+      "duration": 1.04002
     },
     {
-      "start": 270.611,
-      "end": 271.184,
-      "duration": 0.573152
+      "start": 333.595,
+      "end": 334.072,
+      "duration": 0.476984
     },
     {
-      "start": 271.557,
-      "end": 271.918,
-      "duration": 0.361088
+      "start": 335.755,
+      "end": 337.529,
+      "duration": 1.77454
     },
     {
-      "start": 276.211,
-      "end": 276.729,
-      "duration": 0.518027
+      "start": 338.064,
+      "end": 338.684,
+      "duration": 0.619909
     },
     {
-      "start": 278.008,
-      "end": 279.552,
-      "duration": 1.54372
+      "start": 341.785,
+      "end": 342.735,
+      "duration": 0.949909
     },
     {
-      "start": 282.026,
-      "end": 282.458,
-      "duration": 0.43229
+      "start": 343.23,
+      "end": 344.241,
+      "duration": 1.01043
     },
     {
-      "start": 283.101,
-      "end": 284.502,
-      "duration": 1.40063
+      "start": 344.771,
+      "end": 345.553,
+      "duration": 0.781905
     },
     {
-      "start": 286.021,
-      "end": 286.613,
-      "duration": 0.592268
+      "start": 347.074,
+      "end": 347.587,
+      "duration": 0.513265
     },
     {
-      "start": 292.118,
-      "end": 292.699,
-      "duration": 0.580748
+      "start": 348.128,
+      "end": 348.58,
+      "duration": 0.451973
     },
     {
-      "start": 293.843,
-      "end": 294.308,
-      "duration": 0.465147
+      "start": 349.756,
+      "end": 350.482,
+      "duration": 0.726395
     },
     {
-      "start": 297.798,
-      "end": 298.185,
-      "duration": 0.386644
+      "start": 351.39,
+      "end": 352.194,
+      "duration": 0.803696
     },
     {
-      "start": 301.819,
-      "end": 302.473,
-      "duration": 0.654059
+      "start": 352.795,
+      "end": 353.185,
+      "duration": 0.389274
     },
     {
-      "start": 303.189,
-      "end": 304.536,
-      "duration": 1.34719
+      "start": 353.83,
+      "end": 354.374,
+      "duration": 0.544535
     },
     {
-      "start": 305.014,
-      "end": 305.521,
-      "duration": 0.507642
+      "start": 355.688,
+      "end": 356.562,
+      "duration": 0.8739
     },
     {
-      "start": 306.254,
-      "end": 306.8,
-      "duration": 0.546122
+      "start": 358.211,
+      "end": 359.175,
+      "duration": 0.963469
     },
     {
-      "start": 307.791,
-      "end": 308.399,
-      "duration": 0.608277
+      "start": 359.699,
+      "end": 361.438,
+      "duration": 1.73927
     },
     {
-      "start": 310.511,
-      "end": 311.045,
-      "duration": 0.533741
+      "start": 365.049,
+      "end": 365.67,
+      "duration": 0.620816
     },
     {
-      "start": 313.593,
-      "end": 314.21,
-      "duration": 0.616893
+      "start": 366.114,
+      "end": 366.683,
+      "duration": 0.569161
     },
     {
-      "start": 316.677,
-      "end": 317.214,
-      "duration": 0.536803
-    },
-    {
-      "start": 319.079,
-      "end": 319.585,
-      "duration": 0.506009
-    },
-    {
-      "start": 321.2,
-      "end": 322.115,
-      "duration": 0.914104
-    },
-    {
-      "start": 323.531,
-      "end": 324.135,
-      "duration": 0.604739
-    },
-    {
-      "start": 325.719,
-      "end": 326.568,
-      "duration": 0.849456
-    },
-    {
-      "start": 327.908,
-      "end": 328.714,
-      "duration": 0.806621
-    },
-    {
-      "start": 331.485,
-      "end": 332.029,
-      "duration": 0.54449
-    },
-    {
-      "start": 333.041,
-      "end": 333.918,
-      "duration": 0.876689
-    },
-    {
-      "start": 334.997,
-      "end": 335.509,
-      "duration": 0.512358
-    },
-    {
-      "start": 338.387,
-      "end": 338.901,
-      "duration": 0.514603
-    },
-    {
-      "start": 340.999,
-      "end": 341.549,
-      "duration": 0.550522
-    },
-    {
-      "start": 344.063,
-      "end": 344.776,
-      "duration": 0.713061
-    },
-    {
-      "start": 346.335,
-      "end": 346.901,
-      "duration": 0.566599
-    },
-    {
-      "start": 348.473,
-      "end": 349.098,
-      "duration": 0.624966
-    },
-    {
-      "start": 349.923,
-      "end": 350.514,
-      "duration": 0.591111
-    },
-    {
-      "start": 352.159,
-      "end": 352.651,
-      "duration": 0.492472
-    },
-    {
-      "start": 354.048,
-      "end": 354.629,
-      "duration": 0.580998
-    },
-    {
-      "start": 358.108,
-      "end": 358.558,
-      "duration": 0.449909
-    },
-    {
-      "start": 360.809,
-      "end": 361.383,
-      "duration": 0.57458
-    },
-    {
-      "start": 362.648,
-      "end": 364.14,
-      "duration": 1.49172
-    },
-    {
-      "start": 365.813,
-      "end": 366.339,
-      "duration": 0.526689
-    },
-    {
-      "start": 368.724,
-      "end": 369.588,
-      "duration": 0.863515
-    },
-    {
-      "start": 371.787,
-      "end": 372.558,
-      "duration": 0.77102
-    },
-    {
-      "start": 374.374,
-      "end": 375.187,
-      "duration": 0.812404
-    },
-    {
-      "start": 377.941,
-      "end": 378.46,
-      "duration": 0.518073
-    },
-    {
-      "start": 379.33,
-      "end": 379.87,
-      "duration": 0.540136
-    },
-    {
-      "start": 381.084,
-      "end": 382.003,
-      "duration": 0.919138
-    },
-    {
-      "start": 383.018,
-      "end": 383.948,
-      "duration": 0.929615
-    },
-    {
-      "start": 384.655,
-      "end": 385.208,
-      "duration": 0.553583
-    },
-    {
-      "start": 385.969,
-      "end": 386.725,
-      "duration": 0.756531
-    },
-    {
-      "start": 387.488,
-      "end": 388.274,
-      "duration": 0.785556
-    },
-    {
-      "start": 389.134,
-      "end": 390.178,
-      "duration": 1.04447
-    },
-    {
-      "start": 390.78,
-      "end": 392.544,
-      "duration": 1.7644
-    },
-    {
-      "start": 393.674,
-      "end": 394.165,
-      "duration": 0.491202
-    },
-    {
-      "start": 395.572,
-      "end": 396.024,
-      "duration": 0.452222
-    },
-    {
-      "start": 397.594,
-      "end": 398.563,
-      "duration": 0.96898
-    },
-    {
-      "start": 401.691,
-      "end": 402.414,
-      "duration": 0.722721
+      "start": 369.736,
+      "end": 370.511,
+      "duration": 0.775306
     }
   ],
-  "words": 1146,
-  "words_per_minute": 170.0,
+  "words": 1001,
+  "words_per_minute": 161.2,
   "passed": true,
   "issues": []
 }

@@ -24,7 +24,7 @@
     "created_at": "2026-12-31T00:00:00+00:00",
     "similar_to": []
   },
-  "stage": "SCRIPT_APPROVED",
+  "stage": "AUDIO_QC",
   "created_at": "2026-12-31T21:25:00+00:00",
   "history": [
     {
@@ -265,10 +265,34 @@
       "stage": "SCRIPT_APPROVED",
       "event": "approved by Channel owner (approved in chat)",
       "script": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v011.md"
+    },
+    {
+      "ts": "2027-01-01T15:31:10+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 364.447
+    },
+    {
+      "ts": "2027-01-01T15:31:40+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 356.085
+    },
+    {
+      "ts": "2027-01-01T15:32:44+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 373.048
+    },
+    {
+      "ts": "2027-01-01T15:33:14+00:00",
+      "stage": "AUDIO_QC",
+      "event": "PASS",
+      "duration": 372.561
     }
   ],
   "narration_tempo": 1.15,
-  "segment_tempos": {
+  "segment_tempos_v009": {
     "6": 1.05,
     "9": 1.01,
     "24": 0.98,
@@ -285,5 +309,6 @@
     "40": 1.1,
     "41": 0.98,
     "45": 1.01
-  }
+  },
+  "segment_tempos": {}
 }
