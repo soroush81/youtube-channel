@@ -1,6 +1,6 @@
 # Storyboard v3: "Why You Feel Relieved When a Good Date Ends"
 
-Status: **DRAFT, waiting for the owner.** Still frames only. Nothing is animated until the owner approves.
+Status: **APPROVED by the channel owner in chat, 2027-01-01 ("بساز").** Animation: `stories/single_life_v11_film.py`.
 
 For script v011 and its recording (6:13). 77 pictures: 63 new, 14 reused from the first version.
 Drawn by `stories/single_life_v11.py`. Sheets: `exports/previews/people-who-prefer-being-single_storyboard_v3_1.png` to `_7.png`.

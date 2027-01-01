@@ -359,3 +359,4 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2027-01-01: people-who-prefer-being-single: owner approved the full recording of v011 (~2,640 credits): "اره، ضبط کامل رو شروع کن".
 - 2027-01-01: people-who-prefer-being-single: v011 recorded (tempo 1.15; fast sentences slowed one by one for free). Waiting for the owner to listen; no storyboard yet.
 - 2027-01-01: people-who-prefer-being-single: asked "if the voice is OK, shall I build the new storyboard?", the owner answered "بساز": recording v011 accepted, storyboard go-ahead. Storyboard v3 (77 still frames, `responses/storyboard_v3.md`) drawn; NOT approved yet. Nothing is animated until the owner approves it.
+- 2027-01-01: people-who-prefer-being-single: owner approved storyboard v3 and the animation of the whole video ("بساز"). Work in `stories/single_life_v11_film.py`; a draft goes to the owner for review first.
