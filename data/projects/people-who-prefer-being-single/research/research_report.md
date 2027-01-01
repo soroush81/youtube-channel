@@ -1,6 +1,6 @@
 # Research Report — people-who-prefer-being-single
 
-Updated: 2027-01-01T08:25:48+00:00
+Updated: 2027-01-01T08:36:33+00:00
 
 | ID | Claim | Source | Evidence | Verified |
 |---|---|---|---|---|
@@ -11,4 +11,4 @@ Updated: 2027-01-01T08:25:48+00:00
 
 ## Validation
 
-- **minor** ¶20: mentions research; confirm it is framed as interpretation — “Researchers did ask.”
+- **minor** ¶20: mentions research; confirm it is framed as interpretation — “Researchers did ask, in ten different groups.”

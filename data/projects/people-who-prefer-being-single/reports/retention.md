@@ -1,11 +1,11 @@
-# Retention check: Why You Feel Relieved When the Date Is Over
+# Retention check: Why You Feel Relieved When a Good Date Ends
 
 Result: **2 warning(s)** (warnings only; timings estimated at 176 wpm)
 
-- Estimated length: 5.9 min
+- Estimated length: 5.8 min
 - Hook: 18 words
 - Central question starts at: 0:06
-- Longest research run: 34 words
+- Longest research run: 40 words
 
 ## Items
 - warning [plant] No specific promise in the first ~0:40 (e.g. 'by the end, you'll hear...', 'one word kept showing up. We'll get to it.'). Owner rule: plant something the viewer wants to see, then pay it off.

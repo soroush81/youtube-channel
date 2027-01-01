@@ -1,9 +1,9 @@
-# English Quality Report — Why You Feel Relieved When the Date Is Over
+# English Quality Report — Why You Feel Relieved When a Good Date Ends
 
 - **Status:** `AWAITING_EDITOR_REVIEW`
   - Automated checks passed. An editor review (LLM via script_review.py, or a human) is still required before human approval.
-- Checked: 2027-01-01T08:25:48+00:00
-- Words: 1020 · Estimated narration: 7.6 min
+- Checked: 2027-01-01T08:36:34+00:00
+- Words: 1001 · Estimated narration: 7.5 min
 - Editor review: pending
 
 ## Scores (0–100, target ≥ 90)
@@ -11,7 +11,7 @@
 | Category | Score | Result |
 |---|---|---|
 | Grammar | 100.0 | PASS |
-| Naturalness (native fluency) | 94.1 | PASS |
+| Naturalness (native fluency) | 95.5 | PASS |
 | American English | 100.0 | PASS |
 | Spoken fluency | 100.0 | PASS |
 | Tone | 100.0 | PASS |
@@ -22,10 +22,10 @@
 ## Statistics
 
 - Paragraphs: 40
-- Sentences: 162
+- Sentences: 160
 - Avg sentence words: 6.3
 - Longest sentence words: 20
-- Flesch reading ease: 91.5
+- Flesch reading ease: 91.8
 - Sections: ['HOOK', 'QUESTION', 'STORY', 'SITUATION', 'SHIFT', 'INSIGHT', 'REFLECTION', 'CONCLUSION']
 
 ## Coverage (what was actually checked)
@@ -34,11 +34,10 @@
 - LanguageTool: unavailable (ModuleNotFoundError) — grammar coverage is rule-based only
 - Editor review (LLM or human): pending
 
-## Issues — 0 critical · 0 major · 4 minor · 1 info
+## Issues — 0 critical · 0 major · 3 minor · 1 info
 
 ### Minor
 
-- [¶19] **Naturalness** — 'single' is used 3 times in a short span. “single” → _Use a synonym or restructure._
 - [¶21] **Naturalness** — 'somebody' is used 4 times in a short span. “somebody” → _Use a synonym or restructure._
 - [¶22] **Naturalness** — Three sentences in a row start with 'Same'. “Same quiet.” → _Vary the openings (unless it's deliberate repetition)._
 - [¶38] **Naturalness** — Three sentences in a row start with 'There's'. “There's that enormous plant.” → _Vary the openings (unless it's deliberate repetition)._

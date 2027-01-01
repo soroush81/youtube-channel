@@ -242,6 +242,17 @@
       "stage": "ENGLISH_QC",
       "event": "AWAITING_EDITOR_REVIEW",
       "script": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v010.md"
+    },
+    {
+      "ts": "2027-01-01T08:36:33+00:00",
+      "stage": "RESEARCH",
+      "event": "validated: 0 critical"
+    },
+    {
+      "ts": "2027-01-01T08:36:34+00:00",
+      "stage": "ENGLISH_QC",
+      "event": "AWAITING_EDITOR_REVIEW",
+      "script": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v011.md"
     }
   ],
   "narration_tempo": 1.15,

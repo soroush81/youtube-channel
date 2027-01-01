@@ -1,4 +1,4 @@
-# Packaging check: Why You Feel Relieved When the Date Is Over
+# Packaging check: Why You Feel Relieved When a Good Date Ends
 
 Result: **2 warning(s)**
 
