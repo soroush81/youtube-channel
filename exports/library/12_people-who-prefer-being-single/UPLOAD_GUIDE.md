@@ -1,7 +1,7 @@
 # Upload guide: video 12 "Why You Feel Relieved When a Good Date Ends"
 
-Proposed: **Sunday 10 January 2027, 03:00 (NL time)** (Saturday evening in the US). It is one week after the long video of 3 January and six
-days before the overthinking video. This time is a suggestion; you decide. You upload manually; nothing is published automatically.
+Proposed: **Saturday 9 January 2027, 19:00 (NL time; 1 pm US Eastern)**, one week after the positive-thinking video and one week before
+the overthinking video. No night uploads (your rule). You upload manually; nothing is published automatically.
 
 ## Files in this folder
 - `video_1080p.mp4` (1080p, 6:14, fully animated, no music): **upload this one**. Final QC PASS; approved by you on 2 January 2027 ("اره").
@@ -20,7 +20,7 @@ days before the overthinking video. This time is a suggestion; you decide. You u
 7. **Altered or synthetic content:** No (clearly non-realistic illustrations; the AI voices and the AI-made thumbnail art are named in the
    description).
 8. **Subtitles:** upload `subtitles.en.srt` (English).
-9. **Schedule:** Sunday 10 January 2027, 03:00 (or your date).
+9. **Schedule:** Saturday 9 January 2027, 19:00 (or your date).
 
 ## On a computer (desktop Studio)
 10. **End screen** (last ~8 s): video element -> **"Why You Think Everyone Saw Your Mistake (Spotlight Effect)"** (video 6, also about seeing

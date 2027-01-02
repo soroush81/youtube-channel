@@ -294,6 +294,10 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   - Videos 6–9 and Shorts S4/S6/S7 were re-made as animations with `modules/motion_short.py` (per-scene cache,
     `render_scenes`); re-render those with their `stories/*_animated.py`. New work uses the engine and art direction above.
 
+- **No uploads in the night** (owner, 2026-12-31: "انتشار ساعت دو شب اصلا ایده خوبی نبود"; 2027-01-02: "ساعت نصف شب دیگه اپلود نمیخوایم"):
+  never propose a release between 23:00 and 10:00 NL time, whatever vidIQ's benchmark says. Long videos Saturday 19:00 NL, Shorts 19:30 NL,
+  never both on the same day. Test: `tests/test_upload_guides.py`.
+
 ## Approved production choices
 - Narrator: Annie K (`XW70ikSsadUbinwLMZ5w`), eleven_v3, emotion cues, tempo 1.2 from video 10 (owner, 2026-12-09: "از دفه دیگه ۱.۲۰ کافیه"). History: video 9
   at 1.15 (5:59), video 8 re-tempoed to 1.25 (6:16, approved "خوبه"); 0.95 earlier. Set `narration_tempo` in project.json; changing tempo later is free. Mastered −16 LUFS. ~3,000 credits per 8-min video.

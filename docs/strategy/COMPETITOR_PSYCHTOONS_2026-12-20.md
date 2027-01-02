@@ -81,5 +81,5 @@ minimal. Measure impressions and CTR in the first 7 days vs. videos 7–10. Note
 ## Publish times (checked 2026-12-29, YouTube public feed, last 15 long videos, 24 Nov - 27 Dec) [data]
 - US Eastern: 7 at 23:00, 1 at 01:00, 5 between 11:00 and 12:30, the latest 2 at 13:00. None in the early morning. All weekdays used.
 - The hour doesn't explain views: the two biggest (356k, 156k) went out at 12:30 and 11:15, but so did three with 10-14k.
-- Own-channel timing: vidIQ `best_time_to_post` (free, English-language benchmark, not our own data): long videos best Sun 03:00 NL
+- (Night times are NOT used any more: owner, 2026-12-31 and 2027-01-02.) Own-channel timing: vidIQ `best_time_to_post` (free, English-language benchmark, not our own data): long videos best Sun 03:00 NL
   (Sat 21:00 ET), Sun 15:00 NL is Sunday's lowest hour; Shorts best around 02:00 NL, weekday 18:00-20:00 NL is the weakest.

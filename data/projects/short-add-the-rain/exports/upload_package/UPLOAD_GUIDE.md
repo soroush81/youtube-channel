@@ -1,7 +1,7 @@
 # Upload guide: Short "Why Your New Year's Goal Never Gets Past Day One"
 
-Proposed: **Tuesday 5 January 2027, 02:00 at night (NL time; Monday 8 pm US Eastern)**. You upload manually; nothing is published automatically.
-**The long video "Why Positive Thinking Doesn't Work (And What Does)" must be public first** (Sunday 3 January, 03:00).
+Proposed: **Tuesday 5 January 2027, 19:30 (NL time; 1:30 pm US Eastern)**. You upload manually; nothing is published automatically.
+**The long video "Why Positive Thinking Doesn't Work (And What Does)" must be public first** (Saturday 2 January, 19:00).
 
 - **Video:** `short-add-the-rain_final_9x16.mp4` (1080x1920, 46 s, captions burned in). Final QC PASS.
 - Approved by you: "عالی" (2026-12-29)
@@ -13,7 +13,7 @@ Proposed: **Tuesday 5 January 2027, 02:00 at night (NL time; Monday 8 pm US East
 4. Altered or synthetic content: No (clearly non-realistic illustrations; the AI voice is disclosed in the description).
 5. **Related video: "Why Positive Thinking Doesn't Work (And What Does)"**. The Short says "Tap the link right below", so don't skip this.
    Playlist: none (long videos only).
-6. Schedule: Tuesday 5 Jan 2027, 02:00 (NL time).
+6. Schedule: Tuesday 5 Jan 2027, 19:30 (NL time).
 
 ## After it goes live
 7. Open the Short on your phone and tap the link once to check it opens the long video.
