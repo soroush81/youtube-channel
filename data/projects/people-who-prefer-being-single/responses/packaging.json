@@ -1,0 +1,91 @@
+{
+  "concept": "Lena likes being single. After a good date she feels relieved and wonders what is wrong with her. Answer: nothing; she was homesick for a life that is already full. One question, one story.",
+  "pillar": "working-against-ourselves",
+  "viewer_promise": "Understand that relief, and borrow one question: who is in your perfect ordinary Saturday?",
+  "titles": [
+    {
+      "text": "Psychology of People Who Prefer Being Single",
+      "type": "search"
+    },
+    {
+      "text": "Why Some People Are Happier Single",
+      "type": "search"
+    },
+    {
+      "text": "Why You Feel Relieved When a Good Date Ends",
+      "type": "browse"
+    }
+  ],
+  "chosen_title": "Why You Feel Relieved When a Good Date Ends",
+  "thumbnails": [
+    {
+      "id": "A",
+      "variant": "bold",
+      "role": "main",
+      "format": "emotion",
+      "text": "GLAD IT'S OVER?",
+      "concept": "After the date: Lena breathes out, drained and relieved, while Adam still waves kindly behind her",
+      "file": "data/projects/people-who-prefer-being-single/thumbnails/ai/relief_slump_thumb_v2.png"
+    },
+    {
+      "id": "B",
+      "variant": "safe",
+      "role": "test",
+      "format": "metaphor",
+      "text": "WHO'S MISSING?",
+      "concept": "Lena happy on her couch, a dashed empty outline beside her",
+      "file": "data/projects/people-who-prefer-being-single/thumbnails/ai/metaphor_thumb_v2.png"
+    }
+  ],
+  "hooks": [
+    "The date went well. Nice person. Good laugh. So why did you feel relieved when it was over?",
+    "You're at a wedding. Your aunt is walking toward you. You already know the question.",
+    "Somebody asks if you're seeing anyone. You say no. They say, 'Aw.' You weren't sad until the 'Aw.'"
+  ],
+  "chosen_hook": 0,
+  "opening_scene": [
+    {
+      "t": "0:00-0:06",
+      "visual": "Restaurant window, then a front door clicks shut",
+      "line": "The date went well.",
+      "job": "contradiction"
+    }
+  ],
+  "ctas": [
+    "And send this to someone who's heard one \"aw\" too many. Subscribe, and I'll see you in the next one."
+  ],
+  "why_it_works": "Hypothesis: many viewers know this relief and rarely say it. 'Being single' has search demand (vidIQ estimate, 2027-01-01).",
+  "search_check": {
+    "keyword": "being single",
+    "monthly_searches": 201043,
+    "competition": 61,
+    "source": "vidIQ keyword research (mode research, seed 'happy being single'), 2027-01-01, 5 credits, approved by the owner",
+    "related": {
+      "single life": [
+        447096,
+        42
+      ],
+      "happy being single": [
+        16447,
+        43
+      ],
+      "single and happy": [
+        13378,
+        39
+      ],
+      "single by choice": [
+        10167,
+        36
+      ],
+      "how to be single": [
+        21712,
+        56
+      ],
+      "single and lonely": [
+        29905,
+        39
+      ]
+    },
+    "note": "vidIQ estimates, [monthly searches, competition]. Top countries for 'being single': US 29%, VN 12%, PK 11%. Searches for 'happy being single' fell 35%. The approved title has no search words on purpose (browse title); the words go into the description and tags."
+  }
+}

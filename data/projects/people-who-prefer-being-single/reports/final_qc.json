@@ -1,0 +1,98 @@
+{
+  "checked_at": "2027-01-01T23:26:11+00:00",
+  "video": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/exports/people-who-prefer-being-single_final_16x9.mp4",
+  "aspect": "16:9",
+  "mode": "final",
+  "result": "PASS",
+  "issues": [
+    {
+      "severity": "major",
+      "area": "sync",
+      "message": "Video 374.00s vs narration 372.56s"
+    },
+    {
+      "severity": "minor",
+      "cue": 1,
+      "message": "cue 1: reading speed 21.4 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 63,
+      "message": "cue 63: reading speed 20.1 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 77,
+      "message": "cue 77: reading speed 20.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 84,
+      "message": "cue 84: reading speed 20.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 101,
+      "message": "cue 101: reading speed 20.2 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 105,
+      "message": "cue 105: reading speed 20.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "minor",
+      "cue": 119,
+      "message": "cue 119: reading speed 20.3 chars/s",
+      "area": "subtitles"
+    },
+    {
+      "severity": "major",
+      "area": "rights",
+      "message": "No asset registry"
+    },
+    {
+      "severity": "minor",
+      "area": "thumbnail",
+      "message": "No thumbnail report"
+    }
+  ],
+  "video_facts": {
+    "duration": 374.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "black_segments": []
+  },
+  "audio": {
+    "duration": 372.561,
+    "lufs": -16.18,
+    "peak": -1.491496,
+    "passed": true
+  },
+  "estimated_duration_min": 6.21,
+  "production_cost_usd": 1.0809,
+  "assets": [],
+  "human_checklist": [
+    "Watched the full video once without pausing — it is meaningful, not filler.",
+    "The story and insight are original; nothing imitates another creator.",
+    "Every research claim matches its source; nothing is overstated.",
+    "Narration pronunciation is correct throughout (names, terms, heteronyms).",
+    "Visuals support the emotion of each moment; nothing feels repetitive.",
+    "Title, thumbnail and description are honest about what the video delivers.",
+    "Decided on YouTube's 'altered or synthetic content' (AI use) setting.",
+    "Legal: every 'major' item in reports/compliance.md was reviewed and is fine in context (or fixed).",
+    "Legal: no real private person is identifiable; real people named are cited researchers, described accurately.",
+    "Legal: nothing copied (images, music, lyrics, long quotes, brand characters); all assets are original or licensed.",
+    "Policy: no graphic violence, self-harm detail, sexual content, hate or medical advice; sensitive topics have the care line."
+  ],
+  "approval_status": "awaiting human approval"
+}

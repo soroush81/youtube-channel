@@ -1,0 +1,57 @@
+{
+  "video_id": "people-who-prefer-being-single",
+  "sources": [
+    {
+      "id": "S1",
+      "claim": "Narrative review of well-being among single people. On average singles report lower life satisfaction than partnered people. Singles who perceived more pressure from family and friends feared being single more (Sprecher & Felmlee 2021, N=616, correlational; ages 18-30 and 'primarily from the U.S.' come from a web-search summary of that paper, not from reading it). Lower desire for a partner is consistently associated with better well-being. Single people high in avoidance social goals (motivated to avoid conflict and disagreement with close others) were as happy with their lives as coupled people, in a student sample and >4,000 New Zealanders (Girme et al. 2016). The New Zealand study is NOT evidence that avoiding conversations causes disconnection; that claim was removed in v002. Singles more satisfied with their friendships report greater life satisfaction (Park et al. 2021, N=3,890). Research on chosen singlehood is scant and inconsistent.",
+      "source_title": "Coping or Thriving? Reviewing Intrapersonal, Interpersonal, and Societal Factors Associated With Well-Being in Singlehood From a Within-Group Perspective",
+      "url": "https://doi.org/10.1177/17456916221136119",
+      "publisher": "Perspectives on Psychological Science 18(5), 1097-1120 (2023). Read on PMC10475216: main findings sections and most of the theory section; last part and references not read closely.",
+      "authors": "Yuthika U. Girme, Yoobin Park, Geoff MacDonald",
+      "year": 2023,
+      "evidence_level": "established",
+      "notes": "Individual studies are cited as described by this review. The originals (Girme et al. 2016, doi 10.1177/1948550615599828; Sprecher & Felmlee 2021, doi 10.5964/ijpr.6139) could NOT be opened (bot checks / login redirect, tried 2026-12-31): ask the owner for the PDFs before recording. New Zealand sample's age range not confirmed. Avoidance social goals = motivation to avoid conflict and disagreement with close others. v004 no longer uses the New Zealand study or the singles-vs-couples average; S1 now supports only the social-pressure line. Not used from v008 on (social-pressure study cut for pacing; its original paper was never read).",
+      "verified": true,
+      "verified_by": "Claude (Dec 31 2026)"
+    },
+    {
+      "id": "S2",
+      "claim": "Two-year study of 279 first-year university students (98 left at the last wave). Self-esteem moved up and down with friendship quality, and more strongly when people were single than when they were partnered. Friendship quality was estimated to stay steady for singles and to decline for partnered people. Singles were more invested in their closest friendship. Correlational.",
+      "source_title": "Singlehood and Attunement of Self-Esteem to Friendships",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8358568/",
+      "publisher": "Social Psychological and Personality Science (2021). Full text read on PMC8358568.",
+      "authors": "Alexandra N. Fisher, Danu Anthony Stinson, Joanne V. Wood, John G. Holmes, Jessica J. Cameron",
+      "year": 2021,
+      "evidence_level": "emerging",
+      "notes": "Students, about 80% women, small effects. Partnered people started with higher friendship quality. Not used from v011 on (friendship and self-esteem are a second topic).",
+      "verified": true,
+      "verified_by": "Claude (Dec 31 2026)"
+    },
+    {
+      "id": "S3",
+      "claim": "151 single, heterosexual, never-married Polish adults aged 20-26 (mostly university students), cross-sectional questionnaires. 81 said being single was their own decision, 70 said external circumstances. The first group reported less romantic loneliness (18.95 vs 24.32). Total well-being did not differ significantly (38.31 vs 35.37).",
+      "source_title": "Voluntary and Involuntary Singlehood and Young Adults' Mental Health: an Investigation of Mediating Role of Romantic Loneliness",
+      "url": "https://doi.org/10.1007/s12144-016-9478-3",
+      "publisher": "Current Psychology 36(4), 888-904 (2017). Abstract, method, first part of the results incl. Table 2, and most of the discussion read on PMC5696487.",
+      "authors": "Katarzyna Adamczyk",
+      "year": 2017,
+      "evidence_level": "emerging",
+      "notes": "Correction to v001: 'overall mental health looked about the same' was too broad. The multivariate symptom test was not significant and the author concludes no difference, but Table 2 also shows lower total symptoms (4.26 vs 6.94, p<.01) for the voluntary group. v002 only speaks about well-being. Not used from v004 on: it did not say anything about relief or move the story.",
+      "verified": true,
+      "verified_by": "Claude (Dec 31 2026)"
+    },
+    {
+      "id": "S4",
+      "claim": "Pooled survey data from 5,941 single adults (ages 18-75, mean 31.7; 10 Prolific samples, 2020-2023). Desire for a partner varied widely (1-7 scale, mean 4.22, SD 1.62). The less people wanted a partner, the more satisfied they tended to be with their relationship status (r = -.53). The link with overall life satisfaction was small (r = -.10). Correlational and exploratory.",
+      "source_title": "\"Sisters Are Doin' It for Themselves\": Gender Differences in Singles' Well-Being",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12178563/",
+      "publisher": "Social Psychological and Personality Science 16(6), 610-619. doi:10.1177/19485506241287960. Abstract, methods, results with tables, discussion and limits read on PMC12178563; supplement not read.",
+      "authors": "Elaine Hoan, Geoff MacDonald",
+      "year": 2024,
+      "evidence_level": "emerging",
+      "notes": "Script says 'satisfied with being single' for 'satisfied with relationship status'. Never say the less people want a partner the happier they are with life overall. Not a cause. Says nothing about relief after a date: that link is our story, not a finding. The paper says participants had to be single, but also mentions partnered participants in two source samples without explaining it. Country not stated.",
+      "verified": true,
+      "verified_by": "Claude (Jan 1 2027)"
+    }
+  ]
+}

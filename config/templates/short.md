@@ -18,6 +18,8 @@ A Short must be a complete experience: hook, one insight, one landing line. It i
 
 ## Click and retention (Shorts)
 - The first frame IS the thumbnail: a face mid-emotion + 1–4 words on screen. No logo, no intro.
+- Something in the first picture is off (owner, 2027-01-02): real but unusual, clear without sound or text, and explained in the story.
+  Draw 3 options, the owner picks one; save them in `responses/first_frames.json` (`options`: `picture`, `why_curious`, `answered_by`; `chosen`).
 - First line in ≤ 1.5 s, written as a story line, not a lesson ("He was sure she hated him." not "Psychology
   fact:"). vidIQ 2026-12-01: two-person micro-stories ("2 years of 'Hey.' Then we both had the same idea.") win.
 - Title = the story line (≤ 50 characters), no hashtag lists; at most #shorts + one topic tag.

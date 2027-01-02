@@ -1,0 +1,14 @@
+{
+  "verdict": "pass",
+  "scores": {
+    "grammar": 99,
+    "naturalness": 95,
+    "american": 100,
+    "spoken": 97,
+    "tone": 97
+  },
+  "issues": [],
+  "revised_paragraphs": [],
+  "meaning_changes": "none",
+  "notes": "Editor review by Claude, script v011. One message: the relief means she misses a life that is already full. Every scene checked against it. Deliberate echoes: finally / shoulders / 'aw' / the train / the plant / home. One study (S4, read); no cause claimed, 'tended to' kept. The question to borrow is presented as not a test."
+}
