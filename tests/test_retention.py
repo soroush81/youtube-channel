@@ -53,7 +53,7 @@ def test_first_frame_options(tmp_path):
     from modules.retention_check import first_frame_issues
     assert first_frame_issues(tmp_path)[0]["rule"] == "first_frame"
     (tmp_path / "responses").mkdir()
-    o = {"picture": "a phone in a plastic bag in the shower", "why_curious": "who does that?", "answered_by": "he cannot miss one text"}
+    o = {"picture": "a phone in a plastic bag in the shower", "question": "why is it there?", "why_curious": "who does that?", "answered_by": "he cannot miss one text"}
     f = tmp_path / "responses" / "first_frames.json"
     f.write_text(json.dumps({"options": [o, o], "chosen": ""}))
     assert len(first_frame_issues(tmp_path)) == 2

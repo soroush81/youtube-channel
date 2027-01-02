@@ -362,8 +362,8 @@ def first_frame_issues(project_dir: Path) -> list[dict]:
     d = json.loads(f.read_text(encoding="utf-8"))
     opts = d.get("options") or []
     bad = []
-    if len(opts) < 3 or any(not o.get(k) for o in opts for k in ("picture", "why_curious", "answered_by")):
-        bad.append("needs 3 options, each with picture, why_curious and answered_by")
+    if len(opts) < 3 or any(not o.get(k) for o in opts for k in ("picture", "question", "why_curious", "answered_by")):
+        bad.append("needs 3 options, each with picture, question, why_curious and answered_by")
     if not d.get("chosen"):
         bad.append("the owner has not chosen one yet")
     return [{"severity": "warning", "rule": "first_frame", "message": f"first_frames.json: {b}; {how}"} for b in bad]

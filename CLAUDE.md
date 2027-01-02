@@ -249,8 +249,12 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
 - **Shorts open on a picture where something is off** (owner, 2027-01-02, after a video about Shorts: "اولین تصویر باید استرنج‌و‌ خیلی
   جذاب باشه"; agreed "اره"): before building a Short, draw 3 opening pictures and let the owner pick one. The picture must make people
   curious without sound or text, show a real but unusual moment (never surreal), belong to the story, and be explained in the Short.
-  Save them in `responses/first_frames.json` (`options`: 3 items with `picture`, `why_curious`, `answered_by`; `chosen`).
+  Save them in `responses/first_frames.json` (`options`: 3 items with `picture`, `question`, `why_curious`, `answered_by`; `chosen`).
   `pipeline retention` warns (`first_frame`). After 3 Shorts, compare "stayed to watch" with the earlier ones (Sk 67%, S6 61%, S3 45%).
+- **Three more rules for Shorts** (owner, 2027-01-02, from the same video about Shorts): (1) the first picture makes the viewer ask ONE
+  question, and the answer comes only at the end; (2) new things keep happening: every beat shows something new, slow parts are cut
+  (Claude's working number: something new every 3-5 s); (3) the topic is one that everybody knows, not the problem of a small group,
+  and the Short shows something strange about it.
 - **~6-minute videos that open on the conflict line** (owner, 2026-12-08, from video 9; first Level 1 change of
   `docs/strategy/FORMAT_PLAN.md`): video 2's retention lost ~40% in the first 30 s on a scene-setting opening, and
   viewers watch ~2:10 whatever the length (6:39 → 33%, 8:00 → 25%). Long videos are 5.5–6.8 min (~1,000–1,200 words at ~176 wpm with tempo 1.2, about
