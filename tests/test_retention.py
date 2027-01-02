@@ -45,3 +45,17 @@ def test_stock_follow_line_is_flagged_in_long_and_short():
         ok = check_script(parse_script(head + "## HOOK\n" + _words(8) + "\n\n## CONCLUSION\nFollow along to Lena.\n"))
         assert "stock_cta" in {i["rule"] for i in bad["issues"]}
         assert "stock_cta" not in {i["rule"] for i in ok["issues"]}
+
+
+def test_first_frame_options(tmp_path):
+    import json
+
+    from modules.retention_check import first_frame_issues
+    assert first_frame_issues(tmp_path)[0]["rule"] == "first_frame"
+    (tmp_path / "responses").mkdir()
+    o = {"picture": "a phone in a plastic bag in the shower", "why_curious": "who does that?", "answered_by": "he cannot miss one text"}
+    f = tmp_path / "responses" / "first_frames.json"
+    f.write_text(json.dumps({"options": [o, o], "chosen": ""}))
+    assert len(first_frame_issues(tmp_path)) == 2
+    f.write_text(json.dumps({"options": [o, o, o], "chosen": 1}))
+    assert first_frame_issues(tmp_path) == []

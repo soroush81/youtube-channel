@@ -246,6 +246,11 @@ day, plus an automatic check in the pipeline when it can be checked. Tell the ow
   watch" ≥ 60%; keep Shorts ≤ ~70 s. `pipeline retention` runs Shorts-specific checks (`check_short`); judge the
   first line yourself too. Owner preferred the original calm openings of S5/S6 over new cold opens
   (2026-12-07): compare 'stayed to watch' of S3b (strong open) vs S5/S6 (calm open) before pushing this further.
+- **Shorts open on a picture where something is off** (owner, 2027-01-02, after a video about Shorts: "اولین تصویر باید استرنج‌و‌ خیلی
+  جذاب باشه"; agreed "اره"): before building a Short, draw 3 opening pictures and let the owner pick one. The picture must make people
+  curious without sound or text, show a real but unusual moment (never surreal), belong to the story, and be explained in the Short.
+  Save them in `responses/first_frames.json` (`options`: 3 items with `picture`, `why_curious`, `answered_by`; `chosen`).
+  `pipeline retention` warns (`first_frame`). After 3 Shorts, compare "stayed to watch" with the earlier ones (Sk 67%, S6 61%, S3 45%).
 - **~6-minute videos that open on the conflict line** (owner, 2026-12-08, from video 9; first Level 1 change of
   `docs/strategy/FORMAT_PLAN.md`): video 2's retention lost ~40% in the first 30 s on a scene-setting opening, and
   viewers watch ~2:10 whatever the length (6:39 → 33%, 8:00 → 25%). Long videos are 5.5–6.8 min (~1,000–1,200 words at ~176 wpm with tempo 1.2, about

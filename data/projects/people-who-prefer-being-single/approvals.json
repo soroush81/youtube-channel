@@ -7,6 +7,14 @@
       "artifact": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v011.md",
       "sha256": "b16cf7aaef3d9a29e5fd4361f9c2147c740a7fe2c79ca9b35235e34e8154f6f1",
       "notes": "Script v011 and title approved: \"خوبه\" (2027-01-01). Recording cost not approved yet."
+    },
+    "FINAL": {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2027-01-02T12:28:34+00:00",
+      "artifact": "data/projects/people-who-prefer-being-single/exports/people-who-prefer-being-single_final_16x9.mp4",
+      "sha256": "05dba5fc95edfdef4f6aebd745f0d2fdf3f63734d47fc76dd11d1b7e8f966c3a",
+      "notes": "Owner answered \"اره\" (2027-01-02) to: confirm the final version of the Lena video so the upload package can be made."
     }
   },
   "log": [
@@ -35,6 +43,15 @@
       "artifact": "/home/user/youtube-channel/data/projects/people-who-prefer-being-single/scripts/script_v011.md",
       "sha256": "b16cf7aaef3d9a29e5fd4361f9c2147c740a7fe2c79ca9b35235e34e8154f6f1",
       "notes": "Script v011 and title approved: \"خوبه\" (2027-01-01). Recording cost not approved yet.",
+      "event": "approved"
+    },
+    {
+      "gate": "FINAL",
+      "approved_by": "Channel owner (approved in chat)",
+      "at": "2027-01-02T12:28:34+00:00",
+      "artifact": "data/projects/people-who-prefer-being-single/exports/people-who-prefer-being-single_final_16x9.mp4",
+      "sha256": "05dba5fc95edfdef4f6aebd745f0d2fdf3f63734d47fc76dd11d1b7e8f966c3a",
+      "notes": "Owner answered \"اره\" (2027-01-02) to: confirm the final version of the Lena video so the upload package can be made.",
       "event": "approved"
     }
   ]

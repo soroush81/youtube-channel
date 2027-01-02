@@ -368,3 +368,5 @@ Open items first. When one is done, move it to "Done" with the date.
 - 2027-01-01: people-who-prefer-being-single thumbnails chosen: MAIN = "GLAD IT'S OVER?" v3 (Lena breathes out), TEST = "WHO'S MISSING?" (owner: "اره خوبه به تظرم").
 - 2027-01-01: people-who-prefer-being-single: no music (owner left it to Claude: "هر جور بهتره به نظرت"; Claude chose none: calm story, the voice is enough). Title stays; "being single" goes into the description and tags.
 - 2027-01-01: people-who-prefer-being-single: final 1080p film made (6:14), final QC PASS, sent as 720p for the last look. NOT final-approved yet.
+- 2027-01-02: people-who-prefer-being-single: final version approved and upload package ordered (owner: "اره"). Proposed date Sun 10 Jan 2027, 03:00 NL is Claude's suggestion, not agreed yet.
+- 2027-01-02: **Opening picture of Shorts** (owner saw a video: "اولین تصویر باید استرنج‌و‌ خیلی جذاب باشه"; agreed to Claude's four points with "اره"): see the rule "Shorts open on a picture where something is off" in CLAUDE.md. First try: the companion Short of the Lena video. Compare "stayed to watch" after 3 Shorts.

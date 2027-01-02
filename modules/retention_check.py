@@ -352,6 +352,23 @@ def report_markdown(r: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def first_frame_issues(project_dir: Path) -> list[dict]:
+    """Shorts (owner, 2027-01-02): 3 opening pictures where something is off, explained in the story; the owner picks one."""
+    import json
+    f = project_dir / "responses" / "first_frames.json"
+    how = "see 'Shorts open on a picture where something is off' in CLAUDE.md."
+    if not f.exists():
+        return [{"severity": "warning", "rule": "first_frame", "message": f"No responses/first_frames.json (3 opening pictures, one chosen): {how}"}]
+    d = json.loads(f.read_text(encoding="utf-8"))
+    opts = d.get("options") or []
+    bad = []
+    if len(opts) < 3 or any(not o.get(k) for o in opts for k in ("picture", "why_curious", "answered_by")):
+        bad.append("needs 3 options, each with picture, why_curious and answered_by")
+    if not d.get("chosen"):
+        bad.append("the owner has not chosen one yet")
+    return [{"severity": "warning", "rule": "first_frame", "message": f"first_frames.json: {b}; {how}"} for b in bad]
+
+
 def check_project(project_dir: Path, script_path: Path | None = None) -> dict:
     if script_path is None:
         from workflow.production_pipeline import Project
@@ -369,6 +386,10 @@ def check_project(project_dir: Path, script_path: Path | None = None) -> dict:
                     researchers.append(last)
     sc = load_script(script_path)
     r = check_script(sc, researchers, (project_dir / "responses" / "script_brief.md").exists() if sc.format != "short" else None)
+    if sc.format == "short":
+        r["issues"] += first_frame_issues(project_dir)
+        warnings = sum(1 for i in r["issues"] if i["severity"] == "warning")
+        r["result"] = "OK" if warnings == 0 else f"{warnings} warning(s)"
     r["script"] = str(script_path)
     out = project_dir / "reports" / "retention.md"
     out.parent.mkdir(parents=True, exist_ok=True)
